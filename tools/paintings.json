@@ -2816,5 +2816,15 @@
       0.5,
       0.35
     ]
+  },
+  {
+    "id": "vasnetsov-ivan-wolf",
+    "artist": "vasnetsov",
+    "title": "Иван-царевич на Сером Волке",
+    "year": "1889",
+    "focus": [
+      0.5,
+      0.45
+    ]
   }
 ]
