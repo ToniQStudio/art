@@ -146,6 +146,7 @@ await sleep(600);
 report.watchHome = await evaluate(`(() => ({
   hash: location.hash,
   watchHidden: document.getElementById('watch').hidden,
+  intro: !document.getElementById('intro').classList.contains('is-done'),
   eras: document.querySelectorAll('.era').length
 }))()`);
 
@@ -162,6 +163,7 @@ await evaluate(`document.querySelector('.brand').click()`);
 await sleep(600);
 report.home = await evaluate(`(() => ({
   hash: location.hash,
+  intro: !document.getElementById('intro').classList.contains('is-done'),
   eras: document.querySelectorAll('.era').length
 }))()`);
 

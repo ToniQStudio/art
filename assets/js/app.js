@@ -233,6 +233,15 @@
     main.focus({ preventScroll: true });
   }
 
+  function goHome() {
+    closeWatch(true);
+    try { history.replaceState(null, '', '#/'); } catch (e) { /* ignore */ }
+    gallery();
+    window.scrollTo(0, 0);
+  }
+
+  window.ArtHome = goHome;
+
   /* ---------- события ---------- */
 
   soundBtn.addEventListener('click', () => {

@@ -110,6 +110,26 @@
     entering = true;
   }
 
+  function show() {
+    if (!intro) return;
+    entering = false;
+    try { sessionStorage.removeItem('art.entered'); } catch (e) { /* ignore */ }
+    intro.classList.remove('is-done', 'is-leaving');
+    intro.removeAttribute('aria-hidden');
+    document.body.classList.add('is-intro');
+    setInert(true);
+    mosaic.innerHTML = '';
+    built = false;
+    build();
+    const ui = intro.querySelector('.intro__ui');
+    ui.style.animation = 'none';
+    void ui.offsetWidth;
+    ui.style.animation = '';
+    window.scrollTo(0, 0);
+    const button = intro.querySelector('[data-enter]');
+    if (button) window.setTimeout(() => button.focus({ preventScroll: true }), 300);
+  }
+
   function init() {
     let entered = false;
     try { entered = sessionStorage.getItem('art.entered') === '1'; } catch (e) { /* ignore */ }
@@ -129,6 +149,14 @@
     if (event.target.closest('[data-enter]')) enter();
   });
 
+  document.addEventListener('click', (event) => {
+    const brand = event.target.closest('.brand');
+    if (!brand) return;
+    event.preventDefault();
+    if (window.ArtHome) window.ArtHome();
+    show();
+  });
+
   let resizeTimer = 0;
   window.addEventListener('resize', () => {
     if (intro.classList.contains('is-done')) return;
@@ -140,7 +168,7 @@
     }, 400);
   });
 
-  window.Intro = { enter, skip };
+  window.Intro = { enter, skip, show };
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
