@@ -2876,5 +2876,125 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "petrov-red",
+    "artist": "petrov-vodkin",
+    "title": "Купание красного коня",
+    "year": "1912",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "petrov-petrograd",
+    "artist": "petrov-vodkin",
+    "title": "1918 год в Петрограде",
+    "year": "1920",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "petrov-commissar",
+    "artist": "petrov-vodkin",
+    "title": "Смерть комиссара",
+    "year": "1928",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "petrov-still",
+    "artist": "petrov-vodkin",
+    "title": "Утренний натюрморт",
+    "year": "1918",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "polenov-moscow",
+    "artist": "polenov",
+    "title": "Московский дворик",
+    "year": "1878",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "polenov-garden",
+    "artist": "polenov",
+    "title": "Бабушкин сад",
+    "year": "1878",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "polenov-pond",
+    "artist": "polenov",
+    "title": "Заросший пруд",
+    "year": "1879",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "polenov-christ",
+    "artist": "polenov",
+    "title": "Христос и грешница",
+    "year": "1888",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "savrasov-rooks",
+    "artist": "savrasov",
+    "title": "Грачи прилетели",
+    "year": "1871",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "savrasov-thaw",
+    "artist": "savrasov",
+    "title": "Оттепель",
+    "year": "1874",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "savrasov-rainbow",
+    "artist": "savrasov",
+    "title": "Радуга",
+    "year": "1875",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "savrasov-pechersky",
+    "artist": "savrasov",
+    "title": "Печерский монастырь под Нижним Новгородом",
+    "year": "1871",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]

@@ -52,6 +52,9 @@ SOURCES = {
     "masaccio": ("en", "Masaccio"),
     "caravaggio": ("en", "Caravaggio"),
     "vereshchagin": ("en", "Vasily Vereshchagin"),
+    "petrov-vodkin": ("en", "Kuzma Petrov-Vodkin"),
+    "polenov": ("en", "Vasily Polenov"),
+    "savrasov": ("en", "Alexei Savrasov"),
     # барокко
     "rubens": ("en", "Peter Paul Rubens"),
     "velazquez": ("en", "Diego Velázquez"),
@@ -152,6 +155,9 @@ LOCAL = {
     "kahlo": "tools/portraits-src/kahlo.jpg",
     "leonardo": "tools/portraits-src/leonardo-portrait.jpg",
     "vereshchagin": "tools/portraits-src/vereshchagin.jpg",
+    "petrov-vodkin": "tools/portraits-src/petrov-vodkin.jpg",
+    "polenov": "tools/portraits-src/polenov.jpg",
+    "savrasov": "tools/portraits-src/savrasov.jpg",
 }
 LOCAL_CROPS = {
     # (x0, y0, x1, y1) в долях исходника — убираем поля и подписи гравюр

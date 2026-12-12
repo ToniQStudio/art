@@ -1994,5 +1994,89 @@
   "color": "#918367",
   "source": "Wikimedia Commons",
   "lqip": ""
+ },
+ "petrov-red": {
+  "w": 1672,
+  "h": 1471,
+  "color": "#7a4d3b",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "petrov-petrograd": {
+  "w": 1800,
+  "h": 1367,
+  "color": "#847988",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "petrov-commissar": {
+  "w": 1200,
+  "h": 940,
+  "color": "#607869",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "petrov-still": {
+  "w": 1800,
+  "h": 1353,
+  "color": "#ad8773",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "polenov-moscow": {
+  "w": 1800,
+  "h": 1484,
+  "color": "#989271",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "polenov-garden": {
+  "w": 1800,
+  "h": 1598,
+  "color": "#82806d",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "polenov-pond": {
+  "w": 1800,
+  "h": 1162,
+  "color": "#69673d",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "polenov-christ": {
+  "w": 1800,
+  "h": 973,
+  "color": "#615a46",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "savrasov-rooks": {
+  "w": 1375,
+  "h": 1800,
+  "color": "#8b7e61",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "savrasov-thaw": {
+  "w": 1400,
+  "h": 1787,
+  "color": "#b9b6ae",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "savrasov-rainbow": {
+  "w": 1200,
+  "h": 931,
+  "color": "#776f61",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "savrasov-pechersky": {
+  "w": 1800,
+  "h": 1408,
+  "color": "#777663",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  }
 }
