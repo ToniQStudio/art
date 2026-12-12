@@ -8,9 +8,9 @@
   --muted: #978e7f;
   --gold: #c8a45c;
   --line: rgba(243, 238, 228, 0.14);
-  --display: 'Oranienbaum', 'Times New Roman', Georgia, serif;
+  --display: 'Marck Script', 'Segoe Script', cursive;
   --body: 'Lora', Georgia, 'Times New Roman', serif;
-  --script: 'Marck Script', 'Oranienbaum', cursive;
+  --script: 'Marck Script', 'Segoe Script', cursive;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --gut: clamp(18px, 4vw, 48px);
   --max: 1400px;
@@ -68,6 +68,7 @@ a { color: inherit; text-decoration: none; }
   gap: 10px;
   min-height: 52px;
   padding: 0 30px;
+  border-radius: 999px;
   background: var(--paper);
   color: #12100c;
   font-size: 13px;
