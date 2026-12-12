@@ -92,6 +92,21 @@ node tools/smoke.mjs http://127.0.0.1:8123
 - Музыка генерируется в браузере, аудиофайлов нет.
 - Шрифты: Geist (SIL OFL), Cormorant Garamond (SIL OFL).
 
+## Деплой
+
+Сайт лежит на `cloud.ru` в `/srv/toniqstudio/art` и открывается как
+<https://toniqstudio.ru/art/>. Обновление — отдельно от основного сайта:
+
+```bash
+rsync -az --delete --exclude=.git --exclude=.shots --exclude=tools \
+  Projects/art/ cloudru:/tmp/art-site/
+ssh cloudru 'sudo rsync -a --delete /tmp/art-site/ /srv/toniqstudio/art/ \
+  && sudo chown -R root:root /srv/toniqstudio/art \
+  && sudo chmod -R a+rX /srv/toniqstudio/art && rm -rf /tmp/art-site'
+```
+
+`toniq-site/deploy.sh` не удаляет `/art`: в rsync стоит `--exclude=art`.
+
 ## Статус
 
 Первый этап: работает весь маршрут «эпоха → художник → картина → аудиогид»,
