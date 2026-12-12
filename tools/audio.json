@@ -11,6 +11,30 @@
   "bytes": 142933,
   "dur": 16.99
  },
+ "ambrogio-annunciation": {
+  "bytes": 75975,
+  "dur": 8.63
+ },
+ "ambrogio-good-government": {
+  "bytes": 103073,
+  "dur": 11.88
+ },
+ "ambrogio-presentation": {
+  "bytes": 76659,
+  "dur": 8.73
+ },
+ "bosch-anthony": {
+  "bytes": 72582,
+  "dur": 8.19
+ },
+ "bosch-garden": {
+  "bytes": 84389,
+  "dur": 9.64
+ },
+ "bosch-ship": {
+  "bytes": 63216,
+  "dur": 7.06
+ },
  "botticelli-mars": {
   "bytes": 127618,
   "dur": 15.04
@@ -23,6 +47,18 @@
   "bytes": 139945,
   "dur": 16.63
  },
+ "bruegel-babel": {
+  "bytes": 67907,
+  "dur": 7.83
+ },
+ "bruegel-hunters": {
+  "bytes": 73809,
+  "dur": 8.53
+ },
+ "bruegel-wedding": {
+  "bytes": 70373,
+  "dur": 7.95
+ },
  "bryullov-horsewoman": {
   "bytes": 134989,
   "dur": 16.03
@@ -34,6 +70,66 @@
  "bryullov-samoilova": {
   "bytes": 112147,
   "dur": 13.21
+ },
+ "caravaggio-basket": {
+  "bytes": 62644,
+  "dur": 7.01
+ },
+ "caravaggio-calling": {
+  "bytes": 59699,
+  "dur": 6.59
+ },
+ "caravaggio-judith": {
+  "bytes": 56574,
+  "dur": 6.29
+ },
+ "cimabue-crucifix": {
+  "bytes": 91894,
+  "dur": 10.76
+ },
+ "cimabue-flagellation": {
+  "bytes": 92847,
+  "dur": 10.97
+ },
+ "cimabue-trinita": {
+  "bytes": 85598,
+  "dur": 9.78
+ },
+ "dionysius-council": {
+  "bytes": 103184,
+  "dur": 11.93
+ },
+ "dionysius-crucifixion": {
+  "bytes": 70685,
+  "dur": 8.02
+ },
+ "dionysius-hodegetria": {
+  "bytes": 74957,
+  "dur": 8.6
+ },
+ "duccio-maesta": {
+  "bytes": 97764,
+  "dur": 11.47
+ },
+ "duccio-rucellai": {
+  "bytes": 86240,
+  "dur": 9.97
+ },
+ "duccio-stoclet": {
+  "bytes": 89293,
+  "dur": 10.26
+ },
+ "durer-adam-eve": {
+  "bytes": 71860,
+  "dur": 8.18
+ },
+ "durer-melencolia": {
+  "bytes": 69205,
+  "dur": 7.94
+ },
+ "durer-self": {
+  "bytes": 78384,
+  "dur": 9.03
  },
  "giotto-kiss": {
   "bytes": 152353,
@@ -95,6 +191,18 @@
   "bytes": 127692,
   "dur": 15.02
  },
+ "masaccio-expulsion": {
+  "bytes": 55978,
+  "dur": 6.15
+ },
+ "masaccio-tribute": {
+  "bytes": 63266,
+  "dur": 7.11
+ },
+ "masaccio-trinity": {
+  "bytes": 82471,
+  "dur": 9.6
+ },
  "matisse-dance": {
   "bytes": 152890,
   "dur": 18.18
@@ -130,6 +238,18 @@
  "monet-meules": {
   "bytes": 123518,
   "dur": 14.64
+ },
+ "raphael-athens": {
+  "bytes": 88738,
+  "dur": 10.36
+ },
+ "raphael-graces": {
+  "bytes": 64327,
+  "dur": 7.35
+ },
+ "raphael-sistine": {
+  "bytes": 79220,
+  "dur": 9.06
  },
  "rembrandt-nightwatch": {
   "bytes": 165547,
@@ -191,6 +311,42 @@
   "bytes": 118936,
   "dur": 14.07
  },
+ "simone-annunciation": {
+  "bytes": 93146,
+  "dur": 10.76
+ },
+ "simone-guidoriccio": {
+  "bytes": 75591,
+  "dur": 8.75
+ },
+ "simone-maesta": {
+  "bytes": 71686,
+  "dur": 8.24
+ },
+ "theophanes-don": {
+  "bytes": 75073,
+  "dur": 8.69
+ },
+ "theophanes-pantocrator": {
+  "bytes": 70192,
+  "dur": 7.9
+ },
+ "theophanes-transfiguration": {
+  "bytes": 73004,
+  "dur": 8.43
+ },
+ "titian-assumption": {
+  "bytes": 60613,
+  "dur": 6.93
+ },
+ "titian-bacchus": {
+  "bytes": 67535,
+  "dur": 7.71
+ },
+ "titian-venus": {
+  "bytes": 82046,
+  "dur": 9.51
+ },
  "turner-rain": {
   "bytes": 141101,
   "dur": 16.65
@@ -202,6 +358,18 @@
  "turner-temeraire": {
   "bytes": 138445,
   "dur": 16.3
+ },
+ "van-eyck-arnolfini": {
+  "bytes": 139777,
+  "dur": 16.55
+ },
+ "van-eyck-man": {
+  "bytes": 97577,
+  "dur": 11.35
+ },
+ "van-eyck-rolin": {
+  "bytes": 94889,
+  "dur": 11.16
  },
  "vangogh-selfportrait": {
   "bytes": 140021,

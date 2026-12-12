@@ -6,7 +6,8 @@
  },
  "rublev": {
   "source": "tools/portraits-src/rublev.jpg",
-  "note": "Икона с Троицей в руках; прижизненного портрета нет"
+  "lang": "ru",
+  "title": "Андрей Рублёв"
  },
  "leonardo": {
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesco_Melzi_-_Portrait_of_Leonardo_%28colour_correction%29.png?width=1200",
@@ -30,7 +31,8 @@
  },
  "vermeer": {
   "source": "tools/portraits-src/vermeer.jpg",
-  "note": "Предполагаемый автопортрет из «Сводницы», около 1656"
+  "lang": "en",
+  "title": "Johannes Vermeer"
  },
  "turner": {
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Turner_selfportrait_%28cropped%29.jpg?width=1200",
@@ -96,5 +98,75 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kandinsky_-_Vassily_Kandinsky_by_Adolf_Elnain_Photo_credits_-_Georges_Meguerditchian.jpg?width=1200",
   "lang": "en",
   "title": "Wassily Kandinsky"
+ },
+ "van-eyck": {
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg/3840px-Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg",
+  "lang": "en",
+  "title": "Jan van Eyck"
+ },
+ "duccio": {
+  "source": "tools/portraits-src/duccio.jpg",
+  "lang": "en",
+  "title": "Duccio"
+ },
+ "cimabue": {
+  "source": "tools/portraits-src/cimabue.jpg",
+  "lang": "en",
+  "title": "Cimabue"
+ },
+ "simone-martini": {
+  "source": "tools/portraits-src/simone-martini.jpg",
+  "lang": "en",
+  "title": "Simone Martini"
+ },
+ "ambrogio-lorenzetti": {
+  "source": "tools/portraits-src/ambrogio-lorenzetti.jpg",
+  "lang": "en",
+  "title": "Ambrogio Lorenzetti"
+ },
+ "theophanes": {
+  "source": "assets/img/full/theophanes-pantocrator.webp",
+  "lang": "en",
+  "title": "Theophanes the Greek"
+ },
+ "dionysius": {
+  "source": "tools/portraits-src/dionysius.jpg",
+  "lang": "en",
+  "title": "Dionysius (painter)"
+ },
+ "raphael": {
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Raffaello_Sanzio.jpg/3840px-Raffaello_Sanzio.jpg",
+  "lang": "en",
+  "title": "Raphael"
+ },
+ "titian": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Titian_-_Self-portrait_%28Museo_del_Prado%29.jpg?width=1200",
+  "lang": "en",
+  "title": "Titian"
+ },
+ "durer": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%BCrer_Alte_Pinakothek.jpg?width=1200",
+  "lang": "en",
+  "title": "Albrecht Dürer"
+ },
+ "bosch": {
+  "source": "tools/portraits-src/bosch.jpg",
+  "lang": "en",
+  "title": "Hieronymus Bosch"
+ },
+ "bruegel": {
+  "source": "tools/portraits-src/bruegel.jpg",
+  "lang": "en",
+  "title": "Pieter Bruegel the Elder"
+ },
+ "masaccio": {
+  "source": "tools/portraits-src/masaccio.jpg",
+  "lang": "en",
+  "title": "Masaccio"
+ },
+ "caravaggio": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bild-Ottavio_Leoni%2C_Caravaggio.jpg?width=1200",
+  "lang": "en",
+  "title": "Caravaggio"
  }
 }

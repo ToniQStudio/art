@@ -23,6 +23,54 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg/3840px-Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg",
   "w": 1800
  },
+ "ambrogio-annunciation": {
+  "color": "#927455",
+  "h": 1800,
+  "id": "ambrogio-annunciation",
+  "lqip": "data:image/webp;base64,UklGRiwBAABXRUJQVlA4ICABAAAQBgCdASoaABwAPt1ipk6opaMiKA1REBuJbACdMuN/U8Ls7Ni1J63Ft6UNuVTv2je9/0njL3CkDAAA/gtTt3CyD6qmrjZaaroseiRd4+GnzCBlj52MHj8zVioyQbdw5lJp3WujfwZMCICEDPOVwYsk9COgCHJjpT1ImtB5WO42ym96vpOmoaLl94LsiE7Cr83FTaxR2jrvYDuQvv2EJs5F6tfIHyp01x/GvBSDwHxjWxivzPQIpczlZ65/Wo8CQgXIJdGFbu8k4MrJuEDBjkNg9KT3xT/Bzd2hgceT+94k3WJa5MDBIHqPHdawK5U/9n5ctgexPrvRS9/4u38zEAUZHDIrDEQ2cgZxky4IurcYtuZdb/ozltKXJHHbopgAAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ambrogio_Lorenzetti_Annunciation.jpg/3840px-Ambrogio_Lorenzetti_Annunciation.jpg",
+  "w": 1653
+ },
+ "ambrogio-good-government": {
+  "color": "#484046",
+  "h": 838,
+  "id": "ambrogio-good-government",
+  "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAACwBQCdASocABYAPt1grE8opSSiKAqpEBuJQBadZcsU8/E+EeGQcOFSHYZch/kI3t7aVCy3HgAA/trB6Xz+KyyWxd7MUSLU5TyMsXPemNYkE8Sbs/DifyQd6DigTnY+ukohvJHVMRuEHezrnsNqV7aXQH8078vkP0lcdG/XZZFwGDM/VFUAQnLR5hsjNVeqC07GAUmdoB4PDd/yI0exhgoGYvuSt64s8u5scj19LTH5Z/f0++BB6bPQdwSbuU7A+XHTSHZsvBSZQ1rbDu3ObFiHuZjOodXGFqVfdI7NU2PcWQcJh5fU7Kr+IAAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambrogio_Lorenzetti_-_Allegory_of_the_Good_Government_%28detail%29_-_WGA13487.jpg?width=1800",
+  "w": 1074
+ },
+ "ambrogio-presentation": {
+  "color": "#8a6f59",
+  "h": 1800,
+  "id": "ambrogio-presentation",
+  "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAACwBQCdASoUABwAPt1irE8opaSiKAqpEBuJQBOggQO17ZiAtxv7g+JDfKfigGyjQFtCMWtw0IAA/urOZvJ6YxH1FDS9l+1cAub3tyQU4gtqrhxt2mJF913v+g03JDKcSpLmR4bND8J11vGDpJpTtCbTCx9RDukPN53OkdBc7wAibbIlT0Fzy429Gnp9tHycLuyZdKdOO+nboEhu0WBaKvTWMGi3cFb6IGKVXYO3sJ/ZGZkOs4ZOn9gpEriOGBfTWJulAPJTmvcrEAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ambrogio_Lorenzetti_-_Presentazione_di_Ges%C3%B9_al_tempio_-_Google_Art_Project.jpg/1920px-Ambrogio_Lorenzetti_-_Presentazione_di_Ges%C3%B9_al_tempio_-_Google_Art_Project.jpg",
+  "w": 1258
+ },
+ "bosch-anthony": {
+  "color": "#786336",
+  "h": 1065,
+  "id": "bosch-anthony",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABQBQCdASocABEAPt1irE8opaSiKAqpEBuJYgAIEAFfTGwyVx3l74OAgmxZa00cD2ByOYAA/hiuc0oJ8N0wtGhnlXPuPoHL1vWIZIFlawM1UOnTSKXhbTCtJtgG1vshEsJWOBv/VR2puhTtk70ek6VPFrgiaAhk5oELa80gd1tPxInTx4Te0enM9IlPahh0wUTEHJhOCnzyoqfS1/ExRqcG6WpxMFJgAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeroen_Bosch_%28ca._1450-1516%29_-_De_verzoeking_van_de_heilige_Antonius_%28ca.1500%29_-_Lissabon_Museu_Nacional_de_Arte_Antiga_19-10-2010_16-21-31.jpg?width=1800",
+  "w": 1800
+ },
+ "bosch-garden": {
+  "color": "#6a6643",
+  "h": 1025,
+  "id": "bosch-garden",
+  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACwBACdASocABAAPt1apkyopSOiMAgBEBuJaACsAdwLhUZJ9tgNJaqz/gKbBUDgAOGc84RRB4k4SvYmwT5Blhsghl9DdvSScUNrVvgGKiZaEJV1yaaLjzHr54KwV9uNA7QqTuw/VeOR1uISPcv3zzqOF36214RPoDoonQ+MGvCzdYQbEBoRM/nmNjDEkDN4ow+i34BE3UV/eVNFcq33Stf5RM+eQR7wLa7/YdJkDmaize4HH/whEkfmtVDSvAQKe4n4AA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/The_Garden_of_earthly_delights.jpg/3840px-The_Garden_of_earthly_delights.jpg",
+  "w": 1800
+ },
+ "bosch-ship": {
+  "color": "#6c6349",
+  "h": 1800,
+  "id": "bosch-ship",
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQAwCdASoPABwAPt1eqU2opSQiMAgBEBuJQBWAAdVjsUcTJdP0zyAA/NOyH4s1AvWRSpmo88rzQ3o+kQFQHw7oF5Z3ZIcud7NXGG6+4z8vXCv/uT9IZls/oXmq0JmoNbOAkFPX5bebldm7f/ZHWDZclIf7YzqPYLCw+hGuNT/QYEnXtpUAOQgbBfddm9TTgmM44J8lgzejY1RQgAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jheronimus_Bosch_011.jpg?width=1800",
+  "w": 965
+ },
  "botticelli-mars": {
   "color": "#7c6e54",
   "h": 720,
@@ -45,6 +93,30 @@
   "id": "botticelli-venus",
   "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAACwBQCdASocABIAPt1eqU4opSOiMBgIARAbiWQAnTMOpboLw6JeFzp4eK+pl1m0QkEWQh/9ztAA+U/XYKyaQN/NnjMUUsFT4cKI15WFl32UQXGmz1J/kO+bloM7FVKDHTAKO5OCBYw9GZvQbLsJwpburryrePN/ld/wdRM+HrHjuM+D1PEHV9ReqcaBcvkzMSfYIxEFJGH9t3EmswUBcyMuawpswDMva2LrEwivS+wiYOFybTbTOAUUVyzDR1xpsbMfwO7dGm7MhP8i4IXSAAAA",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/3840px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+  "w": 1800
+ },
+ "bruegel-babel": {
+  "color": "#978964",
+  "h": 1317,
+  "id": "bruegel-babel",
+  "lqip": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAADwBQCdASocABQAPt1grE8opSSiKAqpEBuJagC1Guk4AKDsHySLxspyk+XH9zqGOJbLCMysIe10wAD+79Uat9qmY7oAzPb7bkvGsrSSZaTzvtVhM7qIxuCpN9rq8SDkKMvwB3r8S7uyVxlkTHo5lEA6Xn2TFjVuFtCBeDtakG9CyWxtzUzsXLJqZh6WuWW4IE1HY1sgaFua1u7i0CB/X6lH9ulUTvLAWTui5mFPRrcHGRgpnJcwVgz8LYOyZv3tiG+DKKJpyBuM5BggMr5AD4WZuIJ6zNwV6AA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg/3840px-Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg",
+  "w": 1800
+ },
+ "bruegel-hunters": {
+  "color": "#7a7761",
+  "h": 1281,
+  "id": "bruegel-hunters",
+  "lqip": "data:image/webp;base64,UklGRgoBAABXRUJQVlA4IP4AAAAwBQCdASocABQAPt1kqE+opaOiKAqpEBuJYwC2yYy8bZr7J01HsrmBseI3OWSe4NEyAAD+coFDowOagB/rxmDPlFwS4wz6qFcOuI6L0EK9eUnKykPwP3I4l1NN3O8ya/5G97EbYOE0XTZbMuHmsfVzVEmIyKGJh3S8CCB1Uwi7owyfoAcr+grG3ZvV/EmLm3A7yDeGEiKEeUSNBCknehNM3wG1hHEWv4teUGL9YTQrEZCNpV1sF4JCneoyx42UFoT+r9EGhQihlWlwGvkwO6lAi8EXuB0yEkWtI6cVhM6iH43KJ5QUXe/bvTQCUesuz3/DQvAK1oT0M+QzckAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/3840px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
+  "w": 1800
+ },
+ "bruegel-wedding": {
+  "color": "#634d32",
+  "h": 1244,
+  "id": "bruegel-wedding",
+  "lqip": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAADwBgCdASocABMAPt1irE8opaSiKAqpEBuJZgCxHzQ7T+bh/l33MCDAynSwqcRIpNRWMH+P7O/VTNjBmchpNwuAAP7kPxByHDHtJaMoe4MJWECOr/dhfrJWnG+2tY/lofd1lCTNqn4jwg9u4vi9077t7ZwkLQVZWYKwMlrUVqn/CgyixrzfOV1Yrt0p7CnDEK9khBX6Pc98sye7HlIoR7wvO7jgimYkU6MUjfXtrn+N3mZk4RNe4KH34AEnRmvFtyLq4nEzRjNBrkkLQ3XE4l3b1i36lAr7A762NebjOaIsLaWKsAruyM1DbvIFP7NrWfhreEkcCRS4EAAAAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg/3840px-Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg",
   "w": 1800
  },
  "bryullov-horsewoman": {
@@ -70,6 +142,126 @@
   "lqip": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAACwBQCdASoUABwAPt1kqE+opaOiKAqpEBuJagCsMzRA3tAAXOOkU3IRlbQwR6nlk5SgUa4QPAAAyvaC0e9hf0lDRm3FnpNJOiYF9ItC8f1126Hxwfzs1JOJByTYFT+iT+GrXHiJfsGhS7XcVi8sl9REPa66sW4iK7zm3fr4//X1kro0Iuzk0PmAs72Se46DiOByq+7Tj1KxhSTgk9TM3UZzVmfsiZDMyeMHiddyKBdbflC2VmwcnlXD/srMJQ96rucxAtiv0xmZAl5n827PisOgAAA=",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/0493Fc.%20Portrait%20of%20Countess%20Yu.P.%20Samoilova%20leaving%20a%20ball%20with%20her%20adopted%20daughter%2C%20Amacilia%20Pacini.jpg?width=1800",
   "w": 1260
+ },
+ "caravaggio-basket": {
+  "color": "#b2a177",
+  "h": 1424,
+  "id": "caravaggio-basket",
+  "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAAAwBgCdASocABYAPt1eqE2opSQiKA1REBuJQBOmW+XoJnwL/e2sj33e0coKaUnUfJN1Nntv3WvKLcigAP7tV6ifuxWLQIn9rEMU1kU3NvcUPxu/qk13Khjbp2UW2HvQxfgXhkPJQNBbfdTIw4Appz6rz05o2wSgvFoxH+vpDlg4ogMdPl0cY5aFXskz0MeBXCr1WdBPiqlmDr8kOCnnFmSRIqVE0AUun38vI+XdU+nSkyey+FVtV4SpIsqlYdhyjNtFjeR+UFIrdT5rGb1k/pXKFQUzPkTJB+EtePEN1a9xfjzi8kblWqX10WBzYL/yaFCHAAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Canestra_di_frutta_%28Caravaggio%29.jpg?width=1800",
+  "w": 1800
+ },
+ "caravaggio-calling": {
+  "color": "#2a251f",
+  "h": 1700,
+  "id": "caravaggio-calling",
+  "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACwBACdASocABoAPt1ipk6opaMiKA1REBuJZQDNhEXfvC7O2qsFLzTBIQIzQ7IAAP75wObS8rUqPPB++Q/knjxXviBchIOTOyeYDORgvqPYYU+/zSwVqGUrGDfkGLtQxlR6pZHNZrhYKIsUX0X/M5jrOzIf6pUOVNhCkarfrvuOEph+84TH1wEeuRNpjtB5rJJREMMBJmnGAAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg/3840px-Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
+  "w": 1800
+ },
+ "caravaggio-judith": {
+  "color": "#433024",
+  "h": 1342,
+  "id": "caravaggio-judith",
+  "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBQCdASocABUAPtVWokyoJKMiMAwBABqJYwCsM47lvhWnxJhqE5CMun++ACV/o63pLzIAAP70Mr+4zXoe9z2hDDJTp6dHASFA16ovThrbK/Z6+RmxRgeHiaIzz3pOT5gdaKGz6cwJRm0PlxKNh3C4eoVk6rheXcxHxsgxa/59pSioJEQBwlFl5nU0vJsQHRHhlZxMQHRYaN20FtNea3HtuB3N2taVplJ0XTY+S2o0A7TZtVpqWkCKv2ETgTGysQdtd10HPJe4+JPtGSzCWzgA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Caravaggio_-_Giuditta_e_Oloferne_%28ca._1599%29.jpg/3840px-Caravaggio_-_Giuditta_e_Oloferne_%28ca._1599%29.jpg",
+  "w": 1800
+ },
+ "cimabue-crucifix": {
+  "color": "#402c1b",
+  "h": 1800,
+  "id": "cimabue-crucifix",
+  "lqip": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAACwBQCdASoXABwAPt1gq08opSQiKAqpEBuJbAC+d1IkGD+lPcF5XWJmn//Cpaak17Q36J+EoAAA/vaJ1kshsp1hy1feMiNONsagF41JE0hf2ahXW/ccM4TPcizOk34T4EokgX27e2J8o1U+AV81W+ASBLYkYhgu8cl6fezSBVk1NzdVWRfhn7zXznvz8/h3Kq+D8K5NLXujT0LlfuVokRLJVbZO21Y+OxoxkwflIs6RRud3KRWbpSv5vIrpZC9z2SYKFIq+Hq0RIlPNaCZgXMLWlMOIxjedD1gLfIowJdxgNTEuGgAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/CrocifissoCimabue-Arezzo-Photo_taken_by_Senet._April_20%2C_2010-Perspective_correction%2C_crop_and_blackframe_with_GIMP_by_Paolo_Villa_2019.jpg/3840px-CrocifissoCimabue-Arezzo-Photo_taken_by_Senet._April_20%2C_2010-Perspective_correction%2C_crop_and_blackframe_with_GIMP_by_Paolo_Villa_2019.jpg",
+  "w": 1459
+ },
+ "cimabue-flagellation": {
+  "color": "#a27129",
+  "h": 1800,
+  "id": "cimabue-flagellation",
+  "lqip": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAABQBgCdASoWABwAPt1epEyopSOiMBgMARAbiWwAnTLVOPe6W4VMYA2se+KLxp8sVmQMX2bi69YPuK9XAAD6l/CzLibkippaZSwpPo0zB86KBYdCelsuV9bPfcT/5Us/MwpnUTyPhysNHA1kWxZvwfsGlEQOHbPlTChflCS8iv16IoHjR144vyc37oq/LKniOKkZAkLIjQGohWQ7AYTgKy0A0GXOrrwbwOyWcG0Se5PDsG2O0iC9897S4oeZyO5uy6ocvgb43W7DTwf9p+39a2NppnhMYi4AAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Cimabue_-_Flagellation.jpg/1920px-Cimabue_-_Flagellation.jpg",
+  "w": 1429
+ },
+ "cimabue-trinita": {
+  "color": "#966638",
+  "h": 1800,
+  "id": "cimabue-trinita",
+  "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAAAQBQCdASoQABwAPt1cpkyopSOiMAgBEBuJbACdMoRwBtAZYJocVXuha3whn4kPxJZkAP7wi9oqp3iSX7HR8Juw436/ZlpK2kRTL082nHob+0NQE+VuPFKyXKOrUyQ+iqWNEScUsw8bTwYbGyvxzjmCFOmnZ7aTvMQAcNstV11+7Ymw+X6iDT+EeVo9oXxGTXh1UQB4gLusX+eA1yOjjj2LCMh0k+Kb22j198i2s9guCkxWHW6fksyViI3MrvKSUxSeGXcN1pAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Cimabue_-_Maest%C3%A0_di_Santa_Trinita_-_Google_Art_Project.jpg/1920px-Cimabue_-_Maest%C3%A0_di_Santa_Trinita_-_Google_Art_Project.jpg",
+  "w": 1005
+ },
+ "dionysius-council": {
+  "color": "#8d7967",
+  "h": 800,
+  "id": "dionysius-council",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBQCdASobABwAPt1irE8opSSiKAqpEBuJYgCxHs88qCX1J9UxeldWq9K4jKt/pidFzIR8AAD+p3IxsuJ3sK1Osh47azfqUg/EBXF91b3pr6BLgShzgNxfWUzXYgXNZ4uvXEQKViGCfm34G38YjLJYjrVY8vH7mTfUX9PzvE3Dlt9hbu8lo0IOFiPSblK60fWiPwkKMzcdzxcTJfOp5gQKGfS4lmsDOwvNOenU1haOFiAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A7%D0%B5%D1%82%D0%B2%D0%B5%D1%80%D1%82%D1%8B%D0%B9%20%D0%92%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%A1%D0%BE%D0%B1%D0%BE%D1%80.jpg?width=1800",
+  "w": 781
+ },
+ "dionysius-crucifixion": {
+  "color": "#9a8459",
+  "h": 1800,
+  "id": "dionysius-crucifixion",
+  "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAACQBgCdASoSABwAPt1irE8opaSiKAqpEBuJZAC1CJX87bap4AygTnwUIeOc+N1ss4D+BZA5u8E6L0nrjvoAAP5ZJnT/KdgG9diwhm37RAa6qbq3IsR96UFbc+uYt1zcFdvEtAZc08pwi5oB7mxixOpZLsNMIxSHL/Sk32IbhgTvn5tyN3Kxe3bU/ZQCd6ksGs+OUXDin5CeJ+eFN20e0+myvPF3z3tF9nqgMk0WurEIhDegACeFVVinxgH5aW5y+n0hWRyzsmZTgdb0427FRcMAPdWRWTEULS+88lNsVjjWrwYUyBkRe03l9dpIpXXVFoT2OVPA2NxLhetIw9bVXQKOJP3PhQAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Crucifixion%20of%20Jesus%2C%20Russian%20icon%20by%20Dionisius%2C%201500.jpg?width=1800",
+  "w": 1187
+ },
+ "dionysius-hodegetria": {
+  "color": "#987654",
+  "h": 1800,
+  "id": "dionysius-hodegetria",
+  "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACQBQCdASoVABwAPt1aqU6opKOiMBgIARAbiWQArAARRLT3VFubi3FaoZ2YjgEo8E/4+SVKQADhu1O6Hyc7Cb36fLIV02jjNBbOGF9gSSh7Nf4+ipxfrUb/JD1O20OoNP1wtnmBabJ/wzBeGH+uDA2KhsOXqfGigAMtHCVZKhYSJ+1cpdm/ZwSbGMElae7BRSRtbYqD8XK7jmYVmxKLD2X6CMIjR111T0w4YwKCtoOTUBNChLgEE+3DJ93SzW+ZHLFGYVEwYAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Dionysius_and_Workshop_-_The_Mother_of_God_Hodigitria_-_Google_Art_Project.jpg/1920px-Dionysius_and_Workshop_-_The_Mother_of_God_Hodigitria_-_Google_Art_Project.jpg",
+  "w": 1329
+ },
+ "duccio-maesta": {
+  "color": "#9c703c",
+  "h": 887,
+  "id": "duccio-maesta",
+  "lqip": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAAAwBQCdASocAA4APt1apkyopSOiMAgBEBuJbACdMoRwAkgPe8hybd+BNkfOBIs539kdgAD8HcA1Ec/8pk/dCG4yBSbekxscTIeCfWS9wq5es5MeP5EVCfRwUUyBa/5u+RwQDx2xeFsBBwx5+aovIz5S725zu1knTBr6KtSM+VEDUgn7Q+fQzd3M/2aQ62taCbCOTIPcZKSam9Ir0GEtdWO9kAX5zI4H6Ool9MgVwSF1ai94b9oLb6HL8M6iX5WXAbbewblb1el44bSM+j5//FtiSBEi8AAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Duccio_maesta1021.jpg?width=1800",
+  "w": 1800
+ },
+ "duccio-rucellai": {
+  "color": "#8c7661",
+  "h": 1800,
+  "id": "duccio-rucellai",
+  "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBQCdASoUABwAPt1kqU+opSOiKAqpEBuJQAqvsGkjeYrTtHytvIdeIW52BNxnZcjNoRtAAP7v1ESCsVSC9gH+F5LNqP42nlMBpydM56MVtfPFkjyzE+EKXzBpgEsCv4+5K3BWaURU2FV9xUxONPP+UPndUqvu7k0qHeFn4Nsr9cVglGkXiCUz6FUCZVG1O3+tYDaOT2hGuV8Z3+fZZ4sDA31R0VGrl1B8OjHE4K85o5ID1hiqaAIKNLgZn9iOvfnMBiiDVUzJ0YV7+R0AAAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Duccio_-_Rucellai_Madonna.jpg?width=1800",
+  "w": 1261
+ },
+ "duccio-stoclet": {
+  "color": "#926a3f",
+  "h": 1451,
+  "id": "duccio-stoclet",
+  "lqip": "data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAABwBgCdASocABcAPt1iqU+opSOiKAqpEBuJbACdL8JGXWAIbAasEbzk7uMV8Ac+/q/xzfJSUWvrFtuT0VAA/uQWelOz9f1zCKPCCBJLnRX3FgMoGMo1SCbep1DxuavkMtA71qG2wDqw5d865Uj/smuHQcX+aGYl9c4CsdHv9D41T7HWjlbyjQIZs8LUlaj6BTrUbDm0+7RP6hSAB0v/VgHldu63ZagkQxwhKqBuzKI/GWrKxZQN4iapieCSmLkAS7mvP0qMl01fo+LvTIbyv0BLqN842vm6mmfY/T79I+nzvH63NQreZ52dIiNd+t20Wo2hY3IW6Lfu7yOaMhMYpkroQrcNujDnmNGx5AVSMQTIYj32SBZAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Madonna_with_child_and_angels.jpg/1920px-Madonna_with_child_and_angels.jpg",
+  "w": 1800
+ },
+ "durer-adam-eve": {
+  "color": "#7f7877",
+  "h": 1800,
+  "id": "durer-adam-eve",
+  "lqip": "data:image/webp;base64,UklGRhwBAABXRUJQVlA4IBABAABwBgCdASoWABwAPt1iqk+opaOiKAqpEBuJZwDOAXuKQF0BKge6IhYFRC3wEC5uNeUJoON/e1lfPYwiOwAA+VFJgQCw5qwWeUhZG9hhX6/JobsV12zodNtqU6d5QQlEyHYTb3e48z37JtUaFMa+gBCf8kHPe1RVf89VzMbt8z7OLBApY8wz38Wyp4ReXkqqabITrg+LDBDUzE9vtYb/G+AZ1WBi00pTthi5paQwssx/z9Syzpp/ctLMTG0B6BfayZXOTqjqjSlCu1PniVBxDqWRATXOTb565aOvPeeh5RIN7AObFzAxJjT8K2XVCjmqWd/tIo9yq0QIe7ETCaX6Gh9ZOrmV+LRVeB6mfh/FLYAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg?width=1800",
+  "w": 1417
+ },
+ "durer-melencolia": {
+  "color": "#9c968d",
+  "h": 1800,
+  "id": "durer-melencolia",
+  "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAACwBQCdASoWABwAPt1cqU6opKOiMBgIARAbiWcAy6WNDHIibYLsXclVwPjBQ2xfvuslAMMtVAAA/rDg87yOoptaDn3crxHz8IL+lemectB9Yked3G7LkOzMtVfDyfcvSrTAsUpvG+ZLlJViCeTVbdNRUxX5zVZ94LDfmBdjDCEK/LsjCVf+MCCHF3jhDjCEOIIP0sqVyBHATA72DEi9tjINlvzTYOghs4s3+CzsQc3RbnzO77yFGVTZN7ASBxk/rZsOKvDV/7dSsusMrB5+TAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_Melencolia_I_-_Google_Art_Project_%28_AGDdr3EHmNGyA%29.jpg?width=1800",
+  "w": 1425
+ },
+ "durer-self": {
+  "color": "#2d1f12",
+  "h": 1800,
+  "id": "durer-self",
+  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBACdASoUABwAPtVWokyoJKMiMAwBABqJZQC/7CIAWKZ9FAcmCTkwZzgAAP70I4w6cOocKrCIXUiMMO7PfUsp995iS2h3ElprXPUuBO3AQVS0auNBMcn75yU8XFSbqShYv+ClYjOh/DWgruOOudCqUGcNL8AA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%BCrer_Alte_Pinakothek.jpg?width=1800",
+  "w": 1277
  },
  "giotto-kiss": {
   "color": "#7c675e",
@@ -239,6 +431,30 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Suprematist_Composition_-_Kazimir_Malevich.jpg?width=1800",
   "w": 1441
  },
+ "masaccio-expulsion": {
+  "color": "#8a6449",
+  "h": 1173,
+  "id": "masaccio-expulsion",
+  "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAACQBQCdASoWABwAPt1mq1EopSOiqAgBEBuJagCxHt8Bb+s9/BByl/qnpMceHIf6X/+YULsq6AD7ta+oJfhp1USFvmVcEjfunyTQqSlV82d/feQRGMklocBn+V2o8dJ8j/bX/QhiiwzYwUIJQL3vzke9DsgOS1uTJbeclKW36HWrq+7f5SgCbhRsfxhNNl73PT7phNGTIov7IfQVKZ91WoQY2c5JnGN+SMXhvCg/HQLPRwVNYE6FjFXQPHF4dynuLo6vPwMiHhYGbvEGfhWly+n8Gy7QS57bCCCQSXVpGAJJiJFDqcg2t4AA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Masaccio-TheExpulsionOfAdamAndEveFromEden-Restoration.jpg?width=1800",
+  "w": 913
+ },
+ "masaccio-tribute": {
+  "color": "#5f5544",
+  "h": 831,
+  "id": "masaccio-tribute",
+  "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABQBACdASocAA0APt1cpkyopSOiMAgBEBuJbACsACIfiizp3Wb07QQEDxRQAP7Q+OCIK/Q3sVkQqoOVze8545kXAdgf0id3VywDiQk4MWWa8cys+TjibL8jjXhOEpAjSH7qvGzeh3C5k0svvzE10yITDQZCFvsDyxN565cWo8UIF/P4C0kqMmiU0rOawxST0gGCzdUAAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Tribute_Money_by_Masaccio.jpg?width=1800",
+  "w": 1800
+ },
+ "masaccio-trinity": {
+  "color": "#958463",
+  "h": 1800,
+  "id": "masaccio-trinity",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBACdASoOABwAPt1cpkyopSOiMAgBEBuJZACdMoACxHXwh7lqGNUdQADLRoR3GQpdRyf/ySbIPyn3EF/Ikpddfre9TwZj9ujT9ZqftATWbt2FfpDNHhKY4EEKyCCeVr9OHVsMZPkp0YBJ/HmdY9na5vAgmWQm/M7wmrwEhKT5Mqn+FCHnjpVsNUcFajI52YjewCzjNHXgiswq+VqAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Masaccio%2C_trinit%C3%A0.jpg?width=1800",
+  "w": 893
+ },
  "matisse-dance": {
   "color": "#666875",
   "h": 1208,
@@ -310,6 +526,30 @@
   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACQBACdASocABEAPt1gp0yopaOiMAgBEBuJYwC7IQE+YAsQHH4ZM/hUNPV9FCAA/q70iKkxhf/+cfGy0W6T6rdvMxFWFIjht6KnHoUmW04CkkSsxMuciogPDAcpdtFyYJX91s5MuPqOgriRXy6iOnZNLWVSJnbueGMdnLOAAAA=",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg?width=1800",
   "w": 1800
+ },
+ "raphael-athens": {
+  "color": "#928267",
+  "h": 1397,
+  "id": "raphael-athens",
+  "lqip": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAADwBQCdASocABYAPt1iq08opaQiKAqpEBuJYwCdINq/AVYI76cABlHhEP0nvsCl9bu2fOAoGW7uwAD+vUsn7ykDpebFSnM04NczRUa+Rijy8qgmxi9M0wY7iy+47CrZy/AfS4GghtNL/88+bwcrCF6PS3jDEMl+w5R6uFl05qcPARhpqayic64ACjD5qBbhfz5HDE1gIK8vW9g4POIqx1lughKTCidGfw9CKHcIPQ2AxFYgqWWTMjvLRcshyl4snk9w6tHJ3Nu9016Y8Qa27Xm7vPSakEHGbkGozl0HmVhhktxsQp2FhdvGxTpy2mZpxyNrAg/q4CHnYKJsNEUS9KupnEBoAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?width=1800",
+  "w": 1800
+ },
+ "raphael-graces": {
+  "color": "#928051",
+  "h": 1778,
+  "id": "raphael-graces",
+  "lqip": "data:image/webp;base64,UklGRiYBAABXRUJQVlA4IBoBAABQBgCdASocABwAPt1iqk+opSOiKAqpEBuJbACdMyGl1QkkL6ATum9vPgx7lFmTOhDYTe9WdmmW+sRgAADLNp927E4can373Wd5Q6p27t9ToQqohA1f7TlqZSWjgStme4p/Oven67jR9ot0EwTrxHivBL+9uK4Z9uLqhiKDFDXBQ9fuTuwoSv8bdVVaSB0Z9OkCTmtTNVzp7jPGcyUvl3i5mMApx9GwcvA8UCfIflg9FY9HcD//CIeix8nwfeEAEfvHac2gMRzRWcrTHa/8liM+KdeKs9nnQa6YzEm1c3rWaWsYXCaSZYSyUikgtsn01sbekZNpwiqA1PxRbLaoO8Wrzd9R5HkxfAJ71c8UbNUlxjvfK88x3VwAAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rapha%C3%ABl_-_Les_Trois_Gr%C3%A2ces_-_Google_Art_Project_2.jpg?width=1800",
+  "w": 1800
+ },
+ "raphael-sistine": {
+  "color": "#77694c",
+  "h": 1800,
+  "id": "raphael-sistine",
+  "lqip": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAABwBgCdASoUABwAPt1aqU6opKOiMBgIARAbiWQAnTKEfuUgET8ElLpG8fPpKvt+4kyDQmJMQY0ACPC61EAA/u7CicE4CWDRVJdWU8ddRgkeKKNdXwwfbPzmI98weu79PsX/gX+PfR1Sy4J5/c5r5zP/a/NZ4RtX1gZMOtLr+zfvkLZardxOeNV8Qn6gWrVrw/NLbDZqu9uSIPG/xKPhKHi9THEdK1NMLm2tA13RFdffU02RoghnC+GgzrRS/fI6BZQoE03qBWinxcVCUaJ56ujh8QjrWBNecMcpGoqP+5vphpdov4dX/lQcg07cyMkCgfezhqCuLH+lh4oAAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/RAFAEL_-_Madonna_Sixtina_%28Gem%C3%A4ldegalerie_Alter_Meister%2C_Dresden%2C_1513-14._%C3%93leo_sobre_lienzo%2C_265_x_196_cm%29.jpg?width=1800",
+  "w": 1313
  },
  "rembrandt-nightwatch": {
   "color": "#342510",
@@ -431,6 +671,78 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Ivan_Shishkin_-_%D0%A0%D0%BE%D0%B6%D1%8C_-_Google_Art_Project.jpg/3840px-Ivan_Shishkin_-_%D0%A0%D0%BE%D0%B6%D1%8C_-_Google_Art_Project.jpg",
   "w": 1800
  },
+ "simone-annunciation": {
+  "color": "#c1a485",
+  "h": 1504,
+  "id": "simone-annunciation",
+  "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAABQBQCdASocABcAPt1grU6opaSiKAqpEBuJaACdL8CVkMcIvCWNMf/aEkoM2LGOu97nRSAA/uctCB/4HYkuUMJqWFGP+VNKoZq9pkpUYiyfzyjlcS60pgsuzxMtdxJ0Vdp6vjXutl01vnsCVJuiFrB2osOl9iWSv4UdZ96Hni1g+Or79+7WzLREmb0pA6Qh2cf/vAiUGlgQIy5Oy2X5/41FgUDsZK1MALM6JxL5PMbJtH3Hvgq+vRTEpv958DfjhbraeGF+dx0K+m+FEes1TYRtXj49PSLVT0yDlLcehcAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Galer%C3%ADa_Uffizi%2C_Florencia%2C_Italia%2C_2022-09-18%2C_DD_26.jpg/1920px-Galer%C3%ADa_Uffizi%2C_Florencia%2C_Italia%2C_2022-09-18%2C_DD_26.jpg",
+  "w": 1800
+ },
+ "simone-guidoriccio": {
+  "color": "#929277",
+  "h": 282,
+  "id": "simone-guidoriccio",
+  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASocAAoAPt1apkyopSOiMAgBEBuJaACsACbVfxwF++6YZ4yJm+AgAP6lf6hcBhSCNC/qw0k9lYBPIv9Jemb3qhpM05MnmjGTKrYV5lYI6+AmNIw6V5bHC/AjtybrpBtpvQyh7h2HjHNIg0pNVaAyT/L8otTuFO94BPHFhfG7WyV/uiqRoVJTIAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/GuidoriccioDaFogliano.jpg?width=1800",
+  "w": 800
+ },
+ "simone-maesta": {
+  "color": "#847163",
+  "h": 1384,
+  "id": "simone-maesta",
+  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACwBQCdASocABYAPt1eqU4opKOiMBgIARAbiWMAt7gPS2eNfJRYi5ZtYbHN77p0wpdiyOet+gAA/oM7N/jSDP9ONHtKh5uAuUtgc56YobJgib8Nd/4NiGzv/h+nuhIAJMyijtgsGimibBVNIRQhpmiQ4ofCVl3PH3pCnRpkiYGWU7FNnd6TpmjFSOWMvnZ8Aftz+DdXH4iOe8L/TgBe5epy1hCJDMBxVdMxi0XbTmuXQpm9AAAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Simone_Martini_-_Maest%C3%A0_-_Google_Art_Project.jpg/3840px-Simone_Martini_-_Maest%C3%A0_-_Google_Art_Project.jpg",
+  "w": 1800
+ },
+ "theophanes-don": {
+  "color": "#a2926e",
+  "h": 1657,
+  "id": "theophanes-don",
+  "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAACwBQCdASoWABwAPt1aqU6opKOiMBgIARAbiWIAnTMvwbRxy7zYCDlLaoHIQ6evORciqEZOrwAA/sjZfr1lK34Y5k683krpty7yoZsLY3toxx4CAdJFXxR1KZ+TCA2BtKzjVQ0Ht5XpM0bqz7S+UHOfrFdLURYl332C0IqpjIG18Qt0SDa1AvrKLnw1dzCdhnnAWwOxCBnIiQdmEXdApikVXZzPOZaBuja95CP+jiYGp0kkMbHt/x839cc9X6fb7rXYrEdbOt5VPdX6nym1AU7iJCs0AA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Feofan_Donskaja.jpg?width=1800",
+  "w": 1300
+ },
+ "theophanes-pantocrator": {
+  "color": "#ad7146",
+  "h": 1386,
+  "id": "theophanes-pantocrator",
+  "lqip": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAACwBQCdASoUABwAPt1kqU+opaOiKAqpEBuJZgCdOUFUAPnOLneKvLjSwgtiBtIJYrHuJDiqBAAA/dP3mKh/wDI+oQ8Sj5E91qrW5Dj8qE4UXfKNk/+xtNSWQJsY0uI7lrF34G/Xp9jZcR4WyEKToehcmJ3BioG42AXocyynlSqMbW9h7eNzT2qVjFoAfw/YQairApcpdbnJ1QobdKMVGF63EI6IzawZ90QocD+IKq2NMCnx+hBRY37ZAzB5/Lhy8jtyUef29aeYu/L/bPD2u1EFqrAVBZBnOgA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Spas%20na%20Ilyine%20-%20Christ%20Pantocrator%202.jpg?width=1800",
+  "w": 990
+ },
+ "theophanes-transfiguration": {
+  "color": "#937454",
+  "h": 1800,
+  "id": "theophanes-transfiguration",
+  "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAACQBgCdASoUABwAPt1gqE4opaOiMBgIARAbiWgAnTlBUp4WFNsuwWTwSmnQfrNQHmKrEDftLUSTWPQtFMHgAPsQXKb8KvKbR2zxJOrgVMNS8xjbjQqosQyf1d7/rSdiFqwNO09hp0MRMfgt6q75zkEsnwU23CTcR2e9IGcIwD1okC4csN2lv/PI5Kjj3pwhi/NGADIj6fhQY1j6OSr+3oSU0UxYGKAfGvOWOLaNUGvvcJ35KFYMPedR9nEYj86RM4uvSHKhrK5D0N8CHY0kaJswEexkoErs17XguVkVw5aufLzJDGgXj5ZdZ2uX2HAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Transfiguration%20by%20Feofan%20Grek%20from%20Spaso-Preobrazhensky%20Cathedral%20in%20Pereslavl-Zalessky%20%2815th%20c%2C%20Tretyakov%20gallery%29.jpeg?width=1800",
+  "w": 1296
+ },
+ "titian-assumption": {
+  "color": "#786857",
+  "h": 1800,
+  "id": "titian-assumption",
+  "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAACQBACdASoPABwAPt1apkyopSOiMAgBEBuJZACdBAgOV6TL/hfqC2L88RSPnmAA9hyAEr7p5otNy8qLmYjdIGN7Lergf9uMTfZuGKR4q2tRAws8oClOBu+PBGR1seUJVTf7+GFCUN24XMs1Z4xRVboA87Nrr4mFZO73npkvDpvkJ7F3xX/IvdbSt4TDa2Qj3wg3N7E8zUQgSeJOr3ljtiT7IRFyx9P0HN0qlqox4A1fJ0rrOW+aCG6T+QRh01jnHKGfeG9uespyR0wDk7YK4AAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Tizian_041.jpg?width=1800",
+  "w": 978
+ },
+ "titian-bacchus": {
+  "color": "#56514b",
+  "h": 1629,
+  "id": "titian-bacchus",
+  "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAAAQBgCdASocABkAPt1iqE+opSOiKAqpEBuJYgCsMzAONjUweQ4L/qubwnyFQueKfFPYQFCNr0HonAAA+yF5uebu46uPzJVtXTzcJmSke8hDkMJDMcQdsvRe2e6lyfcPKtF0FDQovoIhONCmwUFAx8Z23ZldMOCR2eVV2nm0+de1YwSukuIhEwGLfSRZedTGN/k0ujz+/jYP4g/ycY3MqTUxYWG+/ufyuvaB9l1dsW2HeNjMMOkXFIPb1FlC5FfleyWiynquK9L8ZCbmco8uvIc6b9UJm+1nJAobXRQMPR2QttCfkDr5kLrAAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Titian_Bacchus_and_Ariadne.jpg/3840px-Titian_Bacchus_and_Ariadne.jpg",
+  "w": 1800
+ },
+ "titian-venus": {
+  "color": "#725746",
+  "h": 1266,
+  "id": "titian-venus",
+  "lqip": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAACwBQCdASocABQAPt1kpk2opiMiMBgIARAbiWYAvneOmoCZuC/jQCkUhVuzgsMMTSnyR/kS6YAA/vQsqCLPYDK084+njGcCuaACZfE2hf/Fa0sEDX0kjRBJVEcYrrJZQX939lu0j58hKCgH6x25Z8+VyYmQJwM/oZGLbH0Radb0r63LWIYZ+yTsPNsFsKMDICXrB5BI7/YiPklVooC14aeFffgIM5qZm13ieU4qsqPXbO86IoZjGYQWDrfa72sp/itqsfGF9Hp4bF7sTbgUukXr5Ewd6JPRLInQwrRAIf8Ia4AA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg?width=1800",
+  "w": 1800
+ },
  "turner-rain": {
   "color": "#978d75",
   "h": 1343,
@@ -454,6 +766,30 @@
   "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACQBACdASocABUAPt1WqEyopCQiMBgMARAbiUAWnQIgRtN1Omjp+hVEUcuK3aAA/d07NM4YFddadTmXDXdyXIg0TEew4t1KUtUnsJKf2HnU501CN41685EhOtgaY3BWHjCaMkiJWEK6J3xkNZ2MwPhzPeapL7HCeWp2yb9uLEAAAA==",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg/3840px-The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg",
   "w": 1800
+ },
+ "van-eyck-arnolfini": {
+  "color": "#3b331f",
+  "h": 1800,
+  "id": "van-eyck-arnolfini",
+  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBQCdASoUABwAPt1cqU0opSQiKA1REBuJQBWGW+A1W6zkIxt97GaBsqbFTnaevQiDb+FQAP7jYr6FJBU6fxOblJRgs5CoLEnLf7J7+lfgUUQpYWM4z6OTVXXX2wJHpha2tPCuSZXJRjj1ZP58E6v6wD+y1OXLV4Oo/++HireOy9JLp9wprMgIg6Jatqsgea58cMAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/The_Arnolfini_portrait_%281434%29.jpg/3840px-The_Arnolfini_portrait_%281434%29.jpg",
+  "w": 1316
+ },
+ "van-eyck-man": {
+  "color": "#23120f",
+  "h": 1800,
+  "id": "van-eyck-man",
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoUABwAPt1gq08opSQiKAqpEBuJQAAFzsbB/SuDrBHhZUcoAAD+9CTb3YrGNo3taOi+/XolwsI8YVVpvsOno8cSTMG1nHTSVs5YTRVM1LvBkSwGnni5QAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg/3840px-Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg",
+  "w": 1308
+ },
+ "van-eyck-rolin": {
+  "color": "#584336",
+  "h": 1800,
+  "id": "van-eyck-rolin",
+  "lqip": "data:image/webp;base64,UklGRhoBAABXRUJQVlA4IA4BAADwBQCdASobABwAPt1eqE2opSOiKA1REBuJaAC1CTv4id2wuUJutCeOVvUZzpHkmRCA6PKvvAhrAAD+41WhhlNNysyojIWfPBVY0RD4Qi3ZO/YG58OcIvjDnpoSKBNM0MnOXl68MdvWXm5bEi7aKL9S2oPDjh9Q8Ts0Wyw+kWBqkQtAcL6G3HB0t8GeKBct0RpVnBmj4qIJYbS0p4EeKFd1wolbuxMy7yrKeIVbjSnGKBlu6S/GvON6fMHUbqOBv0iBO6lEItwEQVJHZZgmlGF6EOPiFjLs1317j4nX5VyMKjjcRdlaPlkZItXlvYDAV95AUIW4HKax8lrkKXf6f/A12tKhu3j0XPAcLEz0AAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Virgin_with_Chancellor_Rolin_by_Jan_van_Eyck_%28Louvre%29.webp?width=1800",
+  "w": 1732
  },
  "vangogh-selfportrait": {
   "color": "#6c8d7f",

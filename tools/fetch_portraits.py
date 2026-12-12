@@ -37,6 +37,20 @@ SOURCES = {
     "matisse": ("en", "Henri Matisse"),
     "malevich": ("en", "Kazimir Malevich"),
     "kandinsky": ("en", "Wassily Kandinsky"),
+    "van-eyck": ("en", "Jan van Eyck"),
+    "duccio": ("en", "Duccio"),
+    "cimabue": ("en", "Cimabue"),
+    "simone-martini": ("en", "Simone Martini"),
+    "ambrogio-lorenzetti": ("en", "Ambrogio Lorenzetti"),
+    "theophanes": ("en", "Theophanes the Greek"),
+    "dionysius": ("en", "Dionysius (painter)"),
+    "raphael": ("en", "Raphael"),
+    "titian": ("en", "Titian"),
+    "durer": ("en", "Albrecht Dürer"),
+    "bosch": ("en", "Hieronymus Bosch"),
+    "bruegel": ("en", "Pieter Bruegel the Elder"),
+    "masaccio": ("en", "Masaccio"),
+    "caravaggio": ("en", "Caravaggio"),
 }
 
 
@@ -68,12 +82,35 @@ LOCAL = {
     "rublev": "tools/portraits-src/rublev.jpg",
     # предполагаемый автопортрет Вермеера из «Сводницы»
     "vermeer": "tools/portraits-src/vermeer.jpg",
+    "duccio": "tools/portraits-src/duccio.jpg",
+    "cimabue": "tools/portraits-src/cimabue.jpg",
+    "simone-martini": "tools/portraits-src/simone-martini.jpg",
+    "ambrogio-lorenzetti": "tools/portraits-src/ambrogio-lorenzetti.jpg",
+    "bosch": "tools/portraits-src/bosch.jpg",
+    "bruegel": "tools/portraits-src/bruegel.jpg",
+    "masaccio": "tools/portraits-src/masaccio.jpg",
+    "theophanes": "assets/img/full/theophanes-pantocrator.webp",
+    "dionysius": "tools/portraits-src/dionysius.jpg",
+}
+LOCAL_CROPS = {
+    # (x0, y0, x1, y1) в долях исходника — убираем поля и подписи гравюр
+    "duccio": (0.0, 0.0, 1.0, 0.86),
+    "cimabue": (0.0, 0.0, 1.0, 0.78),
+    "simone-martini": (0.0, 0.0, 1.0, 0.87),
+    "ambrogio-lorenzetti": (0.23, 0.18, 0.76, 0.70),
+    "bruegel": (0.0, 0.0, 1.0, 0.82),
+    "theophanes": (0.22, 0.06, 0.78, 0.52),
+    "dionysius": (0.30, 0.05, 0.70, 0.95),
 }
 FALLBACKS = {}
 
 
-def fit_local(path: str) -> Image.Image:
+def fit_local(path: str, crop=None) -> Image.Image:
     img = Image.open(ROOT / path).convert("RGB")
+    if crop:
+        x0, y0, x1, y1 = crop
+        img = img.crop((int(x0 * img.width), int(y0 * img.height),
+                        int(x1 * img.width), int(y1 * img.height)))
     return ImageOps.fit(img, (600, 750), method=Image.LANCZOS, centering=(0.5, 0.5))
 
 
@@ -114,7 +151,7 @@ def main() -> None:
     for artist, (lang, title) in SOURCES.items():
         if artist in LOCAL:
             src = LOCAL[artist]
-            img = fit_local(src)
+            img = fit_local(src, LOCAL_CROPS.get(artist))
         elif artist in FALLBACKS:
             path, box = FALLBACKS[artist]
             img = crop_from_painting(path, box)
