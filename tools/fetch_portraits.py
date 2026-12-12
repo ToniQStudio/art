@@ -134,12 +134,12 @@ LOCAL = {
     "duccio": "tools/portraits-src/duccio.jpg",
     "cimabue": "tools/portraits-src/cimabue.jpg",
     "simone-martini": "tools/portraits-src/simone-martini.jpg",
-    "ambrogio-lorenzetti": "tools/portraits-src/ambrogio-lorenzetti.jpg",
+    "ambrogio-lorenzetti": "tools/portraits-src/ambrogio-lorenzetti-portrait.webp",
     "bosch": "tools/portraits-src/bosch.jpg",
     "bruegel": "tools/portraits-src/bruegel.jpg",
     "masaccio": "tools/portraits-src/masaccio.jpg",
-    "theophanes": "assets/img/full/theophanes-pantocrator.webp",
-    "dionysius": "tools/portraits-src/dionysius.jpg",
+    "theophanes": "tools/portraits-src/theophanes-portrait.webp",
+    "dionysius": "tools/portraits-src/dionysius-portrait.jpg",
     "dali": "tools/portraits-src/dali.webp",
     "toulouse-lautrec": "tools/portraits-src/toulouse-lautrec.jpg",
     "magritte": "tools/portraits-src/magritte.jpg",
@@ -149,16 +149,14 @@ LOCAL = {
     "toorop": "tools/portraits-src/toorop.jpg",
     "warhol": "tools/portraits-src/warhol.webp",
     "kahlo": "tools/portraits-src/kahlo.jpg",
+    "leonardo": "tools/portraits-src/leonardo-portrait.jpg",
 }
 LOCAL_CROPS = {
     # (x0, y0, x1, y1) в долях исходника — убираем поля и подписи гравюр
     "duccio": (0.0, 0.0, 1.0, 0.86),
     "cimabue": (0.0, 0.0, 1.0, 0.78),
     "simone-martini": (0.0, 0.0, 1.0, 0.87),
-    "ambrogio-lorenzetti": (0.23, 0.18, 0.76, 0.70),
     "bruegel": (0.0, 0.0, 1.0, 0.82),
-    "theophanes": (0.22, 0.06, 0.78, 0.52),
-    "dionysius": (0.30, 0.05, 0.70, 0.95),
     "toulouse-lautrec": (0.0, 0.0, 1.0, 0.62),
 }
 FALLBACKS = {}
