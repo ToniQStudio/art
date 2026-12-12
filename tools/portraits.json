@@ -29,8 +29,8 @@
   "title": "Rembrandt"
  },
  "vermeer": {
-  "source": "assets/img/full/vermeer-girl.webp",
-  "note": "«Девушка с жемчужной серёжкой»: достоверного портрета нет"
+  "source": "tools/portraits-src/vermeer.jpg",
+  "note": "Предполагаемый автопортрет из «Сводницы», около 1656"
  },
  "turner": {
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Turner_selfportrait_%28cropped%29.jpg?width=1200",

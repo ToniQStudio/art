@@ -45,6 +45,7 @@
             <header class="era__head">
               <h2 class="era__name" id="era-${era.id}">${esc(era.name)}</h2>
               <span class="era__years">${esc(era.years)}</span>
+              <p class="era__desc">${esc(era.description)}</p>
             </header>
             <div class="artist-grid">
               ${artists.map((a) => `

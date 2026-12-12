@@ -66,11 +66,10 @@ def portrait_source(lang: str, title: str) -> str | None:
 LOCAL = {
     # портрет Рублёва предоставлен вручную: икона с Троицей в руках
     "rublev": "tools/portraits-src/rublev.jpg",
+    # предполагаемый автопортрет Вермеера из «Сводницы»
+    "vermeer": "tools/portraits-src/vermeer.jpg",
 }
-FALLBACKS = {
-    # достоверного портрета Вермеера нет — берём его картину
-    "vermeer": ("assets/img/full/vermeer-girl.webp", None),
-}
+FALLBACKS = {}
 
 
 def fit_local(path: str) -> Image.Image:
