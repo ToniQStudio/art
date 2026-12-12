@@ -59,9 +59,10 @@
         inner.style.setProperty('--bh', `${zoom}%`);
         inner.style.setProperty('--bx', `${(Math.random() * 100).toFixed(1)}%`);
         inner.style.setProperty('--by', `${(Math.random() * 100).toFixed(1)}%`);
-        inner.style.setProperty('--mx', `${(Math.random() * 12 - 6).toFixed(1)}px`);
-        inner.style.setProperty('--my', `${(Math.random() * 12 - 6).toFixed(1)}px`);
-        inner.style.setProperty('--dd', `${(16 + Math.random() * 16).toFixed(1)}s`);
+        inner.style.setProperty('--mx', `${(Math.random() * 40 - 20).toFixed(1)}px`);
+        inner.style.setProperty('--my', `${(Math.random() * 32 - 16).toFixed(1)}px`);
+        inner.style.setProperty('--mr', `${(Math.random() * 1.6 - 0.8).toFixed(2)}deg`);
+        inner.style.setProperty('--dd', `${(9 + Math.random() * 9).toFixed(1)}s`);
         inner.style.setProperty('--ddl', `${(Math.random() * 6).toFixed(1)}s`);
         tile.appendChild(inner);
         frag.appendChild(tile);

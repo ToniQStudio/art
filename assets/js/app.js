@@ -228,6 +228,9 @@
     closeWatch(true);
     const raw = location.hash.replace(/^#\/?/, '');
     const [kind, id] = raw.split('/');
+    if ((kind === 'artist' || kind === 'painting') && !document.getElementById('intro').classList.contains('is-done')) {
+      if (window.Intro && window.Intro.skip) window.Intro.skip();
+    }
     if (kind === 'artist') artistPage(id);
     else if (kind === 'painting') paintingPage(id);
     else gallery();

@@ -1,38 +1,5 @@
 /* art! — простая галерея: вход, залы, художник, картина, просмотр. */
 
-@font-face {
-  font-family: 'Geist';
-  font-style: normal;
-  font-weight: 300 700;
-  font-display: swap;
-  src: url('../fonts/geist-cyrillic.woff2') format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-@font-face {
-  font-family: 'Geist';
-  font-style: normal;
-  font-weight: 300 700;
-  font-display: swap;
-  src: url('../fonts/geist-cyrillic-ext.woff2') format('woff2');
-  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-@font-face {
-  font-family: 'Geist';
-  font-style: normal;
-  font-weight: 300 700;
-  font-display: swap;
-  src: url('../fonts/geist-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Geist';
-  font-style: normal;
-  font-weight: 300 700;
-  font-display: swap;
-  src: url('../fonts/geist-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-
 :root {
   --ink: #0b0a09;
   --ink-2: #131110;
@@ -41,8 +8,9 @@
   --muted: #978e7f;
   --gold: #c8a45c;
   --line: rgba(243, 238, 228, 0.14);
-  --serif: 'Cormorant Garamond', 'Times New Roman', Georgia, serif;
-  --sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --display: 'Oranienbaum', 'Times New Roman', Georgia, serif;
+  --body: 'Lora', Georgia, 'Times New Roman', serif;
+  --script: 'Marck Script', 'Oranienbaum', cursive;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --gut: clamp(18px, 4vw, 48px);
   --max: 1320px;
@@ -56,7 +24,7 @@ body {
   min-height: 100vh;
   background: var(--ink);
   color: var(--paper);
-  font-family: var(--sans);
+  font-family: var(--body);
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
@@ -159,8 +127,8 @@ a { color: inherit; text-decoration: none; }
   to { opacity: 1; transform: none; filter: blur(0); }
 }
 @keyframes tile-drift {
-  from { transform: translate3d(0, 0, 0) scale(1.02); }
-  to { transform: translate3d(var(--mx, 5px), var(--my, -4px), 0) scale(1.05); }
+  from { transform: translate3d(0, 0, 0) rotate(0deg) scale(1.02); }
+  to { transform: translate3d(var(--mx, 14px), var(--my, -12px), 0) rotate(var(--mr, 0.6deg)) scale(1.08); }
 }
 .tile-out {
   animation: tile-out 0.85s var(--ease) forwards !important;
@@ -212,8 +180,8 @@ a { color: inherit; text-decoration: none; }
   margin-bottom: 18px;
 }
 .intro__title {
-  font-family: var(--serif);
-  font-weight: 300;
+  font-family: var(--script);
+  font-weight: 400;
   font-size: clamp(110px, 24vw, 300px);
   line-height: 0.78;
   letter-spacing: -0.045em;
@@ -229,8 +197,8 @@ a { color: inherit; text-decoration: none; }
 }
 .intro__lede {
   margin: 24px auto 0;
-  max-width: 60ch;
-  font-family: var(--serif);
+  max-width: 52ch;
+  font-family: var(--body);
   font-size: clamp(18px, 2vw, 24px);
   line-height: 1.4;
   color: var(--paper-2);
@@ -254,7 +222,7 @@ a { color: inherit; text-decoration: none; }
   background: linear-gradient(to bottom, rgba(11, 10, 9, 0.94) 30%, rgba(11, 10, 9, 0));
 }
 .brand {
-  font-family: var(--serif);
+  font-family: var(--script);
   font-size: 30px;
   line-height: 1;
   letter-spacing: -0.02em;
@@ -291,22 +259,20 @@ a { color: inherit; text-decoration: none; }
 .era { padding: 72px 0 26px; border-top: 1px solid var(--line); }
 .era:first-of-type { border-top: 0; padding-top: 34px; }
 .era__head {
-  display: flex;
-  align-items: baseline;
-  gap: 20px;
-  flex-wrap: wrap;
+  display: block;
   margin-bottom: 34px;
 }
 .era__name {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: clamp(34px, 4.4vw, 52px);
   line-height: 1;
   letter-spacing: -0.02em;
 }
 .era__years {
-  font-size: 9px;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  letter-spacing: 0.04em;
   color: var(--muted);
 }
 .artist-grid {
@@ -331,13 +297,13 @@ a { color: inherit; text-decoration: none; }
 .artist-card:hover .artist-card__img img { transform: scale(1.04); filter: brightness(1.04); }
 .artist-card__name {
   margin-top: 16px;
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: clamp(22px, 2vw, 28px);
   line-height: 1.12;
   transition: color 0.25s;
 }
 .artist-card:hover .artist-card__name { color: var(--gold); }
-.artist-card__years { margin-top: 4px; font-size: 13px; color: var(--paper-2); letter-spacing: 0.01em; }
+.artist-card__years { margin-top: 4px; font-size: 14px; color: var(--paper-2); letter-spacing: 0.01em; }
 
 /* --- художник --- */
 
@@ -352,7 +318,7 @@ a { color: inherit; text-decoration: none; }
 }
 .artist-page__portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
 .artist-page__name {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: clamp(38px, 6vw, 64px);
   line-height: 0.98;
   letter-spacing: -0.03em;
@@ -361,16 +327,15 @@ a { color: inherit; text-decoration: none; }
 .artist-page__years {
   margin-top: 10px;
   text-align: center;
-  font-size: 11px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: var(--paper-2);
 }
 .artist-page__bio {
   max-width: 72ch;
   margin: 30px auto 58px;
   text-align: left;
-  font-family: var(--serif);
+  font-family: var(--body);
   font-size: clamp(19px, 1.85vw, 23px);
   line-height: 1.6;
   color: var(--paper-2);
@@ -394,7 +359,7 @@ a { color: inherit; text-decoration: none; }
 .work-card:hover .work-card__img img { filter: brightness(1.04); }
 .work-card__title {
   margin-top: 12px;
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: clamp(19px, 1.8vw, 24px);
   line-height: 1.1;
 }
@@ -431,7 +396,7 @@ a { color: inherit; text-decoration: none; }
   gap: 24px;
 }
 .painting-page__title {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: clamp(28px, 3.6vw, 44px);
   line-height: 1.05;
   letter-spacing: -0.02em;
@@ -499,7 +464,7 @@ a { color: inherit; text-decoration: none; }
   padding: 18px var(--gut) 26px;
 }
 .watch__title {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: clamp(24px, 2.6vw, 36px);
   line-height: 1.05;
   letter-spacing: -0.02em;
@@ -529,7 +494,7 @@ a { color: inherit; text-decoration: none; }
   .gallery { padding-bottom: 70px; }
   .era { padding: 52px 0 18px; }
   .era:first-of-type { padding-top: 26px; }
-  .era__head { margin-bottom: 24px; gap: 10px; }
+  .era__head { margin-bottom: 24px; }
   .artist-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 38px 18px; }
   .works { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
   .artist-page__bio { margin-bottom: 36px; font-size: 18px; }
@@ -548,7 +513,7 @@ a { color: inherit; text-decoration: none; }
   .intro .btn { width: 100%; }
   .era__name { font-size: 30px; }
   .artist-card__name { font-size: 19px; margin-top: 11px; }
-  .artist-card__years { font-size: 12px; }
+  .artist-card__years { font-size: 13px; }
   .artist-page__portrait { width: min(240px, 64vw); }
   .watch__brand { top: 14px; }
   .watch__title { font-size: 22px; }
