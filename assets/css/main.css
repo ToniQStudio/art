@@ -114,8 +114,21 @@ a { color: inherit; text-decoration: none; }
   background-size: var(--bw) var(--bh);
   background-position: var(--bx) var(--by);
   filter: saturate(0.94) brightness(0.82);
-  animation: tile-drift var(--dd, 22s) var(--ease) infinite alternate;
-  animation-delay: var(--ddl, 0s);
+}
+.tile--base {
+  z-index: 0;
+  opacity: 0;
+  animation: none;
+  transition: opacity 0.5s var(--ease);
+  will-change: auto;
+}
+.tile:not(.tile--base) { z-index: 1; }
+.intro__mosaic.is-ready .tile--base { opacity: 1; }
+.intro.is-leaving .tile--base { opacity: 0; }
+.tile.tile--flying {
+  z-index: 8;
+  filter: brightness(1.16);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.5);
 }
 @keyframes tile-in {
   from {
@@ -125,10 +138,6 @@ a { color: inherit; text-decoration: none; }
   }
   60% { opacity: 1; }
   to { opacity: 1; transform: none; filter: blur(0); }
-}
-@keyframes tile-drift {
-  from { transform: translate3d(0, 0, 0) rotate(0deg) scale(1.02); }
-  to { transform: translate3d(var(--mx, 14px), var(--my, -12px), 0) rotate(var(--mr, 0.6deg)) scale(1.08); }
 }
 .tile-out {
   animation: tile-out 0.85s var(--ease) forwards !important;

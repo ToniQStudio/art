@@ -9,6 +9,9 @@
   const deepLink = /^#\/(artist|painting)/.test(location.hash);
   let built = false;
   let entering = false;
+  let shuffleTimer = 0;
+  let readyTimer = 0;
+  const flights = new Set();
 
   function tileSize() {
     const base = Math.min(window.innerWidth, 1700);
@@ -33,13 +36,32 @@
     const rows = Math.ceil(height / size);
     const items = data.intro.length ? data.intro : [{ src: '' }];
     const frag = document.createDocumentFragment();
+    const baseFrag = document.createDocumentFragment();
 
     for (let row = 0; row < rows; row += 1) {
       for (let col = 0; col < cols; col += 1) {
-        const tile = document.createElement('div');
-        const inner = document.createElement('div');
         const item = items[Math.floor(Math.random() * items.length)];
         const zoom = 190 + Math.random() * 230;
+        const bx = (Math.random() * 100).toFixed(1);
+        const by = (Math.random() * 100).toFixed(1);
+        const base = document.createElement('div');
+        const baseInner = document.createElement('div');
+        base.className = 'tile tile--base';
+        base.style.left = `${col * size}px`;
+        base.style.top = `${row * size}px`;
+        base.style.width = `${size}px`;
+        base.style.height = `${size}px`;
+        baseInner.className = 'tile__i';
+        baseInner.style.backgroundImage = `url("${item.src}")`;
+        baseInner.style.setProperty('--bw', 'auto');
+        baseInner.style.setProperty('--bh', `${zoom}%`);
+        baseInner.style.setProperty('--bx', `${bx}%`);
+        baseInner.style.setProperty('--by', `${by}%`);
+        base.appendChild(baseInner);
+        baseFrag.appendChild(base);
+
+        const tile = document.createElement('div');
+        const inner = document.createElement('div');
         tile.className = 'tile';
         tile.style.left = `${col * size}px`;
         tile.style.top = `${row * size}px`;
@@ -57,22 +79,102 @@
         inner.style.backgroundImage = `url("${item.src}")`;
         inner.style.setProperty('--bw', 'auto');
         inner.style.setProperty('--bh', `${zoom}%`);
-        inner.style.setProperty('--bx', `${(Math.random() * 100).toFixed(1)}%`);
-        inner.style.setProperty('--by', `${(Math.random() * 100).toFixed(1)}%`);
-        inner.style.setProperty('--mx', `${(Math.random() * 40 - 20).toFixed(1)}px`);
-        inner.style.setProperty('--my', `${(Math.random() * 32 - 16).toFixed(1)}px`);
-        inner.style.setProperty('--mr', `${(Math.random() * 1.6 - 0.8).toFixed(2)}deg`);
-        inner.style.setProperty('--dd', `${(9 + Math.random() * 9).toFixed(1)}s`);
-        inner.style.setProperty('--ddl', `${(Math.random() * 6).toFixed(1)}s`);
+        inner.style.setProperty('--bx', `${bx}%`);
+        inner.style.setProperty('--by', `${by}%`);
         tile.appendChild(inner);
         frag.appendChild(tile);
       }
     }
+    mosaic.appendChild(baseFrag);
     mosaic.appendChild(frag);
-    if (reduced) mosaic.querySelectorAll('.tile').forEach((tile) => {
-      tile.style.opacity = '1';
-      tile.style.animation = 'none';
+    mosaic.classList.remove('is-ready');
+    clearTimeout(readyTimer);
+    const topTiles = mosaic.querySelectorAll('.tile:not(.tile--base)');
+    if (reduced) {
+      topTiles.forEach((tile) => {
+        tile.style.opacity = '1';
+        tile.style.animation = 'none';
+      });
+      mosaic.classList.add('is-ready');
+    } else {
+      readyTimer = window.setTimeout(() => mosaic.classList.add('is-ready'), 2200);
+    }
+    scheduleShuffle(3200);
+  }
+
+  function stopShuffle() {
+    clearTimeout(shuffleTimer);
+    shuffleTimer = 0;
+    flights.forEach((anim) => {
+      try { anim.cancel(); } catch (e) { /* ignore */ }
     });
+    flights.clear();
+    mosaic.querySelectorAll('.tile--flying').forEach((tile) => {
+      tile.classList.remove('tile--flying');
+    });
+  }
+
+  function scheduleShuffle(delay = 4600) {
+    if (reduced) return;
+    clearTimeout(shuffleTimer);
+    shuffleTimer = window.setTimeout(shuffleTiles, delay);
+  }
+
+  function flyTile(tile, dx, dy) {
+    tile.classList.add('tile--flying');
+    const tilt = (Math.random() * 8 - 4).toFixed(1);
+    const lift = 18 + Math.random() * 22;
+    const anim = tile.animate([
+      { transform: `translate3d(${dx}px, ${dy}px, 0) rotate(0deg) scale(1)` },
+      { transform: `translate3d(${dx * 0.5}px, ${dy * 0.5 - lift}px, 0) rotate(${tilt}deg) scale(1.04)`, offset: 0.5 },
+      { transform: 'translate3d(0, 0, 0) rotate(0deg) scale(1)' },
+    ], {
+      duration: 1500 + Math.random() * 750,
+      delay: Math.random() * 220,
+      easing: 'cubic-bezier(.22,.61,.36,1)',
+      fill: 'both',
+    });
+    flights.add(anim);
+    anim.onfinish = () => {
+      flights.delete(anim);
+      tile.classList.remove('tile--flying');
+      anim.cancel();
+    };
+  }
+
+  function shuffleTiles() {
+    if (reduced || entering || !built || intro.classList.contains('is-done') ||
+        intro.classList.contains('is-leaving') || document.hidden) {
+      scheduleShuffle(4200);
+      return;
+    }
+    const tiles = Array.from(mosaic.querySelectorAll('.tile:not(.tile--base)'));
+    if (tiles.length < 10) {
+      scheduleShuffle(4200);
+      return;
+    }
+    for (let i = tiles.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [tiles[i], tiles[j]] = [tiles[j], tiles[i]];
+    }
+    const wanted = Math.min(tiles.length - (tiles.length % 2), Math.max(10, Math.round(tiles.length * 0.14)));
+    const count = wanted - (wanted % 2);
+    for (let i = 0; i < count; i += 2) {
+      const a = tiles[i];
+      const b = tiles[i + 1];
+      const ax = parseFloat(a.style.left);
+      const ay = parseFloat(a.style.top);
+      const bx = parseFloat(b.style.left);
+      const by = parseFloat(b.style.top);
+      if (![ax, ay, bx, by].every(Number.isFinite)) continue;
+      a.style.left = `${bx}px`;
+      a.style.top = `${by}px`;
+      b.style.left = `${ax}px`;
+      b.style.top = `${ay}px`;
+      flyTile(a, ax - bx, ay - by);
+      flyTile(b, bx - ax, by - ay);
+    }
+    scheduleShuffle(4400 + Math.random() * 1800);
   }
 
   function setInert(on) {
@@ -85,6 +187,7 @@
   function enter() {
     if (entering) return;
     entering = true;
+    stopShuffle();
     const withSound = (() => {
       try { return localStorage.getItem('art.sound') !== '0'; } catch (e) { return true; }
     })();
@@ -94,7 +197,7 @@
     document.body.classList.remove('is-intro');
     setInert(false);
     intro.classList.add('is-leaving');
-    mosaic.querySelectorAll('.tile').forEach((tile) => tile.classList.add('tile-out'));
+    mosaic.querySelectorAll('.tile:not(.tile--base)').forEach((tile) => tile.classList.add('tile-out'));
     window.setTimeout(() => {
       intro.classList.add('is-done');
       intro.setAttribute('aria-hidden', 'true');
@@ -104,6 +207,7 @@
   }
 
   function skip() {
+    stopShuffle();
     intro.classList.add('is-done');
     intro.setAttribute('aria-hidden', 'true');
     document.body.classList.remove('is-intro');
@@ -113,6 +217,7 @@
 
   function show() {
     if (!intro) return;
+    stopShuffle();
     entering = false;
     try { sessionStorage.removeItem('art.entered'); } catch (e) { /* ignore */ }
     intro.classList.remove('is-done', 'is-leaving');
@@ -163,6 +268,7 @@
     if (intro.classList.contains('is-done')) return;
     clearTimeout(resizeTimer);
     resizeTimer = window.setTimeout(() => {
+      stopShuffle();
       mosaic.innerHTML = '';
       built = false;
       build();
