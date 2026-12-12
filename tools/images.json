@@ -2078,5 +2078,33 @@
   "color": "#777663",
   "source": "Wikimedia Commons",
   "lqip": ""
+ },
+ "picasso-girl-ball": {
+  "w": 1138,
+  "h": 1800,
+  "color": "#887e6d",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "picasso-old-guitarist": {
+  "w": 1208,
+  "h": 1800,
+  "color": "#31464a",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "picasso-three-musicians": {
+  "w": 1800,
+  "h": 1620,
+  "color": "#43362e",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "picasso-girl-mandolin": {
+  "w": 1280,
+  "h": 1770,
+  "color": "#948b7f",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  }
 }

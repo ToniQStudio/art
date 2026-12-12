@@ -2996,5 +2996,45 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "picasso-girl-ball",
+    "artist": "picasso",
+    "title": "Девочка на шаре",
+    "year": "1905",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "picasso-old-guitarist",
+    "artist": "picasso",
+    "title": "Старый гитарист",
+    "year": "1903",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "picasso-three-musicians",
+    "artist": "picasso",
+    "title": "Три музыканта",
+    "year": "1921",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "picasso-girl-mandolin",
+    "artist": "picasso",
+    "title": "Девочка с мандалиной",
+    "year": "1910",
+    "focus": [
+      0.5,
+      0.45
+    ]
   }
 ]
