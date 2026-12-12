@@ -2756,5 +2756,65 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "perov-fisherman",
+    "artist": "perov",
+    "title": "Рыболов",
+    "year": "1871",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kramskoi-saltykov",
+    "artist": "kramskoi",
+    "title": "Портрет М.Е. Салтыкова-Щедрина",
+    "year": "1879",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "vasnetsov-after-battle",
+    "artist": "vasnetsov",
+    "title": "После побоища Игоря Святославича с половцами",
+    "year": "1880",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vasnetsov-carpet",
+    "artist": "vasnetsov",
+    "title": "Ковёр-самолёт",
+    "year": "1880",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "perov-ostrovsky",
+    "artist": "perov",
+    "title": "Портрет А.Н. Островского",
+    "year": "1871",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "kramskoi-tretyakov",
+    "artist": "kramskoi",
+    "title": "Портрет П.М. Третьякова",
+    "year": "1876",
+    "focus": [
+      0.5,
+      0.35
+    ]
   }
 ]

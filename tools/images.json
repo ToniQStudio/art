@@ -1910,5 +1910,47 @@
   "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwAwCdASocABAAPt1apkyopSOiMAgBEBuJYwCdAYmuJ1/622v58AD9+EMsJtAU+oV/7olqHjCr3uaocyvXIN8Q6gPOtZs1tsxb5qjqhCLNpB3akm7Du1OO5fJEA8GvM5uED7Bj+v/R2q+el86h5NolZbgLN1F1haE8W4lhKRWbSwuDCVvb64p3kSwI42sS/OK+pjbrgBrSwM3xiSYANIAA",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg?width=1800",
   "w": 1800
+ },
+ "perov-fisherman": {
+  "w": 1470,
+  "h": 1880,
+  "color": "#76726b",
+  "source": "user sample photo",
+  "lqip": ""
+ },
+ "kramskoi-saltykov": {
+  "w": 1680,
+  "h": 2460,
+  "color": "#625748",
+  "source": "user sample photo",
+  "lqip": ""
+ },
+ "vasnetsov-after-battle": {
+  "w": 2030,
+  "h": 1460,
+  "color": "#646256",
+  "source": "user sample photo",
+  "lqip": ""
+ },
+ "vasnetsov-carpet": {
+  "w": 2030,
+  "h": 1180,
+  "color": "#7c7665",
+  "source": "user sample photo",
+  "lqip": ""
+ },
+ "perov-ostrovsky": {
+  "w": 1760,
+  "h": 2580,
+  "color": "#836e5e",
+  "source": "user sample photo",
+  "lqip": ""
+ },
+ "kramskoi-tretyakov": {
+  "w": 1800,
+  "h": 2600,
+  "color": "#625e55",
+  "source": "user sample photo",
+  "lqip": ""
  }
 }
