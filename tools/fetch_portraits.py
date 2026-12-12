@@ -140,6 +140,15 @@ LOCAL = {
     "masaccio": "tools/portraits-src/masaccio.jpg",
     "theophanes": "assets/img/full/theophanes-pantocrator.webp",
     "dionysius": "tools/portraits-src/dionysius.jpg",
+    "dali": "tools/portraits-src/dali.webp",
+    "toulouse-lautrec": "tools/portraits-src/toulouse-lautrec.jpg",
+    "magritte": "tools/portraits-src/magritte.jpg",
+    "picasso": "tools/portraits-src/picasso.webp",
+    "pollock": "tools/portraits-src/pollock.webp",
+    "rothko": "tools/portraits-src/rothko.png",
+    "toorop": "tools/portraits-src/toorop.jpg",
+    "warhol": "tools/portraits-src/warhol.webp",
+    "kahlo": "tools/portraits-src/kahlo.jpg",
 }
 LOCAL_CROPS = {
     # (x0, y0, x1, y1) в долях исходника — убираем поля и подписи гравюр
@@ -150,6 +159,7 @@ LOCAL_CROPS = {
     "bruegel": (0.0, 0.0, 1.0, 0.82),
     "theophanes": (0.22, 0.06, 0.78, 0.52),
     "dionysius": (0.30, 0.05, 0.70, 0.95),
+    "toulouse-lautrec": (0.0, 0.0, 1.0, 0.62),
 }
 FALLBACKS = {}
 
