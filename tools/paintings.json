@@ -2826,5 +2826,55 @@
       0.5,
       0.45
     ]
+  },
+  {
+    "id": "vereshchagin-apotheosis",
+    "artist": "vereshchagin",
+    "title": "Апофеоз войны",
+    "year": "1871",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vereshchagin-defeated",
+    "artist": "vereshchagin",
+    "title": "Побеждённые. Панихида",
+    "year": "1878–1879",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vereshchagin-mortally",
+    "artist": "vereshchagin",
+    "title": "Смертельно раненый",
+    "year": "1873",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "vereshchagin-shipka",
+    "artist": "vereshchagin",
+    "title": "Шипка-Шейново",
+    "year": "1878–1879",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vereshchagin-after-attack",
+    "artist": "vereshchagin",
+    "title": "После атаки. Перевязочный пункт под Плевной",
+    "year": "1881",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]

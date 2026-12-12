@@ -1959,5 +1959,40 @@
   "color": "#313225",
   "source": "Wikimedia Commons",
   "lqip": ""
+ },
+ "vereshchagin-apotheosis": {
+  "w": 1800,
+  "h": 1130,
+  "color": "#988a6c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vereshchagin-defeated": {
+  "w": 1800,
+  "h": 1070,
+  "color": "#a49f89",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vereshchagin-mortally": {
+  "w": 1400,
+  "h": 1800,
+  "color": "#a5a19c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vereshchagin-shipka": {
+  "w": 1800,
+  "h": 919,
+  "color": "#c2beb7",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vereshchagin-after-attack": {
+  "w": 1800,
+  "h": 800,
+  "color": "#918367",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  }
 }

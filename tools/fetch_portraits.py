@@ -51,6 +51,7 @@ SOURCES = {
     "bruegel": ("en", "Pieter Bruegel the Elder"),
     "masaccio": ("en", "Masaccio"),
     "caravaggio": ("en", "Caravaggio"),
+    "vereshchagin": ("en", "Vasily Vereshchagin"),
     # барокко
     "rubens": ("en", "Peter Paul Rubens"),
     "velazquez": ("en", "Diego Velázquez"),
@@ -150,6 +151,7 @@ LOCAL = {
     "warhol": "tools/portraits-src/warhol.webp",
     "kahlo": "tools/portraits-src/kahlo.jpg",
     "leonardo": "tools/portraits-src/leonardo-portrait.jpg",
+    "vereshchagin": "tools/portraits-src/vereshchagin.jpg",
 }
 LOCAL_CROPS = {
     # (x0, y0, x1, y1) в долях исходника — убираем поля и подписи гравюр
