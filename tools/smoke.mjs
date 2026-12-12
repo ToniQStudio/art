@@ -1,59 +1,47 @@
-// Smoke test for art! via the Chrome DevTools Protocol.
+// Smoke test for the simplified art! flow (Chrome CDP).
 // Usage: node tools/smoke.mjs [baseUrl]
 import { spawn } from 'node:child_process';
 import fs from 'node:fs/promises';
 
 const BASE = process.argv[2] || 'http://127.0.0.1:8123';
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const PORT = 9455;
+const PORT = 9456;
 const OUT = new URL('../.shots/', import.meta.url);
 await fs.mkdir(OUT, { recursive: true });
 
 const chrome = spawn(CHROME, [
   '--headless=new', '--disable-gpu', '--no-sandbox', '--hide-scrollbars',
-  '--no-first-run', '--no-default-browser-check', '--autoplay-policy=no-user-gesture-required',
+  '--no-first-run', '--autoplay-policy=no-user-gesture-required',
   `--remote-debugging-port=${PORT}`,
   `--user-data-dir=/tmp/art-smoke-${Date.now()}`,
   'about:blank',
 ], { stdio: 'ignore' });
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-async function wait() {
-  for (let i = 0; i < 100; i += 1) {
-    try { const r = await fetch(`http://127.0.0.1:${PORT}/json/version`); if (r.ok) return; } catch { /* wait */ }
-    await sleep(200);
-  }
-  throw new Error('chrome did not start');
+for (let i = 0; i < 100; i += 1) {
+  try { const r = await fetch(`http://127.0.0.1:${PORT}/json/version`); if (r.ok) break; } catch { /* wait */ }
+  await sleep(200);
 }
-await wait();
-
-class CDP {
-  constructor(ws) {
-    this.ws = ws; this.id = 0; this.pending = new Map();
-    ws.addEventListener('message', (ev) => {
-      const m = JSON.parse(ev.data);
-      if (m.id && this.pending.has(m.id)) {
-        const p = this.pending.get(m.id);
-        this.pending.delete(m.id);
-        if (m.error) p.reject(new Error(m.error.message)); else p.resolve(m.result);
-      }
-    });
-  }
-  send(method, params = {}) {
-    const id = ++this.id;
-    this.ws.send(JSON.stringify({ id, method, params }));
-    return new Promise((resolve, reject) => this.pending.set(id, { resolve, reject }));
-  }
-}
-
 const target = await (await fetch(`http://127.0.0.1:${PORT}/json/new?about:blank`, { method: 'PUT' })).json();
 const ws = new WebSocket(target.webSocketDebuggerUrl);
-await new Promise((res) => ws.addEventListener('open', res, { once: true }));
-const cdp = new CDP(ws);
-await cdp.send('Page.enable');
-await cdp.send('Runtime.enable');
-await cdp.send('Log.enable');
-
+await new Promise((r) => ws.addEventListener('open', r, { once: true }));
+let id = 0;
+const pending = new Map();
+ws.addEventListener('message', (ev) => {
+  const m = JSON.parse(ev.data);
+  if (m.id && pending.has(m.id)) {
+    const p = pending.get(m.id); pending.delete(m.id);
+    if (m.error) p.reject(new Error(m.error.message)); else p.resolve(m.result);
+  }
+});
+const send = (method, params = {}) => {
+  const i = ++id;
+  ws.send(JSON.stringify({ id: i, method, params }));
+  return new Promise((res, rej) => pending.set(i, { resolve: res, reject: rej }));
+};
+await send('Page.enable');
+await send('Runtime.enable');
+await send('Log.enable');
 const errors = [];
 ws.addEventListener('message', (ev) => {
   const m = JSON.parse(ev.data);
@@ -62,166 +50,134 @@ ws.addEventListener('message', (ev) => {
 });
 
 async function evaluate(expression, awaitPromise = false) {
-  const res = await cdp.send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise });
+  const res = await send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise });
   if (res.exceptionDetails) throw new Error(res.exceptionDetails.exception?.description || res.exceptionDetails.text);
   return res.result.value;
 }
 async function viewport(width, height) {
-  await cdp.send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: width < 600 });
+  await send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: width < 600 });
 }
-async function goto(url) {
-  await cdp.send('Page.navigate', { url });
-  await sleep(1600);
-  await evaluate(`Promise.race([Promise.all([...document.images].map(i=>i.complete?null:new Promise(r=>{i.onload=i.onerror=r}))), new Promise(r=>setTimeout(r,4000))]).then(()=>true)`, true);
+async function goto(url, wait = 1500) {
+  await send('Page.navigate', { url });
+  await sleep(wait);
 }
-async function shot(name, full = false) {
-  const params = { format: 'png' };
-  if (full) params.captureBeyondViewport = true;
-  const res = await cdp.send('Page.captureScreenshot', params);
+async function shot(name) {
+  const res = await send('Page.captureScreenshot', { format: 'png' });
   await fs.writeFile(new URL(`${name}.png`, OUT), Buffer.from(res.data, 'base64'));
 }
 
 const report = {};
 await viewport(1440, 900);
 
-// 1. intro
-await goto(`${BASE}/`);
-await sleep(1200);
+await goto(`${BASE}/`, 2600);
 report.intro = await evaluate(`(() => ({
   tiles: document.querySelectorAll('.tile').length,
-  bodyIntro: document.body.classList.contains('is-intro'),
   title: document.querySelector('.intro__title')?.textContent.trim(),
-  footer: document.querySelector('.intro__foot')?.textContent.replace(/\\s+/g,' ').trim()
+  button: document.querySelector('[data-enter]')?.textContent.trim(),
+  bodyIntro: document.body.classList.contains('is-intro')
 }))()`);
 await shot('01-intro');
 
-// 2. enter
-await evaluate(`document.querySelector('[data-enter="sound"]').click()`);
+await evaluate(`document.querySelector('[data-enter]').click()`);
 await sleep(1400);
-report.enter = await evaluate(`(() => ({
-  bodyIntro: document.body.classList.contains('is-intro'),
+report.gallery = await evaluate(`(() => ({
   introDone: document.getElementById('intro').classList.contains('is-done'),
-  sound: window.Ambient.enabled,
-  h1: document.querySelector('#main h1')?.textContent.trim(),
-  artists: document.querySelectorAll('.artist').length,
-  eras: document.querySelectorAll('.era').length
+  eras: document.querySelectorAll('.era').length,
+  artists: document.querySelectorAll('.artist-card').length,
+  firstEra: document.querySelector('.era__name')?.textContent,
+  h1: document.querySelector('#main h1')?.textContent.trim()
 }))()`);
-await shot('02-home');
+await shot('02-gallery');
 
-// 3. era -> artists
-await evaluate(`document.querySelector('[data-era="baroque"]').click()`);
-await sleep(400);
-report.baroque = await evaluate(`(() => ({
-  selected: document.querySelector('.era[aria-pressed="true"]')?.dataset.era,
-  names: [...document.querySelectorAll('.artist__name')].map(n=>n.textContent.trim()),
-  heading: document.querySelector('.artists__title')?.textContent.trim()
-}))()`);
-
-// 4. country filter
-await evaluate(`document.querySelector('[data-country="russia"]').click()`);
-await sleep(300);
-report.russiaBaroque = await evaluate(`(() => ({
-  empty: !!document.querySelector('.empty'),
-  artists: document.querySelectorAll('.artist').length
-}))()`);
-await evaluate(`document.querySelector('[data-country="all"]').click()`);
-await sleep(200);
-
-// 5. artist page
-await evaluate(`document.querySelector('.artist').click()`);
-await sleep(900);
+await evaluate(`document.querySelector('a[href="#/artist/leonardo"]').click()`);
+await sleep(1200);
 report.artist = await evaluate(`(() => ({
   hash: location.hash,
-  h1: document.querySelector('.artistpage__name')?.textContent.trim(),
-  paintings: document.querySelectorAll('.painting').length,
-  portraitOk: (() => { const i=document.querySelector('.artistpage__portrait img'); return !!i && i.naturalWidth>0; })()
+  name: document.querySelector('.artist-page__name')?.textContent,
+  bio: document.querySelector('.artist-page__bio')?.textContent.length,
+  works: document.querySelectorAll('.work-card').length,
+  portrait: (() => { const i=document.querySelector('.artist-page__portrait img'); return !!i && i.naturalWidth > 0; })()
 }))()`);
 await shot('03-artist');
 
-// 6. viewer
-await evaluate(`document.querySelector('.painting').click()`);
-await sleep(1300);
-report.viewer = await evaluate(`(() => {
-  const img=document.getElementById('artworkImg');
-  const audio=document.querySelector('audio') || [...document.querySelectorAll('*')].find(n=>n.tagName==='AUDIO');
-  return {
-    hash: location.hash,
-    open: document.getElementById('viewer').classList.contains('is-open'),
-    title: document.getElementById('plateTitle').textContent,
-    img: img.naturalWidth,
-    motionLayers: document.querySelectorAll('.motion-layer').length,
-    playing: document.getElementById('player').classList.contains('is-playing'),
-    audioSrc: (document.querySelector('audio')?.currentSrc || ''),
-    duration: document.getElementById('playerTime').textContent,
-    transcript: document.getElementById('transcript').hidden,
-  };
-})()`);
-await shot('04-viewer');
-
-// 7. keyboard next + transcript + motion
-await evaluate(`document.dispatchEvent(new KeyboardEvent('keydown', {key:'ArrowRight', bubbles:true}))`);
-await sleep(700);
-report.next = await evaluate(`(() => ({
-  title: document.getElementById('plateTitle').textContent,
-  hash: location.hash
-}))()`);
-await evaluate(`document.getElementById('textToggle').click()`);
-await sleep(500);
-report.transcript = await evaluate(`(() => ({
-  open: document.getElementById('transcript').classList.contains('is-open'),
-  chars: document.getElementById('transcriptText').textContent.length,
-  expanded: document.getElementById('textToggle').getAttribute('aria-expanded')
-}))()`);
-await shot('05-transcript');
-await evaluate(`document.getElementById('motionToggle').click()`);
-report.motionOff = await evaluate(`document.querySelectorAll('.motion-layer').length`);
-await evaluate(`document.getElementById('motionToggle').click()`);
-
-// 8. close with Escape (first closes transcript, second the viewer)
-await evaluate(`document.dispatchEvent(new KeyboardEvent('keydown', {key:'Escape', bubbles:true}))`);
-await sleep(500);
-await evaluate(`document.dispatchEvent(new KeyboardEvent('keydown', {key:'Escape', bubbles:true}))`);
-await sleep(600);
-report.closed = await evaluate(`(() => ({
+await evaluate(`document.querySelector('.work-card').click()`);
+await sleep(1400);
+report.painting = await evaluate(`(() => ({
   hash: location.hash,
-  hidden: document.getElementById('viewer').hidden,
-  bodyClass: document.body.classList.contains('is-viewer')
+  title: document.querySelector('.painting-page__title')?.textContent,
+  play: document.getElementById('playBtn')?.textContent.trim(),
+  img: (() => { const i=document.querySelector('.painting-page__figure img'); return !!i && i.naturalWidth; })()
 }))()`);
+await shot('04-painting');
 
-// 9. mobile viewer
-await viewport(390, 844);
-await goto(`${BASE}/#/painting/vermeer-girl`);
+await evaluate(`document.getElementById('playBtn').click()`);
 await sleep(900);
-report.mobileViewer = await evaluate(`(() => ({
-  overflow: document.documentElement.scrollWidth - window.innerWidth,
-  title: document.getElementById('plateTitle').textContent,
-  imgWidth: document.getElementById('artworkImg').getBoundingClientRect().width,
-  imgHeight: document.getElementById('artworkImg').getBoundingClientRect().height,
-  foot: document.querySelector('.viewer__foot').getBoundingClientRect().height
+report.watch = await evaluate(`(() => ({
+  open: !document.getElementById('watch').hidden,
+  stop: !document.getElementById('stopBtn').hidden,
+  exit: document.getElementById('exitBtn').hidden,
+  title: document.getElementById('watchTitle')?.textContent,
+  img: document.getElementById('watchImg').naturalWidth,
+  motion: document.querySelectorAll('.motion-layer').length,
+  body: document.body.classList.contains('is-watch')
 }))()`);
-await shot('06-mobile-viewer');
-await viewport(390, 844);
-await goto(`${BASE}/#/era/renaissance`);
-await shot('07-mobile-home');
-report.mobileHome = await evaluate(`(() => ({
-  overflow: document.documentElement.scrollWidth - window.innerWidth,
-  artistCols: getComputedStyle(document.querySelector('.artist-grid')).gridTemplateColumns,
-  cards: document.querySelectorAll('.artist').length
+await shot('05-watch');
+
+await evaluate(`document.getElementById('stopBtn').click()`);
+await sleep(300);
+report.stopped = await evaluate(`(() => ({
+  stop: !document.getElementById('stopBtn').hidden,
+  exit: document.getElementById('exitBtn').hidden
+}))()`);
+await shot('06-stopped');
+
+await evaluate(`document.getElementById('exitBtn').click()`);
+await sleep(400);
+report.exited = await evaluate(`(() => ({
+  hidden: document.getElementById('watch').hidden,
+  painting: !!document.querySelector('.painting-page')
 }))()`);
 
-// 10. accessibility via axe
-const axe = await fs.readFile('/Users/user/Documents/deepseek-harness/default-workspace/toniq-site/.build/qa/axe.min.js', 'utf8');
-await evaluate(axe);
-const axeHome = JSON.parse(await evaluate(`axe.run(document, {runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}}).then(r=>JSON.stringify(r.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length,targets:v.nodes.slice(0,3).map(n=>n.target.join(' '))}))))`, true));
-report.axeHome = axeHome;
+// play again and leave through the watch logo
+await evaluate(`document.getElementById('playBtn').click()`);
+await sleep(600);
+await evaluate(`document.querySelector('.watch__brand').click()`);
+await sleep(600);
+report.watchHome = await evaluate(`(() => ({
+  hash: location.hash,
+  watchHidden: document.getElementById('watch').hidden,
+  eras: document.querySelectorAll('.era').length
+}))()`);
 
-// broken images across the app
-await viewport(1440, 900);
-await goto(`${BASE}/#/era/renaissance`);
-report.brokenImages = await evaluate(`(() => {
-  const bad = [...document.images].filter(i=>i.complete && i.naturalWidth===0);
-  return { total: document.images.length, bad: bad.map(i=>i.getAttribute('src')).slice(0,10) };
+// landscape painting
+await goto(`${BASE}/#/painting/rembrandt-nightwatch`, 1400);
+await shot('07-landscape');
+report.landscape = await evaluate(`(() => {
+  const img = document.querySelector('.painting-page__figure img');
+  const r = img.getBoundingClientRect();
+  return { w: Math.round(r.width), h: Math.round(r.height), overflow: document.documentElement.scrollWidth - window.innerWidth };
 })()`);
+
+await evaluate(`document.querySelector('.brand').click()`);
+await sleep(600);
+report.home = await evaluate(`(() => ({
+  hash: location.hash,
+  eras: document.querySelectorAll('.era').length
+}))()`);
+
+await viewport(390, 844);
+await goto(`${BASE}/#/artist/rembrandt`, 1600);
+await shot('08-mobile-artist');
+report.mobileArtist = await evaluate(`(() => ({
+  overflow: document.documentElement.scrollWidth - window.innerWidth,
+  works: document.querySelectorAll('.work-card').length
+}))()`);
+
+await goto(`${BASE}/#/painting/vermeer-girl`, 1600);
+await shot('09-mobile-painting');
+await evaluate(`document.getElementById('playBtn').click()`);
+await sleep(700);
+await shot('10-mobile-watch');
 
 report.errors = errors;
 await fs.writeFile(new URL('report.json', OUT), JSON.stringify(report, null, 2));

@@ -1,0 +1,100 @@
+{
+ "giotto": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_di_Bondone.jpg?width=1200",
+  "lang": "ru",
+  "title": "Джотто ди Бондоне"
+ },
+ "rublev": {
+  "source": "assets/img/full/rublev-trinity.webp",
+  "note": "Фрагмент «Троицы»: прижизненного портрета нет"
+ },
+ "leonardo": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesco_Melzi_-_Portrait_of_Leonardo_%28colour_correction%29.png?width=1200",
+  "lang": "en",
+  "title": "Leonardo da Vinci"
+ },
+ "michelangelo": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg?width=1200",
+  "lang": "en",
+  "title": "Michelangelo"
+ },
+ "botticelli": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_083.jpg?width=1200",
+  "lang": "en",
+  "title": "Sandro Botticelli"
+ },
+ "rembrandt": {
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg/3840px-Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg",
+  "lang": "en",
+  "title": "Rembrandt"
+ },
+ "vermeer": {
+  "source": "assets/img/full/vermeer-girl.webp",
+  "note": "«Девушка с жемчужной серёжкой»: достоверного портрета нет"
+ },
+ "turner": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Turner_selfportrait_%28cropped%29.jpg?width=1200",
+  "lang": "en",
+  "title": "J. M. W. Turner"
+ },
+ "bryullov": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Brjullov.jpg?width=1200",
+  "lang": "en",
+  "title": "Karl Bryullov"
+ },
+ "aivazovsky": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Aivazovsky_-_Self-portrait_1874_%28cropped%29.jpg?width=1200",
+  "lang": "en",
+  "title": "Ivan Aivazovsky"
+ },
+ "repin": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/RepinSelfPortrait_%28cropped%29.jpg?width=1200",
+  "lang": "en",
+  "title": "Ilya Repin"
+ },
+ "shishkin": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Shishkin_restoration.jpg?width=1200",
+  "lang": "en",
+  "title": "Ivan Shishkin"
+ },
+ "monet": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_1899_Nadar_crop.jpg?width=1200",
+  "lang": "en",
+  "title": "Claude Monet"
+ },
+ "levitan": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Shurygin_Levitan_1889.jpg?width=1200",
+  "lang": "en",
+  "title": "Isaac Levitan"
+ },
+ "van-gogh": {
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg/3840px-Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg",
+  "lang": "en",
+  "title": "Vincent van Gogh"
+ },
+ "vasnetsov": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Vasnetsov_VM.jpg?width=1200",
+  "lang": "en",
+  "title": "Viktor Vasnetsov"
+ },
+ "serov": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Valentin_Serov_%281901-2%29.jpg?width=1200",
+  "lang": "en",
+  "title": "Valentin Serov"
+ },
+ "matisse": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri_Matisse%2C_1913%2C_photograph_by_Alvin_Langdon_Coburn.jpg?width=1200",
+  "lang": "en",
+  "title": "Henri Matisse"
+ },
+ "malevich": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Casimir_Malevich_photo_%28cleaned_up%29.jpg?width=1200",
+  "lang": "en",
+  "title": "Kazimir Malevich"
+ },
+ "kandinsky": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kandinsky_-_Vassily_Kandinsky_by_Adolf_Elnain_Photo_credits_-_Georges_Meguerditchian.jpg?width=1200",
+  "lang": "en",
+  "title": "Wassily Kandinsky"
+ }
+}

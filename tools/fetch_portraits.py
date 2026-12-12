@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Download public-domain artist portraits from Wikipedia and build WebP cards."""
+from __future__ import annotations
+
+import json
+import re
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "assets" / "img" / "portraits"
+UA = "art-gallery/1.0 (minkov.work@gmail.com)"
+FILE_RE = re.compile(r"/commons/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/([^/]+)")
+
+# artist id -> (wikipedia lang, title); ru is used where it has a better portrait
+SOURCES = {
+    "giotto": ("ru", "Джотто ди Бондоне"),
+    "rublev": ("ru", "Андрей Рублёв"),
+    "leonardo": ("en", "Leonardo da Vinci"),
+    "michelangelo": ("en", "Michelangelo"),
+    "botticelli": ("en", "Sandro Botticelli"),
+    "rembrandt": ("en", "Rembrandt"),
+    "vermeer": ("en", "Johannes Vermeer"),
+    "turner": ("en", "J. M. W. Turner"),
+    "bryullov": ("en", "Karl Bryullov"),
+    "aivazovsky": ("en", "Ivan Aivazovsky"),
+    "repin": ("en", "Ilya Repin"),
+    "shishkin": ("en", "Ivan Shishkin"),
+    "monet": ("en", "Claude Monet"),
+    "levitan": ("en", "Isaac Levitan"),
+    "van-gogh": ("en", "Vincent van Gogh"),
+    "vasnetsov": ("en", "Viktor Vasnetsov"),
+    "serov": ("en", "Valentin Serov"),
+    "matisse": ("en", "Henri Matisse"),
+    "malevich": ("en", "Kazimir Malevich"),
+    "kandinsky": ("en", "Wassily Kandinsky"),
+}
+
+
+def get(url: str) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "image/*"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return resp.read()
+
+
+def portrait_source(lang: str, title: str) -> str | None:
+    url = f"https://{lang}.wikipedia.org/api/rest_v1/page/summary/{urllib.parse.quote(title.replace(' ', '_'))}"
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        data = json.loads(resp.read().decode())
+    src = (data.get("originalimage") or {}).get("source")
+    if not src:
+        return None
+    src = src.split("?")[0]
+    match = FILE_RE.search(src)
+    if match and "upload.wikimedia.org/wikipedia/commons" in src:
+        name = urllib.parse.unquote(match.group(1))
+        return ("https://commons.wikimedia.org/wiki/Special:FilePath/"
+                + urllib.parse.quote(name) + "?width=1200")
+    return src
+
+
+def crop(raw: bytes) -> Image.Image:
+    from io import BytesIO
+    img = Image.open(BytesIO(raw)).convert("RGB")
+    tw, th = 600, 750
+    scale = max(tw / img.width, th / img.height)
+    resized = img.resize((round(img.width * scale), round(img.height * scale)), Image.LANCZOS)
+    left = (resized.width - tw) // 2
+    top = int((resized.height - th) * 0.18)  # keep faces in the upper part
+    return resized.crop((left, top, left + tw, top + th))
+
+
+def main() -> None:
+    OUT.mkdir(parents=True, exist_ok=True)
+    (ROOT / ".shots").mkdir(exist_ok=True)
+    manifest = {}
+    for artist, (lang, title) in SOURCES.items():
+        src = portrait_source(lang, title)
+        if not src:
+            raise RuntimeError(f"no portrait for {artist}")
+        img = crop(get(src))
+        path = OUT / f"{artist}.webp"
+        img.save(path, "WEBP", quality=82, method=6)
+        manifest[artist] = {"source": src, "lang": lang, "title": title}
+        print(f"  ✓ {artist:12} {path.stat().st_size // 1024:4} KB")
+    (ROOT / "tools" / "portraits.json").write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    # contact sheet
+    cell = 180
+    cols = 5
+    rows = (len(SOURCES) + cols - 1) // cols
+    sheet = Image.new("RGB", (cols * cell, rows * (cell + 24)), (12, 11, 10))
+    draw = ImageDraw.Draw(sheet)
+    font = ImageFont.truetype("/System/Library/Fonts/Helvetica.ttc", 12)
+    for i, artist in enumerate(SOURCES):
+        img = Image.open(OUT / f"{artist}.webp").convert("RGB")
+        img.thumbnail((cell, cell), Image.LANCZOS)
+        x = (i % cols) * cell
+        y = (i // cols) * (cell + 24)
+        sheet.paste(img, (x, y))
+        draw.text((x + 4, y + cell + 4), artist, fill=(235, 230, 220), font=font)
+    sheet.save(ROOT / ".shots" / "portraits.jpg", quality=88)
+
+
+if __name__ == "__main__":
+    main()

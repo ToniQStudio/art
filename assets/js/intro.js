@@ -3,9 +3,10 @@
 (function () {
   const intro = document.getElementById('intro');
   const mosaic = document.getElementById('mosaic');
+  const main = document.getElementById('main');
   const data = window.ART || { intro: [] };
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const deepLink = /^#\/(artist|painting|era|about)/.test(location.hash);
+  const deepLink = /^#\/(artist|painting)/.test(location.hash);
   let built = false;
   let entering = false;
 
@@ -15,11 +16,10 @@
   }
 
   function preload() {
-    const sources = data.intro.map((item) => item.src);
-    return Promise.all(sources.map((src) => new Promise((resolve) => {
+    return Promise.all(data.intro.map((item) => new Promise((resolve) => {
       const img = new Image();
       img.onload = img.onerror = () => resolve();
-      img.src = src;
+      img.src = item.src;
     })));
   }
 
@@ -55,7 +55,7 @@
         tile.style.setProperty('--orz', `${(Math.random() * 80 - 40).toFixed(1)}deg`);
         inner.className = 'tile__i';
         inner.style.backgroundImage = `url("${item.src}")`;
-        inner.style.setProperty('--bw', `auto`);
+        inner.style.setProperty('--bw', 'auto');
         inner.style.setProperty('--bh', `${zoom}%`);
         inner.style.setProperty('--bx', `${(Math.random() * 100).toFixed(1)}%`);
         inner.style.setProperty('--by', `${(Math.random() * 100).toFixed(1)}%`);
@@ -79,16 +79,16 @@
       const node = document.getElementById(id);
       if (node) node.inert = on;
     });
-    const foot = document.querySelector('.foot');
-    if (foot) foot.inert = on;
   }
 
-  function enter(withSound) {
+  function enter() {
     if (entering) return;
     entering = true;
-    try { localStorage.setItem('art.sound', withSound ? '1' : '0'); } catch (e) { /* ignore */ }
-    if (withSound) window.Ambient.setEnabled(true);
-    else window.Ambient.setEnabled(false);
+    const withSound = (() => {
+      try { return localStorage.getItem('art.sound') !== '0'; } catch (e) { return true; }
+    })();
+    try { sessionStorage.setItem('art.entered', '1'); } catch (e) { /* ignore */ }
+    window.Ambient.setEnabled(withSound);
 
     document.body.classList.remove('is-intro');
     setInert(false);
@@ -98,12 +98,8 @@
       intro.classList.add('is-done');
       intro.setAttribute('aria-hidden', 'true');
       document.dispatchEvent(new CustomEvent('art:enter', { detail: { sound: withSound } }));
-      const heading = document.querySelector('#main h1');
-      if (heading) {
-        heading.setAttribute('tabindex', '-1');
-        heading.focus({ preventScroll: true });
-      }
-    }, reduced ? 250 : 1000);
+      main.focus({ preventScroll: true });
+    }, reduced ? 250 : 950);
   }
 
   function skip() {
@@ -115,41 +111,22 @@
   }
 
   function init() {
-    if (deepLink) {
+    let entered = false;
+    try { entered = sessionStorage.getItem('art.entered') === '1'; } catch (e) { /* ignore */ }
+    if (deepLink || entered) {
       skip();
       return;
     }
     setInert(true);
     preload().then(() => {
       build();
-      const first = intro.querySelector('[data-enter="sound"]');
-      if (first) window.setTimeout(() => first.focus({ preventScroll: true }), 900);
+      const button = intro.querySelector('[data-enter]');
+      if (button) window.setTimeout(() => button.focus({ preventScroll: true }), 800);
     });
   }
 
-  document.addEventListener('click', (event) => {
-    const trigger = event.target.closest('[data-enter]');
-    if (!trigger || !intro || intro.classList.contains('is-done')) return;
-    enter(trigger.getAttribute('data-enter') === 'sound');
-  });
-
-  document.addEventListener('keydown', (event) => {
-    if (!intro || intro.classList.contains('is-done')) return;
-    if (event.key === 'Tab') {
-      const buttons = [...intro.querySelectorAll('button')];
-      const first = buttons[0];
-      const last = buttons[buttons.length - 1];
-      if (event.shiftKey && document.activeElement === first) {
-        event.preventDefault();
-        last.focus();
-      } else if (!event.shiftKey && document.activeElement === last) {
-        event.preventDefault();
-        first.focus();
-      }
-    }
-    if (event.key === 'Enter' && document.activeElement === document.body) {
-      enter(true);
-    }
+  intro.addEventListener('click', (event) => {
+    if (event.target.closest('[data-enter]')) enter();
   });
 
   let resizeTimer = 0;

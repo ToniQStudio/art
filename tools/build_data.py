@@ -172,7 +172,12 @@ def main() -> None:
             "country": a["country"],
             "era": a["era"],
             "note": a.get("note", ""),
-            "portrait": f"assets/img/thumb/{a['portrait']}.webp" if a.get("portrait") else works[0]["thumb"],
+            "bio": a.get("bio", a.get("note", "")),
+            "portrait": (
+                f"assets/img/portraits/{a['id']}.webp"
+                if (ROOT / "assets" / "img" / "portraits" / f"{a['id']}.webp").exists()
+                else (f"assets/img/thumb/{a['portrait']}.webp" if a.get("portrait") else works[0]["thumb"])
+            ),
             "portraitId": a.get("portrait") or works[0]["id"],
             "color": portrait_img.get("color", "#141210") if portrait_img else "#141210",
             "works": [w["id"] for w in works],
