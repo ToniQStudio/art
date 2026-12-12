@@ -2239,18 +2239,26 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg/3840px-Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg",
   "w": 1800
  },
- "rothko-chapel": {
-  "color": "#86857d",
-  "h": 1205,
-  "id": "rothko-chapel",
-  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAAAQBQCdASocABMAPt1epkyopSOiMAgBEBuJYwCw7ButHW204onXrGNLosJDQaftPZ0AAP6tvYMPTi2noMvPiHNBXf3SRHEsPVcDaWKWHciW5qQeDIwaZGyuJoOYHxXFCOdRgpcIJqn0fG2HXDElxoehK0B6gByaNgzN6t7ZKnSMZ5DVx/XtuQSP+I52T/fMqBJtQPnvryNVQR8xFIz7zRFc8NxaplZGAuZVPU6ytYG92RBbJ3pAFQSKjTPn/kBvxs5gAAAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rothko_Chapel_-_1_August_2010.jpg/3840px-Rothko_Chapel_-_1_August_2010.jpg",
-  "w": 1800
+ "rothko-four-darks": {
+  "color": "#582326",
+  "h": 295,
+  "id": "rothko-four-darks",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQBQCdASocABkAPt1apUyopSOiMBgMARAbiWIAgeWv+AeiNLLGHwG/LxNHwFb1Z/1b92YCeAD+7uqobG5fy590pvr75HBzjI6PfeQXCBzp9h+DvHwY1QsSPEthXv/32BG8+3FkA9ajEy6JgK+X1fQFY1FkwHfht0fSwAAA",
+  "source": "https://upload.wikimedia.org/wikipedia/en/b/b9/RothkoFourDarksRed.jpg",
+  "w": 337
  },
  "rothko-orange": {
   "color": "#ca8c72",
   "h": 278,
   "id": "rothko-orange",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwBACdASocABYAPtVOo0yoI6MiN/qoAQAaiWwAnR/AAr4KQnOwBgWVpFp4IORV28AA/vYT+STTPLmssU0+Sc7wH+Dbsv6j8gVzLfHMiCyTkC1Vl5/IxFopKCh1oo+gE5wTzQL2MJNoP1/Zza2fTEkMVlglL/6hvwz8V4wbhYxZaAAA",
+  "source": "https://upload.wikimedia.org/wikipedia/en/9/97/Orange%2C_Red%2C_Yellow.jpg",
+  "w": 357
+ },
+ "rothko-orange-red-yellow": {
+  "color": "#ca8c72",
+  "h": 278,
+  "id": "rothko-orange-red-yellow",
   "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwBACdASocABYAPtVOo0yoI6MiN/qoAQAaiWwAnR/AAr4KQnOwBgWVpFp4IORV28AA/vYT+STTPLmssU0+Sc7wH+Dbsv6j8gVzLfHMiCyTkC1Vl5/IxFopKCh1oo+gE5wTzQL2MJNoP1/Zza2fTEkMVlglL/6hvwz8V4wbhYxZaAAA",
   "source": "https://upload.wikimedia.org/wikipedia/en/9/97/Orange%2C_Red%2C_Yellow.jpg",
   "w": 357

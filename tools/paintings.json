@@ -2674,18 +2674,6 @@
     ]
   },
   {
-    "id": "rothko-chapel",
-    "artist": "rothko",
-    "title": "Часовня Ротко",
-    "year": "1964–1967",
-    "wiki_en": "Rothko Chapel",
-    "query": "Rothko Chapel",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
     "id": "warhol-soup",
     "artist": "warhol",
     "title": "Банки супа Campbell",
@@ -4209,5 +4197,19 @@
     "year": "1954",
     "wiki_en": "The Empire of Light",
     "query": "Magritte Empire of Light"
+  },
+  {
+    "id": "rothko-orange-red-yellow",
+    "artist": "rothko",
+    "title": "Оранжевый, красный, жёлтый",
+    "year": "1961",
+    "wiki_en": "Orange, Red, Yellow"
+  },
+  {
+    "id": "rothko-four-darks",
+    "artist": "rothko",
+    "title": "Четыре тёмных в красном",
+    "year": "1958",
+    "wiki_en": "Four Darks in Red"
   }
 ]
