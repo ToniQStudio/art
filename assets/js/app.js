@@ -117,15 +117,15 @@
             <h1 class="painting-page__title">${esc(p.title)}</h1>
             <p class="painting-page__meta">${esc(artist.name)} · ${esc(p.year)}</p>
           </div>
-          <button class="btn" type="button" id="playBtn">
+          ${p.audio ? `<button class="btn" type="button" id="playBtn">
             <span class="play-icon" aria-hidden="true"></span>
             Play
-          </button>
+          </button>` : `<span class="painting-page__soon">Аудиогид скоро</span>`}
         </div>
       </section>`;
     document.title = `${p.title} — art!`;
     const play = document.getElementById('playBtn');
-    play.addEventListener('click', () => {
+    if (play) play.addEventListener('click', () => {
       lastTrigger = play;
       openWatch(p);
     });

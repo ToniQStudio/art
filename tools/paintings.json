@@ -1233,5 +1233,1528 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "rubens-leucippus",
+    "artist": "rubens",
+    "title": "Похищение дочерей Левкиппа",
+    "year": "1618",
+    "wiki_en": "The Rape of the Daughters of Leucippus",
+    "query": "Rubens Rape of the Daughters of Leucippus",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rubens-descent",
+    "artist": "rubens",
+    "title": "Снятие с креста",
+    "year": "1612–1614",
+    "focus": [
+      0.5,
+      0.45
+    ],
+    "file": "Peter Paul Rubens - Descent from the cross (1617).jpg"
+  },
+  {
+    "id": "rubens-venus",
+    "artist": "rubens",
+    "title": "Венера перед зеркалом",
+    "year": "1614–1615",
+    "wiki_en": "Venus at her Mirror",
+    "query": "Rubens Venus at her Mirror",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "velazquez-meninas",
+    "artist": "velazquez",
+    "title": "Менины",
+    "year": "1656",
+    "wiki_en": "Las Meninas",
+    "query": "Velazquez Las Meninas",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "velazquez-breda",
+    "artist": "velazquez",
+    "title": "Сдача Бреды",
+    "year": "1635",
+    "wiki_en": "The Surrender of Breda",
+    "query": "Velazquez Surrender of Breda",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "velazquez-innocent",
+    "artist": "velazquez",
+    "title": "Портрет папы Иннокентия X",
+    "year": "1650",
+    "wiki_en": "Portrait of Innocent X",
+    "query": "Velazquez Portrait of Innocent X",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "van-dyck-charles",
+    "artist": "van-dyck",
+    "title": "Портрет Карла I на коне",
+    "year": "1633",
+    "wiki_en": "Equestrian Portrait of Charles I",
+    "query": "Van Dyck Equestrian Portrait of Charles I",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "van-dyck-bentivoglio",
+    "artist": "van-dyck",
+    "title": "Портрет кардинала Бентивольо",
+    "year": "1623",
+    "wiki_en": "Portrait of Cardinal Guido Bentivoglio",
+    "query": "Van Dyck Cardinal Bentivoglio",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "van-dyck-self",
+    "artist": "van-dyck",
+    "title": "Автопортрет",
+    "year": "1620–1621",
+    "wiki_en": "Self-Portrait (van Dyck, 1620–1621)",
+    "query": "Van Dyck self-portrait 1621",
+    "focus": [
+      0.5,
+      0.3
+    ]
+  },
+  {
+    "id": "hals-laughing",
+    "artist": "hals",
+    "title": "Смеющийся кавалер",
+    "year": "1624",
+    "wiki_en": "The Laughing Cavalier",
+    "query": "Frans Hals Laughing Cavalier",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "hals-regents",
+    "artist": "hals",
+    "title": "Регенты приюта",
+    "year": "1664",
+    "wiki_en": "Regents of the Old Men's Almshouse",
+    "query": "Frans Hals Regents of the Old Men's Almshouse",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "hals-gypsy",
+    "artist": "hals",
+    "title": "Цыганка",
+    "year": "1628–1630",
+    "wiki_en": "The Gypsy Girl (Frans Hals)",
+    "query": "Frans Hals Gypsy Girl",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "artemisia-judith",
+    "artist": "artemisia",
+    "title": "Юдифь, обезглавливающая Олоферна",
+    "year": "1620",
+    "wiki_en": "Judith Slaying Holofernes (Artemisia Gentileschi, Florence)",
+    "query": "Artemisia Gentileschi Judith Slaying Holofernes Uffizi",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "artemisia-susanna",
+    "artist": "artemisia",
+    "title": "Сусанна и старцы",
+    "year": "1610",
+    "wiki_en": "Susanna and the Elders (Artemisia Gentileschi)",
+    "query": "Artemisia Gentileschi Susanna and the Elders",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "artemisia-catherine",
+    "artist": "artemisia",
+    "title": "Автопортрет в образе святой Екатерины",
+    "year": "1615–1617",
+    "wiki_en": "Self-Portrait as Saint Catherine of Alexandria",
+    "query": "Artemisia Gentileschi Self-Portrait as Saint Catherine",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "annibale-bean",
+    "artist": "annibale",
+    "title": "Бобовый едок",
+    "year": "1580–1582",
+    "wiki_en": "The Beaneater",
+    "query": "Annibale Carracci The Beaneater",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "annibale-triumph",
+    "artist": "annibale",
+    "title": "Триумф Вакха и Ариадны",
+    "year": "1597–1600",
+    "wiki_en": "Triumph of Bacchus and Ariadne",
+    "query": "Annibale Carracci Triumph of Bacchus and Ariadne",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "annibale-pieta",
+    "artist": "annibale",
+    "title": "Пьета",
+    "year": "1599–1600",
+    "wiki_en": "Pietà (Annibale Carracci)",
+    "query": "Annibale Carracci Pieta",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "poussin-germanicus",
+    "artist": "poussin",
+    "title": "Смерть Германика",
+    "year": "1627",
+    "wiki_en": "The Death of Germanicus",
+    "query": "Poussin Death of Germanicus",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "poussin-sabine",
+    "artist": "poussin",
+    "title": "Похищение сабинянок",
+    "year": "1634–1635",
+    "wiki_en": "The Rape of the Sabine Women (Poussin)",
+    "query": "Poussin Rape of the Sabine Women",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "poussin-arcadia",
+    "artist": "poussin",
+    "title": "Аркадские пастухи",
+    "year": "1637–1638",
+    "wiki_en": "Et in Arcadia ego (Poussin)",
+    "query": "Poussin Et in Arcadia ego",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "delacroix-liberty",
+    "artist": "delacroix",
+    "title": "Свобода, ведущая народ",
+    "year": "1830",
+    "wiki_en": "Liberty Leading the People",
+    "query": "Delacroix Liberty Leading the People",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "delacroix-sardanapalus",
+    "artist": "delacroix",
+    "title": "Смерть Сарданапала",
+    "year": "1827",
+    "wiki_en": "The Death of Sardanapalus",
+    "query": "Delacroix Death of Sardanapalus",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "delacroix-algiers",
+    "artist": "delacroix",
+    "title": "Алжирские женщины",
+    "year": "1834",
+    "wiki_en": "Women of Algiers",
+    "query": "Delacroix Women of Algiers",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "gericault-raft",
+    "artist": "gericault",
+    "title": "Плот «Медузы»",
+    "year": "1818–1819",
+    "wiki_en": "The Raft of the Medusa",
+    "query": "Gericault Raft of the Medusa",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "gericault-chasseur",
+    "artist": "gericault",
+    "title": "Офицер конных егерей",
+    "year": "1812",
+    "wiki_en": "The Charging Chasseur",
+    "query": "Gericault Charging Chasseur",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "gericault-derby",
+    "artist": "gericault",
+    "title": "Скачки в Эпсоме",
+    "year": "1821",
+    "wiki_en": "The Derby of Epsom",
+    "query": "Gericault Derby of Epsom",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "friedrich-wanderer",
+    "artist": "friedrich",
+    "title": "Странник над морем тумана",
+    "year": "1818",
+    "wiki_en": "Wanderer above the Sea of Fog",
+    "query": "Caspar David Friedrich Wanderer above the Sea of Fog",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "friedrich-monk",
+    "artist": "friedrich",
+    "title": "Монах у моря",
+    "year": "1808–1810",
+    "wiki_en": "Monk by the Sea",
+    "query": "Friedrich Monk by the Sea",
+    "focus": [
+      0.5,
+      0.55
+    ]
+  },
+  {
+    "id": "friedrich-rugen",
+    "artist": "friedrich",
+    "title": "Меловые скалы на острове Рюген",
+    "year": "1818",
+    "wiki_en": "Chalk Cliffs on Rügen",
+    "query": "Friedrich Chalk Cliffs on Rugen",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "constable-haywain",
+    "artist": "constable",
+    "title": "Телега для сена",
+    "year": "1821",
+    "wiki_en": "The Hay Wain",
+    "query": "Constable The Hay Wain",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "constable-salisbury",
+    "artist": "constable",
+    "title": "Собор в Солсбери",
+    "year": "1829–1831",
+    "wiki_en": "Salisbury Cathedral from the Meadows",
+    "query": "Constable Salisbury Cathedral from the Meadows",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "constable-white-horse",
+    "artist": "constable",
+    "title": "Белая лошадь",
+    "year": "1819",
+    "wiki_en": "The White Horse (Constable)",
+    "query": "Constable The White Horse",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "goya-third-may",
+    "artist": "goya",
+    "title": "Расстрел повстанцев",
+    "year": "1814",
+    "wiki_en": "The Third of May 1808",
+    "query": "Goya Third of May 1808",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "goya-maja",
+    "artist": "goya",
+    "title": "Маха обнажённая",
+    "year": "1797–1800",
+    "wiki_en": "La maja desnuda",
+    "query": "Goya La maja desnuda",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "goya-saturn",
+    "artist": "goya",
+    "title": "Сатурн, пожирающий сына",
+    "year": "1819–1823",
+    "wiki_en": "Saturn Devouring His Son",
+    "query": "Goya Saturn Devouring His Son",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "kiprensky-pushkin",
+    "artist": "kiprensky",
+    "title": "Портрет Пушкина",
+    "year": "1827",
+    "wiki_en": "Portrait of Alexander Pushkin (Kiprensky)",
+    "query": "Kiprensky Portrait of Pushkin",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "kiprensky-self",
+    "artist": "kiprensky",
+    "title": "Автопортрет",
+    "year": "1828",
+    "wiki_en": "Self-Portrait (Kiprensky)",
+    "query": "Kiprensky self-portrait",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "kiprensky-liza",
+    "artist": "kiprensky",
+    "title": "Бедная Лиза",
+    "year": "1827",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Кипренский бедная лиза.jpg"
+  },
+  {
+    "id": "blake-dragon",
+    "artist": "blake",
+    "title": "Великий красный дракон и жена, облачённая в солнце",
+    "year": "1805",
+    "wiki_en": "The Great Red Dragon and the Woman Clothed with the Sun",
+    "query": "William Blake Great Red Dragon",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "blake-ancient",
+    "artist": "blake",
+    "title": "Древний днями",
+    "year": "1794",
+    "wiki_en": "The Ancient of Days",
+    "query": "William Blake The Ancient of Days",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "blake-newton",
+    "artist": "blake",
+    "title": "Ньютон",
+    "year": "1795–1805",
+    "wiki_en": "Newton (Blake)",
+    "query": "William Blake Newton",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "courbet-burial",
+    "artist": "courbet",
+    "title": "Похороны в Орнане",
+    "year": "1849–1850",
+    "wiki_en": "A Burial at Ornans",
+    "query": "Courbet A Burial at Ornans",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "courbet-studio",
+    "artist": "courbet",
+    "title": "Мастерская художника",
+    "year": "1855",
+    "wiki_en": "The Painter's Studio",
+    "query": "Courbet The Painter's Studio",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "courbet-wheat",
+    "artist": "courbet",
+    "title": "Веяльщицы",
+    "year": "1854",
+    "wiki_en": "The Wheat Sifters",
+    "query": "Courbet The Wheat Sifters",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "millet-gleaners",
+    "artist": "millet",
+    "title": "Собирательницы колосьев",
+    "year": "1857",
+    "wiki_en": "The Gleaners",
+    "query": "Millet The Gleaners",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "millet-angelus",
+    "artist": "millet",
+    "title": "Анжелюс",
+    "year": "1857–1859",
+    "wiki_en": "The Angelus (painting)",
+    "query": "Millet The Angelus",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "millet-sower",
+    "artist": "millet",
+    "title": "Сеятель",
+    "year": "1850",
+    "wiki_en": "The Sower (Millet)",
+    "query": "Millet The Sower",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "daumier-carriage",
+    "artist": "daumier",
+    "title": "Вагон третьего класса",
+    "year": "1862–1864",
+    "wiki_en": "The Third-Class Carriage",
+    "query": "Daumier The Third-Class Carriage",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "daumier-laundress",
+    "artist": "daumier",
+    "title": "Прачка",
+    "year": "1863",
+    "wiki_en": "The Laundress (Daumier)",
+    "query": "Daumier The Laundress",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "daumier-crispin",
+    "artist": "daumier",
+    "title": "Криспен и Скапен",
+    "year": "1858–1860",
+    "wiki_en": "Crispin and Scapin",
+    "query": "Daumier Crispin and Scapin",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "surikov-streltsy",
+    "artist": "surikov",
+    "title": "Утро стрелецкой казни",
+    "year": "1881",
+    "wiki_en": "The Morning of the Streltsy Execution",
+    "query": "Surikov Morning of the Streltsy Execution",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "surikov-morozova",
+    "artist": "surikov",
+    "title": "Боярыня Морозова",
+    "year": "1884–1887",
+    "wiki_en": "Boyarynya Morozova",
+    "query": "Surikov Boyarynya Morozova",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "surikov-yermak",
+    "artist": "surikov",
+    "title": "Покорение Сибири Ермаком",
+    "year": "1895",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Surikov Pokoreniye Sibiri Yermakom.jpg"
+  },
+  {
+    "id": "kramskoi-christ",
+    "artist": "kramskoi",
+    "title": "Христос в пустыне",
+    "year": "1872",
+    "wiki_en": "Christ in the Desert",
+    "query": "Kramskoi Christ in the Desert",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "kramskoi-tolstoy",
+    "artist": "kramskoi",
+    "title": "Портрет Льва Толстого",
+    "year": "1873",
+    "wiki_en": "Portrait of Leo Tolstoy",
+    "query": "Kramskoi Portrait of Leo Tolstoy",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "kramskoi-unknown",
+    "artist": "kramskoi",
+    "title": "Неизвестная",
+    "year": "1883",
+    "wiki_en": "Portrait of an Unknown Woman",
+    "query": "Kramskoi Portrait of an Unknown Woman",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "perov-troika",
+    "artist": "perov",
+    "title": "Тройка",
+    "year": "1866",
+    "wiki_en": "Troika (Perov)",
+    "query": "Perov Troika",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "perov-procession",
+    "artist": "perov",
+    "title": "Сельский крестный ход на Пасхе",
+    "year": "1861",
+    "wiki_en": "Easter Procession (Perov)",
+    "query": "Perov Easter Procession",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "perov-hunters",
+    "artist": "perov",
+    "title": "Охотники на привале",
+    "year": "1871",
+    "wiki_en": "Hunters at Rest",
+    "query": "Perov Hunters at Rest",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "corot-mortefontaine",
+    "artist": "corot",
+    "title": "Воспоминание о Мортфонтене",
+    "year": "1864",
+    "wiki_en": "Memory of Mortefontaine",
+    "query": "Corot Memory of Mortefontaine",
+    "focus": [
+      0.5,
+      0.55
+    ]
+  },
+  {
+    "id": "corot-bridge",
+    "artist": "corot",
+    "title": "Мост в Манте",
+    "year": "1868–1870",
+    "wiki_en": "The Bridge at Mantes",
+    "query": "Corot The Bridge at Mantes",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "corot-pearl",
+    "artist": "corot",
+    "title": "Женщина с жемчужиной",
+    "year": "1868–1870",
+    "wiki_en": "Woman with a Pearl",
+    "query": "Corot Woman with a Pearl",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "manet-dejeuner",
+    "artist": "manet",
+    "title": "Завтрак на траве",
+    "year": "1863",
+    "wiki_en": "Le Déjeuner sur l'herbe",
+    "query": "Manet Le Dejeuner sur l'herbe",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "manet-olympia",
+    "artist": "manet",
+    "title": "Олимпия",
+    "year": "1863",
+    "wiki_en": "Olympia (Manet)",
+    "query": "Manet Olympia",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "manet-folies",
+    "artist": "manet",
+    "title": "Бар в «Фоли-Бержер»",
+    "year": "1882",
+    "wiki_en": "A Bar at the Folies-Bergère",
+    "query": "Manet A Bar at the Folies-Bergere",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "renoir-boating",
+    "artist": "renoir",
+    "title": "Завтрак гребцов",
+    "year": "1880–1881",
+    "wiki_en": "Luncheon of the Boating Party",
+    "query": "Renoir Luncheon of the Boating Party",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "renoir-galette",
+    "artist": "renoir",
+    "title": "Бал в Мулен де ла Галетт",
+    "year": "1876",
+    "wiki_en": "Bal du moulin de la Galette",
+    "query": "Renoir Bal du moulin de la Galette",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "renoir-umbrellas",
+    "artist": "renoir",
+    "title": "Зонтики",
+    "year": "1881–1886",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Pierre-Auguste Renoir, The Umbrellas, ca. 1881-86.jpg"
+  },
+  {
+    "id": "degas-dance",
+    "artist": "degas",
+    "title": "Урок танцев",
+    "year": "1873–1876",
+    "wiki_en": "The Dance Class (Degas, Paris)",
+    "query": "Degas The Dance Class",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "degas-absinthe",
+    "artist": "degas",
+    "title": "Абсент",
+    "year": "1875–1876",
+    "wiki_en": "L'Absinthe",
+    "query": "Degas L'Absinthe",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "degas-blue",
+    "artist": "degas",
+    "title": "Голубые танцовщицы",
+    "year": "1897",
+    "wiki_en": "Blue Dancers",
+    "query": "Degas Blue Dancers",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "pissarro-boulevard",
+    "artist": "pissarro",
+    "title": "Бульвар Монмартр ночью",
+    "year": "1897",
+    "wiki_en": "The Boulevard Montmartre at Night",
+    "query": "Pissarro Boulevard Montmartre at Night",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "pissarro-pontoise",
+    "artist": "pissarro",
+    "title": "Сад в Понтуазе",
+    "year": "1875",
+    "wiki_en": "The Garden at Pontoise",
+    "query": "Pissarro The Garden at Pontoise",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "pissarro-red-roofs",
+    "artist": "pissarro",
+    "title": "Красные крыши",
+    "year": "1877",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Camille Pissarro - Red roofs, corner of a village, winter - Google Art Project.jpg"
+  },
+  {
+    "id": "sisley-snow",
+    "artist": "sisley",
+    "title": "Снег в Лувесьене",
+    "year": "1878",
+    "wiki_en": "Snow at Louveciennes",
+    "query": "Sisley Snow at Louveciennes",
+    "focus": [
+      0.5,
+      0.55
+    ]
+  },
+  {
+    "id": "sisley-regatta",
+    "artist": "sisley",
+    "title": "Регата в Молези",
+    "year": "1874",
+    "wiki_en": "Regatta at Molesey",
+    "query": "Sisley Regatta at Molesey",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "sisley-argenteuil",
+    "artist": "sisley",
+    "title": "Мост в Аржантее",
+    "year": "1872",
+    "wiki_en": "The Bridge at Argenteuil (Sisley)",
+    "query": "Sisley The Bridge at Argenteuil",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "morisot-cradle",
+    "artist": "morisot",
+    "title": "Колыбель",
+    "year": "1872",
+    "wiki_en": "The Cradle (Morisot)",
+    "query": "Berthe Morisot The Cradle",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "morisot-toilette",
+    "artist": "morisot",
+    "title": "Дама за туалетом",
+    "year": "1875",
+    "wiki_en": "Woman at Her Toilette",
+    "query": "Morisot Woman at Her Toilette",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "morisot-psyche",
+    "artist": "morisot",
+    "title": "Психея",
+    "year": "1876",
+    "wiki_en": "Psyche (Morisot)",
+    "query": "Morisot Psyche",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "korovin-chaliapin",
+    "artist": "korovin",
+    "title": "Портрет Шаляпина",
+    "year": "1911",
+    "wiki_en": "Portrait of Feodor Chaliapin",
+    "query": "Korovin Portrait of Chaliapin",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "korovin-paris",
+    "artist": "korovin",
+    "title": "Париж. Бульвар капуцинок",
+    "year": "1906",
+    "wiki_en": "Paris. Boulevard des Capucines",
+    "query": "Korovin Paris Boulevard des Capucines",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "korovin-cafe",
+    "artist": "korovin",
+    "title": "Кафе де ла Пэ",
+    "year": "1912",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Konstantin Korovin - Paris, Cafe at Night (1912) - National Art Museum of Belarus.jpg"
+  },
+  {
+    "id": "grabar-february",
+    "artist": "grabar",
+    "title": "Февральская лазурь",
+    "year": "1904",
+    "wiki_en": "February Azure",
+    "query": "Grabar February Azure",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "grabar-march",
+    "artist": "grabar",
+    "title": "Мартовский снег",
+    "year": "1904",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Snow in March by Igor Grabar, 1904.jpg"
+  },
+  {
+    "id": "grabar-pears",
+    "artist": "grabar",
+    "title": "Груши на синей скатерти",
+    "year": "1915",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Pears on a Blue Tablecloth by Igor Grabar, 1915.jpg"
+  },
+  {
+    "id": "klimt-kiss",
+    "artist": "klimt",
+    "title": "Поцелуй",
+    "year": "1907–1908",
+    "wiki_en": "The Kiss (Klimt)",
+    "query": "Gustav Klimt The Kiss",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "klimt-adele",
+    "artist": "klimt",
+    "title": "Портрет Адели Блох-Бауэр I",
+    "year": "1907",
+    "wiki_en": "Portrait of Adele Bloch-Bauer I",
+    "query": "Klimt Portrait of Adele Bloch-Bauer I",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "klimt-tree",
+    "artist": "klimt",
+    "title": "Древо жизни",
+    "year": "1905–1909",
+    "wiki_en": "Tree of Life (Klimt)",
+    "query": "Klimt Tree of Life",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "mucha-gismonda",
+    "artist": "mucha",
+    "title": "Жисмонда",
+    "year": "1894",
+    "wiki_en": "Gismonda (poster)",
+    "query": "Alphonse Mucha Gismonda poster",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "mucha-seasons",
+    "artist": "mucha",
+    "title": "Четыре времени года",
+    "year": "1896",
+    "wiki_en": "The Seasons (Mucha)",
+    "query": "Mucha The Seasons",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "mucha-lorenzaccio",
+    "artist": "mucha",
+    "title": "Лорензаччо",
+    "year": "1896",
+    "focus": [
+      0.5,
+      0.4
+    ],
+    "file": "Alfons Mucha - 1896 - Lorenzaccio.jpg"
+  },
+  {
+    "id": "vrubel-demon",
+    "artist": "vrubel",
+    "title": "Демон сидящий",
+    "year": "1890",
+    "wiki_en": "The Demon Seated",
+    "query": "Vrubel The Demon Seated",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "vrubel-pan",
+    "artist": "vrubel",
+    "title": "Пан",
+    "year": "1899",
+    "wiki_en": "Pan (Vrubel)",
+    "query": "Vrubel Pan",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "vrubel-swan",
+    "artist": "vrubel",
+    "title": "Царевна-Лебедь",
+    "year": "1900",
+    "wiki_en": "The Swan Princess (Vrubel)",
+    "query": "Vrubel The Swan Princess",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "benois-versailles",
+    "artist": "benois",
+    "title": "Версаль",
+    "year": "1906",
+    "wiki_en": "Versailles (Benois)",
+    "query": "Alexandre Benois Versailles",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "benois-peterhof",
+    "artist": "benois",
+    "title": "Петергоф",
+    "year": "1900",
+    "wiki_en": "Peterhof (Benois)",
+    "query": "Benois Peterhof",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "benois-bronze",
+    "artist": "benois",
+    "title": "Медный всадник",
+    "year": "1903",
+    "wiki_en": "The Bronze Horseman (Benois)",
+    "query": "Benois The Bronze Horseman illustration",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "somov-lady",
+    "artist": "somov",
+    "title": "Дама в голубом",
+    "year": "1897–1900",
+    "wiki_en": "Lady in Blue (Somov)",
+    "query": "Somov Lady in Blue",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "somov-harlequin",
+    "artist": "somov",
+    "title": "Арлекин и дама",
+    "year": "1921",
+    "wiki_en": "Harlequin and Lady (Somov)",
+    "query": "Somov Harlequin and Lady",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "somov-blok",
+    "artist": "somov",
+    "title": "Портрет Александра Блока",
+    "year": "1907",
+    "focus": [
+      0.5,
+      0.35
+    ],
+    "file": "Konstantin Somov, Alexander Blok, 1907, Tretyakov Gallery 9641.png"
+  },
+  {
+    "id": "toulouse-moulin",
+    "artist": "toulouse-lautrec",
+    "title": "Мулен Руж",
+    "year": "1890",
+    "wiki_en": "At the Moulin Rouge",
+    "query": "Toulouse-Lautrec At the Moulin Rouge",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "toulouse-self",
+    "artist": "toulouse-lautrec",
+    "title": "Автопортрет перед зеркалом",
+    "year": "1882",
+    "wiki_en": "Self-Portrait in Front of a Mirror",
+    "query": "Toulouse-Lautrec Self-Portrait in Front of a Mirror",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "toulouse-bed",
+    "artist": "toulouse-lautrec",
+    "title": "В постели",
+    "year": "1892",
+    "wiki_en": "In Bed (Toulouse-Lautrec)",
+    "query": "Toulouse-Lautrec In Bed",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "toorop-brides",
+    "artist": "toorop",
+    "title": "Три невесты",
+    "year": "1893",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Jan Toorop The three brides 1892 28102016 2.jpg"
+  },
+  {
+    "id": "toorop-sea",
+    "artist": "toorop",
+    "title": "Море",
+    "year": "1887",
+    "wiki_en": "The Sea (Toorop)",
+    "query": "Jan Toorop The Sea",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "toorop-sphinx",
+    "artist": "toorop",
+    "title": "Сфинкс",
+    "year": "1892",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Jan Toorop De Sphinx 28102016 2.jpg"
+  },
+  {
+    "id": "picasso-demoiselles",
+    "artist": "picasso",
+    "title": "Авиньонские девицы",
+    "year": "1907",
+    "wiki_en": "Les Demoiselles d'Avignon",
+    "query": "Picasso Les Demoiselles d'Avignon",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "picasso-guernica",
+    "artist": "picasso",
+    "title": "Герника",
+    "year": "1937",
+    "wiki_en": "Guernica (Picasso)",
+    "query": "Picasso Guernica",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "picasso-vollard",
+    "artist": "picasso",
+    "title": "Портрет Амбруаза Воллара",
+    "year": "1910",
+    "wiki_en": "Portrait of Ambroise Vollard (Picasso)",
+    "query": "Picasso Portrait of Ambroise Vollard",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "dali-persistence",
+    "artist": "dali",
+    "title": "Постоянство памяти",
+    "year": "1931",
+    "wiki_en": "The Persistence of Memory",
+    "query": "Dali The Persistence of Memory",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "dali-dream",
+    "artist": "dali",
+    "title": "Сон, вызванный полётом пчелы вокруг граната",
+    "year": "1944",
+    "wiki_en": "Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening",
+    "query": "Dali Dream Caused by the Flight of a Bee",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "dali-elephants",
+    "artist": "dali",
+    "title": "Слоны",
+    "year": "1948",
+    "wiki_en": "The Elephants (Dalí)",
+    "query": "Dali The Elephants",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kahlo-two-fridas",
+    "artist": "kahlo",
+    "title": "Две Фриды",
+    "year": "1939",
+    "wiki_en": "The Two Fridas",
+    "query": "Frida Kahlo The Two Fridas",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "kahlo-thorn",
+    "artist": "kahlo",
+    "title": "Автопортрет с терновым ожерельем",
+    "year": "1940",
+    "wiki_en": "Self-Portrait with Thorn Necklace and Hummingbird",
+    "query": "Frida Kahlo Self-Portrait with Thorn Necklace",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "kahlo-column",
+    "artist": "kahlo",
+    "title": "Сломанная колонна",
+    "year": "1944",
+    "wiki_en": "The Broken Column",
+    "query": "Frida Kahlo The Broken Column",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "pollock-autumn",
+    "artist": "pollock",
+    "title": "Осенний ритм (№ 30)",
+    "year": "1950",
+    "wiki_en": "Autumn Rhythm (Number 30)",
+    "query": "Jackson Pollock Autumn Rhythm",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "pollock-lavender",
+    "artist": "pollock",
+    "title": "Лавандовый туман",
+    "year": "1950",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Number 1, 1950 (Lavender Mist) by Jackson Pollock (1950).jpg"
+  },
+  {
+    "id": "rothko-rust",
+    "artist": "rothko",
+    "title": "№ 61 (Ржавый и голубой)",
+    "year": "1953",
+    "wiki_en": "No. 61 (Rust and Blue)",
+    "query": "Rothko No. 61 Rust and Blue",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rothko-orange",
+    "artist": "rothko",
+    "title": "Оранжевый, красный, жёлтый",
+    "year": "1961",
+    "wiki_en": "Orange, Red, Yellow",
+    "query": "Rothko Orange Red Yellow",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rothko-chapel",
+    "artist": "rothko",
+    "title": "Часовня Ротко",
+    "year": "1964–1967",
+    "wiki_en": "Rothko Chapel",
+    "query": "Rothko Chapel",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "warhol-soup",
+    "artist": "warhol",
+    "title": "Банки супа Campbell",
+    "year": "1962",
+    "wiki_en": "Campbell's Soup Cans",
+    "query": "Warhol Campbell's Soup Cans",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "warhol-marilyn",
+    "artist": "warhol",
+    "title": "Мэрилин Диптих",
+    "year": "1962",
+    "wiki_en": "Marilyn Diptych",
+    "query": "Warhol Marilyn Diptych",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "warhol-flowers",
+    "artist": "warhol",
+    "title": "Цветы",
+    "year": "1964",
+    "wiki_en": "Flowers (Warhol)",
+    "query": "Warhol Flowers 1964",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-son",
+    "artist": "magritte",
+    "title": "Сын человеческий",
+    "year": "1964",
+    "wiki_en": "The Son of Man",
+    "query": "Magritte The Son of Man",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "magritte-treachery",
+    "artist": "magritte",
+    "title": "Вероломство образов",
+    "year": "1929",
+    "wiki_en": "The Treachery of Images",
+    "query": "Magritte The Treachery of Images",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-golconda",
+    "artist": "magritte",
+    "title": "Голконда",
+    "year": "1953",
+    "wiki_en": "Golconda (Magritte)",
+    "query": "Magritte Golconda",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]

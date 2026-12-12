@@ -111,7 +111,7 @@ def main() -> None:
 
     artist_by_id = {a["id"]: a for a in artists}
     painting_by_id = {p["id"]: p for p in paintings}
-    missing = [p["id"] for p in paintings if p["id"] not in images or p["id"] not in guides]
+    missing = [p["id"] for p in paintings if p["id"] not in images]
     if missing:
         raise SystemExit(f"missing media for: {missing}")
 
@@ -135,7 +135,7 @@ def main() -> None:
             "h": img["h"],
             "color": img.get("color", "#141210"),
             "lqip": img.get("lqip", ""),
-            "guide": guides[p["id"]],
+            "guide": guides.get(p["id"], ""),
             "audio": f"assets/audio/{p['id']}.m4a" if audio_meta else None,
             "dur": audio_meta.get("dur", 0),
             "motion": [
