@@ -8,7 +8,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets" / "img" / "portraits"
@@ -63,11 +63,19 @@ def portrait_source(lang: str, title: str) -> str | None:
     return src
 
 
+LOCAL = {
+    # портрет Рублёва предоставлен вручную: икона с Троицей в руках
+    "rublev": "tools/portraits-src/rublev.jpg",
+}
 FALLBACKS = {
-    # прижизненных портретов нет — берём фрагмент картины
-    "rublev": ("assets/img/full/rublev-trinity.webp", (0.50, 0.33, 0.40, 0.52)),
+    # достоверного портрета Вермеера нет — берём его картину
     "vermeer": ("assets/img/full/vermeer-girl.webp", None),
 }
+
+
+def fit_local(path: str) -> Image.Image:
+    img = Image.open(ROOT / path).convert("RGB")
+    return ImageOps.fit(img, (600, 750), method=Image.LANCZOS, centering=(0.5, 0.5))
 
 
 def crop_from_painting(path: str, box) -> Image.Image:
@@ -105,7 +113,10 @@ def main() -> None:
     (ROOT / ".shots").mkdir(exist_ok=True)
     manifest = {}
     for artist, (lang, title) in SOURCES.items():
-        if artist in FALLBACKS:
+        if artist in LOCAL:
+            src = LOCAL[artist]
+            img = fit_local(src)
+        elif artist in FALLBACKS:
             path, box = FALLBACKS[artist]
             img = crop_from_painting(path, box)
             src = path
