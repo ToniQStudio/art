@@ -1,0 +1,242 @@
+{
+ "aivazovsky-among": {
+  "bytes": 140639,
+  "dur": 16.67
+ },
+ "aivazovsky-blacksea": {
+  "bytes": 126191,
+  "dur": 14.81
+ },
+ "aivazovsky-ninth": {
+  "bytes": 142933,
+  "dur": 16.99
+ },
+ "botticelli-mars": {
+  "bytes": 127618,
+  "dur": 15.04
+ },
+ "botticelli-primavera": {
+  "bytes": 147519,
+  "dur": 17.49
+ },
+ "botticelli-venus": {
+  "bytes": 139945,
+  "dur": 16.63
+ },
+ "bryullov-horsewoman": {
+  "bytes": 134989,
+  "dur": 16.03
+ },
+ "bryullov-pompeii": {
+  "bytes": 141939,
+  "dur": 16.7
+ },
+ "bryullov-samoilova": {
+  "bytes": 112147,
+  "dur": 13.21
+ },
+ "giotto-kiss": {
+  "bytes": 152353,
+  "dur": 18.0
+ },
+ "giotto-lament": {
+  "bytes": 127369,
+  "dur": 15.01
+ },
+ "giotto-ognissanti": {
+  "bytes": 148917,
+  "dur": 17.66
+ },
+ "kandinsky-comp7": {
+  "bytes": 137035,
+  "dur": 16.26
+ },
+ "kandinsky-comp8": {
+  "bytes": 131791,
+  "dur": 15.59
+ },
+ "kandinsky-yrb": {
+  "bytes": 132401,
+  "dur": 15.58
+ },
+ "leonardo-ermine": {
+  "bytes": 146084,
+  "dur": 17.28
+ },
+ "leonardo-mona": {
+  "bytes": 170462,
+  "dur": 20.27
+ },
+ "leonardo-vitruvian": {
+  "bytes": 149322,
+  "dur": 17.68
+ },
+ "levitan-autumn": {
+  "bytes": 130637,
+  "dur": 15.51
+ },
+ "levitan-march": {
+  "bytes": 124963,
+  "dur": 14.6
+ },
+ "levitan-peace": {
+  "bytes": 132162,
+  "dur": 15.64
+ },
+ "malevich-black": {
+  "bytes": 130344,
+  "dur": 15.43
+ },
+ "malevich-red": {
+  "bytes": 141900,
+  "dur": 16.89
+ },
+ "malevich-suprematist": {
+  "bytes": 127692,
+  "dur": 15.02
+ },
+ "matisse-dance": {
+  "bytes": 152890,
+  "dur": 18.18
+ },
+ "matisse-greenstripe": {
+  "bytes": 130268,
+  "dur": 15.28
+ },
+ "matisse-music": {
+  "bytes": 147010,
+  "dur": 17.48
+ },
+ "michelangelo-adam": {
+  "bytes": 147135,
+  "dur": 17.53
+ },
+ "michelangelo-fall": {
+  "bytes": 154379,
+  "dur": 18.3
+ },
+ "michelangelo-libyan": {
+  "bytes": 135104,
+  "dur": 15.9
+ },
+ "monet-impression": {
+  "bytes": 132624,
+  "dur": 15.71
+ },
+ "monet-lilies": {
+  "bytes": 137396,
+  "dur": 16.25
+ },
+ "monet-meules": {
+  "bytes": 123518,
+  "dur": 14.64
+ },
+ "rembrandt-nightwatch": {
+  "bytes": 165547,
+  "dur": 19.75
+ },
+ "rembrandt-prodigal": {
+  "bytes": 136256,
+  "dur": 16.07
+ },
+ "rembrandt-selfportrait": {
+  "bytes": 142744,
+  "dur": 16.89
+ },
+ "repin-barge": {
+  "bytes": 133035,
+  "dur": 15.69
+ },
+ "repin-expect": {
+  "bytes": 132497,
+  "dur": 15.6
+ },
+ "repin-ivan": {
+  "bytes": 123185,
+  "dur": 14.65
+ },
+ "rublev-archangel": {
+  "bytes": 135879,
+  "dur": 16.16
+ },
+ "rublev-paul": {
+  "bytes": 137665,
+  "dur": 16.19
+ },
+ "rublev-trinity": {
+  "bytes": 143632,
+  "dur": 17.0
+ },
+ "serov-chaliapin": {
+  "bytes": 113653,
+  "dur": 13.34
+ },
+ "serov-europa": {
+  "bytes": 141542,
+  "dur": 16.65
+ },
+ "serov-peaches": {
+  "bytes": 140442,
+  "dur": 16.66
+ },
+ "shishkin-mast": {
+  "bytes": 123839,
+  "dur": 14.73
+ },
+ "shishkin-morning": {
+  "bytes": 143842,
+  "dur": 17.11
+ },
+ "shishkin-rye": {
+  "bytes": 118936,
+  "dur": 14.07
+ },
+ "turner-rain": {
+  "bytes": 141101,
+  "dur": 16.65
+ },
+ "turner-slave": {
+  "bytes": 144785,
+  "dur": 17.18
+ },
+ "turner-temeraire": {
+  "bytes": 138445,
+  "dur": 16.3
+ },
+ "vangogh-selfportrait": {
+  "bytes": 140021,
+  "dur": 16.52
+ },
+ "vangogh-starry": {
+  "bytes": 142804,
+  "dur": 16.85
+ },
+ "vangogh-sunflowers": {
+  "bytes": 132167,
+  "dur": 15.6
+ },
+ "vasnetsov-alyonushka": {
+  "bytes": 138084,
+  "dur": 16.32
+ },
+ "vasnetsov-bogatyrs": {
+  "bytes": 126740,
+  "dur": 14.94
+ },
+ "vasnetsov-knight": {
+  "bytes": 119227,
+  "dur": 14.08
+ },
+ "vermeer-delft": {
+  "bytes": 137472,
+  "dur": 16.13
+ },
+ "vermeer-girl": {
+  "bytes": 143349,
+  "dur": 17.0
+ },
+ "vermeer-milkmaid": {
+  "bytes": 132762,
+  "dur": 15.61
+ }
+}

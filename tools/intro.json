@@ -1,0 +1,14 @@
+[
+  {"id": "intro-wave", "title": "Большая волна в Канагаве", "query": "Hokusai Great Wave off Kanagawa", "wiki_en": "The Great Wave off Kanagawa"},
+  {"id": "intro-scream", "title": "Крик", "query": "Munch The Scream 1893", "wiki_en": "The Scream"},
+  {"id": "intro-kiss", "title": "Поцелуй", "query": "Klimt The Kiss painting", "wiki_en": "The Kiss (Klimt)"},
+  {"id": "intro-girl", "title": "Девушка с жемчужной серёжкой", "query": "Vermeer Girl with a Pearl Earring"},
+  {"id": "intro-mona", "title": "Мона Лиза", "query": "Mona Lisa Leonardo"},
+  {"id": "intro-nightwatch", "title": "Ночной дозор", "query": "Rembrandt Night Watch"},
+  {"id": "intro-starry", "title": "Звёздная ночь", "query": "Van Gogh Starry Night"},
+  {"id": "intro-sunflowers", "title": "Подсолнухи", "query": "Van Gogh Sunflowers Arles 1888"},
+  {"id": "intro-venus", "title": "Рождение Венеры", "query": "Botticelli Birth of Venus"},
+  {"id": "intro-ninth", "title": "Девятый вал", "query": "Aivazovsky Ninth Wave"},
+  {"id": "intro-trinity", "title": "Троица", "query": "Rublev Trinity icon"},
+  {"id": "intro-impression", "title": "Впечатление. Восходящее солнце", "query": "Monet Impression Sunrise"}
+]

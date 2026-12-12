@@ -1,0 +1,202 @@
+[
+  {
+    "id": "giotto",
+    "name": "Джотто ди Бондоне",
+    "original": "Giotto di Bondone",
+    "years": "1267–1337",
+    "country": "world",
+    "era": "medieval",
+    "portrait": "giotto-ognissanti",
+    "note": "Флорентиец, который первым написал людей объёмными и живыми."
+  },
+  {
+    "id": "rublev",
+    "name": "Андрей Рублёв",
+    "original": "Андрей Рублёв",
+    "years": "около 1360–1428",
+    "country": "russia",
+    "era": "medieval",
+    "portrait": "rublev-trinity",
+    "note": "Иконописец, у которого свет идёт не снаружи, а изнутри образа."
+  },
+  {
+    "id": "leonardo",
+    "name": "Леонардо да Винчи",
+    "original": "Leonardo da Vinci",
+    "years": "1452–1519",
+    "country": "world",
+    "era": "renaissance",
+    "portrait": "leonardo-mona",
+    "note": "Учёный, инженер и художник, для которого живопись была исследованием."
+  },
+  {
+    "id": "michelangelo",
+    "name": "Микеланджело Буонарроти",
+    "original": "Michelangelo Buonarroti",
+    "years": "1475–1564",
+    "country": "world",
+    "era": "renaissance",
+    "portrait": "michelangelo-libyan",
+    "note": "Скульптор, который писал фрески так, будто высекает тело из камня."
+  },
+  {
+    "id": "botticelli",
+    "name": "Сандро Боттичелли",
+    "original": "Sandro Botticelli",
+    "years": "1445–1510",
+    "country": "world",
+    "era": "renaissance",
+    "portrait": "botticelli-venus",
+    "note": "Певец мифа: линии у него текут, как музыка, а красота всегда немного печальна."
+  },
+  {
+    "id": "rembrandt",
+    "name": "Рембрандт ван Рейн",
+    "original": "Rembrandt van Rijn",
+    "years": "1606–1669",
+    "country": "world",
+    "era": "baroque",
+    "portrait": "rembrandt-selfportrait",
+    "note": "Мастер света, который умел написать и величие, и усталость."
+  },
+  {
+    "id": "vermeer",
+    "name": "Ян Вермеер",
+    "original": "Johannes Vermeer",
+    "years": "1632–1675",
+    "country": "world",
+    "era": "baroque",
+    "portrait": "vermeer-girl",
+    "note": "Тишина, дневной свет из окна и предметы, написанные с ювелирной точностью."
+  },
+  {
+    "id": "turner",
+    "name": "Уильям Тёрнер",
+    "original": "J. M. W. Turner",
+    "years": "1775–1851",
+    "country": "world",
+    "era": "romanticism",
+    "portrait": "turner-temeraire",
+    "note": "Живописец света и пара: растворял формы раньше, чем это стало модно."
+  },
+  {
+    "id": "bryullov",
+    "name": "Карл Брюллов",
+    "original": "Карл Брюллов",
+    "years": "1799–1852",
+    "country": "russia",
+    "era": "romanticism",
+    "portrait": "bryullov-horsewoman",
+    "note": "Академик с темпераментом романтика: большой жест, блеск и драма."
+  },
+  {
+    "id": "aivazovsky",
+    "name": "Иван Айвазовский",
+    "original": "Иван Айвазовский",
+    "years": "1817–1900",
+    "country": "russia",
+    "era": "romanticism",
+    "portrait": "aivazovsky-ninth",
+    "note": "Писал воду так, что слышно, как она дышит и рассыпается."
+  },
+  {
+    "id": "repin",
+    "name": "Илья Репин",
+    "original": "Илья Репин",
+    "years": "1844–1930",
+    "country": "russia",
+    "era": "realism",
+    "portrait": "repin-ivan",
+    "note": "Психолог в живописи: у него важен не сюжет, а взгляд человека."
+  },
+  {
+    "id": "shishkin",
+    "name": "Иван Шишкин",
+    "original": "Иван Шишкин",
+    "years": "1832–1898",
+    "country": "russia",
+    "era": "realism",
+    "portrait": "shishkin-rye",
+    "note": "Лес как портрет: каждая сосна у него с характером."
+  },
+  {
+    "id": "monet",
+    "name": "Клод Моне",
+    "original": "Claude Monet",
+    "years": "1840–1926",
+    "country": "world",
+    "era": "impressionism",
+    "portrait": "monet-impression",
+    "note": "Первый, кто согласился писать не предмет, а впечатление от него."
+  },
+  {
+    "id": "levitan",
+    "name": "Исаак Левитан",
+    "original": "Исаак Левитан",
+    "years": "1860–1900",
+    "country": "russia",
+    "era": "impressionism",
+    "portrait": "levitan-march",
+    "note": "Русская природа без пафоса: свет, вода и ощущение, что сейчас что-то изменится."
+  },
+  {
+    "id": "van-gogh",
+    "name": "Винсент Ван Гог",
+    "original": "Vincent van Gogh",
+    "years": "1853–1890",
+    "country": "world",
+    "era": "modern",
+    "portrait": "vangogh-selfportrait",
+    "note": "Краска как нерв: мазок у него — это уже чувство, а не цвет."
+  },
+  {
+    "id": "vasnetsov",
+    "name": "Виктор Васнецов",
+    "original": "Виктор Васнецов",
+    "years": "1848–1926",
+    "country": "russia",
+    "era": "modern",
+    "portrait": "vasnetsov-bogatyrs",
+    "note": "Превратил былину в живопись: богатыри у него стоят, как архитектура."
+  },
+  {
+    "id": "serov",
+    "name": "Валентин Серов",
+    "original": "Валентин Серов",
+    "years": "1865–1911",
+    "country": "russia",
+    "era": "modern",
+    "portrait": "serov-peaches",
+    "note": "Портретист, который писал свет и характер без единой лишней детали."
+  },
+  {
+    "id": "matisse",
+    "name": "Анри Матисс",
+    "original": "Henri Matisse",
+    "years": "1869–1954",
+    "country": "world",
+    "era": "contemporary",
+    "portrait": "matisse-greenstripe",
+    "note": "Цвет для него стал формой, а танец — способом построить картину."
+  },
+  {
+    "id": "malevich",
+    "name": "Казимир Малевич",
+    "original": "Казимир Малевич",
+    "years": "1879–1935",
+    "country": "russia",
+    "era": "contemporary",
+    "portrait": "malevich-black",
+    "note": "Отменил предмет, чтобы проверить, что останется, если убрать всё лишнее."
+  },
+  {
+    "id": "kandinsky",
+    "name": "Василий Кандинский",
+    "original": "Василий Кандинский",
+    "years": "1866–1944",
+    "country": "russia",
+    "era": "contemporary",
+    "portrait": "kandinsky-comp8",
+    "note": "Слышал цвет: его композиции устроены как партитуры."
+  }
+]

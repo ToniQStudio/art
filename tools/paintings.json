@@ -1,0 +1,731 @@
+[
+  {
+    "id": "giotto-kiss",
+    "artist": "giotto",
+    "title": "Поцелуй Иуды",
+    "year": "около 1305",
+    "wiki_en": "Kiss of Judas",
+    "query": "Giotto Kiss of Judas Scrovegni fresco",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "giotto-lament",
+    "artist": "giotto",
+    "title": "Оплакивание Христа",
+    "year": "около 1305",
+    "wiki_en": "Lamentation (The Mourning of Christ)",
+    "query": "Giotto Lamentation Scrovegni",
+    "focus": [
+      0.45,
+      0.55
+    ]
+  },
+  {
+    "id": "giotto-ognissanti",
+    "artist": "giotto",
+    "title": "Мадонна Оньиссанти",
+    "year": "около 1310",
+    "wiki_en": "Ognissanti Madonna",
+    "query": "Giotto Ognissanti Madonna",
+    "focus": [
+      0.5,
+      0.3
+    ]
+  },
+  {
+    "id": "rublev-trinity",
+    "artist": "rublev",
+    "title": "Троица",
+    "year": "около 1411",
+    "wiki_en": "Trinity (Andrei Rublev)",
+    "query": "Rublev Trinity icon",
+    "focus": [
+      0.5,
+      0.42
+    ]
+  },
+  {
+    "id": "rublev-archangel",
+    "artist": "rublev",
+    "title": "Архангел Михаил",
+    "year": "около 1414",
+    "wiki_en": "Archangel Michael (Rublev)",
+    "query": "Rublev Archangel Michael Deesis",
+    "focus": [
+      0.5,
+      0.3
+    ]
+  },
+  {
+    "id": "rublev-paul",
+    "artist": "rublev",
+    "title": "Апостол Павел",
+    "year": "около 1414",
+    "wiki_en": "Apostle Paul (Rublev)",
+    "query": "Rublev Apostle Paul Deesis",
+    "focus": [
+      0.5,
+      0.35
+    ],
+    "file": "Rublev Paul.jpg"
+  },
+  {
+    "id": "leonardo-mona",
+    "artist": "leonardo",
+    "title": "Мона Лиза",
+    "year": "около 1503–1519",
+    "wiki_en": "Mona Lisa",
+    "query": "Mona Lisa Leonardo",
+    "focus": [
+      0.52,
+      0.2
+    ]
+  },
+  {
+    "id": "leonardo-ermine",
+    "artist": "leonardo",
+    "title": "Дама с горностаем",
+    "year": "около 1489–1491",
+    "wiki_en": "Lady with an Ermine",
+    "query": "Leonardo Lady with an Ermine",
+    "focus": [
+      0.55,
+      0.25
+    ]
+  },
+  {
+    "id": "leonardo-vitruvian",
+    "artist": "leonardo",
+    "title": "Витрувианский человек",
+    "year": "около 1490",
+    "wiki_en": "Vitruvian Man",
+    "query": "Vitruvian Man Leonardo",
+    "focus": [
+      0.5,
+      0.42
+    ]
+  },
+  {
+    "id": "michelangelo-adam",
+    "artist": "michelangelo",
+    "title": "Сотворение Адама",
+    "year": "около 1511–1512",
+    "wiki_en": "The Creation of Adam",
+    "query": "Michelangelo Creation of Adam Sistine",
+    "focus": [
+      0.45,
+      0.45
+    ]
+  },
+  {
+    "id": "michelangelo-libyan",
+    "artist": "michelangelo",
+    "title": "Ливийская сивилла",
+    "year": "около 1511–1512",
+    "wiki_en": "Libyan Sibyl",
+    "query": "Michelangelo Libyan Sibyl Sistine",
+    "focus": [
+      0.5,
+      0.38
+    ]
+  },
+  {
+    "id": "michelangelo-fall",
+    "artist": "michelangelo",
+    "title": "Грехопадение и изгнание из рая",
+    "year": "около 1510",
+    "wiki_en": "The Fall and Expulsion from Paradise",
+    "query": "Michelangelo Fall of Man Sistine Chapel",
+    "focus": [
+      0.5,
+      0.45
+    ],
+    "file": "Michelangelo, Fall and Expulsion from Garden of Eden 00.jpg"
+  },
+  {
+    "id": "botticelli-venus",
+    "artist": "botticelli",
+    "title": "Рождение Венеры",
+    "year": "около 1485–1486",
+    "wiki_en": "The Birth of Venus",
+    "query": "Botticelli Birth of Venus",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "botticelli-primavera",
+    "artist": "botticelli",
+    "title": "Весна",
+    "year": "около 1477–1482",
+    "wiki_en": "Primavera (Botticelli)",
+    "query": "Botticelli Primavera",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "botticelli-mars",
+    "artist": "botticelli",
+    "title": "Венера и Марс",
+    "year": "около 1483",
+    "wiki_en": "Venus and Mars (Botticelli)",
+    "query": "Botticelli Venus and Mars",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rembrandt-nightwatch",
+    "artist": "rembrandt",
+    "title": "Ночной дозор",
+    "year": "1642",
+    "wiki_en": "The Night Watch",
+    "query": "Rembrandt Night Watch",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "rembrandt-prodigal",
+    "artist": "rembrandt",
+    "title": "Возвращение блудного сына",
+    "year": "около 1661–1669",
+    "wiki_en": "The Return of the Prodigal Son (Rembrandt)",
+    "query": "Rembrandt Return of the Prodigal Son",
+    "focus": [
+      0.6,
+      0.55
+    ]
+  },
+  {
+    "id": "rembrandt-selfportrait",
+    "artist": "rembrandt",
+    "title": "Автопортрет с двумя кругами",
+    "year": "около 1665–1669",
+    "wiki_en": "Self-Portrait with Two Circles",
+    "query": "Rembrandt Self-Portrait with Two Circles",
+    "focus": [
+      0.5,
+      0.3
+    ]
+  },
+  {
+    "id": "vermeer-girl",
+    "artist": "vermeer",
+    "title": "Девушка с жемчужной серёжкой",
+    "year": "около 1665",
+    "wiki_en": "Girl with a Pearl Earring",
+    "query": "Vermeer Girl with a Pearl Earring",
+    "focus": [
+      0.52,
+      0.28
+    ]
+  },
+  {
+    "id": "vermeer-milkmaid",
+    "artist": "vermeer",
+    "title": "Молочница",
+    "year": "около 1657–1658",
+    "wiki_en": "The Milkmaid (Vermeer)",
+    "query": "Vermeer The Milkmaid",
+    "focus": [
+      0.55,
+      0.4
+    ]
+  },
+  {
+    "id": "vermeer-delft",
+    "artist": "vermeer",
+    "title": "Вид Делфта",
+    "year": "около 1660–1661",
+    "wiki_en": "View of Delft",
+    "query": "Vermeer View of Delft",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "turner-rain",
+    "artist": "turner",
+    "title": "Дождь, пар и скорость",
+    "year": "1844",
+    "wiki_en": "Rain, Steam and Speed",
+    "query": "Turner Rain Steam and Speed",
+    "focus": [
+      0.45,
+      0.5
+    ],
+    "file": "Turner - Rain, Steam and Speed - National Gallery file.jpg"
+  },
+  {
+    "id": "turner-temeraire",
+    "artist": "turner",
+    "title": "Последний рейс «Темерера»",
+    "year": "1839",
+    "wiki_en": "The Fighting Temeraire",
+    "query": "Turner Fighting Temeraire",
+    "focus": [
+      0.6,
+      0.5
+    ]
+  },
+  {
+    "id": "turner-slave",
+    "artist": "turner",
+    "title": "Корабль работорговцев",
+    "year": "1840",
+    "wiki_en": "The Slave Ship",
+    "query": "Turner Slave Ship",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "bryullov-pompeii",
+    "artist": "bryullov",
+    "title": "Последний день Помпеи",
+    "year": "1830–1833",
+    "wiki_en": "The Last Day of Pompeii",
+    "query": "Bryullov Last Day of Pompeii",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "bryullov-horsewoman",
+    "artist": "bryullov",
+    "title": "Всадница",
+    "year": "1832",
+    "wiki_en": "The Horsewoman (Bryullov)",
+    "query": "Bryullov Horsewoman",
+    "focus": [
+      0.55,
+      0.35
+    ],
+    "file": "Karl Bryullov (Bryullo) - Всадница - Google Art Project.jpg"
+  },
+  {
+    "id": "bryullov-samoilova",
+    "artist": "bryullov",
+    "title": "Портрет графини Юлии Самойловой",
+    "year": "1839",
+    "wiki_en": "Portrait of Countess Yulia Samoylova",
+    "query": "Bryullov Portrait Samoilova",
+    "focus": [
+      0.55,
+      0.3
+    ],
+    "file": "0493Fc. Portrait of Countess Yu.P. Samoilova leaving a ball with her adopted daughter, Amacilia Pacini.jpg"
+  },
+  {
+    "id": "aivazovsky-ninth",
+    "artist": "aivazovsky",
+    "title": "Девятый вал",
+    "year": "1850",
+    "wiki_en": "The Ninth Wave",
+    "query": "Aivazovsky Ninth Wave",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "aivazovsky-blacksea",
+    "artist": "aivazovsky",
+    "title": "Чёрное море",
+    "year": "1881",
+    "wiki_en": "The Black Sea (Aivazovsky)",
+    "query": "Aivazovsky Black Sea painting",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Иван Константинович Айвазовский - Черное море (1881).jpg"
+  },
+  {
+    "id": "aivazovsky-among",
+    "artist": "aivazovsky",
+    "title": "Среди волн",
+    "year": "1898",
+    "wiki_en": "Among the Waves",
+    "query": "Aivazovsky Among the Waves",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Ivan Konstantinovich Aivazovsky - Among the Waves, 1898.jpg"
+  },
+  {
+    "id": "repin-barge",
+    "artist": "repin",
+    "title": "Бурлаки на Волге",
+    "year": "1870–1873",
+    "wiki_en": "Barge Haulers on the Volga",
+    "query": "Repin Barge Haulers on the Volga",
+    "focus": [
+      0.5,
+      0.55
+    ]
+  },
+  {
+    "id": "repin-ivan",
+    "artist": "repin",
+    "title": "Иван Грозный и сын его Иван",
+    "year": "1883–1885",
+    "wiki_en": "Ivan the Terrible and His Son Ivan",
+    "query": "Repin Ivan the Terrible and his son",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "repin-expect",
+    "artist": "repin",
+    "title": "Не ждали",
+    "year": "1884–1888",
+    "wiki_en": "They Did Not Expect Him",
+    "query": "Repin They Did Not Expect Him",
+    "focus": [
+      0.45,
+      0.45
+    ]
+  },
+  {
+    "id": "shishkin-morning",
+    "artist": "shishkin",
+    "title": "Утро в сосновом лесу",
+    "year": "1889",
+    "wiki_en": "Morning in a Pine Forest",
+    "query": "Shishkin Morning in a Pine Forest",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "shishkin-rye",
+    "artist": "shishkin",
+    "title": "Рожь",
+    "year": "1878",
+    "wiki_en": "Rye (Shishkin)",
+    "query": "Shishkin Rye painting",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "shishkin-mast",
+    "artist": "shishkin",
+    "title": "Корабельная роща",
+    "year": "1898",
+    "wiki_en": "Mast-Tree Grove",
+    "query": "Shishkin Mast-Tree Grove",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vasnetsov-bogatyrs",
+    "artist": "vasnetsov",
+    "title": "Богатыри",
+    "year": "1881–1898",
+    "wiki_en": "Bogatyrs (painting)",
+    "query": "Vasnetsov Bogatyrs",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "vasnetsov-alyonushka",
+    "artist": "vasnetsov",
+    "title": "Алёнушка",
+    "year": "1881",
+    "wiki_en": "Alyonushka (painting)",
+    "query": "Vasnetsov Alyonushka",
+    "focus": [
+      0.45,
+      0.5
+    ],
+    "file": "Viktor Vasnetsov - Аленушка - Google Art Project.jpg"
+  },
+  {
+    "id": "vasnetsov-knight",
+    "artist": "vasnetsov",
+    "title": "Витязь на распутье",
+    "year": "1878",
+    "wiki_en": "The Knight at the Crossroads",
+    "query": "Vasnetsov Knight at the Crossroads",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "monet-impression",
+    "artist": "monet",
+    "title": "Впечатление. Восходящее солнце",
+    "year": "1872",
+    "wiki_en": "Impression, Sunrise",
+    "query": "Monet Impression Sunrise",
+    "focus": [
+      0.45,
+      0.45
+    ]
+  },
+  {
+    "id": "monet-lilies",
+    "artist": "monet",
+    "title": "Кувшинки",
+    "year": "1906",
+    "wiki_en": "Water Lilies (Monet series)",
+    "query": "Monet Water Lilies 1906",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "file": "Claude Monet - Water Lilies - 1906, Ryerson.jpg"
+  },
+  {
+    "id": "monet-meules",
+    "artist": "monet",
+    "title": "Стог сена",
+    "year": "1890",
+    "wiki_en": "Haystacks (Monet series)",
+    "query": "Monet Meules 1890 haystack",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "levitan-autumn",
+    "artist": "levitan",
+    "title": "Золотая осень",
+    "year": "1895",
+    "wiki_en": "Golden Autumn (Levitan)",
+    "query": "Levitan Golden Autumn",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "levitan-march",
+    "artist": "levitan",
+    "title": "Март",
+    "year": "1895",
+    "wiki_en": "March (Levitan)",
+    "query": "Levitan March painting",
+    "focus": [
+      0.55,
+      0.5
+    ]
+  },
+  {
+    "id": "levitan-peace",
+    "artist": "levitan",
+    "title": "Над вечным покоем",
+    "year": "1894",
+    "wiki_en": "Above the Eternal Peace",
+    "query": "Levitan Above the Eternal Peace",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "vangogh-starry",
+    "artist": "van-gogh",
+    "title": "Звёздная ночь",
+    "year": "1889",
+    "wiki_en": "The Starry Night",
+    "query": "Van Gogh Starry Night",
+    "focus": [
+      0.55,
+      0.35
+    ]
+  },
+  {
+    "id": "vangogh-sunflowers",
+    "artist": "van-gogh",
+    "title": "Подсолнухи",
+    "year": "1888",
+    "wiki_en": "Sunflowers (Van Gogh series)",
+    "query": "Van Gogh Sunflowers Arles 1888",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "vangogh-selfportrait",
+    "artist": "van-gogh",
+    "title": "Автопортрет с перевязанным ухом",
+    "year": "1889",
+    "wiki_en": "Self-Portrait with Bandaged Ear",
+    "query": "Van Gogh Self-Portrait with Bandaged Ear",
+    "focus": [
+      0.5,
+      0.3
+    ]
+  },
+  {
+    "id": "serov-peaches",
+    "artist": "serov",
+    "title": "Девочка с персиками",
+    "year": "1887",
+    "wiki_en": "Girl with Peaches",
+    "query": "Serov Girl with Peaches",
+    "focus": [
+      0.55,
+      0.35
+    ]
+  },
+  {
+    "id": "serov-europa",
+    "artist": "serov",
+    "title": "Похищение Европы",
+    "year": "1910",
+    "wiki_en": "The Rape of Europa (Serov)",
+    "query": "Serov Rape of Europa",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "serov-chaliapin",
+    "artist": "serov",
+    "title": "Портрет Фёдора Шаляпина",
+    "year": "1905",
+    "wiki_en": "Portrait of Feodor Chaliapin",
+    "query": "Serov Portrait of Chaliapin",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "matisse-dance",
+    "artist": "matisse",
+    "title": "Танец",
+    "year": "1910",
+    "wiki_en": "Dance (Matisse)",
+    "query": "Matisse Dance 1910 Hermitage",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "matisse-music",
+    "artist": "matisse",
+    "title": "Музыка",
+    "year": "1910",
+    "wiki_en": "Music (Matisse)",
+    "query": "Matisse Music 1910",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "matisse-greenstripe",
+    "artist": "matisse",
+    "title": "Портрет мадам Матисс",
+    "year": "1905",
+    "wiki_en": "The Green Stripe",
+    "query": "Matisse Green Stripe portrait",
+    "focus": [
+      0.5,
+      0.3
+    ]
+  },
+  {
+    "id": "malevich-black",
+    "artist": "malevich",
+    "title": "Чёрный квадрат",
+    "year": "1915",
+    "wiki_en": "Black Square (painting)",
+    "query": "Malevich Black Square",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "malevich-red",
+    "artist": "malevich",
+    "title": "Красный квадрат",
+    "year": "1915",
+    "wiki_en": "Red Square (painting)",
+    "query": "Malevich Red Square Peasant Woman",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "malevich-suprematist",
+    "artist": "malevich",
+    "title": "Супрематическая композиция",
+    "year": "1916",
+    "wiki_en": "Suprematist Composition",
+    "query": "Malevich Suprematist Composition 1916",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kandinsky-comp7",
+    "artist": "kandinsky",
+    "title": "Композиция VII",
+    "year": "1913",
+    "wiki_en": "Composition VII",
+    "query": "Kandinsky Composition VII",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kandinsky-comp8",
+    "artist": "kandinsky",
+    "title": "Композиция VIII",
+    "year": "1923",
+    "wiki_en": "Composition VIII",
+    "query": "Kandinsky Composition VIII",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kandinsky-yrb",
+    "artist": "kandinsky",
+    "title": "Жёлтый-красный-синий",
+    "year": "1925",
+    "wiki_en": "Yellow-Red-Blue",
+    "query": "Kandinsky Yellow Red Blue",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  }
+]
