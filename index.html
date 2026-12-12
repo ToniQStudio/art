@@ -34,14 +34,14 @@
     <div class="intro__grain" aria-hidden="true"></div>
     <div class="intro__ui">
       <p class="intro__kicker">галерея, которая звучит</p>
-      <h1 class="intro__title">art<span>!</span></h1>
+      <h1 class="intro__title" aria-label="art!">art<span class="bang" aria-hidden="true"></span></h1>
       <p class="intro__lede">Картины здесь дышат, а голос ведёт от одной работы к другой. Выберите художника и слушайте.</p>
       <button class="btn" type="button" data-enter>Погрузиться</button>
     </div>
   </div>
 
   <header class="head" id="head">
-    <a class="brand" href="#/" aria-label="art! — на главную">art<span>!</span></a>
+    <a class="brand" href="#/" aria-label="art! — на главную">art<span class="bang" aria-hidden="true"></span></a>
     <button class="sound" type="button" id="soundToggle" aria-pressed="true" aria-label="Фоновая музыка">
       <svg class="sound__on" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
         <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
@@ -57,7 +57,7 @@
   <main id="main" class="main" tabindex="-1"></main>
 
   <div class="watch" id="watch" hidden role="dialog" aria-modal="true" aria-labelledby="watchTitle">
-    <a class="brand watch__brand" href="#/" data-watch-home aria-label="art! — на главную">art<span>!</span></a>
+    <a class="brand watch__brand" href="#/" data-watch-home aria-label="art! — на главную">art<span class="bang" aria-hidden="true"></span></a>
     <div class="watch__stage">
       <div class="watch__canvas" id="watchCanvas">
         <img class="watch__img" id="watchImg" alt="" decoding="async">
