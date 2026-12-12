@@ -4,7 +4,7 @@
 двадцать художников (десять мировых и десять русских), шестьдесят работ
 с аудиогидом и «живой живописью».
 
-Публичная версия: <https://toniqstudio.github.io/art/> (GitHub Pages). Кастомный домен art.toniqstudio.ru можно подключить позже.
+Публичная версия: <https://toniqstudio.ru/art/>. Исходник также в GitHub — <https://github.com/ToniQStudio/art>.
 Кейс: <https://toniqstudio.ru/work-art.html>.
 
 ## Что внутри
