@@ -63,6 +63,32 @@ def portrait_source(lang: str, title: str) -> str | None:
     return src
 
 
+FALLBACKS = {
+    # прижизненных портретов нет — берём фрагмент картины
+    "rublev": ("assets/img/full/rublev-trinity.webp", (0.50, 0.33, 0.40, 0.52)),
+    "vermeer": ("assets/img/full/vermeer-girl.webp", None),
+}
+
+
+def crop_from_painting(path: str, box) -> Image.Image:
+    img = Image.open(ROOT / path).convert("RGB")
+    if box is None:
+        scale = max(600 / img.width, 750 / img.height)
+        im = img.resize((round(img.width * scale), round(img.height * scale)), Image.LANCZOS)
+        left = (im.width - 600) // 2
+        top = max(0, (im.height - 750) // 2)
+        return im.crop((left, top, left + 600, top + 750))
+    x, y, bw, bh = box
+    left = max(0, int((x - bw / 2) * img.width))
+    top = max(0, int((y - bh / 2) * img.height))
+    im = img.crop((left, top, left + int(bw * img.width), top + int(bh * img.height)))
+    scale = max(600 / im.width, 750 / im.height)
+    im = im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS)
+    left = (im.width - 600) // 2
+    top = (im.height - 750) // 2
+    return im.crop((left, top, left + 600, top + 750))
+
+
 def crop(raw: bytes) -> Image.Image:
     from io import BytesIO
     img = Image.open(BytesIO(raw)).convert("RGB")
@@ -79,10 +105,15 @@ def main() -> None:
     (ROOT / ".shots").mkdir(exist_ok=True)
     manifest = {}
     for artist, (lang, title) in SOURCES.items():
-        src = portrait_source(lang, title)
-        if not src:
-            raise RuntimeError(f"no portrait for {artist}")
-        img = crop(get(src))
+        if artist in FALLBACKS:
+            path, box = FALLBACKS[artist]
+            img = crop_from_painting(path, box)
+            src = path
+        else:
+            src = portrait_source(lang, title)
+            if not src:
+                raise RuntimeError(f"no portrait for {artist}")
+            img = crop(get(src))
         path = OUT / f"{artist}.webp"
         img.save(path, "WEBP", quality=82, method=6)
         manifest[artist] = {"source": src, "lang": lang, "title": title}
