@@ -114,7 +114,7 @@ ssh cloudru 'sudo rsync -a --delete /tmp/art-site/ /srv/toniqstudio-work/art/ \
 - Аудиогиды — оригинальные тексты, озвучены синтезом речи; музейные записи
   не используются.
 - Музыка генерируется в браузере, аудиофайлов нет.
-- Шрифты: Marck Script и Lora (SIL OFL).
+- Шрифты: Oranienbaum, Lora и Marck Script (SIL OFL).
 
 ## Статус
 

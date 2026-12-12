@@ -8,9 +8,9 @@
   --muted: #978e7f;
   --gold: #c8a45c;
   --line: rgba(243, 238, 228, 0.14);
-  --display: 'Marck Script', 'Segoe Script', cursive;
+  --display: 'Oranienbaum', 'Times New Roman', Georgia, serif;
   --body: 'Lora', Georgia, 'Times New Roman', serif;
-  --script: 'Marck Script', 'Segoe Script', cursive;
+  --script: 'Marck Script', 'Oranienbaum', cursive;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --gut: clamp(18px, 4vw, 48px);
   --max: 1400px;
