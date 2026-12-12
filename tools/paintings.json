@@ -3036,5 +3036,1178 @@
       0.5,
       0.45
     ]
+  },
+  {
+    "id": "rublev-saviour",
+    "artist": "rublev",
+    "title": "Спас Вседержитель",
+    "year": "около 1410",
+    "query": "Rublev Saviour Zvenigorod icon"
+  },
+  {
+    "id": "rublev-gabriel",
+    "artist": "rublev",
+    "title": "Архангел Гавриил",
+    "year": "около 1410",
+    "file": "Gabriel from Vladimirskiy chin (15th c., GTG).jpg"
+  },
+  {
+    "id": "rublev-virgin",
+    "artist": "rublev",
+    "title": "Апостол Иоанн",
+    "year": "1408",
+    "file": "Andrej Rubljov Vladimir Simon John.jpg"
+  },
+  {
+    "id": "rublev-john",
+    "artist": "rublev",
+    "title": "Иоанн Предтеча",
+    "year": "1408",
+    "query": "Rublev John the Baptist Deesis"
+  },
+  {
+    "id": "rublev-last-judgment",
+    "artist": "rublev",
+    "title": "Страшный суд",
+    "year": "1408",
+    "query": "Rublev Last Judgment Vladimir fresco"
+  },
+  {
+    "id": "rublev-peter",
+    "artist": "rublev",
+    "title": "Апостол Пётр",
+    "year": "1408",
+    "file": "Andrej Rubljov Vladimir Peter.jpg"
+  },
+  {
+    "id": "theophanes-dormition",
+    "artist": "theophanes",
+    "title": "Успение Богоматери",
+    "year": "около 1392",
+    "query": "Theophanes Greek Dormition icon"
+  },
+  {
+    "id": "theophanes-john",
+    "artist": "theophanes",
+    "title": "Столпники",
+    "year": "1405",
+    "file": "Spas na Ilyine - Three stylites.jpg"
+  },
+  {
+    "id": "theophanes-virgin",
+    "artist": "theophanes",
+    "title": "Столпник Даниил",
+    "year": "1405",
+    "file": "Spas na Ilyine - Stylite Daniel.jpg"
+  },
+  {
+    "id": "leonardo-last-supper",
+    "artist": "leonardo",
+    "title": "Тайная вечеря",
+    "year": "1495–1498",
+    "wiki_en": "The Last Supper (Leonardo)",
+    "query": "Leonardo Last Supper"
+  },
+  {
+    "id": "leonardo-rocks",
+    "artist": "leonardo",
+    "title": "Мадонна в гроте",
+    "year": "1483–1486",
+    "wiki_en": "Virgin of the Rocks",
+    "query": "Leonardo Virgin of the Rocks"
+  },
+  {
+    "id": "leonardo-anne",
+    "artist": "leonardo",
+    "title": "Святая Анна с Мадонной и младенцем",
+    "year": "1503–1519",
+    "wiki_en": "Virgin and Child with Saint Anne (Leonardo)",
+    "query": "Leonardo Saint Anne"
+  },
+  {
+    "id": "leonardo-john",
+    "artist": "leonardo",
+    "title": "Иоанн Креститель",
+    "year": "1513–1516",
+    "wiki_en": "Saint John the Baptist (Leonardo)",
+    "query": "Leonardo Saint John Baptist"
+  },
+  {
+    "id": "leonardo-annunciation",
+    "artist": "leonardo",
+    "title": "Благовещение",
+    "year": "1472–1475",
+    "wiki_en": "Annunciation (Leonardo)",
+    "query": "Leonardo Annunciation"
+  },
+  {
+    "id": "leonardo-adoration",
+    "artist": "leonardo",
+    "title": "Поклонение волхвов",
+    "year": "1481",
+    "wiki_en": "Adoration of the Magi (Leonardo)",
+    "query": "Leonardo Adoration of the Magi"
+  },
+  {
+    "id": "michelangelo-last-judgment",
+    "artist": "michelangelo",
+    "title": "Страшный суд",
+    "year": "1536–1541",
+    "wiki_en": "The Last Judgment (Michelangelo)",
+    "query": "Michelangelo Last Judgment Sistine"
+  },
+  {
+    "id": "michelangelo-delphic",
+    "artist": "michelangelo",
+    "title": "Дельфийская сивилла",
+    "year": "1508–1512",
+    "wiki_en": "Delphic Sibyl",
+    "query": "Michelangelo Delphic Sibyl"
+  },
+  {
+    "id": "michelangelo-isaiah",
+    "artist": "michelangelo",
+    "title": "Пророк Исаия",
+    "year": "1508–1512",
+    "wiki_en": "Isaiah (Michelangelo)",
+    "query": "Michelangelo Isaiah Sistine"
+  },
+  {
+    "id": "michelangelo-jeremiah",
+    "artist": "michelangelo",
+    "title": "Пророк Иеремия",
+    "year": "1508–1512",
+    "wiki_en": "Jeremiah (Michelangelo)",
+    "query": "Michelangelo Jeremiah Sistine"
+  },
+  {
+    "id": "michelangelo-cumaean",
+    "artist": "michelangelo",
+    "title": "Кумская сивилла",
+    "year": "1508–1512",
+    "wiki_en": "Cumaean Sibyl",
+    "query": "Michelangelo Cumaean Sibyl"
+  },
+  {
+    "id": "michelangelo-saul",
+    "artist": "michelangelo",
+    "title": "Обращение Савла",
+    "year": "1542–1545",
+    "wiki_en": "The Conversion of Saul (Michelangelo)",
+    "query": "Michelangelo Conversion of Saul"
+  },
+  {
+    "id": "botticelli-pallas",
+    "artist": "botticelli",
+    "title": "Паллада и кентавр",
+    "year": "1482",
+    "wiki_en": "Pallas and the Centaur",
+    "query": "Botticelli Pallas and Centaur"
+  },
+  {
+    "id": "botticelli-magnificat",
+    "artist": "botticelli",
+    "title": "Мадонна Магнификат",
+    "year": "1481",
+    "wiki_en": "Madonna of the Magnificat",
+    "query": "Botticelli Madonna Magnificat"
+  },
+  {
+    "id": "botticelli-giuliano",
+    "artist": "botticelli",
+    "title": "Портрет Джулиано Медичи",
+    "year": "1478",
+    "wiki_en": "Portrait of Giuliano de' Medici (Botticelli)",
+    "query": "Botticelli Giuliano Medici"
+  },
+  {
+    "id": "durer-knight",
+    "artist": "durer",
+    "title": "Рыцарь, смерть и дьявол",
+    "year": "1513",
+    "wiki_en": "Knight, Death and the Devil",
+    "query": "Durer Knight Death Devil"
+  },
+  {
+    "id": "durer-jerome",
+    "artist": "durer",
+    "title": "Святой Иероним в келье",
+    "year": "1514",
+    "wiki_en": "Saint Jerome in His Study (Dürer)",
+    "query": "Durer Saint Jerome study"
+  },
+  {
+    "id": "durer-four-apostles",
+    "artist": "durer",
+    "title": "Четыре апостола",
+    "year": "1526",
+    "wiki_en": "The Four Apostles",
+    "query": "Durer Four Apostles"
+  },
+  {
+    "id": "durer-adoration",
+    "artist": "durer",
+    "title": "Поклонение волхвов",
+    "year": "1504",
+    "wiki_en": "Adoration of the Magi (Dürer)",
+    "query": "Durer Adoration of the Magi"
+  },
+  {
+    "id": "durer-hare",
+    "artist": "durer",
+    "title": "Молодой заяц",
+    "year": "1502",
+    "wiki_en": "Young Hare",
+    "query": "Durer Young Hare"
+  },
+  {
+    "id": "durer-hands",
+    "artist": "durer",
+    "title": "Руки молящегося",
+    "year": "1508",
+    "wiki_en": "Praying Hands (Dürer)",
+    "query": "Durer Praying Hands"
+  },
+  {
+    "id": "bosch-haywain",
+    "artist": "bosch",
+    "title": "Воз сена",
+    "year": "1512–1515",
+    "wiki_en": "The Haywain Triptych",
+    "query": "Bosch Haywain"
+  },
+  {
+    "id": "bosch-last-judgment",
+    "artist": "bosch",
+    "title": "Страшный суд",
+    "year": "1482–1505",
+    "wiki_en": "The Last Judgment (Bosch)",
+    "query": "Bosch Last Judgment triptych"
+  },
+  {
+    "id": "bosch-miser",
+    "artist": "bosch",
+    "title": "Смерть скупца",
+    "year": "1485–1490",
+    "wiki_en": "Death and the Miser",
+    "query": "Bosch Death and the Miser"
+  },
+  {
+    "id": "bosch-stone",
+    "artist": "bosch",
+    "title": "Извлечение камня глупости",
+    "year": "1494",
+    "wiki_en": "The Extraction of the Stone of Madness",
+    "query": "Bosch Extraction Stone Madness"
+  },
+  {
+    "id": "bosch-conjurer",
+    "artist": "bosch",
+    "title": "Фокусник",
+    "year": "1502",
+    "wiki_en": "The Conjurer (Bosch)",
+    "query": "Bosch The Conjurer"
+  },
+  {
+    "id": "bosch-crucifixion",
+    "artist": "bosch",
+    "title": "Распятие",
+    "year": "1490–1500",
+    "wiki_en": "Crucifixion (Bosch)",
+    "query": "Bosch Crucifixion"
+  },
+  {
+    "id": "caravaggio-conversion",
+    "artist": "caravaggio",
+    "title": "Обращение Савла",
+    "year": "1600–1601",
+    "wiki_en": "Conversion on the Way to Damascus",
+    "query": "Caravaggio Conversion Saul"
+  },
+  {
+    "id": "caravaggio-death-virgin",
+    "artist": "caravaggio",
+    "title": "Смерть Марии",
+    "year": "1601–1606",
+    "wiki_en": "Death of the Virgin (Caravaggio)",
+    "query": "Caravaggio Death of the Virgin"
+  },
+  {
+    "id": "caravaggio-madonna-pilgrims",
+    "artist": "caravaggio",
+    "title": "Мадонна паломников",
+    "year": "1604–1606",
+    "wiki_en": "Madonna of the Pilgrims",
+    "query": "Caravaggio Madonna Pilgrims"
+  },
+  {
+    "id": "caravaggio-bacchus",
+    "artist": "caravaggio",
+    "title": "Вакх",
+    "year": "1595–1596",
+    "wiki_en": "Bacchus (Caravaggio)",
+    "query": "Caravaggio Bacchus"
+  },
+  {
+    "id": "caravaggio-narcissus",
+    "artist": "caravaggio",
+    "title": "Нарцисс",
+    "year": "1597–1599",
+    "wiki_en": "Narcissus (Caravaggio)",
+    "query": "Caravaggio Narcissus"
+  },
+  {
+    "id": "caravaggio-jerome",
+    "artist": "caravaggio",
+    "title": "Святой Иероним",
+    "year": "1605–1606",
+    "wiki_en": "Saint Jerome Writing (Caravaggio)",
+    "query": "Caravaggio Saint Jerome Writing"
+  },
+  {
+    "id": "rembrandt-anatomy",
+    "artist": "rembrandt",
+    "title": "Урок анатомии доктора Тульпа",
+    "year": "1632",
+    "wiki_en": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+    "query": "Rembrandt Anatomy Lesson Tulp"
+  },
+  {
+    "id": "rembrandt-danae",
+    "artist": "rembrandt",
+    "title": "Даная",
+    "year": "1636",
+    "wiki_en": "Danaë (Rembrandt)",
+    "query": "Rembrandt Danae"
+  },
+  {
+    "id": "rembrandt-bathsheba",
+    "artist": "rembrandt",
+    "title": "Вирсавия",
+    "year": "1654",
+    "wiki_en": "Bathsheba at Her Bath (Rembrandt)",
+    "query": "Rembrandt Bathsheba"
+  },
+  {
+    "id": "rembrandt-samson",
+    "artist": "rembrandt",
+    "title": "Ослепление Самсона",
+    "year": "1636",
+    "wiki_en": "The Blinding of Samson",
+    "query": "Rembrandt Blinding of Samson"
+  },
+  {
+    "id": "rembrandt-emmaus",
+    "artist": "rembrandt",
+    "title": "Христос в Эммаусе",
+    "year": "1648",
+    "wiki_en": "Supper at Emmaus (Rembrandt, Louvre)",
+    "query": "Rembrandt Supper at Emmaus"
+  },
+  {
+    "id": "rembrandt-syndics",
+    "artist": "rembrandt",
+    "title": "Синдики",
+    "year": "1662",
+    "wiki_en": "The Syndics of the Drapers' Guild",
+    "query": "Rembrandt Syndics Drapers"
+  },
+  {
+    "id": "vermeer-letter",
+    "artist": "vermeer",
+    "title": "Девушка с письмом",
+    "year": "1657–1659",
+    "wiki_en": "Girl Reading a Letter at an Open Window",
+    "query": "Vermeer Girl Reading Letter"
+  },
+  {
+    "id": "vermeer-music",
+    "artist": "vermeer",
+    "title": "Урок музыки",
+    "year": "1662–1665",
+    "wiki_en": "The Music Lesson",
+    "query": "Vermeer Music Lesson"
+  },
+  {
+    "id": "vermeer-waterjug",
+    "artist": "vermeer",
+    "title": "Женщина с кувшином",
+    "year": "1660–1662",
+    "wiki_en": "Woman with a Water Jug",
+    "query": "Vermeer Woman Water Jug"
+  },
+  {
+    "id": "rubens-graces",
+    "artist": "rubens",
+    "title": "Три грации",
+    "year": "1630–1635",
+    "wiki_en": "The Three Graces (Rubens)",
+    "query": "Rubens Three Graces"
+  },
+  {
+    "id": "rubens-garden",
+    "artist": "rubens",
+    "title": "Сад любви",
+    "year": "1633",
+    "wiki_en": "The Garden of Love (Rubens)",
+    "query": "Rubens Garden of Love"
+  },
+  {
+    "id": "rubens-lion",
+    "artist": "rubens",
+    "title": "Охота на львов",
+    "year": "1621",
+    "wiki_en": "The Lion Hunt (Rubens)",
+    "query": "Rubens Lion Hunt"
+  },
+  {
+    "id": "rubens-isabella",
+    "artist": "rubens",
+    "title": "Портрет Изабеллы Брандт",
+    "year": "1620s",
+    "wiki_en": "Portrait of Isabella Brant (Rubens)",
+    "query": "Rubens Isabella Brant"
+  },
+  {
+    "id": "rubens-paris",
+    "artist": "rubens",
+    "title": "Суд Париса",
+    "year": "1636",
+    "wiki_en": "Judgement of Paris (Rubens)",
+    "query": "Rubens Judgement of Paris"
+  },
+  {
+    "id": "rubens-helena",
+    "artist": "rubens",
+    "title": "Елена Фоурмен с детьми",
+    "year": "1636",
+    "wiki_en": "Helena Fourment with Children",
+    "query": "Rubens Helena Fourment Children"
+  },
+  {
+    "id": "bryullov-noon",
+    "artist": "bryullov",
+    "title": "Итальянский полдень",
+    "year": "1827",
+    "wiki_en": "Italian Midday",
+    "query": "Bryullov Italian Midday"
+  },
+  {
+    "id": "bryullov-bathsheba",
+    "artist": "bryullov",
+    "title": "Вирсавия",
+    "year": "1832",
+    "wiki_en": "Bathsheba (Bryullov)",
+    "query": "Bryullov Bathsheba"
+  },
+  {
+    "id": "bryullov-sisters",
+    "artist": "bryullov",
+    "title": "Итальянское утро",
+    "year": "1827",
+    "file": "ITALIAN MORNING.jpg"
+  },
+  {
+    "id": "aivazovsky-mercury",
+    "artist": "aivazovsky",
+    "title": "Бриг «Меркурий»",
+    "year": "1848",
+    "wiki_en": "Brig Mercury (Aivazovsky)",
+    "query": "Aivazovsky Brig Mercury"
+  },
+  {
+    "id": "aivazovsky-rainbow",
+    "artist": "aivazovsky",
+    "title": "Радуга",
+    "year": "1873",
+    "wiki_en": "Rainbow (Aivazovsky)",
+    "query": "Aivazovsky Rainbow"
+  },
+  {
+    "id": "aivazovsky-moon",
+    "artist": "aivazovsky",
+    "title": "Лунная ночь",
+    "year": "1849",
+    "wiki_en": "Moonlit Night (Aivazovsky)",
+    "query": "Aivazovsky Moonlit Night"
+  },
+  {
+    "id": "aivazovsky-venice",
+    "artist": "aivazovsky",
+    "title": "Венеция",
+    "year": "1842",
+    "wiki_en": "Venice (Aivazovsky)",
+    "query": "Aivazovsky Venice"
+  },
+  {
+    "id": "aivazovsky-chesma",
+    "artist": "aivazovsky",
+    "title": "Чесменский бой",
+    "year": "1848",
+    "wiki_en": "Battle of Chesma (Aivazovsky)",
+    "query": "Aivazovsky Battle of Chesma"
+  },
+  {
+    "id": "aivazovsky-wave",
+    "artist": "aivazovsky",
+    "title": "Волна",
+    "year": "1889",
+    "wiki_en": "The Wave (Aivazovsky)",
+    "query": "Aivazovsky The Wave"
+  },
+  {
+    "id": "delacroix-dante",
+    "artist": "delacroix",
+    "title": "Барка Данте",
+    "year": "1822",
+    "wiki_en": "The Barque of Dante",
+    "query": "Delacroix Barque of Dante"
+  },
+  {
+    "id": "delacroix-chios",
+    "artist": "delacroix",
+    "title": "Резня на Хиосе",
+    "year": "1824",
+    "wiki_en": "The Massacre at Chios",
+    "query": "Delacroix Massacre at Chios"
+  },
+  {
+    "id": "delacroix-lion",
+    "artist": "delacroix",
+    "title": "Охота на львов",
+    "year": "1855",
+    "wiki_en": "Lion Hunt (Delacroix)",
+    "query": "Delacroix Lion Hunt"
+  },
+  {
+    "id": "goya-maja-vestida",
+    "artist": "goya",
+    "title": "Маха одетая",
+    "year": "1800–1807",
+    "wiki_en": "La maja vestida",
+    "query": "Goya Maja Vestida"
+  },
+  {
+    "id": "goya-family",
+    "artist": "goya",
+    "title": "Семья Карла IV",
+    "year": "1800",
+    "wiki_en": "Charles IV of Spain and His Family",
+    "query": "Goya Family of Charles IV"
+  },
+  {
+    "id": "goya-dog",
+    "artist": "goya",
+    "title": "Собака",
+    "year": "1819–1823",
+    "wiki_en": "The Dog (Goya)",
+    "query": "Goya The Dog"
+  },
+  {
+    "id": "kiprensky-davydov",
+    "artist": "kiprensky",
+    "title": "Портрет П.Ф. Жовтухина",
+    "year": "1819",
+    "file": "Кіпрэнскі А. А. Партрэт П. Ф. Жаўтухіна. 1819.jpg"
+  },
+  {
+    "id": "kiprensky-rostopchina",
+    "artist": "kiprensky",
+    "title": "Портрет А.А. Альбрехта",
+    "year": "1820s",
+    "file": "Albrecht by Kiprensky.jpg"
+  },
+  {
+    "id": "kiprensky-chelishchev",
+    "artist": "kiprensky",
+    "title": "Портрет мальчика Челищева",
+    "year": "1808",
+    "wiki_en": "Portrait of Chelishchev",
+    "query": "Kiprensky Chelishchev"
+  },
+  {
+    "id": "repin-kursk",
+    "artist": "repin",
+    "title": "Крестный ход в Курской губернии",
+    "year": "1880–1883",
+    "wiki_en": "Religious Procession in Kursk Governorate",
+    "query": "Repin Religious Procession Kursk"
+  },
+  {
+    "id": "repin-zaporozhye",
+    "artist": "repin",
+    "title": "Запорожцы",
+    "year": "1880–1891",
+    "wiki_en": "Reply of the Zaporozhian Cossacks",
+    "query": "Repin Zaporozhian Cossacks"
+  },
+  {
+    "id": "repin-mussorgsky",
+    "artist": "repin",
+    "title": "Портрет Модеста Мусоргского",
+    "year": "1881",
+    "wiki_en": "Portrait of Modest Mussorgsky",
+    "query": "Repin Portrait Mussorgsky"
+  },
+  {
+    "id": "repin-tolstoy",
+    "artist": "repin",
+    "title": "Портрет Льва Толстого",
+    "year": "1887",
+    "wiki_en": "Portrait of Leo Tolstoy (Repin)",
+    "query": "Repin Portrait Tolstoy"
+  },
+  {
+    "id": "repin-sadko",
+    "artist": "repin",
+    "title": "Садко",
+    "year": "1876",
+    "wiki_en": "Sadko (painting)",
+    "query": "Repin Sadko"
+  },
+  {
+    "id": "repin-autumn",
+    "artist": "repin",
+    "title": "Осенний букет",
+    "year": "1892",
+    "wiki_en": "Autumn Bouquet (Repin)",
+    "query": "Repin Autumn Bouquet"
+  },
+  {
+    "id": "shishkin-north",
+    "artist": "shishkin",
+    "title": "На севере диком",
+    "year": "1891",
+    "wiki_en": "In the Wild North",
+    "query": "Shishkin In the Wild North"
+  },
+  {
+    "id": "shishkin-pines",
+    "artist": "shishkin",
+    "title": "Сосновый лес",
+    "year": "1886",
+    "file": "Pine Forest (Ivan Shishkin).jpg"
+  },
+  {
+    "id": "shishkin-wild",
+    "artist": "shishkin",
+    "title": "Лесная сторожка",
+    "year": "1872",
+    "file": "Forest lodge (Shishkin).jpg"
+  },
+  {
+    "id": "shishkin-rain",
+    "artist": "shishkin",
+    "title": "Дождь в дубовом лесу",
+    "year": "1891",
+    "wiki_en": "Rain in the Oak Forest",
+    "query": "Shishkin Rain Oak Forest"
+  },
+  {
+    "id": "shishkin-snow",
+    "artist": "shishkin",
+    "title": "Первый снег",
+    "year": "1875",
+    "wiki_en": "First Snow (Shishkin)",
+    "query": "Shishkin First Snow"
+  },
+  {
+    "id": "shishkin-mushrooms",
+    "artist": "shishkin",
+    "title": "Лесная река",
+    "year": "1870s",
+    "file": "Forest river (Shishkin) 01.jpg"
+  },
+  {
+    "id": "surikov-suvorov",
+    "artist": "surikov",
+    "title": "Переход Суворова через Альпы",
+    "year": "1899",
+    "wiki_en": "Suvorov's Crossing of the Alps",
+    "query": "Surikov Suvorov Alps"
+  },
+  {
+    "id": "surikov-snowtown",
+    "artist": "surikov",
+    "title": "Взятие снежного городка",
+    "year": "1891",
+    "file": "Vasily Surikov - Taking a Snow Town - Google Art Project.jpg"
+  },
+  {
+    "id": "surikov-menshikov",
+    "artist": "surikov",
+    "title": "Меншиков в Берёзове",
+    "year": "1883",
+    "file": "SurikovMenshikovBerezovo.jpg"
+  },
+  {
+    "id": "surikov-razin",
+    "artist": "surikov",
+    "title": "Степан Разин",
+    "year": "1906",
+    "wiki_en": "Stepan Razin (painting)",
+    "query": "Surikov Stepan Razin"
+  },
+  {
+    "id": "surikov-convent",
+    "artist": "surikov",
+    "title": "Богач и Лазарь",
+    "year": "1873",
+    "file": "Surikov Bogach i Lazar 1873.jpg"
+  },
+  {
+    "id": "surikov-olga",
+    "artist": "surikov",
+    "title": "Пир Валтасара",
+    "year": "1874",
+    "file": "Surikov Pir Valtasara.jpg"
+  },
+  {
+    "id": "kramskoi-mermaids",
+    "artist": "kramskoi",
+    "title": "Русалки",
+    "year": "1871",
+    "wiki_en": "Mermaids (Kramskoi)",
+    "query": "Kramskoi Mermaids"
+  },
+  {
+    "id": "perov-birdcatcher",
+    "artist": "perov",
+    "title": "Птицелов",
+    "year": "1870",
+    "wiki_en": "The Birdcatcher (Perov)",
+    "query": "Perov Birdcatcher"
+  },
+  {
+    "id": "vereshchagin-tamerlane",
+    "artist": "vereshchagin",
+    "title": "Двери Тамерлана",
+    "year": "1872",
+    "file": "Двери Тимура (Тамерлана).jpg"
+  },
+  {
+    "id": "vereshchagin-quiet",
+    "artist": "vereshchagin",
+    "title": "На Шипке всё спокойно",
+    "year": "1878–1879",
+    "file": "На Шипке все спокойно.jpg"
+  },
+  {
+    "id": "vereshchagin-before",
+    "artist": "vereshchagin",
+    "title": "Перед атакой. Под Плевной",
+    "year": "1881",
+    "wiki_en": "Before the Attack (Vereshchagin)",
+    "query": "Vereshchagin Before the Attack Plevna"
+  },
+  {
+    "id": "vereshchagin-taj",
+    "artist": "vereshchagin",
+    "title": "Тадж-Махал",
+    "year": "1874",
+    "wiki_en": "Taj Mahal (Vereshchagin)",
+    "file": "Мавзолей Тадж-Махал в Агре.jpg"
+  },
+  {
+    "id": "polenov-autumn",
+    "artist": "polenov",
+    "title": "Осень в Абрамцеве",
+    "year": "1890",
+    "wiki_en": "Autumn in Abramtsevo",
+    "query": "Polenov Autumn Abramtsevo"
+  },
+  {
+    "id": "polenov-pond-abramtsevo",
+    "artist": "polenov",
+    "title": "Пруд в Абрамцеве",
+    "year": "1883",
+    "wiki_en": "Pond in Abramtsevo",
+    "query": "Polenov Pond Abramtsevo"
+  },
+  {
+    "id": "savrasov-spring",
+    "artist": "savrasov",
+    "title": "Весенний день",
+    "year": "1873",
+    "wiki_en": "Spring Day (Savrasov)",
+    "query": "Savrasov Spring Day"
+  },
+  {
+    "id": "savrasov-moose",
+    "artist": "savrasov",
+    "title": "Лосиный остров",
+    "year": "1869",
+    "wiki_en": "Moose Island (Savrasov)",
+    "query": "Savrasov Moose Island"
+  },
+  {
+    "id": "monet-rouen",
+    "artist": "monet",
+    "title": "Руанский собор",
+    "year": "1892–1894",
+    "wiki_en": "Rouen Cathedral (Monet series)",
+    "query": "Monet Rouen Cathedral"
+  },
+  {
+    "id": "monet-stlazare",
+    "artist": "monet",
+    "title": "Вокзал Сен-Лазар",
+    "year": "1877",
+    "wiki_en": "Gare Saint-Lazare (Monet)",
+    "query": "Monet Gare Saint-Lazare"
+  },
+  {
+    "id": "monet-poppies",
+    "artist": "monet",
+    "title": "Поле маков",
+    "year": "1873",
+    "wiki_en": "Poppy Field (Monet)",
+    "query": "Monet Poppy Field"
+  },
+  {
+    "id": "levitan-bells",
+    "artist": "levitan",
+    "title": "Вечерний звон",
+    "year": "1892",
+    "wiki_en": "Evening Bells (Levitan)",
+    "query": "Levitan Evening Bells"
+  },
+  {
+    "id": "levitan-birch",
+    "artist": "levitan",
+    "title": "Берёзовая роща",
+    "year": "1885–1889",
+    "wiki_en": "Birch Grove (Levitan)",
+    "query": "Levitan Birch Grove"
+  },
+  {
+    "id": "levitan-flood",
+    "artist": "levitan",
+    "title": "Весна. Большая вода",
+    "year": "1897",
+    "wiki_en": "Spring Flood (Levitan)",
+    "query": "Levitan Spring Flood"
+  },
+  {
+    "id": "levitan-wind",
+    "artist": "levitan",
+    "title": "Свежий ветер. Волга",
+    "year": "1895",
+    "wiki_en": "Fresh Wind (Levitan)",
+    "query": "Levitan Fresh Wind Volga"
+  },
+  {
+    "id": "levitan-lake",
+    "artist": "levitan",
+    "title": "Озеро. Русь",
+    "year": "1899–1900",
+    "wiki_en": "Lake (Levitan)",
+    "query": "Levitan Lake Russia"
+  },
+  {
+    "id": "levitan-stacks",
+    "artist": "levitan",
+    "title": "Осень",
+    "year": "1889",
+    "file": "Isaac Levitan - Autumn (1889, National Art Museum of Belarus).jpg"
+  },
+  {
+    "id": "vangogh-cafe",
+    "artist": "van-gogh",
+    "title": "Ночное кафе",
+    "year": "1888",
+    "wiki_en": "Café Terrace at Night",
+    "query": "Van Gogh Cafe Terrace Night"
+  },
+  {
+    "id": "vangogh-bedroom",
+    "artist": "van-gogh",
+    "title": "Спальня в Арле",
+    "year": "1888",
+    "wiki_en": "Bedroom in Arles",
+    "query": "Van Gogh Bedroom Arles"
+  },
+  {
+    "id": "vangogh-irises",
+    "artist": "van-gogh",
+    "title": "Ирисы",
+    "year": "1889",
+    "wiki_en": "Irises (painting)",
+    "query": "Van Gogh Irises"
+  },
+  {
+    "id": "vangogh-crows",
+    "artist": "van-gogh",
+    "title": "Пшеничное поле с воронами",
+    "year": "1890",
+    "wiki_en": "Wheatfield with Crows",
+    "query": "Van Gogh Wheatfield Crows"
+  },
+  {
+    "id": "vangogh-potatoes",
+    "artist": "van-gogh",
+    "title": "Едоки картофеля",
+    "year": "1885",
+    "wiki_en": "The Potato Eaters",
+    "query": "Van Gogh Potato Eaters"
+  },
+  {
+    "id": "vangogh-almond",
+    "artist": "van-gogh",
+    "title": "Миндальное дерево",
+    "year": "1890",
+    "wiki_en": "Almond Blossom",
+    "query": "Van Gogh Almond Blossom"
+  },
+  {
+    "id": "vasnetsov-snowmaiden",
+    "artist": "vasnetsov",
+    "title": "Снегурочка",
+    "year": "1899",
+    "wiki_en": "Snow Maiden (Vasnetsov)",
+    "query": "Vasnetsov Snow Maiden"
+  },
+  {
+    "id": "vasnetsov-princesses",
+    "artist": "vasnetsov",
+    "title": "Три царевны подземного царства",
+    "year": "1884",
+    "wiki_en": "Three Princesses of the Underground Kingdom",
+    "query": "Vasnetsov Three Princesses"
+  },
+  {
+    "id": "vasnetsov-sirin",
+    "artist": "vasnetsov",
+    "title": "Сирин и Алконост",
+    "year": "1896",
+    "wiki_en": "Sirin and Alkonost",
+    "query": "Vasnetsov Sirin Alkonost"
+  },
+  {
+    "id": "serov-sunlight",
+    "artist": "serov",
+    "title": "Летом",
+    "year": "1895",
+    "file": "Serow Summertime.jpg"
+  },
+  {
+    "id": "serov-orlova",
+    "artist": "serov",
+    "title": "Портрет княгини Ольги Орловой",
+    "year": "1911",
+    "wiki_en": "Portrait of Princess Olga Orlova",
+    "query": "Serov Olga Orlova"
+  },
+  {
+    "id": "serov-peter",
+    "artist": "serov",
+    "title": "Пётр I",
+    "year": "1907",
+    "wiki_en": "Peter I (Serov)",
+    "query": "Serov Peter I"
+  },
+  {
+    "id": "vrubel-demon-down",
+    "artist": "vrubel",
+    "title": "Демон поверженный",
+    "year": "1902",
+    "wiki_en": "The Demon Downcast",
+    "query": "Vrubel Demon Downcast"
+  },
+  {
+    "id": "vrubel-lilac",
+    "artist": "vrubel",
+    "title": "Сирень",
+    "year": "1900",
+    "wiki_en": "Lilac (Vrubel)",
+    "query": "Vrubel Lilac"
+  },
+  {
+    "id": "vrubel-pearl",
+    "artist": "vrubel",
+    "title": "Жемчужина",
+    "year": "1904",
+    "wiki_en": "Pearl (Vrubel)",
+    "query": "Vrubel Pearl"
+  },
+  {
+    "id": "vrubel-bogatyr",
+    "artist": "vrubel",
+    "title": "Богатырь",
+    "year": "1898",
+    "wiki_en": "Bogatyr (Vrubel)",
+    "query": "Vrubel Bogatyr"
+  },
+  {
+    "id": "vrubel-seraph",
+    "artist": "vrubel",
+    "title": "Шестикрылый серафим",
+    "year": "1904",
+    "wiki_en": "Six-Winged Seraph (Vrubel)",
+    "query": "Vrubel Six-Winged Seraph"
+  },
+  {
+    "id": "vrubel-self",
+    "artist": "vrubel",
+    "title": "Автопортрет",
+    "year": "1904",
+    "wiki_en": "Self-Portrait (Vrubel)",
+    "query": "Vrubel Self-Portrait"
+  },
+  {
+    "id": "petrov-mother",
+    "artist": "petrov-vodkin",
+    "title": "Богоматерь Умиление злых сердец",
+    "year": "1914–1915",
+    "file": "Kuzma Petrov-Vodkin - The Mother of God of Tenderness Towards Evil Hearts - Google Art Project.jpg"
+  },
+  {
+    "id": "petrov-self",
+    "artist": "petrov-vodkin",
+    "title": "Автопортрет",
+    "year": "1918",
+    "wiki_en": "Self-Portrait (Petrov-Vodkin, 1918)",
+    "query": "Petrov-Vodkin Self-Portrait 1918"
+  },
+  {
+    "id": "matisse-redroom",
+    "artist": "matisse",
+    "title": "Красная комната",
+    "year": "1908",
+    "wiki_en": "The Red Room (Matisse)",
+    "query": "Matisse Red Room"
+  },
+  {
+    "id": "matisse-joy",
+    "artist": "matisse",
+    "title": "Радость жизни",
+    "year": "1905–1906",
+    "wiki_en": "Le bonheur de vivre",
+    "query": "Matisse Joy of Life"
+  },
+  {
+    "id": "matisse-blue",
+    "artist": "matisse",
+    "title": "Голубая обнажённая",
+    "year": "1907",
+    "wiki_en": "Blue Nude (Souvenir de Biskra)",
+    "query": "Matisse Blue Nude"
+  },
+  {
+    "id": "malevich-white",
+    "artist": "malevich",
+    "title": "Белый квадрат",
+    "year": "1918",
+    "wiki_en": "White on White",
+    "query": "Malevich White on White"
+  },
+  {
+    "id": "malevich-circle",
+    "artist": "malevich",
+    "title": "Чёрный круг",
+    "year": "1915",
+    "wiki_en": "Black Circle (Malevich)",
+    "query": "Malevich Black Circle"
+  },
+  {
+    "id": "malevich-englishman",
+    "artist": "malevich",
+    "title": "Англичанин в Москве",
+    "year": "1914",
+    "wiki_en": "An Englishman in Moscow",
+    "query": "Malevich Englishman in Moscow"
+  },
+  {
+    "id": "kandinsky-comp6",
+    "artist": "kandinsky",
+    "title": "Композиция VI",
+    "year": "1913",
+    "wiki_en": "Composition VI",
+    "query": "Kandinsky Composition VI"
+  },
+  {
+    "id": "kandinsky-imp7",
+    "artist": "kandinsky",
+    "title": "Импровизация 7",
+    "year": "1910",
+    "wiki_en": "Improvisation 7",
+    "query": "Kandinsky Improvisation 7"
+  },
+  {
+    "id": "kandinsky-moscow",
+    "artist": "kandinsky",
+    "title": "Москва I",
+    "year": "1916",
+    "wiki_en": "Moscow I (Kandinsky)",
+    "query": "Kandinsky Moscow I"
+  },
+  {
+    "id": "dali-soft",
+    "artist": "dali",
+    "title": "Мягкая конструкция с варёными бобами",
+    "year": "1936",
+    "wiki_en": "Soft Construction with Boiled Beans (Premonition of Civil War)",
+    "query": "Dali Soft Construction Boiled Beans"
+  },
+  {
+    "id": "dali-galatea",
+    "artist": "dali",
+    "title": "Галатея сфер",
+    "year": "1952",
+    "wiki_en": "Galatea of the Spheres",
+    "query": "Dali Galatea of the Spheres"
+  },
+  {
+    "id": "dali-leda",
+    "artist": "dali",
+    "title": "Таинство последней вечери",
+    "year": "1955",
+    "wiki_en": "The Sacrament of the Last Supper"
+  },
+  {
+    "id": "warhol-coke",
+    "artist": "warhol",
+    "title": "Зелёные бутылки кока-колы",
+    "year": "1962",
+    "wiki_en": "Green Coca-Cola Bottles",
+    "query": "Warhol Green Coca-Cola Bottles"
+  },
+  {
+    "id": "warhol-elvis",
+    "artist": "warhol",
+    "title": "Двойной Элвис",
+    "year": "1963",
+    "wiki_en": "Double Elvis",
+    "query": "Warhol Double Elvis"
+  },
+  {
+    "id": "warhol-self",
+    "artist": "warhol",
+    "title": "Автопортрет",
+    "year": "1986",
+    "wiki_en": "Self-Portrait (Warhol, 1986)",
+    "query": "Warhol Self-Portrait 1986"
+  },
+  {
+    "id": "magritte-redmodel",
+    "artist": "magritte",
+    "title": "Комната для прослушивания",
+    "year": "1952",
+    "wiki_en": "The Listening Room"
+  },
+  {
+    "id": "magritte-jockey",
+    "artist": "magritte",
+    "title": "Замок в Пиренеях",
+    "year": "1959",
+    "wiki_en": "The Castle of the Pyrenees"
+  },
+  {
+    "id": "magritte-empire",
+    "artist": "magritte",
+    "title": "Империя света",
+    "year": "1954",
+    "wiki_en": "The Empire of Light",
+    "query": "Magritte Empire of Light"
   }
 ]

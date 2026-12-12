@@ -15,12 +15,60 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%98%D0%B2%D0%B0%D0%BD%20%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%20%D0%90%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20-%20%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%B5%20%D0%BC%D0%BE%D1%80%D0%B5%20%281881%29.jpg?width=1800",
   "w": 1800
  },
+ "aivazovsky-chesma": {
+  "color": "#4f2a29",
+  "h": 1800,
+  "id": "aivazovsky-chesma",
+  "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAADwBQCdASoaABwAPt1iq08opSQiKAqpEBuJbAC7L3WFop4fTRmEq1xKBdTFBMQytwE6iy5mrVGBSAD+/hTTS6p/YjQm5oaAfQaeOWaN/CXwNDe8Rn40YrItFLr1R2Vx4Rg05aIkq9/gk4iQ1Bm/YzciwPVfTP/eQITfWBz66Rw58cFySKQK+6uIviSY5hWUiaA6pRBmjTM9NcWJ5xLr1DfH2HEHmEpjOIvFTjqKI0ESxQ5m/H/h8G3MAU9g/z8p3UPK87ptNZX3TOEnqZEaD5WqYrdV7YrPtfHjSaqD5MfnVoCjmhBRjwpagAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Constantinovich_Aivazovsky_-_Battle_of_%C3%87esme_at_Night.JPG?width=1800",
+  "w": 1688
+ },
+ "aivazovsky-mercury": {
+  "color": "#8d928c",
+  "h": 1135,
+  "id": "aivazovsky-mercury",
+  "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAQBQCdASocABIAPt1epkyopSOiMAgBEBuJYwCBoAY1uK/95p5i3232PZ6SHF+TcdFAAP6TUujgg5bMZnc9tMdismhU5Hrrfe6DZQpnl6CutWWpyygIyfEro99qsHJktZ+hHm59uVeaJq3Mokfk9r2pmni6dRoEWj/QkSEiZUQlHz2B75V+hXZY2ZKSNM4ozMKbzZFNHRjdsZqr9a+ZvtzPHF9NAAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Aivazovsky%2C_Brig_Mercury_Attacked_by_Two_Turkish_Ships_1892.jpg/1920px-Aivazovsky%2C_Brig_Mercury_Attacked_by_Two_Turkish_Ships_1892.jpg",
+  "w": 1800
+ },
+ "aivazovsky-moon": {
+  "color": "#282e24",
+  "h": 1383,
+  "id": "aivazovsky-moon",
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwBACdASocABYAPt1iqk+opSOiKAqpEBuJYwC7ABEcrKqc4WN326F2Hxd96+AJuWAA/u5/8UOnWEHzPAEdYPnP3AqZYfZQSveZfum1c31NK7IX5XEFiJpSx6y2NEszVIOQC0R27uE3uQ4oxAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Moonlit_Night_%28Aivazovsky%29.jpg/1920px-Moonlit_Night_%28Aivazovsky%29.jpg",
+  "w": 1800
+ },
  "aivazovsky-ninth": {
   "color": "#896d55",
   "h": 1209,
   "id": "aivazovsky-ninth",
   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBQCdASocABMAPt1gqU4opaOiMBgIARAbiUAXYAFnAcFgTHVhxR4KFmhVmJ0Cj82bAAD+b7q7v7Qykto4cnIuqcDPnTp8ouSHZ2SpA9qtJZvmCR54tS954aM7RsuiojSolr4XyP/iZ7shSb43YHmhU7lIc8J3yIJ1UCzfDq3B+UckCE/tuad6YuFwAAAA",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg/3840px-Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg",
+  "w": 1800
+ },
+ "aivazovsky-rainbow": {
+  "color": "#a6aaa1",
+  "h": 1200,
+  "id": "aivazovsky-rainbow",
+  "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABwBQCdASocABYAPt1gqU4opaQiMBgIARAbiWMAnQAPQtJbK0iTUTXoHi7SPAfW67RK2ZAAAM4fPMV6yhqq9GMQIKnCDcPdQUpcawKwPCmfPvdqJqx5aTB3VnKPDo+DNzES1RI578lU0Vfj2UeB/TbNrr7b6+RKpjedPW43+14CK1bHTK1I5UPdrfwFRFXNoX+EhX03Bpc6IAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%28%D0%93%D0%B0%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29_%D0%98%D0%B2%D0%B0%D0%BD_%28%D0%9E%D0%B3%D0%B0%D0%BD%D0%B5%D1%81%29_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%A0%D0%B0%D0%B4%D1%83%D0%B3%D0%B0.jpg?width=1800",
+  "w": 1539
+ },
+ "aivazovsky-venice": {
+  "color": "#b98e62",
+  "h": 976,
+  "id": "aivazovsky-venice",
+  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQBACdASocAA8APt1apkyopSOiMAgBEBuJZACdMoR3Ir+AnLl4pN5ncXTZwn/WAAD9zg5H7vx35XToFtS96KWm7i2nL1PHruiQV831jXLhzpCDntllNnBUJGplv1g8oVQ41krulZpDnmRiLDKBQjfhpBOiW7QA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%D0%92%D0%B5%D0%BD%D0%B5%D1%86%D0%B8%D1%8F_2_%D0%90%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9.jpg/1920px-%D0%92%D0%B5%D0%BD%D0%B5%D1%86%D0%B8%D1%8F_2_%D0%90%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9.jpg",
+  "w": 1800
+ },
+ "aivazovsky-wave": {
+  "color": "#885a2c",
+  "h": 1189,
+  "id": "aivazovsky-wave",
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADwBACdASocABMAPt1gqU4opaOiMBgIARAbiWYArBr3QCyf1fvIAqUSxHJQJNUtkVgA/nZM0DG3cyiV9MkbXW0f3SNDIvrEfc0hxDsTheX8LD9iiGc0JhuniSWaEdm3WQOSYtqsSbEko+htwEw/5pwYyMZfG2uEYE8DM5npJ9/UU1/Hi6gkm8qd5LluYo2zwCpGq/SsEuRcOtbuWdPfgAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Aivazovsky%2C_Ivan_-_The_Ninth_Wave.jpg/1920px-Aivazovsky%2C_Ivan_-_The_Ninth_Wave.jpg",
   "w": 1800
  },
  "ambrogio-annunciation": {
@@ -151,12 +199,52 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeroen_Bosch_%28ca._1450-1516%29_-_De_verzoeking_van_de_heilige_Antonius_%28ca.1500%29_-_Lissabon_Museu_Nacional_de_Arte_Antiga_19-10-2010_16-21-31.jpg?width=1800",
   "w": 1800
  },
+ "bosch-conjurer": {
+  "color": "#43311c",
+  "h": 1474,
+  "id": "bosch-conjurer",
+  "lqip": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAAAQBgCdASocABcAPt1ipU8opaMiKA1REBuJZACdMzL20CX153AweEHHpLUyNBrT771MaAlRomYPXgAA/u7DPNw2KLGlksFru7Lyjjx35LTJqJjNBQnkfTUbwIHU9xcaaNemNnvws7PHCLtQEGUDyqfT1L6mAJP2Etge402HI7x4USCvickqkH4cF0u+kpzryxmwxsXiFdLx4YFNnXB4t2zfkxL+C0MUCLJqm6dgUyfk8JbPMcLbqMjbKXeCTWM/uU+SvM7LAIkZ5IV50gCEJTnysJa2yLIr1avrPn+ympAAAAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Conjurer%2C_ca._1502.jpg/1920px-The_Conjurer%2C_ca._1502.jpg",
+  "w": 1800
+ },
+ "bosch-crucifixion": {
+  "color": "#42352b",
+  "h": 1596,
+  "id": "bosch-crucifixion",
+  "lqip": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAACQBQCdASocABkAPt1epUyopSOiMAgBEBuJYwC7M0xDTOF7thtf+yTdPIU3I92wIm72Eq1AAAD+8vT7uKKLAknptujHpc8arYyRIAOFQ8gNKs9FuhVqqt+3LaMwXydwaLK7RHiItPZ54ADAYRvE6mgC/5c6alV9Lw/xIqjMMGQFFuBe5228UO+IL3Lez/aucguPrlokn9MfT1sibI00Pvq/piPZNYjHT/UorbT+3sDZZgXJAxDG/kqgmGSc8h/jZbZ/MZiCk/AmywnlVNwmIVKkdpXlroXMgIx1rFBj87/orEsAAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/BoschTheCrucifixionOfStJulia.jpg/1920px-BoschTheCrucifixionOfStJulia.jpg",
+  "w": 1800
+ },
  "bosch-garden": {
   "color": "#6a6643",
   "h": 1025,
   "id": "bosch-garden",
   "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACwBACdASocABAAPt1apkyopSOiMAgBEBuJaACsAdwLhUZJ9tgNJaqz/gKbBUDgAOGc84RRB4k4SvYmwT5Blhsghl9DdvSScUNrVvgGKiZaEJV1yaaLjzHr54KwV9uNA7QqTuw/VeOR1uISPcv3zzqOF36214RPoDoonQ+MGvCzdYQbEBoRM/nmNjDEkDN4ow+i34BE3UV/eVNFcq33Stf5RM+eQR7wLa7/YdJkDmaize4HH/whEkfmtVDSvAQKe4n4AA==",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/The_Garden_of_earthly_delights.jpg/3840px-The_Garden_of_earthly_delights.jpg",
+  "w": 1800
+ },
+ "bosch-haywain": {
+  "color": "#705739",
+  "h": 1262,
+  "id": "bosch-haywain",
+  "lqip": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAAAQBQCdASocABQAPt1iq08opaQiKAqpEBuJYgC1G4CBVAMAvAMhQpY6a7cM1fhbaTC4AP0rjmJDne5aLl8aQjmbqoDqRKevPxdjuIhkL/w+u22yp+2sTJ5wZidgdGrxHYh8UL7erSXHzGcPkTjAv4HhcT3LhoTQe0/klN3WZwnj7UXVMo2NgcJnrRS64sV8W3czp9rd2RB+j+sF2e6uYg2ZLpmfwlTaFBTqtYOyV4mt9iWGkgIbemJrOCWsATFpD9qbFDyQmc1252qCZVjjh0emXWdvnEgpFj8RphRHx3FeAAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bosch_-_Haywain_Triptych_%281512-1515%29.jpg/3840px-Bosch_-_Haywain_Triptych_%281512-1515%29.jpg",
+  "w": 1800
+ },
+ "bosch-last-judgment": {
+  "color": "#645e43",
+  "h": 1183,
+  "id": "bosch-last-judgment",
+  "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAADwBQCdASocABIAPt1kqk+opaOiKAqpEBuJQBOmasHHQjutGFCYuc9CCNIrkS6LGZWCsDR5e3TLQAD+j69u31Aq6wR0CQutN1ZvVaLzoG5jmjEFpUajFG5ybg2klp2FhrNi0efP7JvxbKkf5qvyymzrCp4wT2TyOS980pwXlhvGs79CNIw+CPmPEdU6cFnOzEJo4akNBcW+R1MCa74h6agBlSDmE8Z+Ll+iha/iI1EfSvYwoKVow6cQgGFAcbiMKTkkumMYY1CkRAmxmRmqsZyX8VQhoeqPSvNZxl3f+LCSebQzUbYTri3LSiadtwAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Hieronymus_Bosch_-_The_Last_Judgment_%28Academy_of_Fine_Arts_Vienna%29.jpg/3840px-Hieronymus_Bosch_-_The_Last_Judgment_%28Academy_of_Fine_Arts_Vienna%29.jpg",
+  "w": 1800
+ },
+ "bosch-miser": {
+  "color": "#9e7666",
+  "h": 1342,
+  "id": "bosch-miser",
+  "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAAAwBQCdASocABUAPt1kqE4opaOiMBgIARAbiWYAsR7VP/7ZAKC42esAmqU/5GjvU4g0AAD9ZpBG2YQ8iy5xMYpisTKOxSz0mwnewMLrZkL0zGVHKRblcgnl0Ec1tvXVsZ3Ik6TMvkBxfIrJXMXBNxg6U7Oxez3O0H1o7Ec0w9fb/2pibeDw0cKlnuUeV12XRn4Ye3OU2iMJngqMvETjtHRCkDmBdROPuO9r+d/QGhTjglwXswKAshR5q2kkQ+EcjeHl963WAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hieronymus_Bosch_-_Death_and_the_Miser_-_Detail.jpg/1920px-Hieronymus_Bosch_-_Death_and_the_Miser_-_Detail.jpg",
   "w": 1800
  },
  "bosch-ship": {
@@ -167,6 +255,30 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jheronimus_Bosch_011.jpg?width=1800",
   "w": 965
  },
+ "bosch-stone": {
+  "color": "#464436",
+  "h": 1800,
+  "id": "bosch-stone",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABQBQCdASoUABwAPt1kqk8opaOiKAqpEBuJYwDLLBEz09hy6785hMYKQBZnz0CvXdmegQAA/u9k5PJWJWvDs3Gswiycv7zmHdViDgBEOanWeZQ1q7PJiJz6Z5CT6oSgtHOf5aKa9xj03yoOBTJOPLMP5GaB4+m9RqzFRHK7m1v2GMD++YhlNQPSRwfVI+rcB15tXJD+k+xUTtBsUiigJPxb5o667AsZl893DIYszO1aD+WTliH5qjiPNpo2zIdhPjky7TgA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cutting_the_Stone_%28Bosch%29.jpg/1920px-Cutting_the_Stone_%28Bosch%29.jpg",
+  "w": 1259
+ },
+ "botticelli-giuliano": {
+  "color": "#6a543f",
+  "h": 1800,
+  "id": "botticelli-giuliano",
+  "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAwBQCdASoTABwAPt1orVEopaQiqAgBEBuJaACsMoABga/QLOyRtOU2SDHPDWG6TzhiAAD5VdqJ6HBMk528Q3EtgVZcTnoLgAgq+mq3eVitAKLBcPvaHZoI5Tme7p4WrROFb6c6yTZD8lzz+gQKVr7h3lR/UYtZWBV1fqTy6CHz+ecagRZApq9Vm/4B5Zkxd7H0Pe7YUhZnEXkCnBDPDaNsS+UIGscOR5sHpxBv0jV8O3kPdX3gbVJAAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Botticelli_-_Giuliano_de%27_Medici_-_Accademia_Carrara_Bergamo.jpg/1920px-Botticelli_-_Giuliano_de%27_Medici_-_Accademia_Carrara_Bergamo.jpg",
+  "w": 1201
+ },
+ "botticelli-magnificat": {
+  "color": "#91826f",
+  "h": 1789,
+  "id": "botticelli-magnificat",
+  "lqip": "data:image/webp;base64,UklGRoIBAABXRUJQVlA4IHYBAAAwBwCdASocABwAPt1eqE2opSQiKA1REBuJbAC06y7AetmMLfZ5/3Bi35YrALJn7/DAQI5e2b/+/+tBoPUEGLl5SQAA/vTc/1UAyf3Pm3F19d4nWSqk4uqvRCCtFlFwzgtWRUr0mz+JSFhWZyD73Z9975IBWteNntp7Dk1MTp3qt8BcT98jZrwkiEnBvTLD/Rq2H1Rw8fw2FDKPSw0431ns37vKbXkrfH141lq31YGzZ53oJz+Vqpx128zr9gYfr9JiBe8o/11w9wGicJCSJjfMth5YRKzzc+kP6cuOfc3B4Dd7d4sNEAK6wFgHg38AH9CI3n/bUhAGp8pwN1Ja/FJr/fGutF7EM8RyWgZHrrAbNdOqZ1RbaaNpzVpBODcgH7mPwzSJttRZPxjjPy75mI0K/NUonYmtuOhnx/1wwDUuyaEoAp0aL6wXQYCs/2SW/Kv0n8vCf1vuLZos1U5J4W1x3cEmqz6x+lNF1RKbPrmz6Yve7nYwAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnificat_Madonna_-_Botticelli_%28uffici%29_b.jpg?width=1800",
+  "w": 1800
+ },
  "botticelli-mars": {
   "color": "#7c6e54",
   "h": 720,
@@ -174,6 +286,14 @@
   "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQAwCdASocAAsAPt1cpkyopSOiMAgBEBuJQBOgMYxa7fYsIE5qNoAA/uZlnDWKUfzOv+8nsrKGT75kh8FcIQlz+nd5z4oUETex01OoRzvJJo9Yix1yfo6pY2a1q1j1OdUPJEesQTtvhGH2jDTvCa4r389HK2JAr2w6S4ZNaeEwM+jbBJ6S/2Md9ZpwlCWLxjFxlr/F9WPcqAUsaAA=",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Venus_and_Mars_National_Gallery.jpg/3840px-Venus_and_Mars_National_Gallery.jpg",
   "w": 1800
+ },
+ "botticelli-pallas": {
+  "color": "#655a45",
+  "h": 1800,
+  "id": "botticelli-pallas",
+  "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAABQBQCdASoUABwAPt1iqk+opaOiKAqpEBuJQBOgMYTJyF1C+y6RkkGtrAJ/k7UlOOgCTgAA/p/Pk8Whjk2qw7vnA/fB9FmUGWqZg8fP6B1dqsz9KodAdCp1eJ5PkSVXSZNTJkpr0nBGE1s7U+wiw0ibOwfo3z3ZT0lVVgYM9quNxlV+/oqtkBnupGk3LwSni53qOT2gPV12knS7Wm2sSs56EwOxrYJeQwrjf8TKprRQZsk+cfUXaXOwdzm4mbuN23lN63NXWFl9D7rnY1B25Ac5ByC+fSQHy6AfgBWpWML2MwSxhcz33SgWbBMbgAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Pallade_col_Centauro%2C_Sandro_Botticelli_%281482%29.jpg/3840px-Pallade_col_Centauro%2C_Sandro_Botticelli_%281482%29.jpg",
+  "w": 1275
  },
  "botticelli-primavera": {
   "color": "#524137",
@@ -215,6 +335,14 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg/3840px-Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg",
   "w": 1800
  },
+ "bryullov-bathsheba": {
+  "color": "#694f31",
+  "h": 1800,
+  "id": "bryullov-bathsheba",
+  "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAADQBQCdASoUABwAPt1iq08opaQiKAqpEBuJZACxHyYA2BY0iwAntiWPHLrMZKV0afNyMINxYHAAAP7jUX8J9bosTm0pBnTnk5Q7JPffXofbNu9qMl/se10j2FxqGyGtDYOGseT3W140H9bj/tQlmDByS3PmL3aCQ2yLO+N/14l/6BPHEdXpNYpPRxp3wGHqJpZufjdt8sb+gwr6/Xp6Yc2TWZw7M8xS9bP0IZnwq+8OqlL/WRrdYoJICr6vZQtkqrMchMj0c7TpJPk4Yzdk76K3KNKzkVSEA5fwY13wwAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Karl_Bryullov_%28Bryullo%29_-_%D0%92%D0%B8%D1%80%D1%81%D0%B0%D0%B2%D0%B8%D1%8F_-_Google_Art_Project.jpg/1920px-Karl_Bryullov_%28Bryullo%29_-_%D0%92%D0%B8%D1%80%D1%81%D0%B0%D0%B2%D0%B8%D1%8F_-_Google_Art_Project.jpg",
+  "w": 1280
+ },
  "bryullov-horsewoman": {
   "color": "#4b3619",
   "h": 1800,
@@ -222,6 +350,14 @@
   "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwBQCdASoUABwAPt1aqU6opKOiMBgIARAbiWQAnTNCwW/CiQg8xqJqrKC352kPorIXXL2FyAAA/vDoPkVM7Fj5K5HH0tmiQtq2ALz9GqmwgPUN3qHchC+ZkxtwYuP633v6jqLPv2M/riY2KyTJbtwx3SyMDSd2+mI5TW10sUfvzqToX7Ymh8ZZRedrFCS9oYinUiGiNdpS2CehByAAAA==",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Bryullov%20%28Bryullo%29%20-%20%D0%92%D1%81%D0%B0%D0%B4%D0%BD%D0%B8%D1%86%D0%B0%20-%20Google%20Art%20Project.jpg?width=1800",
   "w": 1272
+ },
+ "bryullov-noon": {
+  "color": "#4f4528",
+  "h": 1766,
+  "id": "bryullov-noon",
+  "lqip": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAACQBQCdASoYABwAPt1kp1AopaMiqAqpEBuJagC7L8CAVYEFpgjkCi+1Fik8shA4pkT4R1zA4AD+6Pu/L/HRXkiM86h1uvbD9R9GVmgMFeB6QjbKgs7e7BO3jVERLCSRw16rUqKGF9hen1guisO9rLD9N2D1oGF3JxmtH9LLq8cPw3+Ja4Wx5vZ7yKEsPrFeGOY4CvdGQeCRQroZQqfi7Zz5B0UmI3/KpZuJydv3n5DBxbBQ+zEh66sgc2CBxCv+AutZAbRQl1KAwWs4w8bD28GLCEKjaKgAAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Brjullov_Italianskij_Poldenj.jpg?width=1800",
+  "w": 1500
  },
  "bryullov-pompeii": {
   "color": "#463721",
@@ -239,6 +375,22 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/0493Fc.%20Portrait%20of%20Countess%20Yu.P.%20Samoilova%20leaving%20a%20ball%20with%20her%20adopted%20daughter%2C%20Amacilia%20Pacini.jpg?width=1800",
   "w": 1260
  },
+ "bryullov-sisters": {
+  "color": "#433018",
+  "h": 1800,
+  "id": "bryullov-sisters",
+  "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACwBQCdASoXABwAPt1kqE4opaOiMBgIARAbiWYAnTLfAan8XV0V2hpeNNx6ehq0ObncJqK9RgAA/vLX4Cs3nJvs4qVbrjkwBD62TMFdFX5XM5ntGB/uqbIaQK0YLa2rQsJ42rDZNBihZQB9OgrLxh5b27WG2/kRgOSnbYjGsiGhNEWODlQSTCFMmgYX5IQ/Cs9Qbv5cOIvMiw387PT/S9KjJ4JfHmTYigAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/ITALIAN%20MORNING.jpg?width=1800",
+  "w": 1475
+ },
+ "caravaggio-bacchus": {
+  "color": "#56524b",
+  "h": 1800,
+  "id": "caravaggio-bacchus",
+  "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAABQBgCdASoYABwAPtVaoUyoJSMiMAwBABqJQBBdsFFs+Z5FaravC32lUNclIaYW7g72LZGvu1raTcAFgAD+9DLJtUxb4OV/IHFYfCesFV11Zu0RYFZSZ5WuGYP81wO4XS5mYcR4IRhFBlz1NwqoPSRQ8sA2QkWlczo9T1ml/gh4o9U+41uhVVsDa8q3AjHYLSEy6nrsRKG9BqdKI8t855nFHsaL/v63n0tlXPomuXj48j2ljVSx4lKGrewUGa04toaSKQjb2S9tH3XKM9c/O89AGpjzVWqRbcvXAfPHZNcPuGeAhcy3vzn4AAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bacchus_by_Caravaggio_1.jpg/3840px-Bacchus_by_Caravaggio_1.jpg",
+  "w": 1543
+ },
  "caravaggio-basket": {
   "color": "#b2a177",
   "h": 1424,
@@ -255,6 +407,30 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg/3840px-Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
   "w": 1800
  },
+ "caravaggio-conversion": {
+  "color": "#463823",
+  "h": 1800,
+  "id": "caravaggio-conversion",
+  "lqip": "data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAACQBgCdASoVABwAPt1kqE2opiOiMBgIARAbiWIAnTLb7/5d98gTOQYBVnAChMbvWOqkGwiLnSACXFomUHsAAP70m+MCZV/jqWXRMWd6vIjcezVv91Mm4vH6DGvxLtqvIuXvzgXMa0t4JN/e+jdJyhTjrJnyiM3XRAhKWcTQ+igcyvx39lgZdlejSKnyAQQ3Wz/gB7zCDDucqoIbnfNsw5vuX8Mo5qouGp0C4tCLbA5gILzUFhj8B1Xxexih6HW1Md0XkU9NGXnLg5zH3jxcLs+z+ZeZHA77h+3+Y4uw2l+TUsKvVdSb5uaVmvFon4pgJoTwaV7Gmvk9um1JqpxSAOQA81+5Kvw40Z7yDdfnOvMS/ZrN6UAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Conversion_on_the_Way_to_Damascus-Caravaggio_%28c.1600-1%29.jpg/3840px-Conversion_on_the_Way_to_Damascus-Caravaggio_%28c.1600-1%29.jpg",
+  "w": 1370
+ },
+ "caravaggio-death-virgin": {
+  "color": "#41251f",
+  "h": 1800,
+  "id": "caravaggio-death-virgin",
+  "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABwBACdASoTABwAPt1WpU2opCMiMBgMARAbiUAABizXv42T82q20XHQd97awAD+3K7zDG0cw13SKsHNKFZ4RgL9oSk3gybxu9X/t/riQGeO49AmB3BuBvH98j1Wv/Xm5yXeXgidY81U0gBfvnK5nfG5pJC7HBdqBGbN2xZ1CSlcHPUs4KAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Death_of_the_Virgin-Caravaggio_%281606%29.jpg/3840px-Death_of_the_Virgin-Caravaggio_%281606%29.jpg",
+  "w": 1193
+ },
+ "caravaggio-jerome": {
+  "color": "#473526",
+  "h": 1286,
+  "id": "caravaggio-jerome",
+  "lqip": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAABQBQCdASocABQAPtFQokyoJKMiN/qoAQAaCUAWo1AAaFLUWw1Qp51wEq9BqpAQyBHoQSAA/vFopwk2lNUUvicuxm4dKSToYtQZnFVcrfnDCgKdiN9ltRiWqFA7gfTzs6HTKjNSFc5bnscPyP37XkY7NfjHFIvgh+z+y0inVoTDJOZmUxSZv0f6/chwgB9A0F0rre7X8rzJ1ZdgbPzj3x7Fcrc2O2zh9p4xTy3JZPw5iITEGbZ425TsEHGbUEKXGlO3DbtIhmC/4/H4hTyZsg4AAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/San_Gerolamo_%28Caravaggio%29_September_2015-1a.jpg/1920px-San_Gerolamo_%28Caravaggio%29_September_2015-1a.jpg",
+  "w": 1800
+ },
  "caravaggio-judith": {
   "color": "#433024",
   "h": 1342,
@@ -262,6 +438,22 @@
   "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAABwBQCdASocABUAPtVWokyoJKMiMAwBABqJYwCsM47lvhWnxJhqE5CMun++ACV/o63pLzIAAP70Mr+4zXoe9z2hDDJTp6dHASFA16ovThrbK/Z6+RmxRgeHiaIzz3pOT5gdaKGz6cwJRm0PlxKNh3C4eoVk6rheXcxHxsgxa/59pSioJEQBwlFl5nU0vJsQHRHhlZxMQHRYaN20FtNea3HtuB3N2taVplJ0XTY+S2o0A7TZtVpqWkCKv2ETgTGysQdtd10HPJe4+JPtGSzCWzgA",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Caravaggio_-_Giuditta_e_Oloferne_%28ca._1599%29.jpg/3840px-Caravaggio_-_Giuditta_e_Oloferne_%28ca._1599%29.jpg",
   "w": 1800
+ },
+ "caravaggio-madonna-pilgrims": {
+  "color": "#292116",
+  "h": 1800,
+  "id": "caravaggio-madonna-pilgrims",
+  "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoRABwAPt1epkyopSOiMAgBEBuJZQAASEImtv3bXk4S8DH2wAD+9DLJAfJIxCQZxtrtcK/NkNscVJG3Klvmo9DWoyAuxrv4+C4YPQND5zGCV6o1g6gNkzcTmFdBR3dcLieNJ7EBwX2AWh92XJzBW58aYD2ylOUMXirAx9hrraYAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_Caravaggio_001.jpg?width=1800",
+  "w": 1082
+ },
+ "caravaggio-narcissus": {
+  "color": "#241d17",
+  "h": 1800,
+  "id": "caravaggio-narcissus",
+  "lqip": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAADQBQCdASoXABwAPt1orFEopaQiqAgBEBuJQBfrJAQYQYBvtzzQ1byMuOoimaHbhkHv+IT/EVpAAP71cInrxo7Kt7it254rwdf/veAiRr5kep3nmgERnaKOnVzDoHW8Y0nvk0ZA8+kbK9sh4SwioEdmkd3ptqhaySt6fqpftuwR6kMu8+KwVMtI3yARLr/BzlH6DI/RDsGR2CiFZh19afwU4pM0zVF5CcJ/Yqy8sgM2Gq3bFxZkGeVKl1B3yelziwKWCm2ZiAmy2DASKFOguZms3H/QAAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Narcissus-Caravaggio_%281594-96%29_edited.jpg/3840px-Narcissus-Caravaggio_%281594-96%29_edited.jpg",
+  "w": 1487
  },
  "cimabue-crucifix": {
   "color": "#402c1b",
@@ -375,6 +567,22 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Adolphe_Monticelli_-_As_You_Like_It_-_Google_Art_Project.jpg/1920px-Adolphe_Monticelli_-_As_You_Like_It_-_Google_Art_Project.jpg",
   "w": 1800
  },
+ "dali-galatea": {
+  "color": "#6f7b71",
+  "h": 361,
+  "id": "dali-galatea",
+  "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAADQBgCdASoVABwAPt1gp04opaMiMBgIARAbiWwAnTKEdzDP4JHW4DVnFs3/Mn3FP6n/voCUosI1zbXDhZtT1AAA+fRqV+kMB7FMSSOktS5iKl11tFYnAx1f5+tqgfPeBCKyeyPghQCX1gxG61iB1wgRaeJhX+XsY2ez9m0fgjmVLlgPPDsCy31oV7qWEQ0nmD7m4QwFdtrWGpN+gu2wYhuBy4v2+45a/p/6YgU2knxaTny3bJLBBUM2TnLhlD5lIXCFoJEk7NEcTonPBMw0ljtKse6hiigZa051zBUUXOSnySPJLE3FRDt8aWbW2QyQnAnHMAAA",
+  "source": "https://upload.wikimedia.org/wikipedia/en/0/08/Galaofspheres.JPG",
+  "w": 276
+ },
+ "dali-leda": {
+  "color": "#786d5b",
+  "h": 247,
+  "id": "dali-leda",
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAwBQCdASocABEAPt1iqE4opaOiMBgIARAbiUATpnQ4MUg0nuwv0458kMFiI38kb+8sAAD+70u9TAKmcDTwW6EAv3ZHvNXlGxY0/pOYLwVw0HZGNDObmHdZNf/QjQvLETGuiCQQvZ16U7v4+tMZpDudEFzMAy2PBHABCDsF6o45epS34EYjKUvmzJ2Bbb6nrEFFlIxdyqK2Het6ElpfCGhhIpMEH7BnScUAmimAAAA=",
+  "source": "https://upload.wikimedia.org/wikipedia/en/f/f1/Dali_-_The_Sacrament_of_the_Last_Supper_-_lowres.jpg",
+  "w": 403
+ },
  "dali-persistence": {
   "color": "#474e40",
   "h": 268,
@@ -382,6 +590,14 @@
   "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABQBQCdASocABQAPtFOo0yoJCMiN/qoAQAaCWIAnTKBr7YD/kL5QQ3aLQxrv3k0gRwh1iAA+yMjiZbb5baI2vTEr8SNYI1iP8KFEo2ok35oaopo95c2P9kjwou8cxuRnKteJU69V9pPGI6JNjA6SerM4FB2L6vbSVJQp5SGh8R0XJS8cp/ICtjUfxw/2kVXGg9F7icT/ehOpBiAELUDhhEaJTWKnOAA",
   "source": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg",
   "w": 371
+ },
+ "dali-soft": {
+  "color": "#7b8474",
+  "h": 315,
+  "id": "dali-soft",
+  "lqip": "data:image/webp;base64,UklGRkoBAABXRUJQVlA4ID4BAAAwBwCdASocABwAPt1mrFCopSQiqAgBEBuJYgCw8a+lF8h2tAFzSRWpJZdMcbdHstFrHYUpIhbYT0KqTJbUpwhaJcAA/oQXqH1OSWRaASjKng5vMQ8/unGXMCXZkNxIfghCr6giu8yDgeifTs+39M1IQUZsnA+uDRJDFX8UiW/331FOZJuW1N1jg6Etj3B7WuT+6Sqin2DOD62MOHOm7k1NEZs0WAER/xllOxmPtE0risnrDCNI/PxMo65wfyprsh8nWMKK0iMHZXozR934suEVluQ+BoXwGTmMrwa78kJ14y9l9XG9+VqSeMpt/tf5iQyaV/XEAahHA55pQ+yL7nkw0YOc8YOspRKbR2wNNzkqx87B6MQJT5oku/Vh4/CixuSUzQlc5Fmx+JejLw8Z15e/3FsUSxB4QBBlA/5QAAA=",
+  "source": "https://upload.wikimedia.org/wikipedia/en/8/89/SalvadorDali-SoftConstructionWithBeans.jpg",
+  "w": 317
  },
  "daumier-carriage": {
   "color": "#342013",
@@ -439,6 +655,22 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Femmes_d%27Alger_dans_leur_appartement%2C_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3824.jpg/3840px-Femmes_d%27Alger_dans_leur_appartement%2C_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3824.jpg",
   "w": 1800
  },
+ "delacroix-chios": {
+  "color": "#706e6f",
+  "h": 1800,
+  "id": "delacroix-chios",
+  "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAACQBgCdASoYABwAPt1eo0yopSMiMBgMARAbiWMAsPGwFsCZ8JHHrvJWnUa736cagfI9WOkxG976i5oVYgAAAOs4p6UvGB/2q+6jwN6jiBfphXGd4mULI9XHvwjbQ+gXaSqEa4aXk1MWsD7df6zi/tbKfcDSw6TU7Dw2gZdzJTJudLmNEI9bRODWLBoWToB9uyfOdAnNR98hU7TaWP4kXAgKWZHbFBkRek7fbmTpG3n2RtkQGyaUuOZNTJU8gV9NfO36jdVe2HnyJdbjaEnvvvxdC2SQjryNRZxWnDIQ8qUnHj0nU8L2dRrAAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sc%C3%A8ne_des_massacres_de_Scio%2C_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3823_%3B_C3.jpg/3840px-Sc%C3%A8ne_des_massacres_de_Scio%2C_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3823_%3B_C3.jpg",
+  "w": 1516
+ },
+ "delacroix-dante": {
+  "color": "#322e2d",
+  "h": 1386,
+  "id": "delacroix-dante",
+  "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACwBQCdASocABYAPt1irE6opaSiKAqpEBuJQBdgMZoOF4gai8P6g+NASAIVs9izgde68YCy+AAA/u7W7+ngF5Ac6/P6BLZ/OlV50UzjYkOU08LJfswUXpKcRnJgED8KriByJ2swLAipE/0ifWsmt/hrGBGcWjo/w5WC/f7sEWNzD5d/M4CKrzIedYKVi95oq19BDmeQHyOfgdoi/Xb4ngclLOtyoKroAvu/kBRjs0z6KYfIYZZLFgAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Dante_et_Virgile%2C_dit_aussi_La_barque_de_Dante_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3820_%3B_L_3837.jpg/3840px-Dante_et_Virgile%2C_dit_aussi_La_barque_de_Dante_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3820_%3B_L_3837.jpg",
+  "w": 1800
+ },
  "delacroix-liberty": {
   "color": "#625d5d",
   "h": 1440,
@@ -446,6 +678,14 @@
   "lqip": "data:image/webp;base64,UklGRgoBAABXRUJQVlA4IP4AAABwBQCdASocABYAPt1iqE4opaOiMBgIARAbiUAXyTGWRZgwRrcDkMxbazMUJZhwIZ2hOfgAAP7Q6R4u/fn7agPLYl5Ca0vHnbZUaBELhWQoZNw8cJS8pT593AoF0S1fYGgtF+72VUOUMCHgMkE1k9RDW7j95bqJFc5Kylp3GfED+hFGg4cCVZbUH7Bx14NT+TWN/g9PdveSOEGPj7R89Fgw+E2klfOmF/rR/SAo9ujvB7pn39Ow+q9cpzKbzGEDDkxPo7FpjOQggrJuoEfnqkzVB3tKyxisDgiAVAEEWjcVQkYCPzqLNV2O80ALwXM22y8G8ZSBJHovFGMU7gAAAA==",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg/3840px-La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
   "w": 1800
+ },
+ "delacroix-lion": {
+  "color": "#ac9970",
+  "h": 1098,
+  "id": "delacroix-lion",
+  "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAAAwBgCdASocABMAPt1cqU6opKOiMBgIARAbiWgAnTKDPCNKLNX6Am2GCQMqEMtqaMLcdrlBrKRYtRuAAP7tcOBNBbDmIs+lLtWJIaykoED1a1wtR53ZGRly71962ZgrqxqThNy6EE6S6wzr7K+gfjjy9RFGyqOTABqLWNTec9Zum8HbWIjwsy50TTslNgSB310oddKbT4gno9LMLw5MYhHQKvAEgD6UXM0uEfTMeaudJn2MoxVswdMV7T/CulW/WBP0OE2OAXLWbEox4TmkQgCtWjX4CloPVpyrPAP4AAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Ferdinand_Victor_Delacroix_023.jpg?width=1800",
+  "w": 1600
  },
  "delacroix-sardanapalus": {
   "color": "#5a524a",
@@ -510,6 +750,54 @@
   "lqip": "data:image/webp;base64,UklGRhwBAABXRUJQVlA4IBABAABwBgCdASoWABwAPt1iqk+opaOiKAqpEBuJZwDOAXuKQF0BKge6IhYFRC3wEC5uNeUJoON/e1lfPYwiOwAA+VFJgQCw5qwWeUhZG9hhX6/JobsV12zodNtqU6d5QQlEyHYTb3e48z37JtUaFMa+gBCf8kHPe1RVf89VzMbt8z7OLBApY8wz38Wyp4ReXkqqabITrg+LDBDUzE9vtYb/G+AZ1WBi00pTthi5paQwssx/z9Syzpp/ctLMTG0B6BfayZXOTqjqjSlCu1PniVBxDqWRATXOTb565aOvPeeh5RIN7AObFzAxJjT8K2XVCjmqWd/tIo9yq0QIe7ETCaX6Gh9ZOrmV+LRVeB6mfh/FLYAAAA==",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg?width=1800",
   "w": 1417
+ },
+ "durer-adoration": {
+  "color": "#5b4a27",
+  "h": 1585,
+  "id": "durer-adoration",
+  "lqip": "data:image/webp;base64,UklGRg4BAABXRUJQVlA4IAIBAABwBgCdASocABkAPt1irE8opaSiKAqpEBuJagCdMoMzJCA4wNLeODWK0MENFuHrJ8dauOUcsNiciYtk2QAA/sD7HcaLMPSLeJublnzEGdX0QZIgDEr7mF6EHrqBWmg1TgnNWQcv53Zz5+Mx6SyCiw0F0sW4lE1dNvsn/pF5IdywkYB8Z2DUG9xhom8qbEhMKLq3+n6l1eZLPKmx2PoQjTPWnoFi+MebpQDNU3Mz+3iXjh1YMR0olQ1dGW22jZTHa6TRrzbp6g94vx6uQcqgETPN05Rkxyu3Svc4dsJRwU2jnUr/wu4UIYJq7gTcgvCH242wrXOmG0+fygXhEoONpP27MAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_L%27Adoration_des_mages.jpg?width=1800",
+  "w": 1800
+ },
+ "durer-four-apostles": {
+  "color": "#7a5a4b",
+  "h": 1800,
+  "id": "durer-four-apostles",
+  "lqip": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAACQBQCdASoZABwAPt1mq1EopSOiqAgBEBuJaACdOUAlIbfAHg4z6udiySz4DfItLI2HuBej4AD+5tsNBQLPvzZDv1dF6EbROYo4FekjfuwynM7GwO+H5qrlaRrWUrLj1EDmuN7KIOEtqLL6oHRntfA9EFhfW7HsUF/U+xX/NNQZ04+PrqwnBQFzK7TrDX/vFX9gENyV20WIVRHajUyxzkiqaXsigvpwXBe/M1m9b8FAHke09vtVxqphHRqzOH2FwYL3vNJSekggFbCjYeszjaOBPKmIx3XT7iQwK7/I6DQwbYwO2WtV6qTVqofH2iXVa1fCqJDDLvQKzrQGYkZQAAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Vier_Apostel_%28Albrecht_Duerer%29.jpg/1920px-Vier_Apostel_%28Albrecht_Duerer%29.jpg",
+  "w": 1583
+ },
+ "durer-hands": {
+  "color": "#6a9db2",
+  "h": 1800,
+  "id": "durer-hands",
+  "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACQBACdASoTABwAPt1cpkyopSOiMAgBEBuJQBOgAR6EIKVwkEiV+90bDVtckAAA1nGmFcPAQ3llAtMq9XmVcszhX3KNXVI7ViHGR1873XLVikAdLV5gID3egQy1dibZu26AOWpCXB7awgAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg?width=1800",
+  "w": 1237
+ },
+ "durer-hare": {
+  "color": "#c3b4a0",
+  "h": 1800,
+  "id": "durer-hare",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABwBQCdASoZABwAPt1kqk8opaOiKAqpEBuJZwDGfBGHk/m3PPe7NZ7ofENM/YbeohKGBWuwAP7hlkGN0ahlaTe38eVOpkuIzyAp7zWdIajsPmsjGZSI6zpRNsRZyfpTnv/FY15zgdtfUFlQjwAhVJwBTbsipJ4UCjott4pDFRKmfUDCDESiSNhuGsrMqC2KieEj9jF4DJ9kUIYDcrShwjwCWTVR/IAAAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg?width=1800",
+  "w": 1629
+ },
+ "durer-jerome": {
+  "color": "#717171",
+  "h": 1800,
+  "id": "durer-jerome",
+  "lqip": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAADQBQCdASoVABwAPt1irE8opaSiKAqpEBuJaQAL8hTHW5YUxIaIdFxLNYxW46yOgmMwyUNvVX8gAP7Oxtq9PAtGIhrbV4yhoezn3n6yQWZHOhfduU9wDNnP/eTta2XcmRfBwiuriRwlroTCN3EM9GDUDxEGLgxBnEGs69+iRfDi20/SG28/kBvaKZacZEFKRyVcwqZu1WNxwmBo+FIy8+kVF88BWQNFYu7MwXeFEBwKiMNUoI0ZQRuI9KGqGPwE/bOmNqBrKacv8fdGNwkUtmJWoDofJR2dVVoa4WlqpFystx4AAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%BCrer-Hieronymus-im-Geh%C3%A4us.jpg?width=1800",
+  "w": 1382
+ },
+ "durer-knight": {
+  "color": "#78756d",
+  "h": 1800,
+  "id": "durer-knight",
+  "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAADwBQCdASoWABwAPt1iqk+opSOiKAqpEBuJZwDKAzA4z+dplN9WUS/n/sr5QMCLc3HLkVaymdH8AAD968ozvW99qetggn5XRXyth4KWrAfdTkVibqvDrF98r03YjYUc7IAEt3vmptEC4voYcblDun+0GgP2pn9TynH6rqoPYKzfL76n3xNBZzkrTAkdgWnYc+kMfMyg5QFXi+OvUi5hErrebH8SWfmeMHYjYcn6AYJh2k8WySfq2DaBXRXO4Go14UJIpFmUCrF1BLbtJWRI/Ub8bGxsZv1NrwGliT1GN/gAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer%2C_Knight%2C_Death_and_Devil%2C_1513%2C_NGA_6637.jpg?width=1800",
+  "w": 1389
  },
  "durer-melencolia": {
   "color": "#9c968d",
@@ -599,12 +887,36 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%2C_1267_Around-1337_-_Maest%C3%A0_-_Google_Art_Project.jpg?width=1800",
   "w": 1131
  },
+ "goya-dog": {
+  "color": "#828282",
+  "h": 1422,
+  "id": "goya-dog",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQBQCdASoSABwAPt1iqE4opaOiMBgIARAbiWkAAIrVCmTa3PIKFC0OQga8D/8Rf372UAAA++tFb/YQy37PaLMVqZ2q8VGO/6HaUUPWUnPrJsp0Q4CRilt14Idba9N1HTOpEKor1Yslpme1zh6zstgDEqkOF9//Mq8UL3Bj3P4AAAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Perro_semihundido_%28Juan_Laurent%29_2.jpg?width=1800",
+  "w": 903
+ },
+ "goya-family": {
+  "color": "#514632",
+  "h": 1467,
+  "id": "goya-family",
+  "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAABwBgCdASocABcAPt1Wpk0opCOiMBgMARAbiWYAt7ssGHcaPCtZKEj4j8L/0vUB2QVdCJ/vLIyUsbbjawAA/vNCWX+8Se9BMtBs5iprTS4RwS+G8Je+7VE9aSY5lteuKg7fmTMHOgpSiKSpK02q32QarRks0DdOtNOeKghG/7bKzcbLwXajIv94qyPawNVOYx+fEAeJ0Mp71es31KR8LMx8BqkJWZeQyuf1W+PwMRvdST3yvfuEjHnzk2wpMzYg4SRlAU9jX3b9+y9N0x9WdQB5NvHiZsHSnTIa62jviJtuGqTRoNZfnhNCeQAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/La_familia_de_Carlos_IV.jpg?width=1800",
+  "w": 1800
+ },
  "goya-maja": {
   "color": "#443e3d",
   "h": 913,
   "id": "goya-maja",
   "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABQBACdASocAA4APt1gp00opaOiMAgBEBuJZQAD5LIOBSRumOXpQ/i6E0AAAP7yo74izUx86EUO7s/PiiwruUOIH+3iIOO3ItwATw99xwJh6VfLbd6Vx+zxyhmYCB940l9rYo7n71SEtm0h262YoZo56aXvuceeU5ule3WJ/j8/MzYPXqVDyPiF570ng+bcujrdeYP4XHuImJ1xeMUfmqSfgAA=",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Goya_Maja_naga2.jpg/3840px-Goya_Maja_naga2.jpg",
+  "w": 1800
+ },
+ "goya-maja-vestida": {
+  "color": "#47423e",
+  "h": 905,
+  "id": "goya-maja-vestida",
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABQBACdASocAA4APt1cpkyopSOiMAgBEBuJZQCw7YtCtWyHPIuh+GVY7O8AAP78rCNDoR7TlsYpPoTnWdySd1nf724+N12VdbgJlbMBMZ29h7jJlDZkLEkn8G9ssJKfyou7bOIIxWbA/1bZ3ztI4Eh515fHcL+51AsoDvwN54cr6g5bTlhg8wp6tvGtLykqtXX6+1haPsVjh1kAAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Goya_Maja_ubrana2.jpg/3840px-Goya_Maja_ubrana2.jpg",
   "w": 1800
  },
  "goya-saturn": {
@@ -743,6 +1055,14 @@
   "source": "https://upload.wikimedia.org/wikipedia/en/f/f9/The_Two_Fridas.jpg",
   "w": 315
  },
+ "kandinsky-comp6": {
+  "color": "#817463",
+  "h": 745,
+  "id": "kandinsky-comp6",
+  "lqip": "data:image/webp;base64,UklGRhwBAABXRUJQVlA4IBABAAAQBgCdASocABIAPt1ep0yopSOiMAgBEBuJZgCpFMDaARgGCvJTWeBYhRTlCSRMeMnIYAGdmWEhCA4A/tzqZuEHZNmQsFW6xBdP0g2TxFeHuG/8qHFprHRGspwX49Tldp3JGzISb9dT7NNRhIxf5fR+DtbNNb8aUT+ZDugcu32UKzJu7yoICdmE+/6ZIDvfh346YvlES20I83sV0Hyin+GzFUuETVlTIfI9uwXuEgJa803jYf7woNXyge19NyHT3uzelmVB7OOPzu+QAB+B3Xxn/C6tJowzMfxZcdzeSfwbXWZmP1yzbYymtPO8DAl8F6yB6WNo3v6shTGLjPTJ/3Qu7X2RUK6OCExkE6UWhQAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Vassily_Kandinsky%2C_1913_-_Composition_6.jpg?width=1800",
+  "w": 1132
+ },
  "kandinsky-comp7": {
   "color": "#897b63",
   "h": 1196,
@@ -759,6 +1079,22 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kandinsky_-_Composition_8%2C_July_1923.jpg/1920px-Kandinsky_-_Composition_8%2C_July_1923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 1800
  },
+ "kandinsky-imp7": {
+  "color": "#868583",
+  "h": 1625,
+  "id": "kandinsky-imp7",
+  "lqip": "data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAAAwBgCdASocABkAPt1ip02opaOiMBgIARAbiWIArCEgeGHdol3aRDFWhR8/32g0b0Re83Q0mSgdScwwAPymiEeA8MaHw1dHauGvU/rWrvyIaJqWCEfjpFiOZnOaTM5cWxyQE6WLIHTvMsYRT1tlY2T1fMPYDmuXM5brgVkpGT0u0oMeKM8lV9hOcI35mEAP/Ifrf3Hsim/rY6LMQOUAV+/KzAXLg/O7wrkDoQjYYhaDx7fVEN0PUx+Ppwje2sE2GU9qXJMsB76H9+u4L6MQxf0MymkwS5OeOaE1pjrsUndWwac/7NSEWyYccKPgdfN1gzPcG8j4FYORdMRNPd8YDFX/HqC4IJt2e1j3Ge3TK1BFeLtoQAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kandinsky_-_Improvisation_21A_PA291203.jpg/1920px-Kandinsky_-_Improvisation_21A_PA291203.jpg",
+  "w": 1800
+ },
+ "kandinsky-moscow": {
+  "color": "#777674",
+  "h": 1200,
+  "id": "kandinsky-moscow",
+  "lqip": "data:image/webp;base64,UklGRjYBAABXRUJQVlA4ICoBAADwBgCdASobABwAPt1eqE2opSOiKA1REBuJaACdMsyHHmAdnbbQv9CmaLrR7KX3Iofz5xd1qQdS8MU2XAfceoQAAP6pUZOur7uuRtBASzD3ACTQDBJ2ZK1W1eNClD++h7Fez+5Qk3WQu77WLGKV1pAUIfNa6WkgXPtLKWnVqC9bgYxnCRdImZOO8/KwygwL7cbKhQyhtQ2EaZPa1FlApcjgNeVP+TYwHbtCo5It59d6ZcKMsM0aiw5OWvM4Pu/rEC5D0TgYlBOeqHtkGL55TPKWLfj3px333V3MdeoPCwk+pBHff62rf1DH3rsMxasqVMCCvy5wmI+ZG0C5FWZUPweJ+0pjDGVNrYF564FwPlhGaPJOVrtPiYJGyD7RQnfsf4k6o9butziyCgAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Wassily_Kandinsky_Moscow._Red_Square.jpg?width=1800",
+  "w": 1145
+ },
  "kandinsky-yrb": {
   "color": "#a49c8e",
   "h": 1158,
@@ -766,6 +1102,22 @@
   "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAABQBQCdASocABIAPt1kp02opiOiMBgIARAbiWwAuwMuu5sFiHZ8v2n/xuD4/TkG/wFlnYAA/gQzup11GL+Ufa+SEn+wWePsCHX2iBNzHgXD5OWsZ/+8KJI0vPKLLLiVVeqF19ZXN5MCa1hKLpHfa8MH14/jRrOl89lGn15u15a89D6DlRhA0PS9Pbfggbotqr5UijxZQQXk0OytnVYPf6O4fw1vfws5UMjZUPZczRft2BS+/R7XBCv6DDlFQJCPdRcG3//KE+Mf2zH78qTzVWU70O/4OQ7GK5FuJPzwvhSAAA==",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kandinsky_-_Jaune_Rouge_Bleu.jpg/1920px-Kandinsky_-_Jaune_Rouge_Bleu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 1800
+ },
+ "kiprensky-chelishchev": {
+  "color": "#332b27",
+  "h": 1800,
+  "id": "kiprensky-chelishchev",
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQAwCdASoXABwAPt1cpUyopSOiMAgBEBuJQBmaBDvahe1NGtmgAP7ulD292fsV7fN9o96XRbbr0Nc1IJk+ptVX/bsRcbZ36/OrkAP1qdW7r6nTecWgp/9fRu+1DBDQQof0LjlEweFocjp7AAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%90.%D0%90.%D0%A7%D0%B5%D0%BB%D0%B8%D1%89%D0%B5%D0%B2%D0%B0_-_Google_Art_Project.jpg/1920px-Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%90.%D0%90.%D0%A7%D0%B5%D0%BB%D0%B8%D1%89%D0%B5%D0%B2%D0%B0_-_Google_Art_Project.jpg",
+  "w": 1448
+ },
+ "kiprensky-davydov": {
+  "color": "#d4d3d3",
+  "h": 1364,
+  "id": "kiprensky-davydov",
+  "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADQBACdASoVABwAPt1ep0yopSOiMAgBEBuJZwDPoCHfK9g8CMnNratgg+rTMCHSAAD+4nDK7CTDmLOm66kVzifhBuM1Szo1gmb5ZctStR1nB1Ysf92B1vIhmnrfTgwdt/5sF5pIJD7V7G1rUJdils9KHA25Cl7IPK5H5U5+vSze3F2wzv2SYiOV/lFp6Jk8/XCDHOxWEZVqH78OR1RiPI5icf3lwj1i7s4AAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D1%96%D0%BF%D1%80%D1%8D%D0%BD%D1%81%D0%BA%D1%96%20%D0%90.%20%D0%90.%20%D0%9F%D0%B0%D1%80%D1%82%D1%80%D1%8D%D1%82%20%D0%9F.%20%D0%A4.%20%D0%96%D0%B0%D1%9E%D1%82%D1%83%D1%85%D1%96%D0%BD%D0%B0.%201819.jpg?width=1800",
+  "w": 1000
  },
  "kiprensky-liza": {
   "color": "#65523f",
@@ -782,6 +1134,14 @@
   "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAACwBQCdASoYABwAPt1gpk6opaMiKA1REBuJZQC/OBEvsidC4HOcWf9wPfjG5QfQgFF3/frPyAAA/suQQaDO5DeeNdlLby8GXs4mrBEfFp8M73k56h3ZNJ1CLIFKtfxDYg4YeB/zSuqFDrjpX5XtZeMRZRDf1ch2pTpNQ7W2wsXbNHfx5FoBlzB71j87fyh+EI497M0tAAA=",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Alexander_Pushkin_%28Orest_Kiprensky%2C_1827%29.PNG?width=1800",
   "w": 1263
+ },
+ "kiprensky-rostopchina": {
+  "color": "#49362f",
+  "h": 1467,
+  "id": "kiprensky-rostopchina",
+  "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAABwBgCdASoXABwAPt1kp04opaOiMBgIARAbiWYAnTMPIkcr2Sfrl8kzzK2YqGlDlYlineTB+L7uz66G6AAA/vKh8FfJxWXS6t4kYCGi0570DjSyqgzxQWfugfyx2LOUF12oRFcFNkYSTSEAYuZoi9yC3nDP+oHfQkdwWaCd0DEXrOe0/2/AXMJU0Yz30HEKrhFzILNlHEBD2dXxdhtrxCy6+ue4f0siaunD8JqRje+2Oa//TyaompIVtw2wOm/OxBAbtAx99mAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20by%20Kiprensky.jpg?width=1800",
+  "w": 1197
  },
  "kiprensky-self": {
   "color": "#544234",
@@ -847,6 +1207,21 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Christ_in_the_Wilderness_-_Ivan_Kramskoy_-_Google_Cultural_Institute.jpg/3840px-Christ_in_the_Wilderness_-_Ivan_Kramskoy_-_Google_Cultural_Institute.jpg",
   "w": 1800
  },
+ "kramskoi-mermaids": {
+  "color": "#3a3832",
+  "h": 1200,
+  "id": "kramskoi-mermaids",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBQCdASocABMAPtVWokyoJKMiMAwBABqJZwDL4CHh02WlQlEvaJfiGZNSxF/vI27IAAD+6X7LuulxX1tRSfJ07b9YxQbx29chxWGFHiHmD1pUFjnPPmMtAs09JsN6X+EmueReLNxBxqtYCbRKBuo58T5mA3Xllcr/9dPBm4hVyUAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Iwan_Nikolajewitsch_Kramskoj_002.jpg/1920px-Iwan_Nikolajewitsch_Kramskoj_002.jpg",
+  "w": 1800
+ },
+ "kramskoi-saltykov": {
+  "color": "#4f4640",
+  "h": 1800,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1350
+ },
  "kramskoi-tolstoy": {
   "color": "#2e2018",
   "h": 1200,
@@ -855,12 +1230,43 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Nikolayevich_Kramskoi_-_Portrait_of_Leo_Tolstoy%2C_1873.jpg?width=1800",
   "w": 972
  },
+ "kramskoi-tretyakov": {
+  "color": "#312711",
+  "h": 1800,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1450
+ },
  "kramskoi-unknown": {
   "color": "#9c9181",
   "h": 1357,
   "id": "kramskoi-unknown",
   "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABwBQCdASocABUAPtVWpUyoJKOiMAwBABqJQAh/4CxoJ13XTswmiJZkaD+ZdrhiF9rRhIyAAP7tQOd9H12ucZxkSeW0YFeK3+sNKz7E6c7c1b1MQ8VJJVZz++5PzeqLx6Cy19JQq9aImRbMInRsy+DJGIZ+BVEKr/tYFhaH4Op0+wz/9/mjIR2pbMIPRotVtVTv6ce78L7Rl3yMaFUeKjzyTdaGye96USRiRJHXYSSxDSrgShgAAA==",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kramskoy_Portrait_of_a_Woman.jpg?width=1800",
+  "w": 1800
+ },
+ "leonardo-adoration": {
+  "color": "#815e29",
+  "h": 1779,
+  "id": "leonardo-adoration",
+  "lqip": "data:image/webp;base64,UklGRmABAABXRUJQVlA4IFQBAACwBwCdASocABwAPt1mq1EopSOiqAgBEBuJagCdMoR5n0AKxwSdywNJ2z8FRn/l7u0xl/gjp0NkUipWbcGrn9lCvxco/MoAAP7Q7rg80y0+mLqNMentmXUsaxRkWX0vTZNMdwk6pHO/PP67ULjHObOLlp+RZRuFT3U5Zqlsgb+kQIL92i7QuusgAtg4c1J+8lgAKyAgnzT5c8zpiYFiE38dvjbWr8P4BwpEDaGksqT+U3U++HWzhGPr+gQqWDKYX+oPr8uS/f/9dt6EdlwAiRChfhgNVo05diDMPfDacJ0ZwZ2mbtpbKCIIKdLKWtRtFKobTJhWa5kIobPRIM6zlnoaYeuS4AZNDLSy1y+cZjzDFrNmEOCUHRpQrPi5xfZAsBVXQAM67lBj7qYTRQTL3o8dhAOUXNn0hyHqZysvPp+SM6gKxg/4cD3exW1UpCUxyFQvD4AA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Adoration_of_the_Magi_%28Leonardo%29.jpg/3840px-Adoration_of_the_Magi_%28Leonardo%29.jpg",
+  "w": 1800
+ },
+ "leonardo-anne": {
+  "color": "#735d43",
+  "h": 1800,
+  "id": "leonardo-anne",
+  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAAAQBgCdASoVABwAPt1iq08opaQiKAqpEBuJZAC1GvI6gAdHLzdTGQZpPrS7NqZf2FuXJ9SwfKm64ZgA+TkGR7vbGfkEN2ZH35bIv5hh6Wnw1XGJlYRVI69Er3V33Kdeovk/sY8Gwv4il2WJYRXLz2WStKpVFTUTxu0Iw7wG15gmZ0xFfH613fyNJhTPSz9mQWXDI9R8Jc//tUV7V7ecuKfrL5zknavHRSDR7++Y+ApRXM4FBMFGJeEiPfRzy3MVRX6P9xQTG6GS0GGGAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Leonardo_da_Vinci_-_Virgin_and_Child_with_St_Anne_C2RMF_retouched.jpg/1920px-Leonardo_da_Vinci_-_Virgin_and_Child_with_St_Anne_C2RMF_retouched.jpg",
+  "w": 1342
+ },
+ "leonardo-annunciation": {
+  "color": "#6b5b59",
+  "h": 817,
+  "id": "leonardo-annunciation",
+  "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAABQBACdASocAA0APt1ap0yopSOiMAgBEBuJZgCdBrLbPmYpNrCbkkq8GxcAAP14LXWi0KVnrq9+4D9/4dr+X4iTOZlLCrGQBV8YIZT2lhUnJeZBgTEskV51i21b709oStuwrj1r8Te/ySzCLYC9kI2RPwrbc/+faCn5RNkeG1+TS7jUNe/V4WYCTwdi42GmB35xI5Z+ZFgeNFprFzml3+q9yyL+ZM43ZbIhSJW5fzKNfQQycJwoCAdCTgAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg/3840px-Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg",
   "w": 1800
  },
  "leonardo-ermine": {
@@ -871,6 +1277,22 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lady_with_an_Ermine_-_Leonardo_da_Vinci_%28adjusted_levels%29.jpg/3840px-Lady_with_an_Ermine_-_Leonardo_da_Vinci_%28adjusted_levels%29.jpg",
   "w": 1338
  },
+ "leonardo-john": {
+  "color": "#2f2810",
+  "h": 1800,
+  "id": "leonardo-john",
+  "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACwBACdASoWABwAPt1irU8opaSiKAqpEBuJZACsABEcTsZRhKoxMeQ4/dNtUAIkAP7w1aAHYwNyPhFDBB5JgM4jB3W/Q/hz+rLNdiy6hw27CAGzhFIzijGvXt29Hk5wO/x5qdAiDIZ2FIOjIAJcQzgaNs3McRCjIzr7tGdAAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Leonardo_da_Vinci_-_Saint_John_the_Baptist_C2RMF_retouched.jpg/3840px-Leonardo_da_Vinci_-_Saint_John_the_Baptist_C2RMF_retouched.jpg",
+  "w": 1390
+ },
+ "leonardo-last-supper": {
+  "color": "#6b5a4c",
+  "h": 900,
+  "id": "leonardo-last-supper",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBACdASocAA4APt1iqUyopiQiMAgBEBuJYwCdMoACqv7r66STsqRfFRCgAP7qK2kK5EL4mjT1ykzCpZbG3XUMFyOwxkd2MErsaWwyjbV5Pr+m3CIUptMvhR68zsjuO9Nr6mdbdQ8k1rEkz0kbZqjDJKBoeoxc8hNGqsLejfozM0JLj0h9ZRXGHBYCtZ4j8p5PB0YTYqYSuojLUAAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg/3840px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
+  "w": 1800
+ },
  "leonardo-mona": {
   "color": "#564936",
   "h": 1800,
@@ -878,6 +1300,14 @@
   "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAADQBQCdASoTABwAPt1gqE4opaOiMBgIARAbiWYAsR7ogaDjhzIavTxnY//thbw+qJdckFeXjVAAAPGTv9sUOdNhJsmJueMGOaewSLekL7T4zv3dZSjshG0tdJyGvv+AFM1FB2DvXDFC/mBUZYuDlphobV1XJwTDoybIEEcmboVbyGoRgmBBYUgBVqED81PvrCwADjgW9q0VSmE8sfLlU6lSvi86y84tbN89S57q3DyIoLbBD7ZMI9VUwz0JczE8Gm6cFEAA",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/3840px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
   "w": 1208
+ },
+ "leonardo-rocks": {
+  "color": "#554b3e",
+  "h": 1800,
+  "id": "leonardo-rocks",
+  "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAABwBgCdASoSABwAPt1eqE4opSOiMBgIARAbiWMAvln8B4Aypro4WJtLJgOuj3/n+8ORU6UvlStT2BltFCAA/uuxEsy50UXUwJPI9k3ARajVueqApK60RzdK0sOfzjGJlQ+HRpIGuwaF4yZJXchgMUujxW4Xp74pa6LWu+gbz9nt3NdKRZfO8l1uGBu63NidPOQeKOB3QjmKiaVttx+IYXr/rIcKstUO1BfiYqZ27VE96YTg8IY+D6yxgLT7Uf97q2xwZa+H3h2exQNH+AGu+NKzeQHop1XlQuYgErf+MAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg?width=1800",
+  "w": 1135
  },
  "leonardo-vitruvian": {
   "color": "#cfaf76",
@@ -893,6 +1323,38 @@
   "id": "levitan-autumn",
   "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBQCdASocABIAPt1ep06opKMiMBgIARAbiWQAnTKAAW+qNhaODxkyzRy/w296bW6PlriwAP3R/vkFsq0p0SL9PDad5cihgMey9XXBP4xDrc2jPkuZerENr6PCU2XXKNkuLP2s1y3r9AUtDXEVJWwOFvjbuppef+6H2ESpPdSmkREFATObcqtjSxxGqWySAcOgYCrivAloQGtXYqEx9by8m+H4fiw3ojH8YL4AAAA=",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Levitan_Zolotaya_Osen.jpg/3840px-Levitan_Zolotaya_Osen.jpg",
+  "w": 1800
+ },
+ "levitan-bells": {
+  "color": "#a6a088",
+  "h": 1441,
+  "id": "levitan-bells",
+  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAwBQCdASocABYAPt1eqE2opSOiKA1REBuJQBdmUAA1P1TELpMoswq2qvlkok/D2WfawAD+7UGSBN/gL/J9+tHcX6E0X7u1srRlyJZPx8F3IEZPlI5tIEqNFOQBZhUIPQqzme08xTTCJ0fQ+2eHV/xg+Wr0lrk7a4kz/P4K8vJbtfdek7ilOqq+gNoLB5kFHRYWEKlnFAAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Levitan_Evening_bells_1892.jpg/1920px-Levitan_Evening_bells_1892.jpg",
+  "w": 1800
+ },
+ "levitan-birch": {
+  "color": "#5c6149",
+  "h": 1045,
+  "id": "levitan-birch",
+  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADwBACdASocABAAPt1apkyopSOiMAgBEBuJQAqkp4CRActsyh4NC6RmDd1+ovqU/AAAzUhahgVSp/miKYPeQiPDYpE/WD7Rdx/J+/xjq1/I5UhfrL3IyQCgcmrzNLsh77KZmF+Z71Iez1RxfSF+7foJg9/MxTAboNTPfIzVuyZ3VChQRUTAf7SuYaP7hW3Wx367nDX2t0WpB+cMDhneIgEaj3wg7fZ+ax49tO279J1mJpCXLkYqAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/1885-1889_Birkenhain.jpg/1920px-1885-1889_Birkenhain.jpg",
+  "w": 1800
+ },
+ "levitan-flood": {
+  "color": "#a2a9a7",
+  "h": 1114,
+  "id": "levitan-flood",
+  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABQBQCdASocABIAPt1gqEyopaQiMAgBEBuJZwDN/CP7twyIb11gpUCKaCNNXN77nz5rxAAA/uem+nnIU6aqEJ7gbiiGMPlV1HfqoPQ7bdpADfHOrGX3iD+yLQr3QcOQhCY1qTYRImBTO8AKAi8/Furk786VyPlYkGrWAq0fGs5mWQe5NlbOOtARXldJGuVqKPsBLkCy8zct2+pezlwKilGn7gKb/ZjVVWOONizGnQ26b+4WBVuCkFkZ2ggsRzTLz9WAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Spring_flood_in_Lithuania_2010.jpg?width=1800",
+  "w": 1700
+ },
+ "levitan-lake": {
+  "color": "#7e8d8e",
+  "h": 1263,
+  "id": "levitan-lake",
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAQBQCdASocABQAPt1ep0yopSOiMAgBEBuJZACdMwNnrCGxX3XV+DeOySAUbXemJdKAAPpwxzwIkFkzYlUJM5JZtWSorrOO7CWXHc2OPqTHX+WfcmtsYjHxmxEtlE/nc1b8y/mJZS54mVPAAqpQ5x2bRiOoif5/VjDHflfLkkKzRkkh+EHkdPq1T/OUowvU4Kg80zeg7YL/JXHOpJDKjeK5YoedEO2xShw5F7wAAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Levitan_ozero28.JPG/1920px-Levitan_ozero28.JPG",
   "w": 1800
  },
  "levitan-march": {
@@ -911,6 +1373,30 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Levitan_nad_vech_pok28.jpg/1920px-Levitan_nad_vech_pok28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 1800
  },
+ "levitan-stacks": {
+  "color": "#515130",
+  "h": 283,
+  "id": "levitan-stacks",
+  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwBACdASocABEAPt1epkyopSOiMAgBEBuJZQDDNCHb4FKwn5AA1MM/QTbtCCSz9gAA/uWpgYSbEkCME1iZAAVQ1+we3VWZTHLU8dembpgj2Z7HEzDQDjk11ssUYrcTLfBUWOkNhZU8Dbn8Oj2Fbcx5pmppraAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Levitan%20-%20Autumn%20%281889%2C%20National%20Art%20Museum%20of%20Belarus%29.jpg?width=1800",
+  "w": 470
+ },
+ "levitan-wind": {
+  "color": "#988c82",
+  "h": 1350,
+  "id": "levitan-wind",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAQBQCdASocABUAPt1gokyopiMiMBgMARAbiWMAnTLCgaoEobCH8p2iHVHY4zeFB8AAAP6briuYzklQu1ft7wpapjqPUUHR4gIObEoGtY+AcyDesGF6WUYFsrThe3jygj2vpPwoQfXbejqbsE8PJaKKYVjuWm/ykXSKtXSe2NizQ7ULSfYfAj3EGlTAPjOPQAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/A_fresh_breeze_On_the_Volga_by_Isaac_Levitan_in_the_State_Tretyakov_Gallery_IMG_6306_rot.jpg/1920px-A_fresh_breeze_On_the_Volga_by_Isaac_Levitan_in_the_State_Tretyakov_Gallery_IMG_6306_rot.jpg",
+  "w": 1800
+ },
+ "magritte-empire": {
+  "color": "#647276",
+  "h": 357,
+  "id": "magritte-empire",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAAAQBQCdASoWABwAPt1mqlEopSOyKAgCQBuJQBieaVW3+AYN10Rvjfh8HfQuJEAxXUGgAP7gj2mObp0Zkgi2m52z1MeVDWKpfPJ+FnYwtQDjfBmZls3M4/OlSnWKL2rsb2eJK2fuhgKSev4iWosyHol4lKZlO/P2f9kP9HgMSLV1dti6xjNBErI7cWRGaR9To15cM/h6671HxlPRd9WHhdRFjvm5LzdZAaUhLdvebevqj6H6EoPHeSJ7BLBWN0v56n5iAAAA",
+  "source": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Empire_of_Light_Belgium.jpg",
+  "w": 279
+ },
  "magritte-golconda": {
   "color": "#939a9e",
   "h": 287,
@@ -918,6 +1404,22 @@
   "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAADQBQCdASocABYAPt1kqU+opSOiKAqpEBuJQBdggQOwIMAEcasqhPGkIVAhJ09o6r/UmJrphdJAAP3PXOGZgTIEfJ7lsonR6ANm7gaHkyCtaMDhsol1Cji+AXuwXxgUDyG1rBKtgQEdWtZfpntCsgi3DeV0Lk2PMGC8fO0ckf2viUVG2IN7v5Azd1/XjyjrmsmoIfqqNwxCRM7TQ5uinh3iVyX38iaMm0DIStmf1IqRJs2TeOIcFoPylXQrSSyNOuCMCFDDIaX3JbMz5FY3O21QYtnL6g1RNzYic4sVokFcuVRBQ7g4p7tWUQcSdna0lbTJB4AA",
   "source": "https://upload.wikimedia.org/wikipedia/en/7/71/Golconde.jpg",
   "w": 358
+ },
+ "magritte-jockey": {
+  "color": "#9aa7b8",
+  "h": 400,
+  "id": "magritte-jockey",
+  "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAAAwBgCdASoSABwAPt1kqU+opaOiKAqpEBuJQBOmWSQZ8/+N4AO+sW664dSxjtJEUrMOuR0ZQVZI8XuQAP7U/Ce7glhrh/I5xFLVpbzXZ9CX6iRspmrLYzVUy0KWw5yonKr0kMkaUYSSJ/vptGizVShZ1voeqKXArFBtwk28wUlD/FTMHCmf7mz2c8uaxyRxldUNtEPD1sRrioJMcqHg14mdXKBWX0dxy6QINnUlY5Avpzb9eXv41MLjFAaaZJRMWcG3vJthP3YyrzhRkAAAAA==",
+  "source": "https://upload.wikimedia.org/wikipedia/en/b/b0/Rene_Magritte_-_The_Castle_of_the_Pyrenees.jpg",
+  "w": 258
+ },
+ "magritte-redmodel": {
+  "color": "#645c36",
+  "h": 200,
+  "id": "magritte-redmodel",
+  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAADwBQCdASocABYAPtVaokyoJSMiMAwBABqJbACdMt686B64KnX1g19lN2GhnHc7uTpmAVp+ZYPCAAD333RBqbFfuDRcu9HFVX2JZncfkt3dm3IdgS+DJ0j6cwJaiF2aCqrMZ079o1v5IyU4zjxOLqHfcD9io+vv4u5IzPgeOllnQwvu5BwShww/QMZf1vcJJHDL/B3nE+bUvTLuggeIPI+11f8beI7+QUD2w8cTTTCtsrHMrIINoGWc37oXuAAA",
+  "source": "https://upload.wikimedia.org/wikipedia/en/1/10/The_Listening_Room.gif",
+  "w": 258
  },
  "magritte-son": {
   "color": "#82868c",
@@ -943,6 +1445,22 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg?width=1800",
   "w": 1718
  },
+ "malevich-circle": {
+  "color": "#b3a395",
+  "h": 1260,
+  "id": "malevich-circle",
+  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACwBACdASocABQAPtFOokyoJCMiN/qoAQAaCWUAyJghyJipbOlChN+YzA0UpXAAAP7rTgzPE1gW/PSE+zkHi2pqv3dLejMcvwdvoxp+L3BlM9qPIvGG0pGMFxt1AHl2qO7ko2N8zAVK7QL5++8PvGDwc5N2mjby+aw+S/CGfxalh9JIVQbO+tr2ggE9MhkvlyRXqfmoRzAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Malevich%27s_black_suprematist_paintings_%28GRM%29_by_shakko_01.jpg/1920px-Malevich%27s_black_suprematist_paintings_%28GRM%29_by_shakko_01.jpg",
+  "w": 1800
+ },
+ "malevich-englishman": {
+  "color": "#6d6657",
+  "h": 850,
+  "id": "malevich-englishman",
+  "lqip": "data:image/webp;base64,UklGRjwBAABXRUJQVlA4IDABAAAwBwCdASoSABwAPt1eqU6opKOiMBgIARAbiWQAnTKEtA9khKouwb4Gk1aQDFH1ScqDxxD6hVxyioCO6/OT3RAYyMAA/rePdmPI1YB+JQ1E6jDM/3XesdnPyIjBvYqEwvBC45d06CLv/TxOnL/dtbpfrtzsLcOt0Qhl4559dTifEzVouybRM/RGzRjJfUw7CyC+Pf+Y1X1A13r+a5Teh3HRxe5MyzhVUs+8mpWAA/3YnG0zM4grdNoNPaNRHZIVy0QoVWtAsbMx3cW00GpmAPTg+XdcCK0Y3hc2JLt9+6YvWiDZUZxW9BhHXMCxwSlcJKMs//9iWvr8YhFKsaYORIwNXUWRHW24XzN4Kv4RBecE/1+s0Z5IjRZbHuDEdHTjKLQPD0ori21IeNeOEAIUUAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/An_Englishman_in_Moscow%2C_by_Kazimir_Malevich.jpg?width=1800",
+  "w": 546
+ },
  "malevich-red": {
   "color": "#e0866c",
   "h": 700,
@@ -958,6 +1476,14 @@
   "lqip": "data:image/webp;base64,UklGRk4BAABXRUJQVlA4IEIBAAAQBwCdASoWABwAPt1YpEyopKMiMAgBEBuJbACdMwxPBbUZdysrjOoeD8LbOiTNqsOMNbvC0wBv+4Xain9j7n0SAAD+6GdPUI9Rudrt7IVrgfrdAbCRkf0KbUw8rxLj7F/sH8finnjSikvjqRv+BurBXg9MdJ9GAB2Azqtfi36QrsGGmnVDBsyFOZVgb9gknOY6RkYGetD0NeVzgyiebH9QNuNU3+jTBJN62XwW9xbeBiPPZ/Tb7BeYDR0H2nMa9v+6wuwwkywO/Dc3X+yjYHk9oHP5RsaIXhittCsed+qwR2LhqQqZjPDvJ7lZowCTTTapyznf7L7V7N6mQESuzli41/IFo4zzH5sCNtQWdsYgmszTU6DnR+OKRiJJd65ICVnFvWw8HLOxoYY1baO9R/OXgi0E3TsRrdLwTi7910n2AAAA",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Suprematist_Composition_-_Kazimir_Malevich.jpg?width=1800",
   "w": 1441
+ },
+ "malevich-white": {
+  "color": "#d7d2c1",
+  "h": 1800,
+  "id": "malevich-white",
+  "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAwCdASocABwAPt1mq1ErpSOiqAgBcBuJZwC7M1XCNPStE6wAAP7u+PI5GNjtAau3yuMRC5HFTzo7NStThbBjcmOZAAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/White_on_White_%28Malevich%2C_1918%29.png?width=1800",
+  "w": 1800
  },
  "manet-dejeuner": {
   "color": "#43412e",
@@ -1007,6 +1533,14 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Masaccio%2C_trinit%C3%A0.jpg?width=1800",
   "w": 893
  },
+ "matisse-blue": {
+  "color": "#71796e",
+  "h": 1183,
+  "id": "matisse-blue",
+  "lqip": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAADQBQCdASocABIAPt1kqk+opaOiKAqpEBuJQBdgZc10kJwkpqYCRiZvFBsngEnuoOK0k6i6us4AAP6ogRrVeojnzGAh6gRHh2z6Goc+biEpk4L2F5E3Tj1PTWd9enKhxJDtZ0ZymbGxZhVsGnq8h/HmQaiPQF5CLXDprQpcPqRGRYGh0Ygt3DcjwnZXY5xZ2PZGsYJ5JOiD5kF7RVCHGX0mBrMLIVG4LjTsczKGvWKKFuI9TY2XNr7GYn9uSQmbCp1u10IF9hqb4g1zuvx3TbdU8XxQ3QKk7gJiekTxhieeRRVKQAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Matisse_Souvenir_de_Biskra.jpg?width=1800",
+  "w": 1800
+ },
  "matisse-dance": {
   "color": "#666875",
   "h": 1208,
@@ -1023,6 +1557,14 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Matisse_-_Green_Line.jpeg?width=1800",
   "w": 1441
  },
+ "matisse-joy": {
+  "color": "#ad9574",
+  "h": 784,
+  "id": "matisse-joy",
+  "lqip": "data:image/webp;base64,UklGRgYBAABXRUJQVlA4IPoAAABQBgCdASocABQAPt1gqE4opaOiMBgIARAbiWwAnTKDOiyjJOvnp5BpLerqFX9PywZeH9igFWF7C8waAADJ5QQazI8dG2UuMk5msYCM691XuhreHlMUY25dsB+ZiWDT5+mJTuK+fmyzZmZiomrQYvHRd/HxSmlUdZVzbWvoWwvXD/ZZoXvFZuKEFY0bnDnLDHWyLpjRZwkbJ2Z7yQsQ8+UqfVxOQxYBQR1TIHPFgpwcX9EWFmbDIO/VGynMpwiJlGzBPKDxY/Q6EJ3N5YGaDmOLBaqhHE2Cvhij7VpYv3+S11V6eY/BezYDZu7/xbHvKdtvsIaNGgQ2gAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonheur_Matisse.jpg?width=1800",
+  "w": 1088
+ },
  "matisse-music": {
   "color": "#535a61",
   "h": 575,
@@ -1030,6 +1572,14 @@
   "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAwBgCdASocABMAPt1epUyopaOiMBgMARAbiWwAuzNY7JGIAIBEpNxK2GzHwvtNN1epu+eYRkndg3qgAP7kJVX8fbeSHOJuXabvGhZNpfAF0SgDXzE5rH+zIsxn+bbAFfn7RCv4CpsxTuPNai/1UkczcYP41mBfvwGwPVzpaDdmaixiQ8kVAI2ez6DmXmXER17lApsgAAA=",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Matisse_-_Music.jpg?width=1800",
   "w": 859
+ },
+ "matisse-redroom": {
+  "color": "#793544",
+  "h": 1484,
+  "id": "matisse-redroom",
+  "lqip": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAADQBQCdASocABcAPt1mp1AopaMiqAqpEBuJbAC7MuI1VYcgIZaelTCtf/vUwogad5g3vLbL0tIAAP6ljobpeAV66C+iSEfFdZmn/NBKnmx8xukmTc7jGrBIEWkBNXUgHBsqwuI+sC+A+MTc7h2bLFPGGBS7KAirJM0HwsbXwBgTThs7BnIyPMsXRD01C0iEGpg0v2luPaeQn8CjMXtzHLUgBSyNCeebTFF1+m7lDFyO+J3QtW95HLFBnpfQtFtsnEWLAHYw2APMHVYs2NdUxW48wMMc//Cc2GxqzFqvOFSEmamysSCmmLlhid3iR5rrE1NHsDtVK4eeIIgy/0UiKsuR6/vc02OTd5qmMAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Henri_Matisse_-_The_Dessert%2C_Harmony_in_Red_%28The_Red_Room%29_1908.jpg/1920px-Henri_Matisse_-_The_Dessert%2C_Harmony_in_Red_%28The_Red_Room%29_1908.jpg",
+  "w": 1800
  },
  "michelangelo-adam": {
   "color": "#a39378",
@@ -1039,6 +1589,22 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg?width=1800",
   "w": 1800
  },
+ "michelangelo-cumaean": {
+  "color": "#706236",
+  "h": 600,
+  "id": "michelangelo-cumaean",
+  "lqip": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAACwBgCdASocABwAPt1ep04opSOiKA1REBuJbACdL7EmIqM5YFU0G8pRnZUroPZVt121C89citKsSJBU1zPAAAD+9CUSfkT2jhsYONz6KOS4y0EPBzb8QbiwV4cJoYT9WbYhwN93cdNVtZPh+5ETXKyJm0QEL2gTPK26l13EkMfpVb9vGN35P3ZunHawLcjfI7lEUsp1mtbUdi6/bQQkY7M60ZNIbA+bCYjCxDDd9e6IuMl94H32/Rm5gVHWkRZ+4KWW61vVSXPUqqNQW/r9dnz6xggwzivlq+dAOyDiD/uyY0K2YINVg9n5PMrYpeQAAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/INC-1813-r_%D0%90%D1%83%D1%80%D0%B5%D1%83%D1%81_%D0%BE%D0%BA._43_%D0%B3._%D0%B4%D0%BE_%D0%BD._%D1%8D._%D0%9C%D0%BE%D0%BD%D0%B5%D1%82%D0%B0%D1%80%D0%B8%D0%B8_%D0%9E%D0%BA%D1%82%D0%B0%D0%B2%D0%B8%D0%B0%D0%BD_%D0%9B%D1%8E%D1%86%D0%B8%D0%B9_%D0%A6%D0%B5%D1%81%D1%82%D0%B8%D0%B9_%D0%B8_%D0%93%D0%B0%D0%B9_%D0%9D%D0%BE%D1%80%D0%B1%D0%B0%D0%BD_%28%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81%29.png?width=1800",
+  "w": 600
+ },
+ "michelangelo-delphic": {
+  "color": "#9b8363",
+  "h": 1800,
+  "id": "michelangelo-delphic",
+  "lqip": "data:image/webp;base64,UklGRgoBAABXRUJQVlA4IP4AAADwBQCdASoUABwAPt1kp02opaOiMBgIARAbiWgAnTLfJbgLxIaBrAIt8IxpLvgghC1FwEi7PJaVlgDiSQYcZtsMjQn/q+aC8hHdl7ECj2LXkSmFN4HszoksgL5PbNeiL/dUcs71z/nrmPT7llfmML3ZQTL256FwZadRQXWOJvKt8/VBYiVWNti50VrmY25FoSGcOFyy8d77pxOu1wDFkZwC3uQTR2332huWPHGH+q8jVaHC7Q5dvlSi87A2Lm2CVEBBDE9A4L4n5H+N79umauw6yG0ESGo4LXvUNcNJDQqJXELIlHzTNKQPer/W7V0s6ebVmBMQlsGR5/faGAKAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_Delphic_Sybil_cropped.jpg?width=1800",
+  "w": 1307
+ },
  "michelangelo-fall": {
   "color": "#7a685d",
   "h": 770,
@@ -1047,6 +1613,30 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%2C%20Fall%20and%20Expulsion%20from%20Garden%20of%20Eden%2000.jpg?width=1800",
   "w": 1758
  },
+ "michelangelo-isaiah": {
+  "color": "#88715c",
+  "h": 1800,
+  "id": "michelangelo-isaiah",
+  "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAAAQBQCdASoTABwAPt1iq08opaQiKAqpEBuJYwC06BBWGuoJfrQfacF8iwc4Dq3h8piAAP24CFKBNIaHIQo3f7ZNTrdzUO1ff5brm6u33lfZWpxLfyJkidFNJKlWXlcG0RN721tiFg/M7DDzxQZrv1ij01SFaSj0W1/xFNIDL9wbaTQW50bARj2T8sqxBQ+oeuD1j3k1NlceNXv6mEqovYJRDJy48UF7pplXWb83tcQwrdXsV7CSJU3gu5DHcQEP3zgy6TL6AAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/%27Isaiah_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU36.jpg/1920px-%27Isaiah_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU36.jpg",
+  "w": 1200
+ },
+ "michelangelo-jeremiah": {
+  "color": "#988e7d",
+  "h": 1800,
+  "id": "michelangelo-jeremiah",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACwBQCdASoVABwAPt1ipk4opaMiMBgIARAbiWcAwOAIAKV3aF66+4+P9r99q1O7dC4TpmtH/QAA/K+2tv7pw7npjbdeRjuOqOXM5G6M1fhJuANBN1eN9Zz3AUoFPschm2/bCkGpI/5DMD6RS3n0fV6+z39NXTschezOjKfIF7yoe1DvRlmZaPK47/OboOEtDdgwFMn9MceeQ26KqEeo/Kl347WdP5p8oSjdf6xwvZOpRtQA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/The_Prophet_Jeremiah%2C_from_the_series_of_Prophets_and_Sibyls_in_the_Sistine_Chapel_MET_DP821565.jpg/1920px-The_Prophet_Jeremiah%2C_from_the_series_of_Prophets_and_Sibyls_in_the_Sistine_Chapel_MET_DP821565.jpg",
+  "w": 1370
+ },
+ "michelangelo-last-judgment": {
+  "color": "#7a7878",
+  "h": 1800,
+  "id": "michelangelo-last-judgment",
+  "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAADQBgCdASoZABwAPt1iqk8opaOiKAqpEBuJQBfPXnX/zwBlAw3bRAWWRdisvkcE05vgv7yKQBEdNTwf7EhxZwAA/hTBjbdw6oSnMjc4ezaTJ/HyteyJey3HgQe5agGtkAPmgPuJyUQ9gEkEDmkWLR2bQDuCMyyfOnYNxLc4ppzOoWtvQZ1dhULTW4ccvPXhSDIew5K7NNkGRV1vKiQM2kEvl9EsAh9EkpEieJP7bThJoXuT6fAZji0LHIsCL8U97LF7Y8zPpleLlshArLK8sbUIGCSsCb9ewz7wKoEmGU4FigDpM1j1qj3HMwtUXgRvkVzzSg9s5fleWFhbWqaOzb4Z+WSk4AAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Last_Judgement_%28Michelangelo%29.jpg/3840px-Last_Judgement_%28Michelangelo%29.jpg",
+  "w": 1634
+ },
  "michelangelo-libyan": {
   "color": "#81735d",
   "h": 1800,
@@ -1054,6 +1644,14 @@
   "lqip": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAAAwBgCdASoTABwAPt1kp02opiOiMBgIARAbiWIAnTNkL0E0eFArrpoWSrToEDEMXcgwn3aUhHPhLrgAAP59/MUWeucvynBdHUhhfBmASHg4tt6GanAcjCu0qmZhFwphx3Goz/tk8ZTpMci8VQmHywvB9h1PkzL0RzlsfqqKmlpq8yluN24YrjIBKzhPESeXB5TECG89YQJlff2qjTI75qJ7puww4IWNJevC3fU/KRmEfeK1SAMSSEVVLfYInu4VNdlxm3Zo03BXXepredwEF69hvTrFGUYqKAhMeJyXaR1le5Q9Wavf4/StKSYdn3V3C5ioWTEBHPAAAA==",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Sibila_L%C3%ADbica.jpg?width=1800",
   "w": 1202
+ },
+ "michelangelo-saul": {
+  "color": "#766853",
+  "h": 1441,
+  "id": "michelangelo-saul",
+  "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAAAwBQCdASocABYAPt1cqU6opKOiMBgIARAbiWYArCD/Q7gRgF9X0QYAjc/t/MNe4Z+vAAD9Trb6h5DWlxuiw1LFI0hxSXBivgOPvEyw3LuwBZThvCRT83hf2pvKYoI+0hsWD6SBrHYOa12vrkNoN+WkVxoIz/h8klM9y4WOV3UGrpC3DlCwAlgFfJ1RmW8McxhVtfZ8tV7cuZeHEeYofKcgDfgJPICqLK5kLqFT+hJqh6HLGvQ5L9Cxvpd0t49xnP291BbDi/GKGAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%2C_conversione_di_saulo%2C_1542-45%2C_02.jpg?width=1800",
+  "w": 1800
  },
  "millet-angelus": {
   "color": "#554c3a",
@@ -1101,6 +1699,30 @@
   "id": "monet-meules",
   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACQBACdASocABEAPt1gp0yopaOiMAgBEBuJYwC7IQE+YAsQHH4ZM/hUNPV9FCAA/q70iKkxhf/+cfGy0W6T6rdvMxFWFIjht6KnHoUmW04CkkSsxMuciogPDAcpdtFyYJX91s5MuPqOgriRXy6iOnZNLWVSJnbueGMdnLOAAAA=",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg?width=1800",
+  "w": 1800
+ },
+ "monet-poppies": {
+  "color": "#b5a997",
+  "h": 1163,
+  "id": "monet-poppies",
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADQBACdASocABIAPt1kp02opaOiMBgIARAbiWMArAARXCdA93kV5Gyf794Hzn+aqAD+w9h+v2Lmguod51xZQrpHAFYVmgkVtUSU+uKZewi6DRR5zz0HDp29A20hNAwds7hhj45Rv7OsQ2Y8OrIOkbkCwaGEbM0E+e0DRc9VtG37mt7NvGA6gAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Monet%2C_Claude_-_Poppy_Field.jpg/1920px-Monet%2C_Claude_-_Poppy_Field.jpg",
+  "w": 1800
+ },
+ "monet-rouen": {
+  "color": "#876c66",
+  "h": 874,
+  "id": "monet-rouen",
+  "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAAAwBQCdASoSABwAPt1gqE4opaOiMBgIARAbiWMAnTLQwSlGy1TcCXxJ1Y50VZX0iOQDwAD+hmBAmOSt/fgfWvGHFUUGE1uFCREZHb7kmNn0rQv/UWvy/PmDIbU7xEgun+hB0HS4xHqBG/TqC4mzo4EolDaPS6gpIqNUR+SRouAj6HIZRhXOFe1xqYQnsqppkYrLHVQjLbCv5OqYs+29CgVgsyKynNZD766Ib4UCcjZhHAz1ZEJC8YcGGkhymz6FUH5SVggrN8kAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/RouenCathedral_Monet_1894.jpg?width=1800",
+  "w": 559
+ },
+ "monet-stlazare": {
+  "color": "#6d6862",
+  "h": 1339,
+  "id": "monet-stlazare",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACQBQCdASocABUAPt1cp06opKMiMBgIARAbiWUAuwAKqVDezsPu3HcX+nLRTKIjITmQCu6+AAD+gg1MQiveOG9g3BFkdnpUqTYY8Auv4f1Q1J1+r6KkZTQlA8I/KdZp13K2vAyIUcK/957MMbqAgrvtnPDefd43OlPM3qU1fHKZ/04bTDyo5AETfQ+soQ17yR4yUYYkOVAM4NQ2kwAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Claude_Monet_-_The_Saint-Lazare_Station_-_Google_Art_Project.jpg/1920px-Claude_Monet_-_The_Saint-Lazare_Station_-_Google_Art_Project.jpg",
   "w": 1800
  },
  "morisot-cradle": {
@@ -1159,6 +1781,21 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Four_Seasons_by_Alfons_Mucha%2C_circa_1897.jpg/1920px-Four_Seasons_by_Alfons_Mucha%2C_circa_1897.jpg",
   "w": 1800
  },
+ "perov-birdcatcher": {
+  "color": "#41392d",
+  "h": 1201,
+  "id": "perov-birdcatcher",
+  "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABQBQCdASocABMAPt1kqE2opaOiMBgIARAbiWUAtOssAJ7wifSiNxipQ0ZUJ0h2YnoLSBAA/vKyuavFJsbi9Dv4xEzSK27mJBmKozRaZbq7hlMUrGrY9XwDYy3kTu0ZuAz6F37AMaBHEc1DXS7eOWQdpB4dP6kbTuLfXs4rBwtz5/DbpgkLChonoOEXyTFF5JP/hYphfIaYlx6hEEXdO7z5AAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Perov_Pticelov.jpg/1920px-Perov_Pticelov.jpg",
+  "w": 1800
+ },
+ "perov-fisherman": {
+  "color": "#565a4f",
+  "h": 1200,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 911
+ },
  "perov-hunters": {
   "color": "#887052",
   "h": 1172,
@@ -1166,6 +1803,13 @@
   "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACQBQCdASocABIAPt1iqk8opSOiKAqpEBuJQBOgAfB0muuJ07EHVC3uBU+Lz3yaY1nrXx7/AAD+3/aeq0ejRcznamWJt8jgPi2qKRbPCl+KWGU1QonGgXE1kHUReXgWahth3+Y7/+MWnhYHY9vdHPRI59XMpOels+rHrEERGyDyNKfYFN7k3YtB8xVIR0FEFc6zUNS5A7Xx1diqIMm8h2Ro1WnVAPh3L6b/ieJJZPyP/dCeGHgAAA==",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Wassili_Grigorjewitsch_Perow_-_Hunters_resting.jpg/1920px-Wassili_Grigorjewitsch_Perow_-_Hunters_resting.jpg",
   "w": 1800
+ },
+ "perov-ostrovsky": {
+  "color": "#463e35",
+  "h": 1800,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1377
  },
  "perov-procession": {
   "color": "#5d5347",
@@ -1183,6 +1827,50 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%D0%A2%D1%80%D0%BE%D0%B9%D0%BA%D0%B0_-_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%9F%D0%B5%D1%80%D0%BE%D0%B2_%281866%29.jpg/1920px-%D0%A2%D1%80%D0%BE%D0%B9%D0%BA%D0%B0_-_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%9F%D0%B5%D1%80%D0%BE%D0%B2_%281866%29.jpg",
   "w": 1800
  },
+ "petrov-commissar": {
+  "color": "#607869",
+  "h": 940,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1200
+ },
+ "petrov-mother": {
+  "color": "#806242",
+  "h": 1637,
+  "id": "petrov-mother",
+  "lqip": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAABQBwCdASocABkAPt1kp02opiOiMBgIARAbiWwAnTKEdeCuLCQNbZi7QN53AU1w1OzBXdwPxwqjsEfrF9jDfllwCxTAAP4/kKp9wzj4Q0PLbFkhPSCU/aQ92/chB+WHdfUScAuOnmQMT9OV2Hh9ifhBhFzLkTM0qbjoQy1Ngt13ThTV5XxbCqKaoe+CvOfX3ns7+b7rE0zM+TysjaKedRNKzbUXgNzqyQMDDfZn8S684t/w6EA+iuUdwYKviDx6Hb2YTc109jiY1jJHKc9h4F3WtoF3T00uBC2sKeLzEjsL89FCdQJJ7LnxRIGoeOgj2EIXZXYijMrk4KoPIO6g3j864AAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuzma%20Petrov-Vodkin%20-%20The%20Mother%20of%20God%20of%20Tenderness%20Towards%20Evil%20Hearts%20-%20Google%20Art%20Project.jpg?width=1800",
+  "w": 1800
+ },
+ "petrov-petrograd": {
+  "color": "#847988",
+  "h": 1367,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
+ "petrov-red": {
+  "color": "#7a4d3b",
+  "h": 1471,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1672
+ },
+ "petrov-self": {
+  "color": "#5c332d",
+  "h": 1800,
+  "id": "petrov-self",
+  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACQBQCdASoWABwAPt1mrFEopSQiqAgBEBuJagCxHy/BfsFRmJJO/pWre7+Rlxui1m+fYrOcAAD+5Eva0CaUIBD2JA6XwSZjPRt5HgyfQyHHhxuk8ySyJaHW/Wu4C1NMQFfiwiCljpByKJzJTKPBrjrL6tYaUrMn/0RmZtcje1yht/4z+yiD/fyWGv4HvBw0YFtwv/ijH4uepJn28F8Zyo7lP/YcxUrNVz6C34ly2Zn8jKIaUc4y3OU7fV+XQAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Joseph_Ducreux_%28French%29_-_Self-Portrait%2C_Yawning_-_Google_Art_Project.jpg/1920px-Joseph_Ducreux_%28French%29_-_Self-Portrait%2C_Yawning_-_Google_Art_Project.jpg",
+  "w": 1384
+ },
+ "petrov-still": {
+  "color": "#ad8773",
+  "h": 1353,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
  "picasso-demoiselles": {
   "color": "#ac8a82",
   "h": 1800,
@@ -1191,6 +1879,20 @@
   "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4c/Les_Demoiselles_d%27Avignon.jpg/3840px-Les_Demoiselles_d%27Avignon.jpg",
   "w": 1738
  },
+ "picasso-girl-ball": {
+  "color": "#887e6d",
+  "h": 1800,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1138
+ },
+ "picasso-girl-mandolin": {
+  "color": "#948b7f",
+  "h": 1770,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1280
+ },
  "picasso-guernica": {
   "color": "#898989",
   "h": 211,
@@ -1198,6 +1900,20 @@
   "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABwBACdASocAA0APt1cpkyopSOiMAgBEBuJaQAEQj8iBlOnFjBRegacjf/YAAD9eJJ2MljPZfJs0abFPLCvDs3fOTOJubrSdA/+AhI7TlFU/crPV1CwVdtsYPonLcYxfQRPRq2ZTRKgx+puS6nrvaih71gmmeasshn+KBncrm+ZTU3EJnabukwOVNUe1tRBkkiTYo1HlffLSJeSTrVBhmEtahaoOMGzwxZX6PJ/8ktsJONutnnfsJMmQ/iwFEiZiis5rbAA",
   "source": "https://upload.wikimedia.org/wikipedia/en/7/74/PicassoGuernica.jpg",
   "w": 464
+ },
+ "picasso-old-guitarist": {
+  "color": "#31464a",
+  "h": 1800,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1208
+ },
+ "picasso-three-musicians": {
+  "color": "#43362e",
+  "h": 1620,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
  },
  "picasso-vollard": {
   "color": "#666059",
@@ -1230,6 +1946,50 @@
   "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABwBQCdASocABcAPt1cpU0opSOiMAgBEBuJQBdmarhbG12IgGqBRbILW3xSypd3uLJPfpdMAN+/CYLm1h+gugc1Vv8AoACjO8eQIMUTv+lVYJTDKw0yNpCsUyGwtYoP75tL0hv2+fHu0fJhCJqaZnCmnEXU57iemCpWHOACU4ar9UIitwrKj/PDzwPGgyFC9Pg8UIEWUMmK7tC8uVdFYg3m5AAAAA==",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Red%20roofs%2C%20corner%20of%20a%20village%2C%20winter%20-%20Google%20Art%20Project.jpg?width=1800",
   "w": 1800
+ },
+ "polenov-autumn": {
+  "color": "#725d46",
+  "h": 1083,
+  "id": "polenov-autumn",
+  "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACwBACdASocABEAPt1apEyopSOiMAgBEBuJQBOmUABsuOF7mgXf/YEE7jzjrMoAAPkSsF3UdnFWFY4OASt7fJFICM/lU21Nssm6+9yDT8Ky+nNtxh52CdRIzuGa5vhNnQtJXsphz13n7haNCi+6WQNrDLTjYxJOdcBlFKXhCdlq6ocEsGKxn+KaCTg505epLz4/i+T8cNkBMxnxuzBoN5VPFODtG4UoBYAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Osen_v_Abramcevo_by_Vasiliy_Polenov.jpg/1920px-Osen_v_Abramcevo_by_Vasiliy_Polenov.jpg",
+  "w": 1800
+ },
+ "polenov-christ": {
+  "color": "#615a46",
+  "h": 973,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
+ "polenov-garden": {
+  "color": "#82806d",
+  "h": 1598,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
+ "polenov-moscow": {
+  "color": "#989271",
+  "h": 1484,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
+ "polenov-pond": {
+  "color": "#69673d",
+  "h": 1162,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
+ "polenov-pond-abramtsevo": {
+  "color": "#787150",
+  "h": 689,
+  "id": "polenov-pond-abramtsevo",
+  "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAADQBQCdASocABMAPt1aqU6opKOiMBgIARAbiWwAnTLQ5cQMuS7huuUd+fMF+P8V9aKdGBwOadzwAP635H+Q8eSquThdESRhbX7iBJGzpEfE3XdpR+OzQ227QTquORnfe9XV78ZwPxonvVCpl1sh0s4h5iRi3KnRpMCP/MW0m+o7+Hf8Qig8xL1bFtJDBoj0ZWx2EKCy1GDz8X6cKkAT6qYYDbBLCQ6p6w85d0YbgbRQvGIvtSO8v7Uv7Cu7Yng6tMj6TxB2qZ+UrvAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92._%D0%94._%D0%9F%D0%BE%D0%BB%D0%B5%D0%BD%D0%BE%D0%B2._%D0%9F%D1%80%D1%83%D0%B4_%D0%B2_%D0%90%D0%B1%D1%80%D0%B0%D0%BC%D1%86%D0%B5%D0%B2%D0%B5._1883.jpg?width=1800",
+  "w": 1024
  },
  "pollock-autumn": {
   "color": "#93816a",
@@ -1311,6 +2071,38 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/RAFAEL_-_Madonna_Sixtina_%28Gem%C3%A4ldegalerie_Alter_Meister%2C_Dresden%2C_1513-14._%C3%93leo_sobre_lienzo%2C_265_x_196_cm%29.jpg?width=1800",
   "w": 1313
  },
+ "rembrandt-anatomy": {
+  "color": "#33291f",
+  "h": 1356,
+  "id": "rembrandt-anatomy",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAABwBQCdASocABUAPt1orVEopaQiqAgBEBuJQBYdsY7LjLnyGRnV/0v+9SKrXwtLpHVG2KwAAP7w36+UGX7BjLdDeIbOy9E/0gV/Zq98PDx1BjbR47tYug1eQqPxUbBI5r7C6nz1bmtoEuUQ9wtMPQXgpCHsEOw2V9Hc3HDdP+WMbhBC0NBE3el7MwIOtPnlKvbObbnuR6SdVdX189OkjF042vXNa7RzEkJxHA3VKH1QbAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg/3840px-Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg",
+  "w": 1800
+ },
+ "rembrandt-bathsheba": {
+  "color": "#473b35",
+  "h": 1800,
+  "id": "rembrandt-bathsheba",
+  "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAAAQBgCdASocABwAPsVMnkynpCKiN+gA8BiJZACo9YzTKrLXOMx3flTA/kxlK0XJh3Pv1627GtbTfwAA/v4V7nef7Br2zLFFXWbRFDJ6NYRoXKLRp1igFsHkxrnIMS1d9HVpsyf/29FaclE/IqL1byOsSuegwEKkkMSdX1t9IRbQU5vDfyhuAeSmwGgw4Stvx/8TCum0ldJj4X6jSJlX1mrI+cxlXLm5viUe3Q+ZkTNcq6kLS98KJc9gf4mZqHVFth99Hw/Be3GeKG0O3pwpODEsnGdJHE87OmvdnX5RcQAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_016.jpg?width=1800",
+  "w": 1795
+ },
+ "rembrandt-danae": {
+  "color": "#6c4d31",
+  "h": 1621,
+  "id": "rembrandt-danae",
+  "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADwBQCdASocABkAPt1eqU4opKOiMBgIARAbiWgAnTNkAYosoFimFHjZzfcURryUrc1JV9VE97HK0AD+2X+k6Q6mW3KsOI3i7noYNXBP/Xbx28DRKI3Qdi0fpH99LvFpvt/Vo5DDXq6DgunRXRubvh9Erhh3VdTvq4Q12U/Hvbqusz2sucGqe8875+HBy6bgYjHmZ89bLF8vuum8okApFO8h969tFXU0UnN4HtXgka+27MP8j9PjNUz98taLcI+x5k5A/DZS9kHb08K+03QMmAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz._van_Rijn_026.jpg?width=1800",
+  "w": 1800
+ },
+ "rembrandt-emmaus": {
+  "color": "#39250b",
+  "h": 1800,
+  "id": "rembrandt-emmaus",
+  "lqip": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAADwBQCdASobABwAPt1apUyopSOiMAgBEBuJQBYj5ohWIXgOJ2iIf5kPaGiBaq3rcm830OJJ1qThgAD+ztLDC+uInXozD4zG/EFSQSa2Pa08uW685/O5bI3idv8HQacFRPiYcjuYnkt/MffyW01vwagReM5QqgFcEqkWwZuVa2NTzPBTu5uLds1tKrQ1IUfIs9Co2VogvF4Qh4+YE4eL/cLm5TqfluNzA1pZ6QBg18GCQJMrQWDiaSFshI2B2aPi7trMp4gmlB8lQLcV35uPtHVkt3bBnlee+QmnUGvdQ74igLZbU4QAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_The_Supper_at_Emmaus.jpg?width=1800",
+  "w": 1737
+ },
  "rembrandt-nightwatch": {
   "color": "#342510",
   "h": 1464,
@@ -1327,6 +2119,14 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg/3840px-Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
   "w": 1379
  },
+ "rembrandt-samson": {
+  "color": "#352a20",
+  "h": 1235,
+  "id": "rembrandt-samson",
+  "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABQBQCdASocABMAPt1kqk+opaOiKAqpEBuJZAC2yywTm4SfflKvWN+kBYUnhFHIAhNulEAA/vQyybWKm5dvNTwTAWBKuU4oTuoMhthWNK0lRQFRCCXmuOw1+BmmjxthXo23y6/RawBrkwmpb/0ymvvFhSdv7UVNGu8FRzgYjJLrVLnedRNRrt2zsRveGxweTrW3NzPgyGJLNmLQJTqdbpJAAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/The_Blinding_of_Samson_%28SM_1383%29.png/3840px-The_Blinding_of_Samson_%28SM_1383%29.png",
+  "w": 1800
+ },
  "rembrandt-selfportrait": {
   "color": "#514230",
   "h": 1800,
@@ -1334,6 +2134,14 @@
   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwBACdASoXABwAPt1orFEopaQiqAgBEBuJQBYj6Fg1HCPOtCfUDstH9i7UjjOzXAAA/T+l7OKILAgMva+xe67VCkeS0DPFKay2haPQuREGnOfdjnYLK0cCoXcZGOJwePTEer+4VW79j5+xbFIIrI6KZzg/o41g8u8QRe4zxkOOmgTcrwb6vsdYE/8GuAAA",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Self-portrait_%28Kenwood%29.jpg?width=1800",
   "w": 1494
+ },
+ "rembrandt-syndics": {
+  "color": "#3e2e1e",
+  "h": 1216,
+  "id": "rembrandt-syndics",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACQBACdASocABMAPt1kqU+opaOiKAqpEBuJYwCnFA9q28EWpHEdqQQfm40Y1IAA/ukkpHJdXajfVMlix/H7iFrir1WK2QSDxJK4jo01TEWLaSViTQ9YTxF3X7Bix24kqPNXVuw9nR6tyVbJoWsR3amfYzq+AoRepJhDGkYB2PgYh2jCSRapk9vrsjZUZ0ylILlrwB5HV4SPOladJF/Opg0JU9qfOKztwAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg/3840px-Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg",
+  "w": 1800
  },
  "renoir-boating": {
   "color": "#8d7c76",
@@ -1359,6 +2167,14 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste%20Renoir%2C%20The%20Umbrellas%2C%20ca.%201881-86.jpg?width=1800",
   "w": 1144
  },
+ "repin-autumn": {
+  "color": "#848072",
+  "h": 1800,
+  "id": "repin-autumn",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACwBACdASoQABwAPt1cpkyopSOiMAgBEBuJQBOkBtcAA/6oJr/m/e1Wi1A5fCIAAP5hFRxrnOrXD77On0JEfoG4vP7tsNUJ/1RKJNwjxALT4OkAM3x7WljMQxvReSn6Ar5k+1hTriycflM+XQfa9ydm6LeNC/AAr3onlXb2BS0KI24XdO/RhRmoLFbSDb4vDhbMKTSA3DAMpVfIshAPUeEYwAf004ENrpe/adeJ2QQAHUQAAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscou%2C_galerie_Tretiakov_Bouquet_d%27automne_by_I-Repine.jpg?width=1800",
+  "w": 1053
+ },
  "repin-barge": {
   "color": "#b19e7d",
   "h": 832,
@@ -1381,6 +2197,46 @@
   "id": "repin-ivan",
   "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADwBACdASocABYAPt1eqE0opSQiKA1REBuJZADE2BBfsWGyFDt0Tk76hV+sBmKp3QAA/uNNcUG/M9nkMzeKIAXjVxfSa2+8JO38qVU3p+nQfK1R12oWSYRatGxCDgPPbBisqOSnF5UilCvbs1zFWMkmGHQ22gnFoGRwVpTTSlUuEE5+XrwCx7EyYlLzRf6OSH8OqyCdncygdakSCAA=",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Iv%C3%A1n_el_Terrible_y_su_hijo%2C_por_Ili%C3%A1_Repin.jpg?width=1800",
+  "w": 1800
+ },
+ "repin-kursk": {
+  "color": "#968a6e",
+  "h": 1112,
+  "id": "repin-kursk",
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADQBACdASocABEAPtVaokyoJSMiMAwBABqJQBdmcdhp8OC+kpRUZiZdZcC4HKT5AAD+3lxOM7Bs03iQUBF0jv5V4rDSj5OoMyu3w5TM/EtFHO8Kk3Y8GErZq3MoBPG5t9LP2Me+SAIsCEYriEpzyY1/ppFymVYFgCDTWxPMvPmFi3XtAX3bYYGruBywXTWHsZ+P07gVWE6gObwGApN4IAgA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n_de_Pascua_en_la_regi%C3%B3n_de_Kursk%2C_por_Ili%C3%A1_Repin.jpg?width=1800",
+  "w": 1800
+ },
+ "repin-mussorgsky": {
+  "color": "#7f7f84",
+  "h": 1800,
+  "id": "repin-mussorgsky",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABQBgCdASoWABwAPt1YpkyopKOiMBgMARAbiWIAnTMYAax+hg3/ttMeF5jdetFI2Vme4iiMEQ9GWgywAAD+WvrCTD7Pr1eNiJoIG3Y45KlKEQp4W7M9qUYGSZ7+Ni/0BIQ654x91u1kTW5+8CUnfn3GDHZXHtndCz0L1Td8+CHM3Lc9URQQAMWPSq7sUDiGYZEm4cecQ3IA4zVKTuPaKpEBMYRS6HJ46tgbv4VdCOH9E68EY4gcUnEADR6gpWUVaeyicqAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscou%2C_galerie_Tretiakov_Mussorgsky_by_Ilya_Repin.jpg?width=1800",
+  "w": 1436
+ },
+ "repin-sadko": {
+  "color": "#4f422a",
+  "h": 1800,
+  "id": "repin-sadko",
+  "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAwBQCdASoUABwAPt1cqU6opKOiMBgIARAbiWQAvdAQ9HjhiKtfVuhh619RkgXMYnffAAD+7GwsH1/WCtc+vtkABqkO7bkbBTmRaIuUU8gURSV4dpDcTN+oPiemd75PO3rD/zo4KKhH6J3u1uFtAvExbSp3ZRI33nD1u30aI2DrMrSP0qHPZY774chrVaZQyIiVE1pXR2htCtYsDbduLVp/EAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ilya_Repin_-_Sadko_-_Google_Art_Project_levels_adjustment_2.jpg/3840px-Ilya_Repin_-_Sadko_-_Google_Art_Project_levels_adjustment_2.jpg",
+  "w": 1279
+ },
+ "repin-tolstoy": {
+  "color": "#5f6553",
+  "h": 1711,
+  "id": "repin-tolstoy",
+  "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAABQBQCdASoUABwAPt1cpkyopSOiMAgBEBuJYwC06Yv+xlEqtksRSUEXZNz4qCqE5LuwUAAA/sPY5aVWHpKGF6dGmOhzo+Krge4la2yTI99DozxLT6tdYwI7KXFd+fYiz7rRtI+1cymDNRWNAoA9mkpeFVs2iwrBBBZPfa1QDCEPrH4WPSCPjI7odGqjdxd9cJnKHBh79eLyfTnKNJ+ubgKCYYIlxq/TolS9EFE+LA7mXZr8pxLuEoSZfcAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilya_Efimovich_Repin_%281844-1930%29_-_Portrait_of_Leo_Tolstoy_%281887%29.jpg?width=1800",
+  "w": 1200
+ },
+ "repin-zaporozhye": {
+  "color": "#7e7161",
+  "h": 1064,
+  "id": "repin-zaporozhye",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABwBQCdASocABEAPt1aqU6opKOiMBgIARAbiWMAnQHc4HaGnyJWjqCfK/nYbxbGXxtdY8IAAP3h25tcsJkzaDkpyW26rK7Bq5U0KtXJ5pWuVSXyIRj8xwqthTOAxqPnOGhB6ClvLeSufONbp2V9gPQZeQlFljvDVVtHy886nKSSEqIhTm3Q6Wl25ITaHKP8HfStqNWaF++r0t8YK8Aee2rOMaWqW3hAvu5QhMEDxeW4FzFHwRxeYkywCeix5iVZE09iAAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg/3840px-Ilja_Jefimowitsch_Repin_-_Reply_of_the_Zaporozhian_Cossacks_-_Yorck.jpg",
   "w": 1800
  },
  "rothko-chapel": {
@@ -1415,6 +2271,38 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Descent%20from%20the%20cross%20%281617%29.jpg?width=1800",
   "w": 1169
  },
+ "rubens-garden": {
+  "color": "#584e49",
+  "h": 1243,
+  "id": "rubens-garden",
+  "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAACwBQCdASocABMAPt1cqE6opKOiMBgIARAbiWQAvk2tEgQGMbA64Cz1a4XlB7/j5bPVKc0ATgAA/VNXyLIP17cEJa7eM/2wa3bzVQGKx6kRN1EOzwI+dZDPLFCCV6xkR0mkORIm7LwjBA6EcSiWREFHCRZCHDGnP7zj2tWy2SMt2jr6HoqJUMBQADpl6Rpi2ddk0h061yTh6XgDPV3042e7uV+C0FblqmZaVuPiGxdG/F7fUNlli8oqDjPt9Jc2dH6WBO3R9/usFwJUHtWgvO1F4V8AAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/El_Jard%C3%ADn_del_Amor_%28Rubens%29.jpg/3840px-El_Jard%C3%ADn_del_Amor_%28Rubens%29.jpg",
+  "w": 1800
+ },
+ "rubens-graces": {
+  "color": "#857559",
+  "h": 1800,
+  "id": "rubens-graces",
+  "lqip": "data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAABwBgCdASoXABwAPt1iqU+opSOiKAqpEBuJYwC06y5IaxoEMs0h80e3t8+VCs+DRcxs5d/LX1oSMn6M5AAA/VOs4Jlk1+dAO+S/0iCBPAOynHCx1+AvGNByktq8e8XB8tlYiGKnsGatrdTzxKm3B5+SSQ5qAP9njxNsaWW8Qpa8RfteJn+CzqGviVCar4huQWAHZrWdunTuCrhaCaXhUbX6tznixapAxPdplV+YgsWIDOGIhecldA8T46CZVxtKD8R1CeoMulLWDg5disjvxbVdqT2pv4Dnp+DPRR7mX+o8PkXuk7OI2+6Ym4rTekAUIU6mycp6uUZVPR+LTJuMDoWX2Q2sTlhDJkC8xmqzfeD/WuEWw2wAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/The_Three_Graces%2C_by_Peter_Paul_Rubens%2C_from_Prado_in_Google_Earth.jpg/1920px-The_Three_Graces%2C_by_Peter_Paul_Rubens%2C_from_Prado_in_Google_Earth.jpg",
+  "w": 1477
+ },
+ "rubens-helena": {
+  "color": "#928055",
+  "h": 1800,
+  "id": "rubens-helena",
+  "lqip": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAACwBQCdASoUABwAPt1kqk+opaOiKAqpEBuJZACdAzCbowTm22AhwN2THbifUlsybWkoMJJpDxAA/qmYKmIXQ0HTq/J0swCBy1Ypq2C5rcFuJojjhGn7jnUN3fl7Ui9Cf366qXRRqCZbIwsfGLDdrUC1LsDawDHJcTp2eABB1Sq/HEi2bSv8g1qYM9RNCOvZZwxbfEd2LYXFoWd5Yt4k7T2YsWsGmU3UFh+FKIpqhSlVvU/nscYE9PMGFqHDRyAkRj7RQD0xuTAE6QbjL0hgOrS0kK/qliYqo63oi7IbYbBTELwA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/H%C3%A9l%C3%A8ne_Fourment_et_deux_de_ses_enfants_-_Pierre_Paul_Rubens_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1795_%3B_MR_996.jpg/3840px-H%C3%A9l%C3%A8ne_Fourment_et_deux_de_ses_enfants_-_Pierre_Paul_Rubens_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1795_%3B_MR_996.jpg",
+  "w": 1309
+ },
+ "rubens-isabella": {
+  "color": "#5d4542",
+  "h": 1800,
+  "id": "rubens-isabella",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABwBQCdASoVABwAPt1kqU+opaOiKAqpEBuJYgCsMxglwAjfoylUffocPR7HAV99XK5+8xoAAP7A9Z5YvspHKCP6N3ClpxJiChjXaOLd04QgEh9frCHWd/DvnrLlq3dW29hW692Q8eTk57giG4O/0SPm/7CPKLm8pUvOZQvfaAdMMENNNWRgIXdQ0JgrDpAtoDtgZmvrlas9TBaBlVImu08QYP87kHKPO2BdCRmExbh7oWAAn0GHfZbXQ2bS7n7ifDPucfAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Peter_Paul_Rubens_Peter_Paul_Rubens_-_The_Artist_and_His_First_Wife%2C_Isabella_Brant%2C_in_the_Honeysuckle_Bower.jpg/1920px-Peter_Paul_Rubens_Peter_Paul_Rubens_-_The_Artist_and_His_First_Wife%2C_Isabella_Brant%2C_in_the_Honeysuckle_Bower.jpg",
+  "w": 1363
+ },
  "rubens-leucippus": {
   "color": "#745a40",
   "h": 1800,
@@ -1422,6 +2310,22 @@
   "lqip": "data:image/webp;base64,UklGRnABAABXRUJQVlA4IGQBAAAQCACdASoaABwAPt1cp06opKMiMBgIARAbiWYAnTM0OY8y178sDSxTQvIyMoGv0bsnVEiVIxbfnKsk1jGafxbY85HzzgprCHgAAPvdYmbN03qHAG4zk8/NdMQvxcSYJZFDRS57KksXXb7ySo09LbopGpnf19XmUVu37v8/6V2cnZvSgpygf+iHVTw7hIWtFseYEPBdEYB0LdQ+frlXGIZ4kyvgF2IlAtACTfgtwSUC/WTaDvqVE2Zmx7yZVnYlPmulMj2GRf7q1VsO/jvmK5d8M9SuGn7Z9yjt/DwWDqRQOtaKc4gcBlcPZviGEuPVavCJuCYuS0XtnwQ+4+NNYK5c2jpUxNwuuthBr3wmWO6GTAI9Ciw+jLIoG2iBHyPjLUsX7dTN7JmkPtQgNvI3OIOu1l7PQD30UOep5yXlLRN6ACfq62BBvWaKoQZG8bHox0jOR3gTTzydoqSoLB5F6qAb0bzMAA==",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Paul_Rubens_%26_Jan_Wildens_-_De_ontvoering_van_de_Dochters_van_Leucippus.jpg?width=1800",
   "w": 1674
+ },
+ "rubens-lion": {
+  "color": "#6a5b4e",
+  "h": 1171,
+  "id": "rubens-lion",
+  "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAADQBQCdASocABIAPt1irU6opaSiKAqpEBuJQBdgZdgPu0SD4TPyrxW32J2L7cIX8uprMsMbRE8AAM3QAXkBxPsHsHL2g0Fhh9DTPm6Jqsf8hFLdJh37Uoeo2WDFBUVXdoRPwDRwQMBUjAwwLi/PQebI280WWTsY73XnIh7uaEKVJnfzo7bRSJGSKXJxARlVsVJePwsNT91Pztub4riZk729UGmBV3WXOs8ALN3eA4MBN63XkkJKn1nmRGyDPZp+gTGU9RLIpoHsW8qGRcyqRTKzai/Kvo/V+80ahOEXHQGl2x+LlmVh4AAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter-Paul-Rubens_Loewenjagd-602_894148_BSTGS.jpg?width=1800",
+  "w": 1800
+ },
+ "rubens-paris": {
+  "color": "#614f2f",
+  "h": 1333,
+  "id": "rubens-paris",
+  "lqip": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAABwBQCdASocABUAPt1cok0opSMiMBgMARAbiWIArAAQtcEbUEs2yB8gOD5X5Cde31MDxCQAAP7O4yq1vz5wF1ffYk9EcDdxzAUZU6kjk7nxnhbhmoT5yQl3f7GNnenWKFoOYvtihF2OKvWdq2xWMrvAqszZ2zYywUSIf/UqdsX6piP5zyuIRBh/s9FJHsfynWs/rbVg9yaqLik3AA1MOShMMIGfyL8gGFp1ouI5nNEkSwn1kBHes6wHCb+ObSq9HtyyzS5d9sjDaqYoSGG6ABjlMpcoqb7h4AA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Rubens_-_Judgement_of_Paris.jpg/1920px-Rubens_-_Judgement_of_Paris.jpg",
+  "w": 1800
  },
  "rubens-venus": {
   "color": "#5a4940",
@@ -1439,6 +2343,30 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Andrey_Rublev_-_%D0%90%D1%80%D1%85%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB_%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB._%D0%98%D0%B7_%D0%94%D0%B5%D0%B8%D1%81%D1%83%D1%81%D0%BD%D0%BE%D0%B3%D0%BE_%D1%87%D0%B8%D0%BD%D0%B0_%28%22%D0%97%D0%B2%D0%B5%D0%BD%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B8%D0%B9%22%29_-_Google_Art_Project.jpg/1920px-Andrey_Rublev_-_%D0%90%D1%80%D1%85%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB_%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB._%D0%98%D0%B7_%D0%94%D0%B5%D0%B8%D1%81%D1%83%D1%81%D0%BD%D0%BE%D0%B3%D0%BE_%D1%87%D0%B8%D0%BD%D0%B0_%28%22%D0%97%D0%B2%D0%B5%D0%BD%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B8%D0%B9%22%29_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 1221
  },
+ "rublev-gabriel": {
+  "color": "#877046",
+  "h": 1800,
+  "id": "rublev-gabriel",
+  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABwBACdASoLABwAPt1apkyopSOiMAgBEBuJbACdMoAlwRY81r93YU5lODH4AADOMfynOtOvZq2TAibGWc2JgVrVdyzz2s/3PsTBWWlvcVmGMWJCzBN43HCzcNpdcEiDdB2E+yo/kO0ECpxzCHw4F9DuTnoIxPXtH9BXiXZcKfKHaLL/V2Aqmc5Tyk7D9ErHVJ91Zfw9i8czt9OwB1qOBBoaxJtk+FR+1zbecxOK7EndjTNbSAyAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabriel%20from%20Vladimirskiy%20chin%20%2815th%20c.%2C%20GTG%29.jpg?width=1800",
+  "w": 725
+ },
+ "rublev-john": {
+  "color": "#88664f",
+  "h": 922,
+  "id": "rublev-john",
+  "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAABQBACdASocAA4APt1apkyopSOiMAgBEBuJbACdMoABpCKkBTapncFP8ueAAP7QX6g34c+RjEWvfSMc2DvHp8IsalS9fl7stz7EF9q6wdsAgSNrJaqqqxTubdkzdHLnjGwbtb0+EOt3I0elDEpfkyBaXeV8mzFlzxdFO/5dicyi9UFJ4Zl84B1E7aCrPCOGou7yf/00Us8ccak8ysbL7ctCoAIfa1sMtJ0f+9k2D6c0z0AD9cJVKAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Moscou%2C_galerie_Tretiakov_Icons_by_Dyonisius_et_ses_fils%2C_D%C3%A9isis_%28d%C3%A9tail_-_Saint_Jean_Baptiste%2C_l%27Ap%C3%B4tre_Paul%2C_Saint_Demetrius%29.jpg/1920px-Moscou%2C_galerie_Tretiakov_Icons_by_Dyonisius_et_ses_fils%2C_D%C3%A9isis_%28d%C3%A9tail_-_Saint_Jean_Baptiste%2C_l%27Ap%C3%B4tre_Paul%2C_Saint_Demetrius%29.jpg",
+  "w": 1800
+ },
+ "rublev-last-judgment": {
+  "color": "#5c5c59",
+  "h": 679,
+  "id": "rublev-last-judgment",
+  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAQBQCdASocABMAPt1gp0yopaOiMAgBEBuJYwDBzB478lNhikP8pRB6HWwnkaWpc6mAAP7md9Vmp9Wpzq0TClKWJ5T79HodruXYO6Y0ITBj+aK5o2QE132suo/JiywPAlcBVOgxivR0LkcbfaatdB2zHoF42hzTpytLHa2zBN0SkdU+6XmiDON48Li9RDnMeasNwAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rublev_fresco%2C_Vladimir_cathedral_02.jpg?width=1800",
+  "w": 1024
+ },
  "rublev-paul": {
   "color": "#92805d",
   "h": 1800,
@@ -1447,6 +2375,22 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rublev%20Paul.jpg?width=1800",
   "w": 1182
  },
+ "rublev-peter": {
+  "color": "#9a897b",
+  "h": 1442,
+  "id": "rublev-peter",
+  "lqip": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAABwBQCdASoWABwAPt1iqk8opSOiKAqpEBuJQBad71m9XFMCK5ihZoTFVjOpYOWrDhcAtAAAAP7qMPY8WU2/rIr0CF2OGnzL4iTjoUUsC3/QGnCcUZyV/RPRYBURhZ75r/D+q2uReypmtEO70SltVT0Vdd44eWVPNimDfJPlR2HFugxHXBWqxXqEQmVIDuwHnLWsYk/OZHJ/+MyN4Jk7wOIjYMXtGk3+bOUoBUedlKMylkP+v8r7PGEWS7ZhrRGUbxh1nEw9O4L7ty8A/Q+8+MebrPizKSA0AAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrej%20Rubljov%20Vladimir%20Peter.jpg?width=1800",
+  "w": 1146
+ },
+ "rublev-saviour": {
+  "color": "#90632e",
+  "h": 1635,
+  "id": "rublev-saviour",
+  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAABQBQCdASoRABwAPt1iqE4opaOiMBgIARAbiWYAqSOOgMI1uavzyQy5/G8Eclnt0DXXYAAAzjtFrrAVFscgU0/W886x3N6KEUGPmvd8mIsr9Ro7H/iyHceXS3YJjbOIMOc/Xv4vJI9g13OnnR17wZWcDA1DIe5w5Vf2KHJQj5yOMIVbYRJ8I96jbdMHeZ10jAnQEWF+hHWmLxMsMpTDCapWZYCZn38CCtz0wQu1bi0FeT1JN0ut0s/oBh2n3bGUAHHAE7ghO2IhSQJzQAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rublev%27s_saviour.jpg?width=1800",
+  "w": 972
+ },
  "rublev-trinity": {
   "color": "#ae9562",
   "h": 1619,
@@ -1454,6 +2398,58 @@
   "lqip": "data:image/webp;base64,UklGRgYBAABXRUJQVlA4IPoAAACQBgCdASoWABwAPt1aqU6opKOiMBgIARAbiWgAnTM0OkvAFc7k4PpnUALNLnL5tUjEPJ9rpaCFJhzX2AxAAP5U7D8MPZEksbgqGlO/1R/OCWRaj5kYY9ooae57hHBwEURBkJw5fRfo0mZeOKM+a/R++h+7HhhFlTTTsQQLv03sswoH7iVJWdwS4g6oRXaWWYNf6AZsjiSiB7VEIAQq0rdF2SIM+k4WqKmYCj5uW0gSClA2MUhx5o8qI/tLGGAx4eP6qDGXNlUQ11+1xEU4H+PA4k4Wcm0hlh72WVHvpYGrW+czcfzcYmHKVOIbzLDMITJBUVOtxBCPfQAA",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelsatmamre-trinity-rublev-1410.jpg?width=1800",
   "w": 1300
+ },
+ "rublev-virgin": {
+  "color": "#856f54",
+  "h": 811,
+  "id": "rublev-virgin",
+  "lqip": "data:image/webp;base64,UklGRhoBAABXRUJQVlA4IA4BAACwBgCdASocABkAPt1kp1AopSMiqAqpEBuJQBOmcg3/2aBlzg+7RAX3e22GrzfiWqaIt1cA28v0+r6erEcuYAD+QQEGbkjbS5lsDmHN0KYgpu5LW8R+v484DY1f88YPHuAmHRMHx4mDaKhI/CqI48vKcsD67UVuycFVCCjVHbaDDooTYEfm9GHxmA2u6tm16+xmAf5ZsnSFhUqWHc5DCA5OOmR4Bq9zVEVuXq2vEdWV9tSG2ozA77i43xdLsIoCLq531vprdzBa6aw5/hE7ha3IZ3mJMC0zDCxPxj0UioUbiIEOWvXaxhl2G38dUT1FaoRTUq0K5KoMddEFbqZMEEgVK1FdJ+gKrrR00GAAAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrej%20Rubljov%20Vladimir%20Simon%20John.jpg?width=1800",
+  "w": 912
+ },
+ "savrasov-moose": {
+  "color": "#867f68",
+  "h": 1281,
+  "id": "savrasov-moose",
+  "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADwBACdASocABQAPt1apkyopSOiMAgBEBuJZACdAB8mN/uEjlEV+vInq388bfAbv4AA/t7n8Uzs02SlqoIR5WPKeMOlF9rQkuZe3JTi7y85rhyud7sBk27yxgPj2AhXsxgeCCGlp0NWvGJO1EzRdmzDKMAeTVPJQiMnGpAmMyx0msqpavVPfu8tiOqCL85pmzY1OJdHnQuh78hOvuwKEaf+Bmxfjt7j2Km+eZfKgarm9YTLQb75Zu4AAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Losiny_Ostrov_2009-09-22.jpg/1920px-Losiny_Ostrov_2009-09-22.jpg",
+  "w": 1800
+ },
+ "savrasov-pechersky": {
+  "color": "#777663",
+  "h": 1408,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
+ "savrasov-rainbow": {
+  "color": "#776f61",
+  "h": 931,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1200
+ },
+ "savrasov-rooks": {
+  "color": "#8b7e61",
+  "h": 1800,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1375
+ },
+ "savrasov-spring": {
+  "color": "#88877f",
+  "h": 1136,
+  "id": "savrasov-spring",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBQCdASocABIAPt1gqU4opSOiMBgIARAbiWUAxNgQ8MxCvPjHdmeTeARHcpc8R9eMAAD+37juBMjwtYKMBuvgZXaTYoLbHKMCP3ShZSvTA3uZMq0h5o74WAZ0tNiyFEf0sJhKi9LM8J+HoKe6BqmXA92dH7y+5fgU3NKZurSZe22MFQXb72FzfUHOqX1lJztGSzmSu9u/nuXBsL4AAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/SavrasovAK_VesDen_VLA.jpg/1920px-SavrasovAK_VesDen_VLA.jpg",
+  "w": 1800
+ },
+ "savrasov-thaw": {
+  "color": "#b9b6ae",
+  "h": 1787,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1400
  },
  "serov-chaliapin": {
   "color": "#857761",
@@ -1471,6 +2467,14 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Valentin_Serov_-_%D0%9F%D0%BE%D1%85%D0%B8%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D1%8B_-_Google_Art_Project.jpg/1920px-Valentin_Serov_-_%D0%9F%D0%BE%D1%85%D0%B8%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D1%8B_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 1800
  },
+ "serov-orlova": {
+  "color": "#846f5d",
+  "h": 1800,
+  "id": "serov-orlova",
+  "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAABQBQCdASoTABwAPt1cp0yopSOiMAgBEBuJQBOl+q2aoCCanm3tAog2qjcgI0xmUjsNOcAAzj3K5k2Kz7uzDydtQrNbUjnS4/Mv4Os7q17t3w8KLEp8BlbdHZNlOEcmOKyo5kge4iPgVMqIBD2amTOZ368IFkK+XuIvvMiNR0m4kC8lc8pIHfynfmwxtKSlOLVNCNpoZpNksfefsjh23G00d66CVtblPG7AUHElh0RQ0brD7MO5L0bPdS5+Wx2R7I6fKzimw8thKHa+FUwCQPJ9IAAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Valentin_Serov_-_Portrait_of_Princess_Olga_Orlova_-_Google_Art_Project.jpg/1920px-Valentin_Serov_-_Portrait_of_Princess_Olga_Orlova_-_Google_Art_Project.jpg",
+  "w": 1190
+ },
  "serov-peaches": {
   "color": "#9e9581",
   "h": 1473,
@@ -1478,6 +2482,22 @@
   "lqip": "data:image/webp;base64,UklGRjgBAABXRUJQVlA4ICwBAAAwBgCdASoZABwAPt1kqk+opaOiKAqpEBuJYgC+Sy5rpIXl03wo3VWmCVsu3pr51V+06tSorA7PswgAAP62P7IVPMVYLqWSdyHJ2dwUS66fhpoJDc+WUfjxuOk+utc5mEDMPg4WDaEmlj7Y47XbabHZembx932Vje9wJCcoWdC8h9ElaH6G1b0pZTDewZLMVjwS+PTef/ZcGWyw91PcPyUOt0vG6bWxU7ngL49Sn2nRdTRMqZiFb6DvxauPGOdMkW7Chi7yGisr8Z8rYeNzQQPeXhm8WLt9zRCKAzdwY81pqAbpA61cwRjIgRyDvGl5ki526jTYdNB1HIF5WPS7H9TTSC/y786bxkbhPkX9T/4UgWr1EGhpFasDdOh2YJihugqX29g+2o5FniPAAAA=",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Walentin_Alexandrowitsch_Serow_Girl_with_Peaches.jpg?width=1800",
   "w": 1300
+ },
+ "serov-peter": {
+  "color": "#716149",
+  "h": 1053,
+  "id": "serov-peter",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQBACdASocABQAPt1cpkyopSOiMAgBEBuJQBOmXRBf6IMy7QaU4b+lnKQI6kpacAD8Uj74j4aXqyGoDit+fDI6B5qPzBuvRIMGT4AKRZ3EluykcxU65SgrzXNszRVfjRtORk/LNr4Q6YXRjtxNykES2eQJIeqvO0s3KQnKWF8U+wLiOiCyp0kI8t/wXylcvIAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Serov_%E2%80%94_Peter_the_Great.jpg?width=1800",
+  "w": 1500
+ },
+ "serov-sunlight": {
+  "color": "#6f8a66",
+  "h": 942,
+  "id": "serov-sunlight",
+  "lqip": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAADwBQCdASocABYAPt1irE8opaSiKAqpEBuJQBOmUAXtNo8GmmUjdyrnm6K+OgcD1c7CZfiVCEQapAD9No2baC2hzC0okY7M+CkPBx36Tged9+b0e6bU6y8cX4z1qzsgtE9nmJv7IRyjhc1Ig8T2srfBZ3zXoYGXX44yRm0/lEIkav/iqTLGCANRzG5ftxjeGLl4/ONaNEXlm5KFe82P39NIt6mx4L74DxFRRqx3i/LYzicmkXXxBkjnF+HhodUe7lWnij4jLmJVJX2gXCQCiXyBZxxP803Q7/QyyM/66RSgcdtv4ido2oPrbeeC3ZZ9uqAvcEWAlgUAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Serow%20Summertime.jpg?width=1800",
+  "w": 1200
  },
  "shishkin-mast": {
   "color": "#824e1f",
@@ -1495,6 +2515,38 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Utro_v_sosnovom_lesu.jpg/3840px-Utro_v_sosnovom_lesu.jpg",
   "w": 1800
  },
+ "shishkin-mushrooms": {
+  "color": "#5e6a43",
+  "h": 1280,
+  "id": "shishkin-mushrooms",
+  "lqip": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAADwBQCdASoVABwAPt1eqE6opKOiMBgIARAbiUAXyWWDDWM6hS2Ok+3OzY4v1t/HYlNhypc+y+XFSADeKo4OGLHRtofd4CVKXKyMok/D6mvsAWI4un6YbxHwlLYb1EVyP0Bmv5u+nMe7gBHOGWfOd6ad1Mfg+NiWWV33CL5wzloJeM/HLXsKqSYfasBcg1db8PdvBrLSipxf9bZOK2kFPtLIvxfJUrgXqtXDVO+7NxcWiVsBTBu+RcTUkmsdugqFkN9rzCQJBhzcJ+Q0rXS1GIHAPBMStqcgwtYXp0AxOjiBMQHUvdadMM3JrPUbzZcsHbJFhjwkGS4AAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Forest%20river%20%28Shishkin%29%2001.jpg?width=1800",
+  "w": 952
+ },
+ "shishkin-north": {
+  "color": "#3c6a6e",
+  "h": 1800,
+  "id": "shishkin-north",
+  "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAAAQBgCdASoUABwAPtVao0yoJSMiMAwBABqJZACdMyGlxhlzX1dVuiFjbsu/JpGTCfOpY0GCLptD3kAA/ulYjxIp3Ly5DUuFZc/l+3YTxqeoJtWUaq8G3BR3MfBq92fz8KgbFnOF8g9S4/kP5/8NhtJaxWS8ihow9zyqH9IoQFtTD6z9RFFYGXl/1Boqud0q8ZKvLNUdv2s4uuCt0OVWtneOIp3mewHgla9rrK/vzRD9tYd3/Tc3r4lKZyS36Ba9J8V91PHK1tthOYNVjxjnQYAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Shishkin_na_severe_dikom1.jpg/1920px-Shishkin_na_severe_dikom1.jpg",
+  "w": 1254
+ },
+ "shishkin-pines": {
+  "color": "#908571",
+  "h": 1800,
+  "id": "shishkin-pines",
+  "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACwBQCdASoRABwAPt1irU6opaSiKAqpEBuJYgCxHuIm1QtbaoBU0C3ZbJutAEGVB9YRWMgPtIAA/d7mLP3J0zoDydOqGVeNNzgaaronpAA95QsKLU/uelZi+mZ+xuufnOG9M/tLFC+cdtWD3TSUZrlBiW/bfKBgikT7dNnGZMYPIe33PIU6tZaB+EDO8wT8pcEkF/NYhZ6Qw64WVDfVRpPQN8T/v9Y4WjEtskVxsSs+cxCPClsmAAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Pine%20Forest%20%28Ivan%20Shishkin%29.jpg?width=1800",
+  "w": 1104
+ },
+ "shishkin-rain": {
+  "color": "#565744",
+  "h": 1108,
+  "id": "shishkin-rain",
+  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADwBACdASocABEAPt1ipk4opaMiMBgIARAbiWMAwcwHWMbEab+IE+TOTgVWtXEINgAA/uTpRH/GxJlnpBFOAioVuFYAWlMuhcaqoqmQv6IqAyLiWTqzubdMRbzItGXzudU9UntCRclejSDqQxKL/mnou5DVbF1Osj3EX5JkpRZne2sKaYv1Y3J12vuoi94CXHz5PAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Iwan_Iwanowitsch_Schischkin_-_Rain_in_an_Oak_Forest.jpg/1920px-Iwan_Iwanowitsch_Schischkin_-_Rain_in_an_Oak_Forest.jpg",
+  "w": 1800
+ },
  "shishkin-rye": {
   "color": "#8c8063",
   "h": 1014,
@@ -1502,6 +2554,22 @@
   "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAAAQBQCdASocABAAPt1cpkyopSOiMAgBEBuJaAC1CE3J/i2XmcEUAkP4lx6fgnf3sdIwAPyCKhxCnykyJlRdO/4Re54KiqaNVfNTaHYTmOc7EnyJ2LgVlmd15LSUGR+s2eJvr/I6GGd1F8zl3bKiyTeva69tbaRwkg0CY2Ini/NNFS9m5d5XjHibCp8V5P3AwWa82Oy85tSwu+hDUnfnY+SAntDQ3CQMcLHBFsk9pL48ls1G6/rPL2EufyTPP3GchBgAAA==",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Ivan_Shishkin_-_%D0%A0%D0%BE%D0%B6%D1%8C_-_Google_Art_Project.jpg/3840px-Ivan_Shishkin_-_%D0%A0%D0%BE%D0%B6%D1%8C_-_Google_Art_Project.jpg",
   "w": 1800
+ },
+ "shishkin-snow": {
+  "color": "#5f5e59",
+  "h": 1135,
+  "id": "shishkin-snow",
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABQBQCdASocABIAPt1kqE+opaOiKAqpEBuJZwDIXdwASmyCWXbwc0fE8gcNB3HL+SziDbAA9q0FfMse2Ced5cYnkzvloMAawIGoThjlLg3QRLfLExmgpSeSzJbEQjOb3mmsOYINe3z1H7ZEK6unbh2QEFM3gk2XHeAmZmMe24N/DCWXOdeprwUFINdmGKp0HzM+lvdexxfgfy8ySIpKxZDXFvRBNl+fFVA0W3+94AA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D1%81%D0%BD%D0%B5%D0%B3_%28%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD%29.jpg/1920px-%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D1%81%D0%BD%D0%B5%D0%B3_%28%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD%29.jpg",
+  "w": 1800
+ },
+ "shishkin-wild": {
+  "color": "#404c39",
+  "h": 1200,
+  "id": "shishkin-wild",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAwBQCdASocABYAPt1UpUyopCOiN/VYARAbiUAYZoIVv6qlpQKWOBlWMBMfZHRye3ducAD+7HG+ImXw+KMzbw0FOerGnEH3MR/94wMcZYoOaktTTVzmesmgTi14MKDOQRfGVDEXurQCI1UJuaqhoKEcl7mJXEgSRaQtQd5L9YfPzBPI4K3HSCeYXtfKD7xsJ2Dvtr+STJl6mrAQoo/FnJdmbScON/pboRM9tz4rBqleo37iAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Forest%20lodge%20%28Shishkin%29.jpg?width=1800",
+  "w": 1544
  },
  "simone-annunciation": {
   "color": "#c1a485",
@@ -1575,12 +2643,52 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Konstantin_Somov_-_%D0%94%D0%B0%D0%BC%D0%B0_%D0%B2_%D0%B3%D0%BE%D0%BB%D1%83%D0%B1%D0%BE%D0%BC._%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%95.%D0%9C.%D0%9C%D0%B0%D1%80%D1%82%D1%8B%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9_-_Google_Art_Project.jpg/1920px-Konstantin_Somov_-_%D0%94%D0%B0%D0%BC%D0%B0_%D0%B2_%D0%B3%D0%BE%D0%BB%D1%83%D0%B1%D0%BE%D0%BC._%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%95.%D0%9C.%D0%9C%D0%B0%D1%80%D1%82%D1%8B%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9_-_Google_Art_Project.jpg",
   "w": 1768
  },
+ "surikov-convent": {
+  "color": "#5b4034",
+  "h": 512,
+  "id": "surikov-convent",
+  "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwBACdASocABIAPt1cpUyopSOiMAgBEBuJYwCo9CHf38UyEosFzTeAr+ETnmtgaQAA/u6O8UzwdwYsfbMUVXVETItIztgjHDcxTSsCmx2mdxtXK37c24G6JJ6suozWMfDyBbczvOS5JJ/mL8O3zhiBqwk8kXKiZa1UAbgygTaSbXVNdQh2R6GkSOE4nUcjcWGJ7A0AAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Surikov%20Bogach%20i%20Lazar%201873.jpg?width=1800",
+  "w": 800
+ },
+ "surikov-menshikov": {
+  "color": "#41372b",
+  "h": 1484,
+  "id": "surikov-menshikov",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAABQBQCdASocABcAPt1gpkyopiOiMBgMARAbiWMArhw0b5kxx32LQ8XTEiGQRsUoITRD8wAA/vDFtd0M3P0COlO1UpC6cflpTbBbslL2cdXpOV5tnUbpUhizA4/TWWiv7s+GGGKMUv3Pxef/Fs9OqLduAaPz0LMM/n5a4v9iw2qlL0rZYCfDQ3ahUl0c4L6/7Agi/9IwuysFW8CNfLY2RJ3/kTToTxs/phiQZ7UEFcGOapNgAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/SurikovMenshikovBerezovo.jpg?width=1800",
+  "w": 1800
+ },
  "surikov-morozova": {
   "color": "#887d73",
   "h": 900,
   "id": "surikov-morozova",
   "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACwBACdASocAA4APt1apkyopSOiMAgBEBuJZQCdAYwc33oBRcOmPzTsg8ISy/rQAPzxlBAV/eUmWwr2L5TYdOxsyG8H1FztdJHVdKNrLWmOfR1dwox3rWOLnZYPH41S4rVcXocUKNpn4JypJyrPQ9PQC5GK9vhd7bLGEvGw9CMnMI4J9J94uOW0evLtamafCTL8YUk38JuQhq1Y3hPlYFOn+E5VVl5wnr3nwRmZHEEgaQK90gAAAA==",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Surikov_Boyarynya_Morozova_gtg.jpg/1920px-Surikov_Boyarynya_Morozova_gtg.jpg",
+  "w": 1800
+ },
+ "surikov-olga": {
+  "color": "#4e5c49",
+  "h": 450,
+  "id": "surikov-olga",
+  "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAADQBACdASocABAAPt1apkyopSOiMAgBEBuJQBUgv/xbGK6CRkGqdioiVhSXolXyUAD+6Vi8Y9oNJDTWk+hRi4CNSH3C7iXjEB8UgFu6+V9miXi/ituY1xxMebnH8oo2mpUwNNPVFV6VGcx5IVOTvDH+RxmmxtHbByvMdYEC8vlO0yDKcrovimtxnvzUhsYT9E5daFU/dtpBVlQeoDG7pCJ9e0SSixUv2zqq2h3iw+PKPD5sy/zd83zpneFob1D9bIcs7iHbjm8WJz2Cdpgg5SLBBxAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Surikov%20Pir%20Valtasara.jpg?width=1800",
+  "w": 800
+ },
+ "surikov-razin": {
+  "color": "#ab9d8e",
+  "h": 992,
+  "id": "surikov-razin",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBACdASocAA8APt1apkyopSOiMAgBEBuJQBOmUAS24pdzsVd1CxXJi9HwYAAA/uDQ1mAkT193ba7Y/8zlY+aWrobiLTDNkyzyoyPUfCHxCJ1NPLfyXuydBNUGyTga039w2P1023dR3n8NOt91ZVMQOguD+6e8sd1Tf1u2uExb77JBZin8jinT3Bfkjnpxq9njvmQMwU3FFGXJiK3Jdnv0FvSF4gR64Bqj+dkJIF+aAAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Stenka_Razin_by_Vasily_Surikov_1906.jpg?width=1800",
+  "w": 1800
+ },
+ "surikov-snowtown": {
+  "color": "#857a74",
+  "h": 946,
+  "id": "surikov-snowtown",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASocAA8APt1apkyopSOiMAgBEBuJZQCsABcUgyISL98cDBE2kAD3aSzi0OzAcX51p2wo6J1L+njNnHq+SstaX95iVNmjGWkNn9hkaBnwNHhaKLI5ouEz7tKXynq/aohe7kf9Ka4hlr6rcFw071Tr2raETrGoV7Hy6jwjf3tvEh+vdwf1clLTOB8b/ZIAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Vasily%20Surikov%20-%20Taking%20a%20Snow%20Town%20-%20Google%20Art%20Project.jpg?width=1800",
   "w": 1800
  },
  "surikov-streltsy": {
@@ -1590,6 +2698,14 @@
   "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABQBACdASocABAAPt1cpkyopSOiMAgBEBuJZQC7Aaf8ZARBzZ+cOf9gtOMAAP7wi9vqzR70A+X9wPtYmbK/ms4ynZqA2RO7kRy4GkGLfiTHPYvI8BPHwQ3BWungV1n9L1/6Gzps3c1Jsdn7hO/hsD++/HRVIReVwh0++LAGUabnxbavRNzRpWAu9VrKbCMbMjqYQXK81PTNTjWO//B8DCl0OAGV2rU0cAXnsyhu0SwAAA==",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Surikov_streltsi.jpg?width=1800",
   "w": 1800
+ },
+ "surikov-suvorov": {
+  "color": "#565066",
+  "h": 1800,
+  "id": "surikov-suvorov",
+  "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAACwBQCdASoVABwAPt1aqU6opKOiMBgIARAbiWUAwN8ugJwfCLEAb5a1HQRpL8DyBJcBKV52HBAA/uy82tiwqnGK1pnRwqR93d5DMrWhDgJoSXRQdxI/nlbs3PUBWyBFz/DfMMehFUVnCWsG6ZlYzGQ46MZkiYuQsfzI2nVznaZrf0I0HFoo7gsO7ax4ZRpeuVxmXCwiBBGETksx23HxrtMdWqztDDv63gB7Daj2W84zqY2nqaw7J54hk8cYeMrQo3p6+67YVJ4A+PPUkLpyxUBAssAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Vasily_Surikov_-_Suvorov_Crossing_the_Alps_in_1799_-_Google_Art_Project.jpg/1920px-Vasily_Surikov_-_Suvorov_Crossing_the_Alps_in_1799_-_Google_Art_Project.jpg",
+  "w": 1341
  },
  "surikov-yermak": {
   "color": "#6e6850",
@@ -1607,6 +2723,22 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Feofan_Donskaja.jpg?width=1800",
   "w": 1300
  },
+ "theophanes-dormition": {
+  "color": "#94744f",
+  "h": 1748,
+  "id": "theophanes-dormition",
+  "lqip": "data:image/webp;base64,UklGRkoBAABXRUJQVlA4ID4BAACQBgCdASoWABwAPt1aqU6opKOiMBgIARAbiWwAnTKEekr0B1txxen8EJcYIDlZtyvIp9W/wcJUqnAyOCMAAP3tMg4oZ6GM16C1xY5FH8STkyLPNDXd0ldD1Xbd8D04tkKvKLJh4r5eT+u6sANt7hc5af4lr9MQGFklw5rInzk29Jx3hnQT4/Pzr7VISjdsArMl563zbFofmRwa7VMvPaHawvCWXArdbuqH36wB84JTJNJhsnPHD1gOr6CFSzotbRzJI+lIe+fZVqI5Yctg2SeVK0fJprkQ2OGifP7PLW2WVFuHc9PPyRtskRf6dfZcggVRFh6l1Z34byRePRcVRxQZZyvfsHy/jWFg0fQAKgZz3kMr+uftly/PvXI5/gimaST/SC8jXvD2VWku2IzhCneP/rPcbb8rX+Ai9ouAAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Theofanus_uspenie.jpg?width=1800",
+  "w": 1400
+ },
+ "theophanes-john": {
+  "color": "#7c5b3b",
+  "h": 1800,
+  "id": "theophanes-john",
+  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBQCdASoVABwAPt1gokyopiMiMBgMARAbiWMAnTNVwbQgx84wYacEYyu5EqVimTzpAAD+zuBSQ1pfNeq5WQ98UrXrvk5lMPVan0rrp8hNKxAoe/Tre5RICMwhysz0drxN2LwRhZlXD9cOD4JSV321dvhO2lPEBkADgqpdnw1CZgmkWTUNid0AWas+OAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Spas%20na%20Ilyine%20-%20Three%20stylites.jpg?width=1800",
+  "w": 1350
+ },
  "theophanes-pantocrator": {
   "color": "#ad7146",
   "h": 1386,
@@ -1622,6 +2754,14 @@
   "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAACQBgCdASoUABwAPt1gqE4opaOiMBgIARAbiWgAnTlBUp4WFNsuwWTwSmnQfrNQHmKrEDftLUSTWPQtFMHgAPsQXKb8KvKbR2zxJOrgVMNS8xjbjQqosQyf1d7/rSdiFqwNO09hp0MRMfgt6q75zkEsnwU23CTcR2e9IGcIwD1okC4csN2lv/PI5Kjj3pwhi/NGADIj6fhQY1j6OSr+3oSU0UxYGKAfGvOWOLaNUGvvcJ35KFYMPedR9nEYj86RM4uvSHKhrK5D0N8CHY0kaJswEexkoErs17XguVkVw5aufLzJDGgXj5ZdZ2uX2HAA",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Transfiguration%20by%20Feofan%20Grek%20from%20Spaso-Preobrazhensky%20Cathedral%20in%20Pereslavl-Zalessky%20%2815th%20c%2C%20Tretyakov%20gallery%29.jpeg?width=1800",
   "w": 1296
+ },
+ "theophanes-virgin": {
+  "color": "#b1937e",
+  "h": 729,
+  "id": "theophanes-virgin",
+  "lqip": "data:image/webp;base64,UklGRiYBAABXRUJQVlA4IBoBAADQBgCdASoXABwAPt1orFEopaQiqAgBEBuJbACdMuBWwNa5OB74RTbJ4hCVei/QuUaU+nHumVExqeDauLP/kQAA/tcS0StKzOyJ9UVVkSkhxgdWoE9c+i7lCV0dEwpw5j/ouljxEODBbGMrbI9bWhuVIwcZwD6s2ZI1Pw6gZ1OW5HHVxz9aFxYnN8d8NrhmIeYjobyfEsURNs0R6OGxkLZ+hvyOgut+j49BxGpna6qyjlmFN1SOl0A3dtlF9UMwLPga8rU66O0SrhOMeoxYc5rlmWBtK/uwO956nIK2qF+Oek53aK62AfNZSnaMYw4HbEC/hjJxRHsFDM2FhRh9BSiC6AWvFRTk0Xyh4ORSZUtq3F2epBk3UNAAAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Spas%20na%20Ilyine%20-%20Stylite%20Daniel.jpg?width=1800",
+  "w": 600
  },
  "titian-assumption": {
   "color": "#786857",
@@ -1767,6 +2907,54 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Virgin_with_Chancellor_Rolin_by_Jan_van_Eyck_%28Louvre%29.webp?width=1800",
   "w": 1732
  },
+ "vangogh-almond": {
+  "color": "#7ea09c",
+  "h": 1422,
+  "id": "vangogh-almond",
+  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADQBACdASocABYAPt1iqU+opSOiKAqpEBuJYwC2yBBfrRJYlOEF6JtNIk4LDgGVAAD9zzGfwm0ftCkCxWI+4aeASle9aYrE7LcihBlMSJ51LCgRWuhxQZTLeXPST0LHNZg1Bbb1/pZTlniiuKrb6YJ6fTrwSvFfbK/oTt+XnXBAGIUvsUFJ/QLHzn5onUDOcrfsNAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Amandelbloesem_-_s0176V1962_-_Van_Gogh_Museum.jpg/1920px-Amandelbloesem_-_s0176V1962_-_Van_Gogh_Museum.jpg",
+  "w": 1800
+ },
+ "vangogh-bedroom": {
+  "color": "#8c7d4b",
+  "h": 1428,
+  "id": "vangogh-bedroom",
+  "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABwBACdASocABYAPt1ipk4opaMiMBgIARAbiWoArAALf8t4NG1QRSc6gdr94AD8X8LFSe/appsN/b3XjwiT0oydr08jpno+WL2t2gWlObESLl/GOTTlPMo1MK3RWG4cPEDN1ouM67J0sFfiQKi71B81+FBM7g/jf/XKBR1UQhpsruGEilPJFCR5AHURN2AimmAfHq+tgAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg/3840px-Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg",
+  "w": 1800
+ },
+ "vangogh-cafe": {
+  "color": "#4f5647",
+  "h": 1800,
+  "id": "vangogh-cafe",
+  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABQBQCdASoWABwAPt1ipU8opaMiKA1REBuJbACdMzLmnB4VQ+oRsACmTZqOqbsMRk2NgAAA/qNETWc3dhzL7HGgUHCwwM+emkaG5dKx53SIqZS8grtqEIu1eepVMlSo3mKyEVPrdmbBsIPbtdCuysCgoO8700My0rg7aBDWfWuc/GObnz+q07wqr5sU4Pp6qvk6gNe3fl4Fq9qdsm/m1CHhzbNShdxpDnT4bw4VTDGzAbGICLgAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg/3840px-Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg",
+  "w": 1443
+ },
+ "vangogh-crows": {
+  "color": "#8a8b6a",
+  "h": 862,
+  "id": "vangogh-crows",
+  "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABQBACdASocAA0APt1cp00opSOiMAgBEBuJbACdMoMYAB3NnEOzAUuhYzSwAP6puTQj6QV+3badMYiRbenBkb1hXtuaFc+F2jO5FAT+0Whb/PDm34vhe6I7pwZ6STHApyJwI62OpWTxdY2qHC5HdxvEUZ4A8bp1hxBO2r8I6UI7xzXt6ZuCMy67+rVUJRTYxcqT9x0rgAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg/3840px-Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg",
+  "w": 1800
+ },
+ "vangogh-irises": {
+  "color": "#687b6e",
+  "h": 1376,
+  "id": "vangogh-irises",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAAAQBQCdASocABUAPt1gpk4opaMiKA1REBuJaACdMoABbjOY0T0Tw9VKXKSci+x1booAAP0fiU2Mho1qMFUWexg5cCM1e/YUOh4ucylqUxB1XhBE3x5nNnq3kw6Vu2uorlP2sT/8LBAnt6uQAMu/Gf4S2O5HGFdMxr7jyokYQkaNCYBNYz7Y4J72AOJjhjoi2BMu9he1aiKB8iO0szT6hNY9eGhGzxgNVquonkf+0ynv0yaTef2TqnXobz2LfgtJc505aAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Irises-Vincent_van_Gogh.jpg/3840px-Irises-Vincent_van_Gogh.jpg",
+  "w": 1800
+ },
+ "vangogh-potatoes": {
+  "color": "#1d2012",
+  "h": 1273,
+  "id": "vangogh-potatoes",
+  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACwBACdASocABQAPt1kq08opaQiKAqpEBuJZwAALlMyOJWLUWRuP+/Slxavd8AQAP7yoYWSF0h9jPrnwnWQ7k06gOfp70Zl6vyStnmehXLkXFnKmE616s5aQPMlQ8K09qs4fc2GHtDUgXJZGgQS8pAAAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg/3840px-De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg",
+  "w": 1800
+ },
  "vangogh-selfportrait": {
   "color": "#6c8d7f",
   "h": 1800,
@@ -1791,6 +2979,13 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_Willem_van_Gogh_127.jpg?width=1800",
   "w": 1426
  },
+ "vasnetsov-after-battle": {
+  "color": "#6b6b6c",
+  "h": 966,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
  "vasnetsov-alyonushka": {
   "color": "#635d55",
   "h": 1800,
@@ -1807,6 +3002,20 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Die_drei_Bogatyr.jpg/1920px-Die_drei_Bogatyr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 1800
  },
+ "vasnetsov-carpet": {
+  "color": "#a19a8e",
+  "h": 991,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
+ "vasnetsov-ivan-wolf": {
+  "color": "#313225",
+  "h": 1755,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1300
+ },
  "vasnetsov-knight": {
   "color": "#6c5650",
   "h": 998,
@@ -1814,6 +3023,30 @@
   "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABQBACdASocABAAPt1apkyopSOiMAgBEBuJQBWGUABVdkEcsMLR/wQN3PI4AP5YbFEbKIoZQL/R+hyIXYMmIZMVJncLkOpFjZcr9CxVfpi2XumDoz4UPSn+p61DHKdYR9CrPp6OefgnOAZAkMMmoK42DJ0xI0wrOOPIKeL2S+kEBBnZyKgeWPAE6lzwc3cT/fqOZ2tjWABfFQO4ZAA=",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Victor_Vasnetsov_-_Knight_at_the_Crossroads_-_Google_Art_Project.jpg/1920px-Victor_Vasnetsov_-_Knight_at_the_Crossroads_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "w": 1800
+ },
+ "vasnetsov-princesses": {
+  "color": "#5d4c40",
+  "h": 1656,
+  "id": "vasnetsov-princesses",
+  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACwBQCdASocABoAPt1Wpk0opCOiMBgMARAbiWQAE4lAmkp7Wvng15/mY9TplbTteMnQ/KTwkAAA99RAiRi6M2xc2ct8lqLxE19A7JOF/ZZFHUH8YW4JqjGtEYZcsNrDz/gnBG84/iamo9h57OOdGNhg0tWiqpu3TwGW/0IRgWSV5rDjHh31QpkKS6qmDIvFPeP6CRloqmaL5Wca43+QZID4xbTi9LxGBTaVUCTu3+AAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Wiktor_Michajlowitsch_Wassnezow_001.jpg/1920px-Wiktor_Michajlowitsch_Wassnezow_001.jpg",
+  "w": 1800
+ },
+ "vasnetsov-sirin": {
+  "color": "#61513a",
+  "h": 1021,
+  "id": "vasnetsov-sirin",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAQBQCdASocABAAPt1cpkyopSOiMAgBEBuJQBOmUAXoJnMTkfeYPzmXvWV9ubB4r1oAAP67aZYk4bdNfVw2Ie2Dweg66Q4DK6RFr6+FktT5j3bH7H/8CaFHd7z8SUQq5z4GsveTurL0Xq+XocVGO3SLpTnbeX8LjagYkT+3aZvcsTeSacIFXZqlNT3amsO5hXNdzfQIbn8uXE+7hM23u7kqkbmXmZ5iMFwQAzQqinKLIAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Vasnetsov_Sirin_Alkonost.jpg/1920px-Vasnetsov_Sirin_Alkonost.jpg",
+  "w": 1800
+ },
+ "vasnetsov-snowmaiden": {
+  "color": "#737571",
+  "h": 1800,
+  "id": "vasnetsov-snowmaiden",
+  "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADwBACdASoTABwAPtlYoUyoJSMiMAwBABsJZwDHMB6S72eC4JzeyVAw+MsQLjqdQAAA/uoUcP+AhMp0TeFGlQxy2Ws+DWj/S+YWV2cDW0b+ERezFTGYeF9XqwoBsHto/pFj9khUa8W16kbMwxCf+zMyEH+8t+KQSWXulHT+1N4A4/vPL75zKRRL0VvFmPH47gxsEa/100WBl8LJUCxWmA44AAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Vasnetsov_Snegurochka.jpg?width=1800",
+  "w": 1218
  },
  "velazquez-breda": {
   "color": "#666459",
@@ -1839,6 +3072,73 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/3840px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
   "w": 1564
  },
+ "vereshchagin-after-attack": {
+  "color": "#918367",
+  "h": 800,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
+ "vereshchagin-apotheosis": {
+  "color": "#988a6c",
+  "h": 1130,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
+ "vereshchagin-before": {
+  "color": "#766b57",
+  "h": 809,
+  "id": "vereshchagin-before",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASocAA0APt1cpkyopSOiMAgBEBuJQBOgBENIxSjd64SGzeWd7gAA+olKGisezCp4mC+qjtIqjNVGqPUsdwYwfSmq3beWDdkz6Lzwv3XoucBWUbeLYqQR7giq+2Cr3ro/jw+y+gh6ihkaU0svKdEDmK8kugiiqeRsYAAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%B0%D1%82%D0%B0%D0%BA%D0%BE%D0%B9._%D0%9F%D0%BE%D0%B4_%D0%9F%D0%BB%D0%B5%D0%B2%D0%BD%D0%BE%D0%B9.jpg/1920px-%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%B0%D1%82%D0%B0%D0%BA%D0%BE%D0%B9._%D0%9F%D0%BE%D0%B4_%D0%9F%D0%BB%D0%B5%D0%B2%D0%BD%D0%BE%D0%B9.jpg",
+  "w": 1800
+ },
+ "vereshchagin-defeated": {
+  "color": "#a49f89",
+  "h": 1070,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
+ "vereshchagin-mortally": {
+  "color": "#a5a19c",
+  "h": 1800,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1400
+ },
+ "vereshchagin-quiet": {
+  "color": "#878487",
+  "h": 1000,
+  "id": "vereshchagin-quiet",
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQBACdASoUABwAPt1gokyopaMiMBgMARAbiWcAw3QIAFm1F74AQDuS1eX5jcN3gAD+jSDncvIoxcxM0o7ZAS8qNZoMolFHiJR+p71KTJCrcho/Y0+hZe0arMLIoNlJ3mW+sPCYhxM0Z8jmaiPHyeM6TiDaJKMTfGav3NMzhKxLE84QJC9wz5katWmgX6QAdadP/f1nWC+Nz8WAAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D0%B0%20%D0%A8%D0%B8%D0%BF%D0%BA%D0%B5%20%D0%B2%D1%81%D0%B5%20%D1%81%D0%BF%D0%BE%D0%BA%D0%BE%D0%B9%D0%BD%D0%BE.jpg?width=1800",
+  "w": 700
+ },
+ "vereshchagin-shipka": {
+  "color": "#c2beb7",
+  "h": 919,
+  "lqip": "",
+  "source": "Wikimedia Commons",
+  "w": 1800
+ },
+ "vereshchagin-taj": {
+  "color": "#889496",
+  "h": 1321,
+  "id": "vereshchagin-taj",
+  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAAAwBgCdASocABUAPt1kp02opiOiMBgIARAbiWgAnTlBUp40UkQEhd2IRSPwBwH6zmHoDG+17CWVNpEAAPxaUMNR6HGo0V5kqTo7CmpoPQRHXdmLZha3s4vaqq5q5yJcF/T2LxKrxfXIcx7uw5MT8Ioz+eZkH8c3gArYm9po7hLy9+uJ4iYqC+B2kXFOEQFy9/5ZAwgfrKaU+F+yH73oIS513IN3SkC7K4a1qvDq8Qfy5M9CMtNkAnIxrW8wQKEfqUfkX2aFra5TOvXsAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B0%D0%B2%D0%B7%D0%BE%D0%BB%D0%B5%D0%B9%20%D0%A2%D0%B0%D0%B4%D0%B6-%D0%9C%D0%B0%D1%85%D0%B0%D0%BB%20%D0%B2%20%D0%90%D0%B3%D1%80%D0%B5.jpg?width=1800",
+  "w": 1800
+ },
+ "vereshchagin-tamerlane": {
+  "color": "#77644d",
+  "h": 1800,
+  "id": "vereshchagin-tamerlane",
+  "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAACQBQCdASoWABwAPtVaokyoJSMiMAwBABqJYwC06ywBrgfZCUNecw/IGsDtkLjeeGQBv150QAD+axcpBixHKh/1DLaNUBgJ598l5rjVof2qShVOSNOX7De3/6Jzag+jNiyd6XoH0jgoJ9dWRpgk5krwi88mDvs73wiLTPswOeDhTY02seQDBMozMMRZAZl+G0EuckKqUJGV44bQR12PxQf5XLhuxtOPdker6nIfC/FPbycphUD29UYjgBOgsx5VnBQjp3M+4g+bz8HKEMFQ5eOxRQAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%94%D0%B2%D0%B5%D1%80%D0%B8%20%D0%A2%D0%B8%D0%BC%D1%83%D1%80%D0%B0%20%28%D0%A2%D0%B0%D0%BC%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B0%29.jpg?width=1800",
+  "w": 1428
+ },
  "vermeer-delft": {
   "color": "#99948c",
   "h": 1494,
@@ -1855,6 +3155,14 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/3840px-1665_Girl_with_a_Pearl_Earring.jpg",
   "w": 1520
  },
+ "vermeer-letter": {
+  "color": "#4c4539",
+  "h": 1800,
+  "id": "vermeer-letter",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACwBQCdASoWABwAPtVYokyoJSMiMAwBABqJZQCCSQiw9wrF3yF6G6YvCw92pY8IW3pMsf08JOAA/t3H8LoC9oqFkXWW8sGYUBSktR4iDze9GK9B+WJIyHGzZQF8xPer+GqSseV6OjhOOONJYBSgvUut9bcrl3Dzw30s7l/kwMLxtA7iy5EGrieO/5/bLQimu4pNlM0ynTK5ait41b6+k8pfPqJthF71G+kVsyzk+yPc5R8paQbk9LXDkHf7CQZ0zO3aQfYA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Vermeer_van_Delft_-_Brieflezend_meisje_bij_het_venster_%28ca._1657-59%29.jpg?width=1800",
+  "w": 1395
+ },
  "vermeer-milkmaid": {
   "color": "#5a554a",
   "h": 1800,
@@ -1863,12 +3171,52 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png/3840px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png",
   "w": 1601
  },
+ "vermeer-music": {
+  "color": "#594e41",
+  "h": 1800,
+  "id": "vermeer-music",
+  "lqip": "data:image/webp;base64,UklGRigBAABXRUJQVlA4IBwBAACQBQCdASoYABwAPt1irU8opaSiKAqpEBuJYgCw7YvgZhpWTzyWPR/0Jx5m7vlgncXcC1EwAAD+Tp3ei5bIfNrZo9PXo8ag/ib4lSNJkYrOigqkG1OMEvim7sz6NlTLJhdOjLHZYgFaUrGo1GZRbvfGkjkTmqPD01r+ywcRoniMo3O5D/7UZwpohnWPYTPpDwUdL5lvqvKvu7D+sRIUqhxyDW42dZfrxKL8kV1i2SN5RNiynVtugYQhAqWngzLQuS25iflK5zQbmYV6BWvR+n2TguDFewSlkXL7rG4Be9lQCuepWdwRdjm0Ij/VOuwIm2IlqFEWPvGY+2ET8SpkNvP+1qp6mPWlpLTTDEJgwDqf5Qdbceb/kj21AkAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman%2C_%27The_Music_Lesson%27_-_Google_Art_Project.jpg/3840px-Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman%2C_%27The_Music_Lesson%27_-_Google_Art_Project.jpg",
+  "w": 1564
+ },
+ "vermeer-waterjug": {
+  "color": "#6d695d",
+  "h": 1800,
+  "id": "vermeer-waterjug",
+  "lqip": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAAAQBQCdASoZABwAPt1kqE+opaOiKAqpEBuJQBUk5DAePdx2wdd5kjGhHdln9oQoEb6AAOJ9jP1DrIxEskEawE15f1Xe4osqznsxxf19q6zFxKJzBfTd4f1Pa4YW6NYMRYJ/ILaNsPPOaTVXYT60kC++vtM3I2ZZXeGn7ufpCPqqzMepMoLTVZKesYb/BodtCGfLBRe9EYUHAJuXk02/7BByez6fMAqco9ZLFX8kN2IcTyEuGALHKz/g84kTQX5ecF64eMbUv+0V0kvp4DvqbWy5sEFZsrJPaviA5c2fawGdQPC3UmAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Vermeer_van_Delft_019.jpg?width=1800",
+  "w": 1596
+ },
+ "vrubel-bogatyr": {
+  "color": "#3b3a25",
+  "h": 1800,
+  "id": "vrubel-bogatyr",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBQCdASoTABwAPt1kqk+opaOiKAqpEBuJZQAAMWx23LmThFsGXHhozVZjCRufTUCMAAD+9KAkceSsZpJXzetX2zyqeVMPwg3hBHziMsueyMxvfsQCYJn/KlCtLFeOOy9p7ld1Eu5NnjPFWjFOcManrzDmvQaNoLXoabos0+AJCoOlNDzdkWRpqpee8rLkauAAAA==",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mikhail_Vrubel_-_Bogatyr_-_Google_Art_Project.jpg/1920px-Mikhail_Vrubel_-_Bogatyr_-_Google_Art_Project.jpg",
+  "w": 1194
+ },
  "vrubel-demon": {
   "color": "#86716b",
   "h": 955,
   "id": "vrubel-demon",
   "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABwBACdASocAA8APt1apkyopSOiMAgBEBuJZgCdMoACbjiruVEib4HLovQ2AAD8f2w1XKgVtyCAEH/d3Hy50wqZwlLiNYtzjL5VeFJUNQvvch7Y83EEum0JY+Hw56Q30OSoM9VrdmvXQnxoBmm74ktOYiO+7IV/CihUX2t1jdz38s9QBMYfaZ6bOXSVuJwjPBBqDJhK6wVXPAAA",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Vrubel_Demon.jpg?width=1800",
+  "w": 1800
+ },
+ "vrubel-demon-down": {
+  "color": "#6f685c",
+  "h": 623,
+  "id": "vrubel-demon-down",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBACdASocAAoAPt1cp0yopSOiMAgBEBuJQBWABA+iyYq3cFU07ATuAAD+PkdgeCTZ1n7fmQPLXgSpW13Ku6p2OhMNPMAKvtH5CL9fXctk8/C8LD0S1AKSPpwVtxQzGXdQfigY8J5K3UyC9azdftA4JPdBjultE8rZqgK62iEAA7brLqc5dDclWAXSk8nC1M3DhKNWUk3v8H2BPVoQAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Vrubel_Fallen_Demon.jpg?width=1800",
+  "w": 1800
+ },
+ "vrubel-lilac": {
+  "color": "#706768",
+  "h": 1160,
+  "id": "vrubel-lilac",
+  "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADwBACdASocABIAPt1kqE4opaOiMBgIARAbiWUAxNgJI3t/PbF5jfbVxVVHxLF4EAAA/uXRUhsOcgqjxNUTkvBIXSSZy7bEFa8LkVRy1sx5xHweR7MkQFeDl2WeD3SM5zb7ruOnR/j15+puf5lmhn65B6tXDB+Y7TPtdayX7wPZv6W4z5LULonbheMSjiNIdGaMUge6qOjFfr6sGLfuhc5LU3XQsD4BcnB+D0AA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/%27Lilacs%27_by_Mikhail_Vrubel%2C_unfinished%2C_1901%2C_Tretyakov_Gallery.jpg/1920px-%27Lilacs%27_by_Mikhail_Vrubel%2C_unfinished%2C_1901%2C_Tretyakov_Gallery.jpg",
   "w": 1800
  },
  "vrubel-pan": {
@@ -1879,6 +3227,30 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Vrubel_pan.jpg?width=1800",
   "w": 1433
  },
+ "vrubel-pearl": {
+  "color": "#535457",
+  "h": 1219,
+  "id": "vrubel-pearl",
+  "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAADwBQCdASocABcAPt1iq08opaQiKAqpEBuJZwDM0y52AGlRFiJyjFDZwQXRgo7sBowgBAHphvV/wAD+0T9segeqFqFmOh5yct+p+ucAjj0Jl7rKYScWgTavp4R2e7XNx3/UTfssKhwFFHbMR1IV4TaRgkmRkMeV9mAli6bcmxRzeQ81WUKHilHytmoBFuOibSPspQLUWoxxhDJBvY5zON1vmayn4LOUvgXiyQNoJU9bMZb8WHXX7rr+TjpOUFoUD5bzyXEuzcmd805aPk9FHLV53s14yQARRuQpurgtDYAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Pearl_oister_1904.jpg?width=1800",
+  "w": 1513
+ },
+ "vrubel-self": {
+  "color": "#504945",
+  "h": 1800,
+  "id": "vrubel-self",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAABwBQCdASoYABwAPt1mqlEopSOiqAgBEBuJZQC7AA/COaXq0KLqb1RT53Yy+1osgBVVOPdQAP0jw8TR1qDUr+k7yxJU3QGWEyORXfr3X+04KS1G8ho00yc+hy10Z+uEA3Td0mbzpPriR3OzjaFKwiZhyfTWpcQybYYYpJ4GfY2O3Pw/fmC1stbknduPztyECJeBPMcD8g1Ouq5yUE0AFwPabbsR1e7cqqGpqiAipMXzFwAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mikhail_Vrubel_-_self_portrait_%281905%2C_GRM%29.jpg/1920px-Mikhail_Vrubel_-_self_portrait_%281905%2C_GRM%29.jpg",
+  "w": 1570
+ },
+ "vrubel-seraph": {
+  "color": "#5d5855",
+  "h": 1665,
+  "id": "vrubel-seraph",
+  "lqip": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAACwBQCdASocABoAPt1kp1AopSMiqAqpEBuJZQDE3aglEJraLD9avTNg5mfHaRukc3d61kmBfAAA9DOWT8Pqb+Kfs/81d1KugBWLy93lb7USvDSIBu0VqFaCwLOD4nDtwXpmyXd3N0eoETr6b31V4YwdBvMQg6gWdEDbp2Mop5yFh+q0wEdFHrdFlFRbPnexIDBwyeW+oODfbJuVsBQbHYMBdyMJaeGgMOMYnDJFjmnIYUYkRbitC+clYIW2vR9Lj0Epuv/0pk7qnfYNb+fAhQsMyx2rNCBE6Kuzb+gF0QwXr7zAAAA=",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Six-winged_Seraph_%28Azrael%29_by_Vrubel_03.jpg/1920px-Six-winged_Seraph_%28Azrael%29_by_Vrubel_03.jpg",
+  "w": 1800
+ },
  "vrubel-swan": {
   "color": "#948e8a",
   "h": 1800,
@@ -1886,6 +3258,22 @@
   "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAQBQCdASoSABwAPt1eqU6opKOiMBgIARAbiWcArWgNs4wGaWP1pHOpF1urGQEuPJNgAP661C0+Y17yADucbCZLC32ovvUOCMh5Rg008HMXA+LNvlixReLs9mMoH4DNTbMHz1dlJRfEXGIzA5+cKHv1TltHKV+RQfNh4/atBQHEjgJUPLBsx57IqJOULoxxG8HDqAAA",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsarevna-Lebed_by_Mikhail_Vrubel_%28brightened%29.jpg?width=1800",
   "w": 1183
+ },
+ "warhol-coke": {
+  "color": "#a8b2ae",
+  "h": 378,
+  "id": "warhol-coke",
+  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABwBACdASoTABwAPt1ep0yopSOiMAgBEBuJZwAAW9EhI2ll776g/PEv9gcIAAD91UeX7ENg8ADwb/9ROVHCxzAfH6PL4FzAMYOXDqQ18S3rlCk+5eivOtxAjaIfhca/gqx6CJGmPibjAT2sEn8UeufeichO0AAA",
+  "source": "https://upload.wikimedia.org/wikipedia/en/6/67/Greencocacola.jpg",
+  "w": 263
+ },
+ "warhol-elvis": {
+  "color": "#a2a3a4",
+  "h": 316,
+  "id": "warhol-elvis",
+  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAACwBACdASoSABwAPtVWo0yoJLKiMAwCUBqJaQAFgwEokaAs6mphM+snySSQQkQAAP7TlDYYR5ia4HAHeLPU6jQwtK2laZTUKFlJqIW973WC0AiRuQVlSJsncu1iDR15U6CA38AE2n+ibCV/PHeA9P6K58y3iFdaIs+B30G2+eFJxcf8iQwVCKVPZ71/z0HudxtCAAAA",
+  "source": "https://upload.wikimedia.org/wikipedia/en/3/36/Double_Elvis_by_Andy_Warhol_1963.jpg",
+  "w": 200
  },
  "warhol-flowers": {
   "color": "#6b5c4d",
@@ -1903,6 +3291,14 @@
   "source": "https://upload.wikimedia.org/wikipedia/en/8/87/Marilyndiptych.jpg",
   "w": 375
  },
+ "warhol-self": {
+  "color": "#5c332d",
+  "h": 1800,
+  "id": "warhol-self",
+  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACQBQCdASoWABwAPt1mrFEopSQiqAgBEBuJagCxHy/BfsFRmJJO/pWre7+Rlxui1m+fYrOcAAD+5Eva0CaUIBD2JA6XwSZjPRt5HgyfQyHHhxuk8ySyJaHW/Wu4C1NMQFfiwiCljpByKJzJTKPBrjrL6tYaUrMn/0RmZtcje1yht/4z+yiD/fyWGv4HvBw0YFtwv/ijH4uepJn28F8Zyo7lP/YcxUrNVz6C34ly2Zn8jKIaUc4y3OU7fV+XQAAA",
+  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Joseph_Ducreux_%28French%29_-_Self-Portrait%2C_Yawning_-_Google_Art_Project.jpg/1920px-Joseph_Ducreux_%28French%29_-_Self-Portrait%2C_Yawning_-_Google_Art_Project.jpg",
+  "w": 1384
+ },
  "warhol-soup": {
   "color": "#b99d94",
   "h": 1046,
@@ -1910,201 +3306,5 @@
   "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwAwCdASocABAAPt1apkyopSOiMAgBEBuJYwCdAYmuJ1/622v58AD9+EMsJtAU+oV/7olqHjCr3uaocyvXIN8Q6gPOtZs1tsxb5qjqhCLNpB3akm7Du1OO5fJEA8GvM5uED7Bj+v/R2q+el86h5NolZbgLN1F1haE8W4lhKRWbSwuDCVvb64p3kSwI42sS/OK+pjbrgBrSwM3xiSYANIAA",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg?width=1800",
   "w": 1800
- },
- "perov-fisherman": {
-  "w": 911,
-  "h": 1200,
-  "color": "#565a4f",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "kramskoi-saltykov": {
-  "w": 1350,
-  "h": 1800,
-  "color": "#4f4640",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "vasnetsov-after-battle": {
-  "w": 1800,
-  "h": 966,
-  "color": "#6b6b6c",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "vasnetsov-carpet": {
-  "w": 1800,
-  "h": 991,
-  "color": "#a19a8e",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "perov-ostrovsky": {
-  "w": 1377,
-  "h": 1800,
-  "color": "#463e35",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "kramskoi-tretyakov": {
-  "w": 1450,
-  "h": 1800,
-  "color": "#312711",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "vasnetsov-ivan-wolf": {
-  "w": 1300,
-  "h": 1755,
-  "color": "#313225",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "vereshchagin-apotheosis": {
-  "w": 1800,
-  "h": 1130,
-  "color": "#988a6c",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "vereshchagin-defeated": {
-  "w": 1800,
-  "h": 1070,
-  "color": "#a49f89",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "vereshchagin-mortally": {
-  "w": 1400,
-  "h": 1800,
-  "color": "#a5a19c",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "vereshchagin-shipka": {
-  "w": 1800,
-  "h": 919,
-  "color": "#c2beb7",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "vereshchagin-after-attack": {
-  "w": 1800,
-  "h": 800,
-  "color": "#918367",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "petrov-red": {
-  "w": 1672,
-  "h": 1471,
-  "color": "#7a4d3b",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "petrov-petrograd": {
-  "w": 1800,
-  "h": 1367,
-  "color": "#847988",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "petrov-commissar": {
-  "w": 1200,
-  "h": 940,
-  "color": "#607869",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "petrov-still": {
-  "w": 1800,
-  "h": 1353,
-  "color": "#ad8773",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "polenov-moscow": {
-  "w": 1800,
-  "h": 1484,
-  "color": "#989271",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "polenov-garden": {
-  "w": 1800,
-  "h": 1598,
-  "color": "#82806d",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "polenov-pond": {
-  "w": 1800,
-  "h": 1162,
-  "color": "#69673d",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "polenov-christ": {
-  "w": 1800,
-  "h": 973,
-  "color": "#615a46",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "savrasov-rooks": {
-  "w": 1375,
-  "h": 1800,
-  "color": "#8b7e61",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "savrasov-thaw": {
-  "w": 1400,
-  "h": 1787,
-  "color": "#b9b6ae",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "savrasov-rainbow": {
-  "w": 1200,
-  "h": 931,
-  "color": "#776f61",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "savrasov-pechersky": {
-  "w": 1800,
-  "h": 1408,
-  "color": "#777663",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "picasso-girl-ball": {
-  "w": 1138,
-  "h": 1800,
-  "color": "#887e6d",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "picasso-old-guitarist": {
-  "w": 1208,
-  "h": 1800,
-  "color": "#31464a",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "picasso-three-musicians": {
-  "w": 1800,
-  "h": 1620,
-  "color": "#43362e",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "picasso-girl-mandolin": {
-  "w": 1280,
-  "h": 1770,
-  "color": "#948b7f",
-  "source": "Wikimedia Commons",
-  "lqip": ""
  }
 }
