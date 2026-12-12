@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 660" role="img" aria-labelledby="t">
+<title id="t">art!</title>
+<defs>
+  <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="110" x2="0" y2="550">
+    <stop offset="0" stop-color="#f0cd8e"/><stop offset=".38" stop-color="#e0b566"/>
+    <stop offset=".72" stop-color="#c68f3e"/><stop offset="1" stop-color="#a8712a"/>
+  </linearGradient>
+  <radialGradient id="gd" cx="35%" cy="30%" r="75%">
+    <stop offset="0" stop-color="#f0cd8e"/><stop offset=".5" stop-color="#d7a856"/><stop offset="1" stop-color="#a8712a"/>
+  </radialGradient>
+</defs>
+<g fill="#f3eee4"><path d="M439 101 462 84Q448 54 410.5 27.0Q373 0 342 0Q283 0 283 62Q283 91 298 131L261 93Q207 38 167.5 19.0Q128 0 90.0 0.0Q52 0 32.5 21.5Q13 43 13 81Q13 151 67.0 219.5Q121 288 205.0 331.0Q289 374 373 375L375 342L333 333Q242 313 172.5 253.0Q103 193 103.0 133.5Q103 74 151 74Q196 74 262.0 137.0Q328 200 372 285L414 260Q352 135 352 101Q352 87 361.5 77.5Q371 68 380.5 68.0Q390 68 393.0 69.0Q396 70 399.0 71.5Q402 73 406.5 76.0Q411 79 414.5 82.0Q418 85 426.0 91.0Q434 97 439 101Z" transform="translate(0,600) scale(1,-1)"/><path d="M290 354Q315 354 331.0 337.0Q347 320 347 293Q347 239 285 179L261 198Q275 229 275 243Q275 270 245.0 270.0Q215 270 188.0 232.0Q161 194 124.5 114.5Q88 35 69 2L12 27Q67 152 75 174Q102 252 102 372L158 387Q155 322 149.0 286.5Q143 251 120 171Q221 354 290 354Z" transform="translate(424,600) scale(1,-1)"/><path d="M244 112 266 87Q241 48 205.5 26.0Q170 4 134.0 4.0Q98 4 77.0 24.5Q56 45 56 81Q56 165 119 313Q68 305 17 289L10 328L9 329Q59 350 140 363Q148 378 176 436Q232 551 256 585L299 568Q289 546 264.0 494.5Q239 443 208 378Q253 381 279.0 381.0Q305 381 319 373V330Q305 333 278.5 333.0Q252 333 184 324Q125 192 125 132Q125 109 139.5 94.0Q154 79 178.5 79.0Q203 79 244 112Z" transform="translate(734,600) scale(1,-1)"/></g>
+<line x1="1110" y1="550" x2="1110" y2="110" stroke="url(#g)" stroke-width="58" stroke-linecap="round" transform="rotate(11 1110 550)"/>
+<circle cx="1110" cy="600" r="28" fill="url(#gd)"/>
+</svg>
