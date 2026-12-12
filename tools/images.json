@@ -1912,45 +1912,45 @@
   "w": 1800
  },
  "perov-fisherman": {
-  "w": 1470,
-  "h": 1880,
-  "color": "#76726b",
-  "source": "user sample photo",
+  "w": 911,
+  "h": 1200,
+  "color": "#565a4f",
+  "source": "Wikimedia Commons",
   "lqip": ""
  },
  "kramskoi-saltykov": {
-  "w": 1680,
-  "h": 2460,
-  "color": "#625748",
-  "source": "user sample photo",
+  "w": 1350,
+  "h": 1800,
+  "color": "#4f4640",
+  "source": "Wikimedia Commons",
   "lqip": ""
  },
  "vasnetsov-after-battle": {
-  "w": 2030,
-  "h": 1460,
-  "color": "#646256",
-  "source": "user sample photo",
+  "w": 1800,
+  "h": 966,
+  "color": "#6b6b6c",
+  "source": "Wikimedia Commons",
   "lqip": ""
  },
  "vasnetsov-carpet": {
-  "w": 2030,
-  "h": 1180,
-  "color": "#7c7665",
-  "source": "user sample photo",
+  "w": 1800,
+  "h": 991,
+  "color": "#a19a8e",
+  "source": "Wikimedia Commons",
   "lqip": ""
  },
  "perov-ostrovsky": {
-  "w": 1760,
-  "h": 2580,
-  "color": "#836e5e",
-  "source": "user sample photo",
+  "w": 1377,
+  "h": 1800,
+  "color": "#463e35",
+  "source": "Wikimedia Commons",
   "lqip": ""
  },
  "kramskoi-tretyakov": {
-  "w": 1800,
-  "h": 2600,
-  "color": "#625e55",
-  "source": "user sample photo",
+  "w": 1450,
+  "h": 1800,
+  "color": "#312711",
+  "source": "Wikimedia Commons",
   "lqip": ""
  }
 }
