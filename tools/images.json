@@ -480,12 +480,11 @@
   "w": 1005
  },
  "constable-haywain": {
-  "color": "#5a5448",
+  "w": 1800,
   "h": 1241,
-  "id": "constable-haywain",
-  "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBQCdASocABMAPt1epkyopSOiMAgBEBuJQBbfXkBRMStkQEvsE4cHc2hKdMDAgYZybBVgAN0AM0RxlZT817uP70o80mZW/5hD7sfHOoz1EiSLJyZHU6uXMFDmKt1/DFKc9eXTAx8zrPOK/YDZatN1BXAr7dd4Cy3yPaQfaQU0Vf2ceQDgyI6dVRTFQE4+RBqGzdYPkJmpIKXCd8xcHvE4LkG93AAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/John_Constable_-_The_Hay_Wain_%281821%29.jpg/3840px-John_Constable_-_The_Hay_Wain_%281821%29.jpg",
-  "w": 1800
+  "color": "#585246",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
  },
  "constable-salisbury": {
   "color": "#635843",
@@ -2154,12 +2153,11 @@
   "w": 1800
  },
  "renoir-umbrellas": {
-  "color": "#6e797f",
+  "w": 1144,
   "h": 1800,
-  "id": "renoir-umbrellas",
-  "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAADwBQCdASoSABwAPt1gp04opaOiMBgIARAbiWMAuzIjZQAm+AUHg705ZjtkqzAc5RLJ1gVceXfMQAD+E44cRG2Gzm8eNVegmjiCyjJ36LYupa4zYyzL0my42cRoXgYh5W2gDJAE401XjpKwltkPMr34RN6rVLsyUL00LUpZXQsEWkSSbQ+Nnt0OaJl8fXoPhOeQCNzAkRrNiYJG9QI6zQzV1Z56vAVQmwoQLGTteKyi5xU4a+uQ1CZex4jGxv6pwWQPE41MvLAAAA==",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste%20Renoir%2C%20The%20Umbrellas%2C%20ca.%201881-86.jpg?width=1800",
-  "w": 1144
+  "color": "#6e797f",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
  },
  "repin-autumn": {
   "color": "#848072",
@@ -4627,6 +4625,167 @@
   "h": 1356,
   "color": "#413830",
   "source": "Wikimedia Commons / Rijksmuseum",
+  "lqip": ""
+ },
+ "eyck-arnolfini": {
+  "w": 1316,
+  "h": 1800,
+  "color": "#3b331f",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "holbein-ambassadors": {
+  "w": 1800,
+  "h": 1774,
+  "color": "#3b3425",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "velazquez-rokeby": {
+  "w": 1800,
+  "h": 1235,
+  "color": "#5b4a40",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "botticelli-venus-mars": {
+  "w": 1800,
+  "h": 720,
+  "color": "#807257",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "seurat-asnieres": {
+  "w": 1800,
+  "h": 1195,
+  "color": "#999c99",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "monet-waterlily-pond": {
+  "w": 1800,
+  "h": 1746,
+  "color": "#5c715b",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "wilton-diptych": {
+  "w": 1800,
+  "h": 1397,
+  "color": "#6c6257",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "piero-baptism": {
+  "w": 1232,
+  "h": 1800,
+  "color": "#706b58",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "rembrandt-self34": {
+  "w": 1390,
+  "h": 1800,
+  "color": "#2b1d11",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "uccello-sanromano-ng": {
+  "w": 1800,
+  "h": 1018,
+  "color": "#6c5442",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "wright-airpump": {
+  "w": 1800,
+  "h": 1349,
+  "color": "#322a23",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "delaroche-jane": {
+  "w": 1800,
+  "h": 1504,
+  "color": "#3d3027",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "turner-rainsteam": {
+  "w": 1800,
+  "h": 1344,
+  "color": "#968c74",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "bellini-doge": {
+  "w": 1306,
+  "h": 1800,
+  "color": "#4e4d46",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "vermeer-virginal": {
+  "w": 1581,
+  "h": 1800,
+  "color": "#5a564a",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "rubens-samson": {
+  "w": 1800,
+  "h": 1629,
+  "color": "#5e3d30",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "rubens-strawhat": {
+  "w": 1227,
+  "h": 1800,
+  "color": "#645b4f",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "vangogh-chair": {
+  "w": 1403,
+  "h": 1800,
+  "color": "#7d8154",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "cezanne-bathers": {
+  "w": 1800,
+  "h": 1505,
+  "color": "#78786d",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "caravaggio-emmaus": {
+  "w": 1800,
+  "h": 1279,
+  "color": "#30261a",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "turner-hannibal": {
+  "w": 1536,
+  "h": 942,
+  "color": "#7e7969",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "gainsborough-andrews": {
+  "w": 1800,
+  "h": 1043,
+  "color": "#575135",
+  "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "titian-actaeon": {
+  "w": 1800,
+  "h": 1625,
+  "color": "#4f402a",
+  "source": "Wikimedia Commons / National Gallery",
   "lqip": ""
  }
 }

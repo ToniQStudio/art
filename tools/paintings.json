@@ -6118,5 +6118,235 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "eyck-arnolfini",
+    "artist": "van-eyck",
+    "title": "Портрет четы Арнольфини",
+    "year": "1434",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "holbein-ambassadors",
+    "artist": "holbein",
+    "title": "Послы",
+    "year": "1533",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "velazquez-rokeby",
+    "artist": "velazquez",
+    "title": "Венера с зеркалом",
+    "year": "1647–1651",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "botticelli-venus-mars",
+    "artist": "botticelli",
+    "title": "Венера и Марс",
+    "year": "1485",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "seurat-asnieres",
+    "artist": "seurat",
+    "title": "Купальщики в Аньере",
+    "year": "1884",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "monet-waterlily-pond",
+    "artist": "monet",
+    "title": "Пруд с кувшинками",
+    "year": "1899",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "wilton-diptych",
+    "artist": "wilton-master",
+    "title": "Уилтонский диптих",
+    "year": "1395–1399",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "piero-baptism",
+    "artist": "piero-della-francesca",
+    "title": "Крещение Христа",
+    "year": "1450s",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rembrandt-self34",
+    "artist": "rembrandt",
+    "title": "Автопортрет в возрасте 34 лет",
+    "year": "1640",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "uccello-sanromano-ng",
+    "artist": "uccello",
+    "title": "Битва при Сан-Романо",
+    "year": "1438–1440",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "wright-airpump",
+    "artist": "wright",
+    "title": "Эксперимент с птицей в воздушном насосе",
+    "year": "1768",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "delaroche-jane",
+    "artist": "delaroche",
+    "title": "Казнь леди Джейн Грей",
+    "year": "1833",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "turner-rainsteam",
+    "artist": "turner",
+    "title": "Дождь, пар и скорость",
+    "year": "1844",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bellini-doge",
+    "artist": "bellini",
+    "title": "Портрет дожа Леонардо Лоредана",
+    "year": "1501–1502",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "vermeer-virginal",
+    "artist": "vermeer",
+    "title": "Дама, стоящая у вирджиналя",
+    "year": "1670–1672",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rubens-samson",
+    "artist": "rubens",
+    "title": "Самсон и Далила",
+    "year": "1609–1610",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rubens-strawhat",
+    "artist": "rubens",
+    "title": "Соломенная шляпка",
+    "year": "1622–1625",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "vangogh-chair",
+    "artist": "van-gogh",
+    "title": "Стул Ван Гога",
+    "year": "1888",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "cezanne-bathers",
+    "artist": "cezanne",
+    "title": "Большие купальщицы",
+    "year": "1894–1905",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "caravaggio-emmaus",
+    "artist": "caravaggio",
+    "title": "Ужин в Эммаусе",
+    "year": "1601",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "turner-hannibal",
+    "artist": "turner",
+    "title": "Снежная буря: Переход Ганнибала через Альпы",
+    "year": "1812",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "gainsborough-andrews",
+    "artist": "gainsborough",
+    "title": "Мистер и миссис Эндрюс",
+    "year": "1750",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "titian-actaeon",
+    "artist": "titian",
+    "title": "Смерть Актеона",
+    "year": "1559–1575",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]
