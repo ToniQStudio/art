@@ -32,6 +32,25 @@
   }[c]));
   const norm = (value) => String(value == null ? '' : value).toLowerCase().replace(/ё/g, 'е').trim();
 
+  function yearStart(value) {
+    const text = String(value || '').toLowerCase();
+    const match = text.match(/(1[0-9]{3}|20[0-9]{2}|[0-9]{3})/);
+    if (match) return Number(match[1]);
+    if (/xii\b|xii\s*век/.test(text)) return 1100;
+    if (/xi\b|xi\s*век/.test(text)) return 1000;
+    if (/xiii\b|xiii\s*век/.test(text)) return 1200;
+    if (/xiv\b|xiv\s*век/.test(text)) return 1300;
+    if (/xv\b|xv\s*век/.test(text)) return 1400;
+    if (/xvi\b|xvi\s*век/.test(text)) return 1500;
+    if (/xvii\b|xvii\s*век/.test(text)) return 1600;
+    if (/xviii\b|xviii\s*век/.test(text)) return 1700;
+    if (/xix\b|xix\s*век/.test(text)) return 1800;
+    if (/xx\b|xx\s*век/.test(text)) return 1900;
+    return Number.POSITIVE_INFINITY;
+  }
+
+  const byYear = (a, b) => yearStart(a.year) - yearStart(b.year);
+
   /* ---------- галерея ---------- */
 
   function gallery() {
@@ -147,7 +166,7 @@
     if (window.Ambient) window.Ambient.setMood('gallery');
     const artist = ARTIST.get(id);
     if (!artist || artist.hidden) { gallery(); return; }
-    const works = WORKS.get(id) || [];
+    const works = (WORKS.get(id) || []).slice().sort(byYear);
     main.innerHTML = `
       <section class="artist-page">
         <div class="wrap">
@@ -208,7 +227,7 @@
     if (window.Ambient) window.Ambient.setMood('gallery');
     const museum = MUSEUM.get(id);
     if (!museum) { museumsPage(); return; }
-    const works = (museum.works || []).map((wid) => PAINTING.get(wid)).filter(Boolean);
+    const works = (museum.works || []).map((wid) => PAINTING.get(wid)).filter(Boolean).sort(byYear);
     main.innerHTML = `
       <section class="museum-page">
         <div class="wrap">
@@ -256,7 +275,7 @@
     } else if (context.type === 'artist') {
       list = WORKS.get(context.id) || [];
     }
-    return list;
+    return list.slice().sort(byYear);
   }
 
   const MOOD_OVERRIDES = {
