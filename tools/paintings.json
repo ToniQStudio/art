@@ -5168,5 +5168,135 @@
       0.5,
       0.45
     ]
+  },
+  {
+    "id": "bruni-serpent",
+    "artist": "bruni",
+    "title": "Медный змий",
+    "year": "1841",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kuindzhi-moon",
+    "artist": "kuindzhi",
+    "title": "Лунная ночь на Днепре",
+    "year": "1880",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kuindzhi-birch",
+    "artist": "kuindzhi",
+    "title": "Берёзовая роща",
+    "year": "1879",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "repin-council",
+    "artist": "repin",
+    "title": "Торжественное заседание Государственного совета",
+    "year": "1901–1903",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "serov-ida",
+    "artist": "serov",
+    "title": "Портрет Иды Рубинштейн",
+    "year": "1910",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "serov-yusupova",
+    "artist": "serov",
+    "title": "Портрет княгини Зинаиды Юсуповой",
+    "year": "1902",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "kustodiev-tea",
+    "artist": "kustodiev",
+    "title": "Купчиха за чаем",
+    "year": "1913",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kustodiev-maslenitsa",
+    "artist": "kustodiev",
+    "title": "Масленица",
+    "year": "1916",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kustodiev-beauty",
+    "artist": "kustodiev",
+    "title": "Красавица",
+    "year": "1915",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "levitsky-smolyanki",
+    "artist": "levitsky",
+    "title": "Смолянки",
+    "year": "1772–1776",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "angel-golden-hair",
+    "artist": "golden-hair-icon",
+    "title": "Ангел Златые Власы",
+    "year": "XII век",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "malevich-black-1923",
+    "artist": "malevich",
+    "title": "Чёрный квадрат",
+    "year": "1923",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "malevich-girl-comb",
+    "artist": "malevich",
+    "title": "Девушка с гребнем в волосах",
+    "year": "1932",
+    "focus": [
+      0.5,
+      0.45
+    ]
   }
 ]

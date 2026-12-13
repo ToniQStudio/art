@@ -3965,5 +3965,96 @@
   "color": "#4d4b3e",
   "source": "Wikimedia Commons",
   "lqip": ""
+ },
+ "bruni-serpent": {
+  "w": 1134,
+  "h": 755,
+  "color": "#605d4b",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "kuindzhi-moon": {
+  "w": 1800,
+  "h": 1307,
+  "color": "#11120c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "kuindzhi-birch": {
+  "w": 1800,
+  "h": 1133,
+  "color": "#5e6746",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "repin-council": {
+  "w": 1800,
+  "h": 806,
+  "color": "#6a5235",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "serov-ida": {
+  "w": 1800,
+  "h": 1110,
+  "color": "#91744d",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "serov-yusupova": {
+  "w": 1369,
+  "h": 1800,
+  "color": "#827256",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "kustodiev-tea": {
+  "w": 1794,
+  "h": 1800,
+  "color": "#767373",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "kustodiev-maslenitsa": {
+  "w": 1800,
+  "h": 1307,
+  "color": "#9b9184",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "kustodiev-beauty": {
+  "w": 1800,
+  "h": 1438,
+  "color": "#6c5457",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "levitsky-smolyanki": {
+  "w": 899,
+  "h": 1200,
+  "color": "#4e4426",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "angel-golden-hair": {
+  "w": 1416,
+  "h": 1800,
+  "color": "#554425",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "malevich-black-1923": {
+  "w": 633,
+  "h": 627,
+  "color": "#423328",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "malevich-girl-comb": {
+  "w": 1007,
+  "h": 1195,
+  "color": "#998f7e",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  }
 }
