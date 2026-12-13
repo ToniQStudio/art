@@ -2672,12 +2672,11 @@
   "w": 1400
  },
  "theophanes-john": {
-  "color": "#7c5b3b",
-  "h": 1800,
-  "id": "theophanes-john",
-  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBQCdASoVABwAPt1gokyopiMiMBgMARAbiWMAnTNVwbQgx84wYacEYyu5EqVimTzpAAD+zuBSQ1pfNeq5WQ98UrXrvk5lMPVan0rrp8hNKxAoe/Tre5RICMwhysz0drxN2LwRhZlXD9cOD4JSV321dvhO2lPEBkADgqpdnw1CZgmkWTUNid0AWas+OAAA",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Spas%20na%20Ilyine%20-%20Three%20stylites.jpg?width=1800",
-  "w": 1350
+  "w": 1200,
+  "h": 1647,
+  "color": "#a17e5b",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "theophanes-pantocrator": {
   "color": "#ad7146",
