@@ -1,0 +1,51 @@
+{
+  "artists": [
+    {"id": "ivanov", "name": "Александр Иванов", "original": "Alexander Ivanov", "years": "1806–1858", "country": "russia", "era": "realism", "portrait": "ivanov-christ", "note": "Религиозная история как огромное нравственное полотно.", "bio": "Александр Иванов родился в Петербурге в 1806 году и учился в Академии художеств. Больше двадцати лет он работал над «Явлением Христа народу», соединяя академическую школу с поиском духовного смысла. Картина стала одним из главных произведений русского искусства XIX века. Иванов умер в Петербурге в 1858 году."},
+    {"id": "pukirev", "name": "Василий Пукирев", "original": "Vasily Pukirev", "years": "1832–1890", "country": "russia", "era": "realism", "portrait": "pukirev-unequal", "note": "Бытовой сюжет как обвинительный приговор.", "bio": "Василий Пукирев родился в 1832 году в Тульской губернии и учился в Московском училище живописи. Он писал жанровые сцены, в которых личная драма становится разговором о социальной несправедливости. «Неравный брак» сделал его знаменитым и до сих пор остаётся одним из самых узнаваемых полотен передвижников. Пукирев умер в Москве в 1890 году."},
+    {"id": "reshetnikov", "name": "Фёдор Решетников", "original": "Fyodor Reshetnikov", "years": "1906–1988", "country": "russia", "era": "contemporary", "portrait": "reshetnikov-deuce", "note": "Советская повседневность с юмором и мягкой иронией.", "bio": "Фёдор Решетников родился в 1906 году в Екатеринославской губернии и стал одним из главных мастеров советской жанровой живописи. Он писал школьников, моряков и бытовые сцены, где за простым сюжетом видна характерная интонация времени. «Опять двойка» стала хрестоматийной картиной о детстве и семейном воспитании. Решетников умер в Москве в 1988 году."},
+    {"id": "tropinin", "name": "Василий Тропинин", "original": "Vasily Tropinin", "years": "1776–1857", "country": "russia", "era": "realism", "portrait": "tropinin-lacemaker", "note": "Тёплый портрет человека за повседневным делом.", "bio": "Василий Тропинин родился в 1776 году в Новгородской губернии и долгое время был крепостным. Он стал известным портретистом, умевшим придавать простым людям достоинство и внутреннюю сосредоточенность. «Кружевница» — один из самых обаятельных образов русского бытового портрета. Тропинин умер в Москве в 1857 году."},
+    {"id": "fedotov", "name": "Павел Федотов", "original": "Pavel Fedotov", "years": "1815–1852", "country": "russia", "era": "realism", "portrait": "fedotov-matchmaking", "note": "Сатира на дворянский быт, рассказанная как театральная сцена.", "bio": "Павел Федотов родился в Москве в 1815 году и начинал службу офицером, а затем посвятил себя живописи. Он писал бытовые сцены с точностью наблюдателя и язвительной иронией, превращая дом дворянина в маленький театр. «Сватовство майора» стало его главным произведением и одним из ключевых полотен русского реализма. Федотов умер в Петербурге в 1852 году."},
+    {"id": "chagall", "name": "Марк Шагал", "original": "Marc Chagall", "years": "1887–1985", "country": "france", "era": "modern", "portrait": "chagall-above-city", "note": "Полёт, память и Витебск как пространство сна.", "bio": "Марк Шагал родился в Витебске в 1887 году и после революции уехал во Францию. Он строил картины как сны, где влюблённые летают над городом, а память о доме соединяется с фантазией. «Над городом» — один из самых известных образов Шагала, написанный в Витебске. Художник умер во Франции в 1985 году."}
+  ],
+  "works": [
+    {"id": "ivanov-christ", "artist": "ivanov", "title": "Явление Христа народу", "year": "1837–1857", "focus": [0.5, 0.5]},
+    {"id": "levitan-vladimirka", "artist": "levitan", "title": "Владимирка", "year": "1892", "focus": [0.5, 0.5]},
+    {"id": "pukirev-unequal", "artist": "pukirev", "title": "Неравный брак", "year": "1862", "focus": [0.5, 0.45]},
+    {"id": "reshetnikov-deuce", "artist": "reshetnikov", "title": "Опять двойка", "year": "1952", "focus": [0.5, 0.45]},
+    {"id": "tropinin-lacemaker", "artist": "tropinin", "title": "Кружевница", "year": "1823", "focus": [0.5, 0.4]},
+    {"id": "fedotov-matchmaking", "artist": "fedotov", "title": "Сватовство майора", "year": "1848", "focus": [0.5, 0.5]},
+    {"id": "chagall-above-city", "artist": "chagall", "title": "Над городом", "year": "1914–1918", "focus": [0.5, 0.45]}
+  ],
+  "tretyakov_works": [
+    "vasnetsov-bogatyrs",
+    "ivanov-christ",
+    "serov-peaches",
+    "shishkin-morning",
+    "repin-ivan",
+    "kramskoi-unknown",
+    "surikov-morozova",
+    "surikov-streltsy",
+    "savrasov-rooks",
+    "vrubel-demon",
+    "vrubel-swan",
+    "vasnetsov-alyonushka",
+    "vasnetsov-knight",
+    "vereshchagin-apotheosis",
+    "levitan-peace",
+    "levitan-autumn",
+    "levitan-vladimirka",
+    "shishkin-rye",
+    "bryullov-horsewoman",
+    "pukirev-unequal",
+    "reshetnikov-deuce",
+    "polenov-moscow",
+    "kramskoi-christ",
+    "kiprensky-pushkin",
+    "tropinin-lacemaker",
+    "fedotov-matchmaking",
+    "repin-expect",
+    "petrov-red",
+    "malevich-black",
+    "chagall-above-city"
+  ]
+}

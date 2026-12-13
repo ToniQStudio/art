@@ -3647,5 +3647,54 @@
   "color": "#523022",
   "source": "Wikimedia Commons",
   "lqip": ""
+ },
+ "ivanov-christ": {
+  "w": 1800,
+  "h": 1255,
+  "color": "#665e4a",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "levitan-vladimirka": {
+  "w": 1800,
+  "h": 1158,
+  "color": "#a1a093",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "pukirev-unequal": {
+  "w": 1416,
+  "h": 1800,
+  "color": "#3d2e1c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "reshetnikov-deuce": {
+  "w": 1651,
+  "h": 1800,
+  "color": "#6a5647",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "tropinin-lacemaker": {
+  "w": 1450,
+  "h": 1800,
+  "color": "#543e1d",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "fedotov-matchmaking": {
+  "w": 1800,
+  "h": 1396,
+  "color": "#4c371c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "chagall-above-city": {
+  "w": 550,
+  "h": 385,
+  "color": "#a8b4a2",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  }
 }

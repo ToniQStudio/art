@@ -4708,5 +4708,75 @@
       0.5,
       0.4
     ]
+  },
+  {
+    "id": "ivanov-christ",
+    "artist": "ivanov",
+    "title": "Явление Христа народу",
+    "year": "1837–1857",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "levitan-vladimirka",
+    "artist": "levitan",
+    "title": "Владимирка",
+    "year": "1892",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "pukirev-unequal",
+    "artist": "pukirev",
+    "title": "Неравный брак",
+    "year": "1862",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "reshetnikov-deuce",
+    "artist": "reshetnikov",
+    "title": "Опять двойка",
+    "year": "1952",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "tropinin-lacemaker",
+    "artist": "tropinin",
+    "title": "Кружевница",
+    "year": "1823",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "fedotov-matchmaking",
+    "artist": "fedotov",
+    "title": "Сватовство майора",
+    "year": "1848",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "chagall-above-city",
+    "artist": "chagall",
+    "title": "Над городом",
+    "year": "1914–1918",
+    "focus": [
+      0.5,
+      0.45
+    ]
   }
 ]
