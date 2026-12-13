@@ -154,6 +154,7 @@
                 </div>
                 <h2 class="work-card__title">${esc(p.title)}</h2>
                 <p class="work-card__year">${esc(p.year)}</p>
+                <p class="work-card__author">${esc(artist.name)} · ${esc(artist.years)}</p>
               </a>`;
             }).join('')}
           </div>` : `<p class="museum-page__empty">Лента картин этого музея готовится.</p>`}
