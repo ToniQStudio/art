@@ -305,7 +305,7 @@ window.Ambient = (function () {
 
   function applyGain(smooth) {
     if (!ctx) return;
-    const target = enabled ? scene.level * (ducked ? 0.24 : 1.8) : 0;
+    const target = enabled ? scene.level * (ducked ? 0.36 : 1.8) : 0;
     const now = ctx.currentTime;
     master.gain.cancelScheduledValues(now);
     master.gain.setValueAtTime(master.gain.value, now);

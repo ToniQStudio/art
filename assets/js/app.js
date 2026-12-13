@@ -539,6 +539,15 @@
     updateSound();
   });
 
+  let ambientPrimed = false;
+  const primeAmbient = () => {
+    if (ambientPrimed) return;
+    ambientPrimed = true;
+    if (sound && window.Ambient) window.Ambient.start();
+  };
+  document.addEventListener('pointerdown', primeAmbient, { once: true, capture: true });
+  document.addEventListener('keydown', primeAmbient, { once: true, capture: true });
+
   window.addEventListener('hashchange', route);
 
   updateSound();

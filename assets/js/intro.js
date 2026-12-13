@@ -228,6 +228,10 @@
 
   function skip() {
     stopShuffle();
+    try {
+      const withSound = localStorage.getItem('art.sound') !== '0';
+      if (window.Ambient) window.Ambient.setEnabled(withSound);
+    } catch (e) { /* ignore */ }
     intro.classList.add('is-done');
     intro.setAttribute('aria-hidden', 'true');
     document.body.classList.remove('is-intro');
