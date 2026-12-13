@@ -7,7 +7,7 @@
   const ERA = new Map(D.eras.map((e) => [e.id, e]));
   const ARTIST = new Map(D.artists.map((a) => [a.id, a]));
   const PAINTING = new Map(D.paintings.map((p) => [p.id, p]));
-  const WORKS = new Map(D.artists.map((a) => [a.id, D.paintings.filter((p) => p.artist === a.id)]));
+  const WORKS = new Map(D.artists.map((a) => [a.id, D.paintings.filter((p) => p.artist === a.id && p.artistWorks !== false)]));
   const MUSEUM = new Map((D.museums || []).map((m) => [m.id, m]));
   let paintingRO = null;
   let watchRO = null;

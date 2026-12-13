@@ -5486,5 +5486,19 @@
   "color": "#504739",
   "source": "Государственная Третьяковская галерея / Wikimedia Commons",
   "lqip": ""
+ },
+ "michelangelo-eve": {
+  "w": 1461,
+  "h": 874,
+  "color": "#a79485",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "michelangelo-flood": {
+  "w": 1800,
+  "h": 1200,
+  "color": "#a88b71",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  }
 }

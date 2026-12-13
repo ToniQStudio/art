@@ -170,6 +170,7 @@ def main() -> None:
             "era": artist["era"],
             "country": artist["country"],
             "focus": p.get("focus", [0.5, 0.5]),
+            "artistWorks": p.get("artistWorks", True),
             "image": f"assets/img/full/{p['id']}.webp",
             "thumb": f"assets/img/thumb/{p['id']}.webp",
             "w": img["w"],
@@ -197,7 +198,7 @@ def main() -> None:
 
     out_artists = []
     for a in artists:
-        works = [p for p in out_paintings if p["artist"] == a["id"]]
+        works = [p for p in out_paintings if p["artist"] == a["id"] and p.get("artistWorks", True)]
         works.sort(key=lambda x: paintings.index(painting_by_id[x["id"]]))
         portrait = painting_by_id.get(a.get("portrait"))
         if portrait is None:
