@@ -2024,20 +2024,18 @@
   "w": 221
  },
  "poussin-arcadia": {
-  "color": "#5a513d",
+  "w": 1800,
   "h": 1283,
-  "id": "poussin-arcadia",
-  "lqip": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAADwBACdASocABQAPt1ep0yopSOiMAgBEBuJZgCxH1XBmRkS1KUoczyMNFxBSAsGXygA6N/HH8g5BstY7xEeoMM3B4RZKuWqp6jvfxcSSjldk+O9KN0ng9O00cTzK2O3XymGT91v56UTOoV64Sfam2/gfO2XvO0Yg47mMd6IbEytA5c5Ckl2zqY24ek8L/aPzzADps4TNW7YrKVP1rnqVKN8VOkmtJR5dlz/kd0Nsw/6Hq+KVeKdnYBEjdHlDtTYAAA=",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Nicolas_Poussin_-_Et_in_Arcadia_ego_%28deuxi%C3%A8me_version%29.jpg/3840px-Nicolas_Poussin_-_Et_in_Arcadia_ego_%28deuxi%C3%A8me_version%29.jpg",
-  "w": 1800
+  "color": "#5e523c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "poussin-germanicus": {
-  "color": "#3b2714",
+  "w": 1800,
   "h": 1340,
-  "id": "poussin-germanicus",
-  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACwBACdASocABUAPt1gqE4opaOiKA1REBuJYzuAGMepgFjstHMNIElEAA6EOjVYAP7vfqPHAXTY0bhThr+7ovn6CgJ1fOAq71WnfR9M0nP/OdCgCKP2ECd5pTviWBpWUaoaa0Lydff6zFqo07Jol1mFteFK7iUf8/D/7OfQXYINDDYgkgA=",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Nicolas_Poussin_-_The_Death_of_Germanicus_-_Google_Art_Project.jpg/3840px-Nicolas_Poussin_-_The_Death_of_Germanicus_-_Google_Art_Project.jpg",
-  "w": 1800
+  "color": "#3b2715",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "poussin-sabine": {
   "color": "#6a5030",
@@ -3306,5 +3304,117 @@
   "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwAwCdASocABAAPt1apkyopSOiMAgBEBuJYwCdAYmuJ1/622v58AD9+EMsJtAU+oV/7olqHjCr3uaocyvXIN8Q6gPOtZs1tsxb5qjqhCLNpB3akm7Du1OO5fJEA8GvM5uED7Bj+v/R2q+el86h5NolZbgLN1F1haE8W4lhKRWbSwuDCVvb64p3kSwI42sS/OK+pjbrgBrSwM3xiSYANIAA",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg?width=1800",
   "w": 1800
+ },
+ "veronese-cana": {
+  "w": 1800,
+  "h": 1205,
+  "color": "#767562",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "david-coronation": {
+  "w": 1800,
+  "h": 1132,
+  "color": "#66532b",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "david-horatii": {
+  "w": 1800,
+  "h": 1396,
+  "color": "#4d4235",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "ingres-odalisque": {
+  "w": 1800,
+  "h": 1005,
+  "color": "#6a6664",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "ingres-turkish-bath": {
+  "w": 1800,
+  "h": 1792,
+  "color": "#827871",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "raphael-gardener": {
+  "w": 1406,
+  "h": 1800,
+  "color": "#726a5d",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "caravaggio-fortune": {
+  "w": 1800,
+  "h": 1383,
+  "color": "#503a37",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "latour-cheat": {
+  "w": 1800,
+  "h": 1306,
+  "color": "#43382c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vermeer-lacemaker": {
+  "w": 1570,
+  "h": 1800,
+  "color": "#776d6a",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vermeer-astronomer": {
+  "w": 1584,
+  "h": 1800,
+  "color": "#2c2917",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "raphael-castiglione": {
+  "w": 1447,
+  "h": 1800,
+  "color": "#685b43",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "watteau-cythera": {
+  "w": 1800,
+  "h": 1180,
+  "color": "#877d62",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "watteau-gilles": {
+  "w": 1442,
+  "h": 1800,
+  "color": "#7e6f66",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "fragonard-bolt": {
+  "w": 1800,
+  "h": 1407,
+  "color": "#483e31",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "titian-pastoral": {
+  "w": 1800,
+  "h": 1433,
+  "color": "#61615a",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "titian-entombment": {
+  "w": 1800,
+  "h": 1113,
+  "color": "#514941",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  }
 }

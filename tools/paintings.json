@@ -4218,5 +4218,165 @@
     "title": "Четыре тёмных в красном",
     "year": "1958",
     "wiki_en": "Four Darks in Red"
+  },
+  {
+    "id": "veronese-cana",
+    "artist": "veronese",
+    "title": "Брак в Кане Галилейской",
+    "year": "1563",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "david-coronation",
+    "artist": "david",
+    "title": "Коронация Наполеона",
+    "year": "1805–1807",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "david-horatii",
+    "artist": "david",
+    "title": "Клятва Горациев",
+    "year": "1784",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "ingres-odalisque",
+    "artist": "ingres",
+    "title": "Большая одалиска",
+    "year": "1814",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "ingres-turkish-bath",
+    "artist": "ingres",
+    "title": "Турецкие бани",
+    "year": "1862",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "raphael-gardener",
+    "artist": "raphael",
+    "title": "Прекрасная садовница",
+    "year": "1507",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "caravaggio-fortune",
+    "artist": "caravaggio",
+    "title": "Гадалка",
+    "year": "1594–1595",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "latour-cheat",
+    "artist": "latour",
+    "title": "Шулер с бубновым тузом",
+    "year": "1636–1638",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vermeer-lacemaker",
+    "artist": "vermeer",
+    "title": "Кружевница",
+    "year": "1669–1670",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "vermeer-astronomer",
+    "artist": "vermeer",
+    "title": "Астроном",
+    "year": "1668",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "raphael-castiglione",
+    "artist": "raphael",
+    "title": "Портрет Бальдассаре Кастильоне",
+    "year": "1514–1515",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "watteau-cythera",
+    "artist": "watteau",
+    "title": "Паломничество на остров Киферу",
+    "year": "1717",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "watteau-gilles",
+    "artist": "watteau",
+    "title": "Жиль (Пьеро)",
+    "year": "1718–1719",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "fragonard-bolt",
+    "artist": "fragonard",
+    "title": "Задвижка",
+    "year": "1777",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "titian-pastoral",
+    "artist": "titian",
+    "title": "Сельский концерт",
+    "year": "1508–1510",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "titian-entombment",
+    "artist": "titian",
+    "title": "Положение во гроб",
+    "year": "1559",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]
