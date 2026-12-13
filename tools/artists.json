@@ -1655,5 +1655,104 @@
     "portrait": "mondrian-broadway",
     "note": "Сетка, цвет и равновесие.",
     "hidden": true
+  },
+  {
+    "id": "wenzel-peter",
+    "name": "Венцель Петер",
+    "original": "Wenzel Peter",
+    "years": "1745–1829",
+    "country": "austria",
+    "era": "romanticism",
+    "portrait": "vatican-14-adam-and-eve",
+    "note": "Анималист и мастер райских сцен Ватиканской галереи.",
+    "hidden": true
+  },
+  {
+    "id": "melozzo",
+    "name": "Мелоццо да Форли",
+    "original": "Melozzo da Forlì",
+    "years": "1438–1494",
+    "country": "italy",
+    "era": "renaissance",
+    "portrait": "vatican-20-music-making-angels",
+    "note": "Фрески, перспектива и ангелы в Ватиканской пинакотеке.",
+    "hidden": true
+  },
+  {
+    "id": "ghirlandaio",
+    "name": "Доменико Гирландайо",
+    "original": "Domenico Ghirlandaio",
+    "years": "1448–1494",
+    "country": "italy",
+    "era": "renaissance",
+    "portrait": "vatican-29-calling-of-the-apostles",
+    "note": "Флорентийская ясность и повествовательная фреска.",
+    "hidden": true
+  },
+  {
+    "id": "rosselli",
+    "name": "Козимо Росселли",
+    "original": "Cosimo Rosselli",
+    "years": "1439–1507",
+    "country": "italy",
+    "era": "renaissance",
+    "portrait": "vatican-30-last-supper-rosselli",
+    "note": "Сикстинская капелла: сцены и торжественные композиции.",
+    "hidden": true
+  },
+  {
+    "id": "franz-marc",
+    "name": "Франц Марк",
+    "original": "Franz Marc",
+    "years": "1880–1916",
+    "country": "germany",
+    "era": "modern",
+    "portrait": "gugg-06-yellow-cow",
+    "note": "Цвет, животные и духовный символизм «Синего всадника».",
+    "hidden": true
+  },
+  {
+    "id": "modigliani",
+    "name": "Амедео Модильяни",
+    "original": "Amedeo Modigliani",
+    "years": "1884–1920",
+    "country": "italy",
+    "era": "modern",
+    "portrait": "gugg-07-nude-modigliani",
+    "note": "Вытянутые силуэты, лица-маски и тихая меланхолия.",
+    "hidden": true
+  },
+  {
+    "id": "klee",
+    "name": "Пауль Клее",
+    "original": "Paul Klee",
+    "years": "1879–1940",
+    "country": "switzerland",
+    "era": "modern",
+    "portrait": "gugg-17-red-balloon",
+    "note": "Линия, знак и цвет как язык детского рисунка.",
+    "hidden": true
+  },
+  {
+    "id": "bacon",
+    "name": "Фрэнсис Бэкон",
+    "original": "Francis Bacon",
+    "years": "1909–1992",
+    "country": "ireland",
+    "era": "contemporary",
+    "portrait": "gugg-25-three-studies",
+    "note": "Искажённая фигура и крик как образ XX века.",
+    "hidden": true
+  },
+  {
+    "id": "bonnard",
+    "name": "Пьер Боннар",
+    "original": "Pierre Bonnard",
+    "years": "1867–1947",
+    "country": "france",
+    "era": "modern",
+    "portrait": "gugg-28-dining-room-in-the-country",
+    "note": "Тихие интерьеры, цвет и свет домашней жизни.",
+    "hidden": true
   }
 ]

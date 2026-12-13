@@ -4954,5 +4954,425 @@
   "color": "#9e9583",
   "source": "MoMA / Wikimedia Commons",
   "lqip": ""
+ },
+ "vatican-01-creation-of-adam": {
+  "w": 1800,
+  "h": 1202,
+  "color": "#a1916e",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-02-last-judgment": {
+  "w": 1618,
+  "h": 1800,
+  "color": "#847e73",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-03-school-of-athens": {
+  "w": 1800,
+  "h": 1247,
+  "color": "#8a766b",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-04-disputa": {
+  "w": 1800,
+  "h": 1298,
+  "color": "#a0906f",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-05-parnassus": {
+  "w": 1800,
+  "h": 1355,
+  "color": "#8a8474",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-06-expulsion-of-heliodorus": {
+  "w": 1800,
+  "h": 1353,
+  "color": "#a19275",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-07-liberation-of-peter": {
+  "w": 1800,
+  "h": 1349,
+  "color": "#756850",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-08-fire-in-the-borgo": {
+  "w": 1800,
+  "h": 1353,
+  "color": "#8e7b68",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-09-transfiguration": {
+  "w": 1218,
+  "h": 1800,
+  "color": "#4f504f",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-10-madonna-di-foligno": {
+  "w": 1201,
+  "h": 1800,
+  "color": "#855839",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-11-coronation-of-the-virgin": {
+  "w": 1161,
+  "h": 1800,
+  "color": "#816c4f",
+  "source": "CC BY-SA 4.0",
+  "lqip": ""
+ },
+ "vatican-12-st-jerome": {
+  "w": 1277,
+  "h": 1800,
+  "color": "#6a472e",
+  "source": "CC0",
+  "lqip": ""
+ },
+ "vatican-13-entombment": {
+  "w": 1212,
+  "h": 1800,
+  "color": "#513a25",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-14-adam-and-eve": {
+  "w": 1800,
+  "h": 1350,
+  "color": "#7d6656",
+  "source": "CC BY-SA 4.0",
+  "lqip": ""
+ },
+ "vatican-15-madonna-dei-frari": {
+  "w": 1311,
+  "h": 1800,
+  "color": "#7e6e62",
+  "source": "CC BY-SA 2.0",
+  "lqip": ""
+ },
+ "vatican-16-doge-nicolo-marcello": {
+  "w": 1616,
+  "h": 1800,
+  "color": "#463528",
+  "source": "CC BY-SA 4.0",
+  "lqip": ""
+ },
+ "vatican-17-stefaneschi-triptych": {
+  "w": 1800,
+  "h": 1577,
+  "color": "#b69472",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-18-st-nicholas-of-bari": {
+  "w": 1800,
+  "h": 1018,
+  "color": "#7d6d5b",
+  "source": "CC BY-SA 4.0",
+  "lqip": ""
+ },
+ "vatican-19-madonna-with-saints-angelico": {
+  "w": 1338,
+  "h": 1800,
+  "color": "#7c694c",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-20-music-making-angels": {
+  "w": 1800,
+  "h": 431,
+  "color": "#8c8999",
+  "source": "CC BY-SA 4.0",
+  "lqip": ""
+ },
+ "vatican-21-sixtus-iv-and-platina": {
+  "w": 1800,
+  "h": 1792,
+  "color": "#80674a",
+  "source": "CC BY 2.0",
+  "lqip": ""
+ },
+ "vatican-22-pieta-bellini": {
+  "w": 1414,
+  "h": 1800,
+  "color": "#72664c",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-23-madonna-with-saints-perugino": {
+  "w": 1800,
+  "h": 1800,
+  "color": "#836950",
+  "source": "CC BY-SA 4.0",
+  "lqip": ""
+ },
+ "vatican-24-resurrection-perugino": {
+  "w": 1276,
+  "h": 1800,
+  "color": "#7d6864",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-25-delivery-of-the-keys": {
+  "w": 1800,
+  "h": 1086,
+  "color": "#92806b",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-26-trials-of-moses": {
+  "w": 1800,
+  "h": 1128,
+  "color": "#817a67",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-27-temptation-of-christ": {
+  "w": 1800,
+  "h": 1120,
+  "color": "#7c6e63",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-28-punishment-of-korah": {
+  "w": 1551,
+  "h": 976,
+  "color": "#85745d",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "vatican-29-calling-of-the-apostles": {
+  "w": 1800,
+  "h": 1200,
+  "color": "#77604d",
+  "source": "CC BY-SA 4.0",
+  "lqip": ""
+ },
+ "vatican-30-last-supper-rosselli": {
+  "w": 1800,
+  "h": 1274,
+  "color": "#665f4d",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-01-composition-8": {
+  "w": 1800,
+  "h": 1311,
+  "color": "#ac9c88",
+  "source": "CC0",
+  "lqip": ""
+ },
+ "gugg-02-black-lines": {
+  "w": 1800,
+  "h": 1762,
+  "color": "#a58378",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-03-mountains-saint-remy": {
+  "w": 1800,
+  "h": 1392,
+  "color": "#8a8c91",
+  "source": "CC BY-SA 2.0",
+  "lqip": ""
+ },
+ "gugg-04-moulin-de-la-galette": {
+  "w": 1800,
+  "h": 1370,
+  "color": "#38311b",
+  "source": "PD-US",
+  "lqip": ""
+ },
+ "gugg-05-woman-ironing": {
+  "w": 1109,
+  "h": 1800,
+  "color": "#676c6d",
+  "source": "© Solomon R. Guggenheim Museum",
+  "lqip": ""
+ },
+ "gugg-06-yellow-cow": {
+  "w": 1800,
+  "h": 1322,
+  "color": "#7f755f",
+  "source": "CC BY-SA 2.0",
+  "lqip": ""
+ },
+ "gugg-07-nude-modigliani": {
+  "w": 1800,
+  "h": 1133,
+  "color": "#89563f",
+  "source": "© Solomon R. Guggenheim Museum",
+  "lqip": ""
+ },
+ "gugg-08-paris-through-the-window": {
+  "w": 1280,
+  "h": 1229,
+  "color": "#907565",
+  "source": "© Solomon R. Guggenheim Museum",
+  "lqip": ""
+ },
+ "gugg-09-the-birthday": {
+  "w": 760,
+  "h": 609,
+  "color": "#846d64",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-10-green-violinist": {
+  "w": 985,
+  "h": 1800,
+  "color": "#8c716d",
+  "source": "PD-US",
+  "lqip": ""
+ },
+ "gugg-11-blue-circle": {
+  "w": 1613,
+  "h": 1800,
+  "color": "#a8917c",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-12-improvisation-28": {
+  "w": 1280,
+  "h": 866,
+  "color": "#7b7679",
+  "source": "© Solomon R. Guggenheim Museum",
+  "lqip": ""
+ },
+ "gugg-13-jeanne-hebuterne": {
+  "w": 1438,
+  "h": 1800,
+  "color": "#baac75",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-14-before-the-mirror": {
+  "w": 1408,
+  "h": 1800,
+  "color": "#a8a39b",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-15-man-with-crossed-arms": {
+  "w": 1423,
+  "h": 1800,
+  "color": "#444340",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-16-empire-of-light": {
+  "w": 852,
+  "h": 1280,
+  "color": "#4f5f69",
+  "source": "© Solomon R. Guggenheim Museum / ADAGP",
+  "lqip": ""
+ },
+ "gugg-17-red-balloon": {
+  "w": 1727,
+  "h": 1800,
+  "color": "#7f7354",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-18-small-blue-rider": {
+  "w": 1232,
+  "h": 1183,
+  "color": "#4e522d",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-19-soldier-drinks": {
+  "w": 973,
+  "h": 1280,
+  "color": "#7a8485",
+  "source": "© Solomon R. Guggenheim Museum",
+  "lqip": ""
+ },
+ "gugg-20-avenue-saint-cloud": {
+  "w": 1482,
+  "h": 1800,
+  "color": "#3e5939",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-21-football-players": {
+  "w": 1014,
+  "h": 1280,
+  "color": "#595034",
+  "source": "© Solomon R. Guggenheim Museum",
+  "lqip": ""
+ },
+ "gugg-22-ocean-greyness": {
+  "w": 1280,
+  "h": 813,
+  "color": "#69625a",
+  "source": "© Pollock-Krasner Foundation / ARS",
+  "lqip": ""
+ },
+ "gugg-23-lozenge-four-lines": {
+  "w": 1762,
+  "h": 1800,
+  "color": "#ccc5a8",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-24-morning-in-a-city": {
+  "w": 800,
+  "h": 591,
+  "color": "#5b5849",
+  "source": "© Edward Hopper / ARS; репродукция Artchive",
+  "lqip": ""
+ },
+ "gugg-25-three-studies": {
+  "w": 600,
+  "h": 254,
+  "color": "#ac633f",
+  "source": "© Estate of Francis Bacon / Tate",
+  "lqip": ""
+ },
+ "gugg-26-woman-yellow-hair": {
+  "w": 1034,
+  "h": 1280,
+  "color": "#867971",
+  "source": "© Succession Picasso / ARS",
+  "lqip": ""
+ },
+ "gugg-27-boy-striped-sweater": {
+  "w": 1082,
+  "h": 1800,
+  "color": "#5e5f52",
+  "source": "CC0",
+  "lqip": ""
+ },
+ "gugg-28-dining-room-in-the-country": {
+  "w": 1800,
+  "h": 1420,
+  "color": "#95886e",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-29-fighting-forms": {
+  "w": 1800,
+  "h": 1243,
+  "color": "#876c61",
+  "source": "Public domain",
+  "lqip": ""
+ },
+ "gugg-30-still-life-cherries": {
+  "w": 1800,
+  "h": 1467,
+  "color": "#6b6c5f",
+  "source": "Public domain",
+  "lqip": ""
  }
 }

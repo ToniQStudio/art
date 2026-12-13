@@ -6588,5 +6588,665 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "vatican-01-creation-of-adam",
+    "artist": "michelangelo",
+    "title": "Сотворение Адама",
+    "year": "1511–1512",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Плафон Сикстинской капеллы, фреска"
+  },
+  {
+    "id": "vatican-02-last-judgment",
+    "artist": "michelangelo",
+    "title": "Страшный суд",
+    "year": "1536–1541",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Алтарная стена Сикстинской капеллы, фреска"
+  },
+  {
+    "id": "vatican-03-school-of-athens",
+    "artist": "raphael",
+    "title": "Афинская школа",
+    "year": "1509–1511",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Станцы Рафаэля, фреска"
+  },
+  {
+    "id": "vatican-04-disputa",
+    "artist": "raphael",
+    "title": "Диспута (Спор о причастии)",
+    "year": "1509–1510",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Станцы Рафаэля, фреска"
+  },
+  {
+    "id": "vatican-05-parnassus",
+    "artist": "raphael",
+    "title": "Парнас",
+    "year": "1510–1511",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Станцы Рафаэля, фреска; в центре композиции — окно"
+  },
+  {
+    "id": "vatican-06-expulsion-of-heliodorus",
+    "artist": "raphael",
+    "title": "Изгнание Илиодора из храма",
+    "year": "1511–1512",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Станцы Рафаэля, фреска"
+  },
+  {
+    "id": "vatican-07-liberation-of-peter",
+    "artist": "raphael",
+    "title": "Освобождение апостола Петра из темницы",
+    "year": "1513–1514",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Станцы Рафаэля, фреска"
+  },
+  {
+    "id": "vatican-08-fire-in-the-borgo",
+    "artist": "raphael",
+    "title": "Пожар в Борго",
+    "year": "1514",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Станцы Рафаэля, фреска"
+  },
+  {
+    "id": "vatican-09-transfiguration",
+    "artist": "raphael",
+    "title": "Преображение",
+    "year": "1518–1520",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Дерево, темпера и масло, 405 × 278 см"
+  },
+  {
+    "id": "vatican-10-madonna-di-foligno",
+    "artist": "raphael",
+    "title": "Мадонна ди Фолиньо",
+    "year": "1511–1512",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Переведена с дерева на холст"
+  },
+  {
+    "id": "vatican-11-coronation-of-the-virgin",
+    "artist": "raphael",
+    "title": "Коронование Марии (алтарь Одди)",
+    "year": "1502–1504",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Алтарь Одди; в кадре рама"
+  },
+  {
+    "id": "vatican-12-st-jerome",
+    "artist": "leonardo",
+    "title": "Святой Иероним",
+    "year": "около 1480",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Незаконченная картина"
+  },
+  {
+    "id": "vatican-13-entombment",
+    "artist": "caravaggio",
+    "title": "Положение во гроб",
+    "year": "1602–1603",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Из церкви Кьеза Нуова, Рим"
+  },
+  {
+    "id": "vatican-14-adam-and-eve",
+    "artist": "wenzel-peter",
+    "title": "Адам и Ева в райском саду",
+    "year": "около 1800",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Ватиканская галерея, зал XVI"
+  },
+  {
+    "id": "vatican-15-madonna-dei-frari",
+    "artist": "titian",
+    "title": "Мадонна деи Фрари (Мадонна ди Сан Никколо деи Фрари)",
+    "year": "1520–1522",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Алтарный образ из венецианской церкви Сан Никколо деи Фрари"
+  },
+  {
+    "id": "vatican-16-doge-nicolo-marcello",
+    "artist": "titian",
+    "title": "Портрет дожа Николо Марчелло",
+    "year": "около 1542",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "vatican-17-stefaneschi-triptych",
+    "artist": "giotto",
+    "title": "Стефанский триптих",
+    "year": "около 1330",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Лицевая сторона (recto) двустороннего триптиха"
+  },
+  {
+    "id": "vatican-18-st-nicholas-of-bari",
+    "artist": "fra-angelico",
+    "title": "Святой Николай Барийский (Сцены из жизни св. Николая)",
+    "year": "около 1437",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Левый створ пределлы триптиха из Сан Доменико в Перудже"
+  },
+  {
+    "id": "vatican-19-madonna-with-saints-angelico",
+    "artist": "fra-angelico",
+    "title": "Мадонна с младенцем и святыми",
+    "year": "около 1435",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "vatican-20-music-making-angels",
+    "artist": "melozzo",
+    "title": "Музыкальные ангелы",
+    "year": "1472–1474",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Фрагменты фрески апсиды церкви Санти-Апостоли в Риме"
+  },
+  {
+    "id": "vatican-21-sixtus-iv-and-platina",
+    "artist": "melozzo",
+    "title": "Сикст IV назначает Бартоломео Платину префектом Ватиканской библиотеки",
+    "year": "1477",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Фреска, перенесённая на холст"
+  },
+  {
+    "id": "vatican-22-pieta-bellini",
+    "artist": "bellini",
+    "title": "Пьета (Оплакивание Христа)",
+    "year": "около 1460–1464",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Инв. MV.40290"
+  },
+  {
+    "id": "vatican-23-madonna-with-saints-perugino",
+    "artist": "perugino",
+    "title": "Мадонна с младенцем и святыми",
+    "year": "1495–1496",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Алтарь Дечемвиров"
+  },
+  {
+    "id": "vatican-24-resurrection-perugino",
+    "artist": "perugino",
+    "title": "Воскресение",
+    "year": "1499–1500",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Из церкви Сан Франческо аль Прато, Перуджа"
+  },
+  {
+    "id": "vatican-25-delivery-of-the-keys",
+    "artist": "perugino",
+    "title": "Вручение ключей апостолу Петру",
+    "year": "1481–1482",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Северная стена Сикстинской капеллы"
+  },
+  {
+    "id": "vatican-26-trials-of-moses",
+    "artist": "botticelli",
+    "title": "Испытание Моисея",
+    "year": "1481–1482",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Южная стена Сикстинской капеллы"
+  },
+  {
+    "id": "vatican-27-temptation-of-christ",
+    "artist": "botticelli",
+    "title": "Искушение Христа",
+    "year": "1481–1482",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Северная стена Сикстинской капеллы"
+  },
+  {
+    "id": "vatican-28-punishment-of-korah",
+    "artist": "botticelli",
+    "title": "Наказание Корея, Дафана и Авирона",
+    "year": "1481–1482",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Южная стена Сикстинской капеллы"
+  },
+  {
+    "id": "vatican-29-calling-of-the-apostles",
+    "artist": "ghirlandaio",
+    "title": "Призвание апостолов Петра и Андрея",
+    "year": "1481–1482",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Северная стена Сикстинской капеллы"
+  },
+  {
+    "id": "vatican-30-last-supper-rosselli",
+    "artist": "rosselli",
+    "title": "Тайная вечеря",
+    "year": "1481–1482",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Северная стена Сикстинской капеллы"
+  },
+  {
+    "id": "gugg-01-composition-8",
+    "artist": "kandinsky",
+    "title": "Композиция 8",
+    "year": "1923",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-02-black-lines",
+    "artist": "kandinsky",
+    "title": "Чёрные линии",
+    "year": "1913",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-03-mountains-saint-remy",
+    "artist": "van-gogh",
+    "title": "Горы в Сен-Реми",
+    "year": "1889",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-04-moulin-de-la-galette",
+    "artist": "picasso",
+    "title": "Мулен де ла Галетт",
+    "year": "1900",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-05-woman-ironing",
+    "artist": "picasso",
+    "title": "Гладильщица",
+    "year": "1904",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "официальное изображение музея"
+  },
+  {
+    "id": "gugg-06-yellow-cow",
+    "artist": "franz-marc",
+    "title": "Жёлтая корова",
+    "year": "1911",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-07-nude-modigliani",
+    "artist": "modigliani",
+    "title": "Обнажённая",
+    "year": "1917",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "официальное изображение музея"
+  },
+  {
+    "id": "gugg-08-paris-through-the-window",
+    "artist": "chagall",
+    "title": "Париж через окно",
+    "year": "1913",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "официальное изображение музея"
+  },
+  {
+    "id": "gugg-09-the-birthday",
+    "artist": "chagall",
+    "title": "День рождения",
+    "year": "1915",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "максимальное доступное разрешение"
+  },
+  {
+    "id": "gugg-10-green-violinist",
+    "artist": "chagall",
+    "title": "Зелёный скрипач",
+    "year": "1923–1924",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-11-blue-circle",
+    "artist": "kandinsky",
+    "title": "Синий круг",
+    "year": "1922",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-12-improvisation-28",
+    "artist": "kandinsky",
+    "title": "Импровизация 28",
+    "year": "1912",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "официальное изображение музея"
+  },
+  {
+    "id": "gugg-13-jeanne-hebuterne",
+    "artist": "modigliani",
+    "title": "Портрет Жанны Эбютерн",
+    "year": "1919",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-14-before-the-mirror",
+    "artist": "manet",
+    "title": "Перед зеркалом",
+    "year": "1876",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-15-man-with-crossed-arms",
+    "artist": "cezanne",
+    "title": "Мужчина со скрещёнными руками",
+    "year": "около 1899",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-16-empire-of-light",
+    "artist": "magritte",
+    "title": "Империя света",
+    "year": "1953–1954",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "официальное изображение музея"
+  },
+  {
+    "id": "gugg-17-red-balloon",
+    "artist": "klee",
+    "title": "Красный воздушный шар",
+    "year": "1922",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-18-small-blue-rider",
+    "artist": "kandinsky",
+    "title": "Маленький лазурный всадник",
+    "year": "1903",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "отождествление по названию: «Голубой всадник», 1903"
+  },
+  {
+    "id": "gugg-19-soldier-drinks",
+    "artist": "chagall",
+    "title": "Солдат пьёт",
+    "year": "1911–1912",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "официальное изображение музея"
+  },
+  {
+    "id": "gugg-20-avenue-saint-cloud",
+    "artist": "rousseau",
+    "title": "Аллея в парке Сен-Клу",
+    "year": "1908",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-21-football-players",
+    "artist": "rousseau",
+    "title": "Футболисты",
+    "year": "1908",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "официальное изображение музея"
+  },
+  {
+    "id": "gugg-22-ocean-greyness",
+    "artist": "pollock",
+    "title": "Океан",
+    "year": "1953",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "официальное изображение музея; «Океан» = Ocean Greyness"
+  },
+  {
+    "id": "gugg-23-lozenge-four-lines",
+    "artist": "mondrian",
+    "title": "Композиция № 1 (Лозенж с четырьмя линиями)",
+    "year": "1930",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-24-morning-in-a-city",
+    "artist": "hopper",
+    "title": "Утро в городе",
+    "year": "1944",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "изображение недоступно: сайт музея блокирует загрузку, на Commons и в Википедии файла нет"
+  },
+  {
+    "id": "gugg-25-three-studies",
+    "artist": "bacon",
+    "title": "Три этюда к распятию",
+    "year": "1944",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "официальное изображение Тейт, 600 px"
+  },
+  {
+    "id": "gugg-26-woman-yellow-hair",
+    "artist": "picasso",
+    "title": "Женщина с жёлтыми волосами",
+    "year": "1931",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "официальное изображение музея"
+  },
+  {
+    "id": "gugg-27-boy-striped-sweater",
+    "artist": "modigliani",
+    "title": "Портрет мальчика в полосатом свитере",
+    "year": "1918",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-28-dining-room-in-the-country",
+    "artist": "bonnard",
+    "title": "Столовая в деревне",
+    "year": "1913",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-29-fighting-forms",
+    "artist": "franz-marc",
+    "title": "Сражающиеся формы",
+    "year": "1914",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
+  },
+  {
+    "id": "gugg-30-still-life-cherries",
+    "artist": "cezanne",
+    "title": "Натюрморт с тарелкой вишен",
+    "year": "1885–1887",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": ""
   }
 ]
