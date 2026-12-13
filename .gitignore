@@ -3,3 +3,6 @@
 tools/__pycache__/
 
 samples/
+
+# local credentials and temporary files
+.tmp/
