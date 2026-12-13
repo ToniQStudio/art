@@ -1744,18 +1744,6 @@
     ]
   },
   {
-    "id": "courbet-burial",
-    "artist": "courbet",
-    "title": "Похороны в Орнане",
-    "year": "1849–1850",
-    "wiki_en": "A Burial at Ornans",
-    "query": "Courbet A Burial at Ornans",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
     "id": "courbet-studio",
     "artist": "courbet",
     "title": "Мастерская художника",
