@@ -1,44 +1,470 @@
 [
-  {"id":"klimt-kiss","artist":"klimt","title":"Поцелуй","year":"1907–1908","wiki_en":"The Kiss (Klimt)","query":"Gustav Klimt The Kiss","focus":[0.5,0.45]},
-  {"id":"klimt-adele","artist":"klimt","title":"Портрет Адели Блох-Бауэр I","year":"1907","wiki_en":"Portrait of Adele Bloch-Bauer I","query":"Klimt Portrait of Adele Bloch-Bauer I","focus":[0.5,0.35]},
-  {"id":"klimt-tree","artist":"klimt","title":"Древо жизни","year":"1905–1909","wiki_en":"Tree of Life (Klimt)","query":"Klimt Tree of Life","focus":[0.5,0.5]},
-  {"id":"mucha-gismonda","artist":"mucha","title":"Жисмонда","year":"1894","wiki_en":"Gismonda (poster)","query":"Alphonse Mucha Gismonda poster","focus":[0.5,0.4]},
-  {"id":"mucha-seasons","artist":"mucha","title":"Четыре времени года","year":"1896","wiki_en":"The Seasons (Mucha)","query":"Mucha The Seasons","focus":[0.5,0.5]},
-  {"id":"mucha-lilies","artist":"mucha","title":"Мадонна лилий","year":"1905","wiki_en":"Madonna of the Lilies (Mucha)","query":"Mucha Madonna of the Lilies","focus":[0.5,0.4]},
-  {"id":"vrubel-demon","artist":"vrubel","title":"Демон сидящий","year":"1890","wiki_en":"The Demon Seated","query":"Vrubel The Demon Seated","focus":[0.5,0.45]},
-  {"id":"vrubel-pan","artist":"vrubel","title":"Пан","year":"1899","wiki_en":"Pan (Vrubel)","query":"Vrubel Pan","focus":[0.5,0.45]},
-  {"id":"vrubel-swan","artist":"vrubel","title":"Царевна-Лебедь","year":"1900","wiki_en":"The Swan Princess (Vrubel)","query":"Vrubel The Swan Princess","focus":[0.5,0.4]},
-  {"id":"benois-versailles","artist":"benois","title":"Версаль","year":"1906","wiki_en":"Versailles (Benois)","query":"Alexandre Benois Versailles","focus":[0.5,0.5]},
-  {"id":"benois-peterhof","artist":"benois","title":"Петергоф","year":"1900","wiki_en":"Peterhof (Benois)","query":"Benois Peterhof","focus":[0.5,0.5]},
-  {"id":"benois-bronze","artist":"benois","title":"Медный всадник","year":"1903","wiki_en":"The Bronze Horseman (Benois)","query":"Benois The Bronze Horseman illustration","focus":[0.5,0.5]},
-  {"id":"somov-lady","artist":"somov","title":"Дама в голубом","year":"1897–1900","wiki_en":"Lady in Blue (Somov)","query":"Somov Lady in Blue","focus":[0.5,0.4]},
-  {"id":"somov-harlequin","artist":"somov","title":"Арлекин и дама","year":"1921","wiki_en":"Harlequin and Lady (Somov)","query":"Somov Harlequin and Lady","focus":[0.5,0.45]},
-  {"id":"somov-summer","artist":"somov","title":"Лето","year":"1910","wiki_en":"Summer (Somov)","query":"Somov Summer painting","focus":[0.5,0.5]},
-  {"id":"toulouse-moulin","artist":"toulouse-lautrec","title":"Мулен Руж","year":"1890","wiki_en":"At the Moulin Rouge","query":"Toulouse-Lautrec At the Moulin Rouge","focus":[0.5,0.5]},
-  {"id":"toulouse-self","artist":"toulouse-lautrec","title":"Автопортрет перед зеркалом","year":"1882","wiki_en":"Self-Portrait in Front of a Mirror","query":"Toulouse-Lautrec Self-Portrait in Front of a Mirror","focus":[0.5,0.35]},
-  {"id":"toulouse-bed","artist":"toulouse-lautrec","title":"В постели","year":"1892","wiki_en":"In Bed (Toulouse-Lautrec)","query":"Toulouse-Lautrec In Bed","focus":[0.5,0.5]},
-  {"id":"toorop-brides","artist":"toorop","title":"Три невесты","year":"1893","wiki_en":"The Three Brides","query":"Jan Toorop The Three Brides","focus":[0.5,0.45]},
-  {"id":"toorop-sea","artist":"toorop","title":"Море","year":"1887","wiki_en":"The Sea (Toorop)","query":"Jan Toorop The Sea","focus":[0.5,0.5]},
-  {"id":"toorop-fatalism","artist":"toorop","title":"Фатализм","year":"1893","wiki_en":"Fatalism (Toorop)","query":"Jan Toorop Fatalism","focus":[0.5,0.45]},
-  {"id":"picasso-demoiselles","artist":"picasso","title":"Авиньонские девицы","year":"1907","wiki_en":"Les Demoiselles d'Avignon","query":"Picasso Les Demoiselles d'Avignon","focus":[0.5,0.5]},
-  {"id":"picasso-guernica","artist":"picasso","title":"Герника","year":"1937","wiki_en":"Guernica (Picasso)","query":"Picasso Guernica","focus":[0.5,0.5]},
-  {"id":"picasso-vollard","artist":"picasso","title":"Портрет Амбруаза Воллара","year":"1910","wiki_en":"Portrait of Ambroise Vollard (Picasso)","query":"Picasso Portrait of Ambroise Vollard","focus":[0.5,0.4]},
-  {"id":"dali-persistence","artist":"dali","title":"Постоянство памяти","year":"1931","wiki_en":"The Persistence of Memory","query":"Dali The Persistence of Memory","focus":[0.5,0.5]},
-  {"id":"dali-dream","artist":"dali","title":"Сон, вызванный полётом пчелы вокруг граната","year":"1944","wiki_en":"Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening","query":"Dali Dream Caused by the Flight of a Bee","focus":[0.5,0.5]},
-  {"id":"dali-elephants","artist":"dali","title":"Слоны","year":"1948","wiki_en":"The Elephants (Dalí)","query":"Dali The Elephants","focus":[0.5,0.5]},
-  {"id":"kahlo-two-fridas","artist":"kahlo","title":"Две Фриды","year":"1939","wiki_en":"The Two Fridas","query":"Frida Kahlo The Two Fridas","focus":[0.5,0.45]},
-  {"id":"kahlo-thorn","artist":"kahlo","title":"Автопортрет с терновым ожерельем","year":"1940","wiki_en":"Self-Portrait with Thorn Necklace and Hummingbird","query":"Frida Kahlo Self-Portrait with Thorn Necklace","focus":[0.5,0.35]},
-  {"id":"kahlo-column","artist":"kahlo","title":"Сломанная колонна","year":"1944","wiki_en":"The Broken Column","query":"Frida Kahlo The Broken Column","focus":[0.5,0.4]},
-  {"id":"pollock-autumn","artist":"pollock","title":"Осенний ритм (№ 30)","year":"1950","wiki_en":"Autumn Rhythm (Number 30)","query":"Jackson Pollock Autumn Rhythm","focus":[0.5,0.5]},
-  {"id":"pollock-no5","artist":"pollock","title":"№ 5, 1948","year":"1948","wiki_en":"No. 5, 1948","query":"Pollock No. 5 1948","focus":[0.5,0.5]},
-  {"id":"pollock-lavender","artist":"pollock","title":"Лавандовый туман","year":"1950","wiki_en":"Lavender Mist","query":"Pollock Lavender Mist","focus":[0.5,0.5]},
-  {"id":"rothko-rust","artist":"rothko","title":"№ 61 (Ржавый и голубой)","year":"1953","wiki_en":"No. 61 (Rust and Blue)","query":"Rothko No. 61 Rust and Blue","focus":[0.5,0.5]},
-  {"id":"rothko-orange","artist":"rothko","title":"Оранжевый, красный, жёлтый","year":"1961","wiki_en":"Orange, Red, Yellow","query":"Rothko Orange Red Yellow","focus":[0.5,0.5]},
-  {"id":"rothko-chapel","artist":"rothko","title":"Часовня Ротко","year":"1964–1967","wiki_en":"Rothko Chapel","query":"Rothko Chapel","focus":[0.5,0.5]},
-  {"id":"warhol-soup","artist":"warhol","title":"Банки супа Campbell","year":"1962","wiki_en":"Campbell's Soup Cans","query":"Warhol Campbell's Soup Cans","focus":[0.5,0.5]},
-  {"id":"warhol-marilyn","artist":"warhol","title":"Мэрилин Диптих","year":"1962","wiki_en":"Marilyn Diptych","query":"Warhol Marilyn Diptych","focus":[0.5,0.45]},
-  {"id":"warhol-flowers","artist":"warhol","title":"Цветы","year":"1964","wiki_en":"Flowers (Warhol)","query":"Warhol Flowers 1964","focus":[0.5,0.5]},
-  {"id":"magritte-son","artist":"magritte","title":"Сын человеческий","year":"1964","wiki_en":"The Son of Man","query":"Magritte The Son of Man","focus":[0.5,0.4]},
-  {"id":"magritte-treachery","artist":"magritte","title":"Вероломство образов","year":"1929","wiki_en":"The Treachery of Images","query":"Magritte The Treachery of Images","focus":[0.5,0.5]},
-  {"id":"magritte-golconda","artist":"magritte","title":"Голконда","year":"1953","wiki_en":"Golconda (Magritte)","query":"Magritte Golconda","focus":[0.5,0.5]}
+  {
+    "id": "klimt-kiss",
+    "artist": "klimt",
+    "title": "Поцелуй",
+    "year": "1907–1908",
+    "wiki_en": "The Kiss (Klimt)",
+    "query": "Gustav Klimt The Kiss",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "klimt-adele",
+    "artist": "klimt",
+    "title": "Портрет Адели Блох-Бауэр I",
+    "year": "1907",
+    "wiki_en": "Portrait of Adele Bloch-Bauer I",
+    "query": "Klimt Portrait of Adele Bloch-Bauer I",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "klimt-tree",
+    "artist": "klimt",
+    "title": "Древо жизни",
+    "year": "1905–1909",
+    "wiki_en": "Tree of Life (Klimt)",
+    "query": "Klimt Tree of Life",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "mucha-gismonda",
+    "artist": "mucha",
+    "title": "Жисмонда",
+    "year": "1894",
+    "wiki_en": "Gismonda (poster)",
+    "query": "Alphonse Mucha Gismonda poster",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "mucha-seasons",
+    "artist": "mucha",
+    "title": "Четыре времени года",
+    "year": "1896",
+    "wiki_en": "The Seasons (Mucha)",
+    "query": "Mucha The Seasons",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "mucha-lilies",
+    "artist": "mucha",
+    "title": "Мадонна лилий",
+    "year": "1905",
+    "wiki_en": "Madonna of the Lilies (Mucha)",
+    "query": "Mucha Madonna of the Lilies",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "vrubel-demon",
+    "artist": "vrubel",
+    "title": "Демон сидящий",
+    "year": "1890",
+    "wiki_en": "The Demon Seated",
+    "query": "Vrubel The Demon Seated",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "vrubel-pan",
+    "artist": "vrubel",
+    "title": "Пан",
+    "year": "1899",
+    "wiki_en": "Pan (Vrubel)",
+    "query": "Vrubel Pan",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "vrubel-swan",
+    "artist": "vrubel",
+    "title": "Царевна-Лебедь",
+    "year": "1900",
+    "wiki_en": "The Swan Princess (Vrubel)",
+    "query": "Vrubel The Swan Princess",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "somov-lady",
+    "artist": "somov",
+    "title": "Дама в голубом",
+    "year": "1897–1900",
+    "wiki_en": "Lady in Blue (Somov)",
+    "query": "Somov Lady in Blue",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "somov-harlequin",
+    "artist": "somov",
+    "title": "Арлекин и дама",
+    "year": "1921",
+    "wiki_en": "Harlequin and Lady (Somov)",
+    "query": "Somov Harlequin and Lady",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "somov-summer",
+    "artist": "somov",
+    "title": "Лето",
+    "year": "1910",
+    "wiki_en": "Summer (Somov)",
+    "query": "Somov Summer painting",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "toulouse-moulin",
+    "artist": "toulouse-lautrec",
+    "title": "Мулен Руж",
+    "year": "1890",
+    "wiki_en": "At the Moulin Rouge",
+    "query": "Toulouse-Lautrec At the Moulin Rouge",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "toulouse-self",
+    "artist": "toulouse-lautrec",
+    "title": "Автопортрет перед зеркалом",
+    "year": "1882",
+    "wiki_en": "Self-Portrait in Front of a Mirror",
+    "query": "Toulouse-Lautrec Self-Portrait in Front of a Mirror",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "toulouse-bed",
+    "artist": "toulouse-lautrec",
+    "title": "В постели",
+    "year": "1892",
+    "wiki_en": "In Bed (Toulouse-Lautrec)",
+    "query": "Toulouse-Lautrec In Bed",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "toorop-brides",
+    "artist": "toorop",
+    "title": "Три невесты",
+    "year": "1893",
+    "wiki_en": "The Three Brides",
+    "query": "Jan Toorop The Three Brides",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "toorop-sea",
+    "artist": "toorop",
+    "title": "Море",
+    "year": "1887",
+    "wiki_en": "The Sea (Toorop)",
+    "query": "Jan Toorop The Sea",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "toorop-fatalism",
+    "artist": "toorop",
+    "title": "Фатализм",
+    "year": "1893",
+    "wiki_en": "Fatalism (Toorop)",
+    "query": "Jan Toorop Fatalism",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "picasso-demoiselles",
+    "artist": "picasso",
+    "title": "Авиньонские девицы",
+    "year": "1907",
+    "wiki_en": "Les Demoiselles d'Avignon",
+    "query": "Picasso Les Demoiselles d'Avignon",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "picasso-guernica",
+    "artist": "picasso",
+    "title": "Герника",
+    "year": "1937",
+    "wiki_en": "Guernica (Picasso)",
+    "query": "Picasso Guernica",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "picasso-vollard",
+    "artist": "picasso",
+    "title": "Портрет Амбруаза Воллара",
+    "year": "1910",
+    "wiki_en": "Portrait of Ambroise Vollard (Picasso)",
+    "query": "Picasso Portrait of Ambroise Vollard",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "dali-persistence",
+    "artist": "dali",
+    "title": "Постоянство памяти",
+    "year": "1931",
+    "wiki_en": "The Persistence of Memory",
+    "query": "Dali The Persistence of Memory",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "dali-dream",
+    "artist": "dali",
+    "title": "Сон, вызванный полётом пчелы вокруг граната",
+    "year": "1944",
+    "wiki_en": "Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening",
+    "query": "Dali Dream Caused by the Flight of a Bee",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "dali-elephants",
+    "artist": "dali",
+    "title": "Слоны",
+    "year": "1948",
+    "wiki_en": "The Elephants (Dalí)",
+    "query": "Dali The Elephants",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kahlo-two-fridas",
+    "artist": "kahlo",
+    "title": "Две Фриды",
+    "year": "1939",
+    "wiki_en": "The Two Fridas",
+    "query": "Frida Kahlo The Two Fridas",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "kahlo-thorn",
+    "artist": "kahlo",
+    "title": "Автопортрет с терновым ожерельем",
+    "year": "1940",
+    "wiki_en": "Self-Portrait with Thorn Necklace and Hummingbird",
+    "query": "Frida Kahlo Self-Portrait with Thorn Necklace",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "kahlo-column",
+    "artist": "kahlo",
+    "title": "Сломанная колонна",
+    "year": "1944",
+    "wiki_en": "The Broken Column",
+    "query": "Frida Kahlo The Broken Column",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "pollock-autumn",
+    "artist": "pollock",
+    "title": "Осенний ритм (№ 30)",
+    "year": "1950",
+    "wiki_en": "Autumn Rhythm (Number 30)",
+    "query": "Jackson Pollock Autumn Rhythm",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "pollock-no5",
+    "artist": "pollock",
+    "title": "№ 5, 1948",
+    "year": "1948",
+    "wiki_en": "No. 5, 1948",
+    "query": "Pollock No. 5 1948",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "pollock-lavender",
+    "artist": "pollock",
+    "title": "Лавандовый туман",
+    "year": "1950",
+    "wiki_en": "Lavender Mist",
+    "query": "Pollock Lavender Mist",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rothko-rust",
+    "artist": "rothko",
+    "title": "№ 61 (Ржавый и голубой)",
+    "year": "1953",
+    "wiki_en": "No. 61 (Rust and Blue)",
+    "query": "Rothko No. 61 Rust and Blue",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rothko-orange",
+    "artist": "rothko",
+    "title": "Оранжевый, красный, жёлтый",
+    "year": "1961",
+    "wiki_en": "Orange, Red, Yellow",
+    "query": "Rothko Orange Red Yellow",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rothko-chapel",
+    "artist": "rothko",
+    "title": "Часовня Ротко",
+    "year": "1964–1967",
+    "wiki_en": "Rothko Chapel",
+    "query": "Rothko Chapel",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "warhol-soup",
+    "artist": "warhol",
+    "title": "Банки супа Campbell",
+    "year": "1962",
+    "wiki_en": "Campbell's Soup Cans",
+    "query": "Warhol Campbell's Soup Cans",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "warhol-marilyn",
+    "artist": "warhol",
+    "title": "Мэрилин Диптих",
+    "year": "1962",
+    "wiki_en": "Marilyn Diptych",
+    "query": "Warhol Marilyn Diptych",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "warhol-flowers",
+    "artist": "warhol",
+    "title": "Цветы",
+    "year": "1964",
+    "wiki_en": "Flowers (Warhol)",
+    "query": "Warhol Flowers 1964",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-son",
+    "artist": "magritte",
+    "title": "Сын человеческий",
+    "year": "1964",
+    "wiki_en": "The Son of Man",
+    "query": "Magritte The Son of Man",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "magritte-treachery",
+    "artist": "magritte",
+    "title": "Вероломство образов",
+    "year": "1929",
+    "wiki_en": "The Treachery of Images",
+    "query": "Magritte The Treachery of Images",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-golconda",
+    "artist": "magritte",
+    "title": "Голконда",
+    "year": "1953",
+    "wiki_en": "Golconda (Magritte)",
+    "query": "Magritte Golconda",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  }
 ]

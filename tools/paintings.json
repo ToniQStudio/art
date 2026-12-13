@@ -2373,42 +2373,6 @@
     ]
   },
   {
-    "id": "benois-versailles",
-    "artist": "benois",
-    "title": "Версаль",
-    "year": "1906",
-    "wiki_en": "Versailles (Benois)",
-    "query": "Alexandre Benois Versailles",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
-    "id": "benois-peterhof",
-    "artist": "benois",
-    "title": "Петергоф",
-    "year": "1900",
-    "wiki_en": "Peterhof (Benois)",
-    "query": "Benois Peterhof",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
-    "id": "benois-bronze",
-    "artist": "benois",
-    "title": "Медный всадник",
-    "year": "1903",
-    "wiki_en": "The Bronze Horseman (Benois)",
-    "query": "Benois The Bronze Horseman illustration",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
     "id": "somov-lady",
     "artist": "somov",
     "title": "Дама в голубом",

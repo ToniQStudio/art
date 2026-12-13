@@ -92,7 +92,6 @@ SOURCES = {
     "klimt": ("en", "Gustav Klimt"),
     "mucha": ("en", "Alphonse Mucha"),
     "vrubel": ("en", "Mikhail Vrubel"),
-    "benois": ("en", "Alexandre Benois"),
     "somov": ("en", "Konstantin Somov"),
     "toulouse-lautrec": ("en", "Henri de Toulouse-Lautrec"),
     "toorop": ("en", "Jan Toorop"),

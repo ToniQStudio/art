@@ -143,30 +143,6 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Artemisia_Gentileschi_-_Susanna_and_the_Elders_near_a_Balcony.jpg/1920px-Artemisia_Gentileschi_-_Susanna_and_the_Elders_near_a_Balcony.jpg",
   "w": 1800
  },
- "benois-bronze": {
-  "color": "#bcaf88",
-  "h": 1277,
-  "id": "benois-bronze",
-  "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADwBACdASocABQAPt1mrFEopSQiqAgBEBuJZQDMHA34wThAqAJ1Ujm76M8OXEtGUgAA+Qav5fzNVG/WbRul1p7HWY88H4l3EuI09wjrYSSI9JHcKPW/iabpTahMrdsiyZiG8bIKO15wMO9y0UeIzx7HGEbAWvTmg9ZpP+PY2M+d3164kEQ2bxaXVuK519EylMSKknjE7pM8AP7LYBMpuOI0mbZPr3wywnTA9kAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Benois_A._Medny_Vsadnik_01.JPG/1920px-Benois_A._Medny_Vsadnik_01.JPG",
-  "w": 1800
- },
- "benois-peterhof": {
-  "color": "#ded9cc",
-  "h": 1223,
-  "id": "benois-peterhof",
-  "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwBACdASocABMAPt1cpkyopSOiMAgBEBuJZQAAW+pIh0t8+jvXsljZzw3PchrwAP7vwLsgG1mpMKmI1IBFJ+73tB8CRS4iyXSz+9oVVuGLq+EksAzygAAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Benois_Teatteritalo.jpg/1920px-Benois_Teatteritalo.jpg",
-  "w": 1800
- },
- "benois-versailles": {
-  "color": "#605f3b",
-  "h": 1200,
-  "id": "benois-versailles",
-  "lqip": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAAAwBQCdASocABMAPt1kqE+opaOiKAqpEBuJQBOmWhy1ARPt1Ujmum2XwisGBuni4uPRAAD+5orUDfdZcsWi+f7faBYjt1PhiiUGp4yg2/QrdejS4YqkzUgemXQ45O+2QC5cOVaiG0qMobiI3UmoAZhtbSJE+yPOwYudildnt3aWrUE0GWgkHSNQFzL7GUGlrcxem0ZkzKrz+7GX9vIsw2sLsD8z/1PsqSIICMIwP6xMhnc5wgxHNtANu8adDTo9wZ9/1zZ+n31ylfoAY8Y7NxAClAInv7usjqNe9YniL4UwpC4uHhSIAA==",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Parc_de_Versailles%2C_Bassin_de_Flore%2C_Jean-Baptiste_Tuby_%281672-79%29_07.jpg/1920px-Parc_de_Versailles%2C_Bassin_de_Flore%2C_Jean-Baptiste_Tuby_%281672-79%29_07.jpg",
-  "w": 1800
- },
  "blake-ancient": {
   "color": "#6d6148",
   "h": 1800,
