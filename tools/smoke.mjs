@@ -100,7 +100,7 @@ report.artist = await evaluate(`(() => ({
 }))()`);
 await shot('03-artist');
 
-await evaluate(`document.querySelector('.work-card').click()`);
+await evaluate(`document.querySelector('.work-card[href*="/painting/leonardo-mona"]').click()`);
 await sleep(1400);
 report.painting = await evaluate(`(() => ({
   hash: location.hash,
