@@ -380,6 +380,7 @@ window.Ambient = (function () {
     duck,
     get enabled() { return enabled; },
     get ready() { return Boolean(ctx); },
+    get state() { return ctx ? ctx.state : 'none'; },
     get mood() { return sceneName; },
   };
 })();
