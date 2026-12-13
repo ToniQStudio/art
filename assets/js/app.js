@@ -9,6 +9,7 @@
   const PAINTING = new Map(D.paintings.map((p) => [p.id, p]));
   const WORKS = new Map(D.artists.map((a) => [a.id, D.paintings.filter((p) => p.artist === a.id)]));
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let paintingRO = null;
 
   const main = document.getElementById('main');
   const soundBtn = document.getElementById('soundToggle');
@@ -36,6 +37,7 @@
   /* ---------- галерея ---------- */
 
   function gallery() {
+    if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     const sections = D.eras.map((era) => {
       const artists = D.artists.filter((a) => a.era === era.id);
       if (!artists.length) return '';
@@ -72,6 +74,7 @@
   /* ---------- художник ---------- */
 
   function artistPage(id) {
+    if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     const artist = ARTIST.get(id);
     if (!artist) { gallery(); return; }
     const works = WORKS.get(id) || [];
@@ -110,20 +113,43 @@
     main.innerHTML = `
       <section class="painting-page">
         <figure class="painting-page__figure">
-          <img src="${p.image}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" decoding="async" fetchpriority="high">
+          <div class="painting-page__canvas">
+            <img src="${p.image}" width="${p.w}" height="${p.h}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" decoding="async" fetchpriority="high">
+          </div>
         </figure>
         <div class="painting-page__info">
-          <div>
+          <div class="painting-page__copy">
             <h1 class="painting-page__title">${esc(p.title)}</h1>
             <p class="painting-page__meta">${esc(artist.name)} · ${esc(p.year)}</p>
+            ${p.about ? `<p class="painting-page__about">${esc(p.about)}</p>` : ''}
           </div>
-          ${p.audio ? `<button class="btn" type="button" id="playBtn">
-            <span class="play-icon" aria-hidden="true"></span>
-            Play
-          </button>` : `<span class="painting-page__soon">Аудиогид скоро</span>`}
+          <div class="painting-page__actions">
+            ${p.audio ? `<button class="btn" type="button" id="playBtn">
+              <span class="play-icon" aria-hidden="true"></span>
+              Воспроизвести
+            </button>` : `<span class="painting-page__soon">Аудиогид скоро</span>`}
+          </div>
         </div>
       </section>`;
     document.title = `${p.title} — art!`;
+    const canvas = main.querySelector('.painting-page__canvas');
+    const img = canvas.querySelector('img');
+    const fitPainting = () => {
+      const cw = canvas.clientWidth;
+      const ch = canvas.clientHeight;
+      const nw = img.naturalWidth || p.w;
+      const nh = img.naturalHeight || p.h;
+      if (!cw || !ch || !nw || !nh) return;
+      const scale = Math.min(cw / nw, ch / nh);
+      img.style.width = `${Math.max(1, Math.floor(nw * scale))}px`;
+      img.style.height = `${Math.max(1, Math.floor(nh * scale))}px`;
+    };
+    if (paintingRO) paintingRO.disconnect();
+    paintingRO = new ResizeObserver(fitPainting);
+    paintingRO.observe(canvas);
+    if (img.complete) fitPainting();
+    else img.addEventListener('load', fitPainting, { once: true });
+    requestAnimationFrame(fitPainting);
     const play = document.getElementById('playBtn');
     if (play) play.addEventListener('click', () => {
       lastTrigger = play;

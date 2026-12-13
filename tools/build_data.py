@@ -115,6 +115,18 @@ def main() -> None:
     if missing:
         raise SystemExit(f"missing media for: {missing}")
 
+    era_name = {e["id"]: e["name"] for e in eras}
+    era_focus = {
+        "medieval": "золотой фон, символ и храмовое пространство",
+        "renaissance": "перспектива, интерес к человеку и точное наблюдение",
+        "baroque": "драматический свет, движение и театральность",
+        "romanticism": "сильное чувство, природа и воображение",
+        "realism": "точность наблюдения и повседневная жизнь",
+        "impressionism": "свет, цвет и мгновенное впечатление",
+        "modern": "поиск нового языка, символ и форма",
+        "contemporary": "эксперимент, ирония и новые медиа",
+    }
+
     out_paintings = []
     for p in paintings:
         img = images[p["id"]]
@@ -126,6 +138,11 @@ def main() -> None:
             "artist": p["artist"],
             "title": p["title"],
             "year": p["year"],
+            "about": p.get("about") or (
+                f"«{p['title']}» — работа {artist['name']}, датируемая {p['year']}. "
+                f"Она относится к эпохе «{era_name.get(artist['era'], '')}», "
+                f"где важны {era_focus.get(artist['era'], 'цвет, форма и взгляд художника')}."
+            ),
             "era": artist["era"],
             "country": artist["country"],
             "focus": p.get("focus", [0.5, 0.5]),
