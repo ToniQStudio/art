@@ -2826,8 +2826,8 @@
   "w": 1382
  },
  "turner-rain": {
-  "color": "#978d75",
-  "h": 1343,
+  "color": "#968c74",
+  "h": 1344,
   "id": "turner-rain",
   "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADQBACdASocABUAPt1iq0+opSQiKAqpEBuJYwCo9AdLxWuEelzF0OplFGb9XwIwAAD94xzR42IwkiuL0WFG9jJentXFPs3gnkS+9/3JkBHZ0O84I8BE74DHj7lYtfzmNKCv7VFGbQcDFDdcd0VQZyXYG3AIA4jDp4WWUeey7ALA58Aik/AAAA==",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Turner%20-%20Rain%2C%20Steam%20and%20Speed%20-%20National%20Gallery%20file.jpg?width=1800",
@@ -4703,13 +4703,6 @@
   "source": "Wikimedia Commons / National Gallery",
   "lqip": ""
  },
- "turner-rainsteam": {
-  "w": 1800,
-  "h": 1344,
-  "color": "#968c74",
-  "source": "Wikimedia Commons / National Gallery",
-  "lqip": ""
- },
  "bellini-doge": {
   "w": 1306,
   "h": 1800,
@@ -5498,6 +5491,13 @@
   "w": 1800,
   "h": 1200,
   "color": "#a88b71",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "turner-snowstorm": {
+  "w": 1800,
+  "h": 1353,
+  "color": "#7d7667",
   "source": "Wikimedia Commons",
   "lqip": ""
  }
