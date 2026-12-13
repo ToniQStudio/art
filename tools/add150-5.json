@@ -1,20 +1,138 @@
 [
-{"id":"matisse-redroom","artist":"matisse","title":"Красная комната","year":"1908","wiki_en":"The Red Room (Matisse)","query":"Matisse Red Room"},
-{"id":"matisse-joy","artist":"matisse","title":"Радость жизни","year":"1905–1906","wiki_en":"Le bonheur de vivre","query":"Matisse Joy of Life"},
-{"id":"matisse-blue","artist":"matisse","title":"Голубая обнажённая","year":"1907","wiki_en":"Blue Nude (Souvenir de Biskra)","query":"Matisse Blue Nude"},
-{"id":"malevich-white","artist":"malevich","title":"Белый квадрат","year":"1918","wiki_en":"White on White","query":"Malevich White on White"},
-{"id":"malevich-circle","artist":"malevich","title":"Чёрный круг","year":"1915","wiki_en":"Black Circle (Malevich)","query":"Malevich Black Circle"},
-{"id":"malevich-englishman","artist":"malevich","title":"Англичанин в Москве","year":"1914","wiki_en":"An Englishman in Moscow","query":"Malevich Englishman in Moscow"},
-{"id":"kandinsky-comp6","artist":"kandinsky","title":"Композиция VI","year":"1913","wiki_en":"Composition VI","query":"Kandinsky Composition VI"},
-{"id":"kandinsky-imp7","artist":"kandinsky","title":"Импровизация 7","year":"1910","wiki_en":"Improvisation 7","query":"Kandinsky Improvisation 7"},
-{"id":"kandinsky-moscow","artist":"kandinsky","title":"Москва I","year":"1916","wiki_en":"Moscow I (Kandinsky)","query":"Kandinsky Moscow I"},
-{"id":"dali-soft","artist":"dali","title":"Мягкая конструкция с варёными бобами","year":"1936","wiki_en":"Soft Construction with Boiled Beans (Premonition of Civil War)","query":"Dali Soft Construction Boiled Beans"},
-{"id":"dali-galatea","artist":"dali","title":"Галатея сфер","year":"1952","wiki_en":"Galatea of the Spheres","query":"Dali Galatea of the Spheres"},
-{"id":"dali-leda","artist":"dali","title":"Атомная Леда","year":"1949","wiki_en":"Atomic Leda","query":"Dali Atomic Leda"},
-{"id":"warhol-coke","artist":"warhol","title":"Зелёные бутылки кока-колы","year":"1962","wiki_en":"Green Coca-Cola Bottles","query":"Warhol Green Coca-Cola Bottles"},
-{"id":"warhol-elvis","artist":"warhol","title":"Двойной Элвис","year":"1963","wiki_en":"Double Elvis","query":"Warhol Double Elvis"},
-{"id":"warhol-self","artist":"warhol","title":"Автопортрет","year":"1986","wiki_en":"Self-Portrait (Warhol, 1986)","query":"Warhol Self-Portrait 1986"},
-{"id":"magritte-redmodel","artist":"magritte","title":"Красная модель","year":"1935","wiki_en":"The Red Model","query":"Magritte The Red Model"},
-{"id":"magritte-jockey","artist":"magritte","title":"Заблудившийся жокей","year":"1926","wiki_en":"The Lost Jockey","query":"Magritte The Lost Jockey"},
-{"id":"magritte-empire","artist":"magritte","title":"Империя света","year":"1954","wiki_en":"The Empire of Light","query":"Magritte Empire of Light"}
+  {
+    "id": "matisse-redroom",
+    "artist": "matisse",
+    "title": "Красная комната",
+    "year": "1908",
+    "wiki_en": "The Red Room (Matisse)",
+    "query": "Matisse Red Room"
+  },
+  {
+    "id": "matisse-joy",
+    "artist": "matisse",
+    "title": "Радость жизни",
+    "year": "1905–1906",
+    "wiki_en": "Le bonheur de vivre",
+    "query": "Matisse Joy of Life"
+  },
+  {
+    "id": "matisse-blue",
+    "artist": "matisse",
+    "title": "Голубая обнажённая",
+    "year": "1907",
+    "wiki_en": "Blue Nude (Souvenir de Biskra)",
+    "query": "Matisse Blue Nude"
+  },
+  {
+    "id": "malevich-white",
+    "artist": "malevich",
+    "title": "Белый квадрат",
+    "year": "1918",
+    "wiki_en": "White on White",
+    "query": "Malevich White on White"
+  },
+  {
+    "id": "malevich-englishman",
+    "artist": "malevich",
+    "title": "Англичанин в Москве",
+    "year": "1914",
+    "wiki_en": "An Englishman in Moscow",
+    "query": "Malevich Englishman in Moscow"
+  },
+  {
+    "id": "kandinsky-comp6",
+    "artist": "kandinsky",
+    "title": "Композиция VI",
+    "year": "1913",
+    "wiki_en": "Composition VI",
+    "query": "Kandinsky Composition VI"
+  },
+  {
+    "id": "kandinsky-imp7",
+    "artist": "kandinsky",
+    "title": "Импровизация 7",
+    "year": "1910",
+    "wiki_en": "Improvisation 7",
+    "query": "Kandinsky Improvisation 7"
+  },
+  {
+    "id": "kandinsky-moscow",
+    "artist": "kandinsky",
+    "title": "Москва I",
+    "year": "1916",
+    "wiki_en": "Moscow I (Kandinsky)",
+    "query": "Kandinsky Moscow I"
+  },
+  {
+    "id": "dali-soft",
+    "artist": "dali",
+    "title": "Мягкая конструкция с варёными бобами",
+    "year": "1936",
+    "wiki_en": "Soft Construction with Boiled Beans (Premonition of Civil War)",
+    "query": "Dali Soft Construction Boiled Beans"
+  },
+  {
+    "id": "dali-galatea",
+    "artist": "dali",
+    "title": "Галатея сфер",
+    "year": "1952",
+    "wiki_en": "Galatea of the Spheres",
+    "query": "Dali Galatea of the Spheres"
+  },
+  {
+    "id": "dali-leda",
+    "artist": "dali",
+    "title": "Атомная Леда",
+    "year": "1949",
+    "wiki_en": "Atomic Leda",
+    "query": "Dali Atomic Leda"
+  },
+  {
+    "id": "warhol-coke",
+    "artist": "warhol",
+    "title": "Зелёные бутылки кока-колы",
+    "year": "1962",
+    "wiki_en": "Green Coca-Cola Bottles",
+    "query": "Warhol Green Coca-Cola Bottles"
+  },
+  {
+    "id": "warhol-elvis",
+    "artist": "warhol",
+    "title": "Двойной Элвис",
+    "year": "1963",
+    "wiki_en": "Double Elvis",
+    "query": "Warhol Double Elvis"
+  },
+  {
+    "id": "warhol-self",
+    "artist": "warhol",
+    "title": "Автопортрет",
+    "year": "1986",
+    "wiki_en": "Self-Portrait (Warhol, 1986)",
+    "query": "Warhol Self-Portrait 1986"
+  },
+  {
+    "id": "magritte-redmodel",
+    "artist": "magritte",
+    "title": "Красная модель",
+    "year": "1935",
+    "wiki_en": "The Red Model",
+    "query": "Magritte The Red Model"
+  },
+  {
+    "id": "magritte-jockey",
+    "artist": "magritte",
+    "title": "Заблудившийся жокей",
+    "year": "1926",
+    "wiki_en": "The Lost Jockey",
+    "query": "Magritte The Lost Jockey"
+  },
+  {
+    "id": "magritte-empire",
+    "artist": "magritte",
+    "title": "Империя света",
+    "year": "1954",
+    "wiki_en": "The Empire of Light",
+    "query": "Magritte Empire of Light"
+  }
 ]

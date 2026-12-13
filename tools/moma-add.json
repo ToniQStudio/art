@@ -78,16 +78,6 @@
   ],
   "works": [
     {
-      "id": "matisse-dance-moma",
-      "artist": "matisse",
-      "title": "Танец (первая версия)",
-      "year": "1909",
-      "focus": [
-        0.5,
-        0.5
-      ]
-    },
-    {
       "id": "warhol-gold-marilyn",
       "artist": "warhol",
       "title": "Золотая Мэрилин Монро",
@@ -218,16 +208,6 @@
       ]
     },
     {
-      "id": "kahlo-cropped",
-      "artist": "kahlo",
-      "title": "Автопортрет с остриженными волосами",
-      "year": "1940",
-      "focus": [
-        0.5,
-        0.4
-      ]
-    },
-    {
       "id": "rousseau-dream",
       "artist": "rousseau",
       "title": "Сон",
@@ -342,7 +322,6 @@
     "vangogh-starry",
     "dali-persistence",
     "picasso-demoiselles",
-    "matisse-dance-moma",
     "warhol-soup",
     "rousseau-sleeping-gypsy",
     "warhol-gold-marilyn",
@@ -357,7 +336,6 @@
     "magritte-false-mirror",
     "magritte-lovers",
     "chagall-village",
-    "kahlo-cropped",
     "rousseau-dream",
     "cezanne-bather",
     "newman-vir",

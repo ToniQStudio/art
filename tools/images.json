@@ -1411,14 +1411,6 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg?width=1800",
   "w": 1718
  },
- "malevich-circle": {
-  "color": "#b3a395",
-  "h": 1260,
-  "id": "malevich-circle",
-  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACwBACdASocABQAPtFOokyoJCMiN/qoAQAaCWUAyJghyJipbOlChN+YzA0UpXAAAP7rTgzPE1gW/PSE+zkHi2pqv3dLejMcvwdvoxp+L3BlM9qPIvGG0pGMFxt1AHl2qO7ko2N8zAVK7QL5++8PvGDwc5N2mjby+aw+S/CGfxalh9JIVQbO+tr2ggE9MhkvlyRXqfmoRzAAAA==",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Malevich%27s_black_suprematist_paintings_%28GRM%29_by_shakko_01.jpg/1920px-Malevich%27s_black_suprematist_paintings_%28GRM%29_by_shakko_01.jpg",
-  "w": 1800
- },
  "malevich-englishman": {
   "color": "#6d6657",
   "h": 850,
@@ -4740,13 +4732,6 @@
   "source": "Wikimedia Commons / National Gallery",
   "lqip": ""
  },
- "matisse-dance-moma": {
-  "w": 1800,
-  "h": 1208,
-  "color": "#6b6b78",
-  "source": "MoMA / Wikimedia Commons",
-  "lqip": ""
- },
  "warhol-gold-marilyn": {
   "w": 246,
   "h": 360,
@@ -4828,13 +4813,6 @@
   "w": 1414,
   "h": 1800,
   "color": "#7a7981",
-  "source": "MoMA / Wikimedia Commons",
-  "lqip": ""
- },
- "kahlo-cropped": {
-  "w": 1393,
-  "h": 1800,
-  "color": "#7b684b",
   "source": "MoMA / Wikimedia Commons",
   "lqip": ""
  },
