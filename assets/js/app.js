@@ -137,7 +137,6 @@
     main.innerHTML = `
       <section class="museum-page">
         <div class="wrap">
-          <a class="museum-page__back" href="#/museums">← Все музеи</a>
           <figure class="museum-page__figure">
             <img src="${museum.photo}" alt="${esc(museum.photoAlt)}" decoding="async" fetchpriority="high">
           </figure>
@@ -145,7 +144,6 @@
           <p class="museum-page__place">${esc(museum.city)} · ${esc(museum.country)}</p>
           <div class="museum-page__bio">
             <p>${esc(museum.description)}</p>
-            <p>Основан в ${esc(museum.founded)} году.</p>
           </div>
           ${works.length ? `<div class="works">
             ${works.map((p) => {

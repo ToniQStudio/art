@@ -337,18 +337,8 @@ a { color: inherit; text-decoration: none; }
 }
 
 .museum-page { padding: 34px 0 100px; }
-.museum-page__back {
-  display: block;
-  width: max-content;
-  margin: 0 auto 22px;
-  color: var(--muted);
-  font-size: 12px;
-  letter-spacing: 0.06em;
-  text-decoration: none;
-}
-.museum-page__back:hover { color: var(--paper); }
 .museum-page__figure {
-  width: min(520px, 74vw);
+  width: min(320px, 64vw);
   aspect-ratio: 4 / 5;
   margin: 0 auto 26px;
   overflow: hidden;
@@ -697,7 +687,7 @@ a { color: inherit; text-decoration: none; }
   .museums__title { font-size: clamp(58px, 12vw, 90px); }
   .museum-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(55px, 7vw, 80px) clamp(20px, 3vw, 36px); margin-top: 36px; }
   .museum-page { padding: 18px 0 70px; }
-  .museum-page__figure { width: min(420px, 78vw); }
+  .museum-page__figure { width: min(320px, 64vw); }
   .museum-page__name { font-size: clamp(36px, 10vw, 56px); }
   .museum-page__bio { margin: 22px auto 42px; font-size: 18px; }
   .brand__logo { height: 32px; }
@@ -726,7 +716,7 @@ a { color: inherit; text-decoration: none; }
   .museums__title { font-size: 56px; }
   .museums__intro { font-size: 16px; }
   .museum-card__name { font-size: 24px; }
-  .museum-page__figure { width: min(360px, 82vw); }
+  .museum-page__figure { width: min(240px, 64vw); }
   .museum-page__place { font-size: 12px; }
   .museum-page__bio { font-size: 17px; }
   .museum-grid { grid-template-columns: 1fr; gap: 64px; margin-top: 32px; }
