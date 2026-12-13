@@ -2,15 +2,55 @@
    Никаких файлов и лицензий: три аккорда, редкие колокольчики и длинный реверб. */
 
 window.Ambient = (function () {
-  const CHORDS = [
-    [146.83, 174.61, 220.0, 293.66], // Dm
-    [116.54, 146.83, 174.61, 233.08], // Bb
-    [130.81, 164.81, 196.0, 261.63], // C
-    [110.0, 130.81, 164.81, 220.0], // Am
-  ];
-  const BELLS = [293.66, 349.23, 392.0, 440.0, 523.25, 587.33];
-  const CHORD_LEN = 13;
-  const LEVEL = 0.2;
+  const SCENES = {
+    gallery: {
+      chords: [[146.83, 174.61, 220.0, 293.66], [116.54, 146.83, 174.61, 233.08], [130.81, 164.81, 196.0, 261.63], [110.0, 130.81, 164.81, 220.0]],
+      bells: [293.66, 349.23, 392.0, 440.0, 523.25, 587.33],
+      chordLen: 13, level: 0.2, bell: [2400, 6600],
+    },
+    romantic: {
+      chords: [[146.83, 185.0, 220.0, 293.66], [123.47, 146.83, 185.0, 246.94], [98.0, 123.47, 146.83, 196.0], [110.0, 138.59, 164.81, 220.0]],
+      bells: [293.66, 369.99, 440.0, 493.88, 587.33, 739.99],
+      chordLen: 12, level: 0.18, bell: [1800, 4200],
+    },
+    military: {
+      chords: [[110.0, 130.81, 164.81, 220.0], [98.0, 116.54, 146.83, 196.0], [87.31, 110.0, 130.81, 174.61], [103.83, 130.81, 155.56, 207.65]],
+      bells: [110.0, 130.81, 146.83, 164.81, 220.0],
+      chordLen: 9, level: 0.17, bell: [900, 2100],
+    },
+    tragic: {
+      chords: [[110.0, 130.81, 164.81, 196.0], [98.0, 116.54, 146.83, 185.0], [87.31, 103.83, 130.81, 164.81], [82.41, 98.0, 123.47, 155.56]],
+      bells: [146.83, 164.81, 196.0, 220.0, 246.94],
+      chordLen: 16, level: 0.15, bell: [4200, 7800],
+    },
+    sacred: {
+      chords: [[130.81, 164.81, 196.0, 261.63], [174.61, 220.0, 261.63, 349.23], [110.0, 130.81, 164.81, 220.0], [196.0, 246.94, 293.66, 392.0]],
+      bells: [261.63, 329.63, 392.0, 523.25, 659.25],
+      chordLen: 15, level: 0.17, bell: [2200, 4800],
+    },
+    landscape: {
+      chords: [[146.83, 185.0, 220.0, 293.66], [164.81, 196.0, 246.94, 329.63], [130.81, 164.81, 196.0, 261.63], [196.0, 246.94, 293.66, 392.0]],
+      bells: [293.66, 349.23, 440.0, 523.25, 587.33, 783.99],
+      chordLen: 14, level: 0.16, bell: [3000, 6500],
+    },
+    still: {
+      chords: [[174.61, 220.0, 261.63, 329.63], [196.0, 246.94, 293.66, 349.23], [146.83, 185.0, 220.0, 277.18], [130.81, 164.81, 196.0, 246.94]],
+      bells: [349.23, 392.0, 440.0, 523.25],
+      chordLen: 15, level: 0.13, bell: [4800, 9000],
+    },
+    modern: {
+      chords: [[130.81, 155.56, 196.0, 233.08], [146.83, 174.61, 220.0, 261.63], [110.0, 138.59, 164.81, 207.65], [123.47, 155.56, 185.0, 246.94]],
+      bells: [196.0, 233.08, 311.13, 392.0, 466.16],
+      chordLen: 9, level: 0.16, bell: [1200, 3000],
+    },
+    portrait: {
+      chords: [[146.83, 174.61, 220.0, 261.63], [130.81, 164.81, 196.0, 246.94], [110.0, 138.59, 164.81, 220.0], [123.47, 155.56, 185.0, 233.08]],
+      bells: [293.66, 349.23, 440.0, 523.25],
+      chordLen: 12, level: 0.16, bell: [2800, 5200],
+    },
+  };
+
+  let scene = SCENES.gallery;
 
   let ctx = null;
   let master = null;
@@ -116,19 +156,19 @@ window.Ambient = (function () {
   function chord() {
     if (!ctx || !enabled) return;
     const at = ctx.currentTime + 0.05;
-    const notes = CHORDS[chordIndex % CHORDS.length];
+    const notes = scene.chords[chordIndex % scene.chords.length];
     chordIndex += 1;
     notes.forEach((freq, i) => {
-      voice(freq, at, CHORD_LEN, i === 0 ? 0.032 : 0.022, (i % 2 ? 0.35 : -0.35), 'sine');
-      voice(freq * 2, at, CHORD_LEN, 0.008, (i % 2 ? -0.3 : 0.3), 'triangle');
+      voice(freq, at, scene.chordLen, i === 0 ? 0.032 : 0.022, (i % 2 ? 0.35 : -0.35), 'sine');
+      voice(freq * 2, at, scene.chordLen, 0.008, (i % 2 ? -0.3 : 0.3), 'triangle');
     });
-    if (notes[0]) voice(notes[0] / 2, at, CHORD_LEN, 0.022, 0, 'sine');
+    if (notes[0]) voice(notes[0] / 2, at, scene.chordLen, 0.022, 0, 'sine');
   }
 
   function bell() {
     if (!ctx || !enabled) return;
     const at = ctx.currentTime + 0.02;
-    const freq = BELLS[Math.floor(Math.random() * BELLS.length)] * (Math.random() < 0.25 ? 2 : 1);
+    const freq = scene.bells[Math.floor(Math.random() * scene.bells.length)] * (Math.random() < 0.25 ? 2 : 1);
     const gain = ctx.createGain();
     const osc = ctx.createOscillator();
     const osc2 = ctx.createOscillator();
@@ -167,13 +207,13 @@ window.Ambient = (function () {
   function scheduleBell() {
     clearTimeout(bellTimer);
     if (!enabled) return;
-    const next = 2400 + Math.random() * 4200;
+    const next = scene.bell[0] + Math.random() * (scene.bell[1] - scene.bell[0]);
     bellTimer = window.setTimeout(bell, next);
   }
 
   function applyGain(smooth) {
     if (!ctx) return;
-    const target = enabled ? (ducked ? LEVEL * 0.16 : LEVEL) : 0;
+    const target = enabled ? (ducked ? scene.level * 0.16 : scene.level) : 0;
     const now = ctx.currentTime;
     master.gain.cancelScheduledValues(now);
     master.gain.setValueAtTime(master.gain.value, now);
@@ -186,10 +226,24 @@ window.Ambient = (function () {
     if (!started) {
       started = true;
       chord();
-      chordTimer = window.setInterval(chord, CHORD_LEN * 1000 - 2600);
+      chordTimer = window.setInterval(chord, scene.chordLen * 1000 - 2600);
       scheduleBell();
     }
     applyGain(4.5);
+  }
+
+  function setMood(name) {
+    const next = SCENES[name] || SCENES.gallery;
+    if (next === scene) return;
+    scene = next;
+    if (!enabled || !started) return;
+    clearInterval(chordTimer);
+    clearTimeout(bellTimer);
+    chordIndex = 0;
+    chord();
+    chordTimer = window.setInterval(chord, scene.chordLen * 1000 - 2600);
+    scheduleBell();
+    applyGain(1.4);
   }
 
   function setEnabled(value) {
@@ -217,6 +271,7 @@ window.Ambient = (function () {
   return {
     start,
     setEnabled,
+    setMood,
     duck,
     get enabled() { return enabled; },
     get ready() { return Boolean(ctx); },

@@ -88,7 +88,7 @@
           </div>
           <div class="works">
             ${works.map((p) => `
-              <a class="work-card" href="#/painting/${p.id}">
+              <a class="work-card" href="#/painting/${p.id}?from=artist/${artist.id}">
                 <div class="work-card__img">
                   <img src="${p.thumb}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" loading="lazy" decoding="async">
                 </div>
@@ -148,7 +148,7 @@
           ${works.length ? `<div class="works">
             ${works.map((p) => {
               const artist = ARTIST.get(p.artist);
-              return `<a class="work-card" href="#/painting/${p.id}">
+              return `<a class="work-card" href="#/painting/${p.id}?from=museum/${museum.id}">
                 <div class="work-card__img">
                   <img src="${p.thumb}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" loading="lazy" decoding="async">
                 </div>
@@ -165,10 +165,58 @@
 
   /* ---------- картина ---------- */
 
+  function paintingContextFromLocation() {
+    const raw = location.hash.replace(/^#\/?/, '');
+    const [kind, id] = raw.split('/');
+    if ((kind === 'museum' || kind === 'artist') && id) return { type: kind, id };
+    return null;
+  }
+
+  function paintingSequence(context, currentId) {
+    if (!context) return [];
+    let list = [];
+    if (context.type === 'museum') {
+      const museum = MUSEUM.get(context.id);
+      list = (museum?.works || []).map((wid) => PAINTING.get(wid)).filter(Boolean);
+    } else if (context.type === 'artist') {
+      list = WORKS.get(context.id) || [];
+    }
+    return list;
+  }
+
+  function moodFor(p) {
+    const title = String(p.title || '').toLowerCase();
+    const artist = ARTIST.get(p.artist);
+    const era = artist?.era || '';
+    if (/(битв|сраж|батал|войн|воен|солдат|арми|полк|переход|ватерлоо|бородин|полтав|ганнибал|сдача|бред|революц|бунт|восстани|казн|расстрел|суворов|ермак|свобод)/.test(title)) return 'military';
+    if (/(смерт|убий|оплак|распят|мучен|страдан|пьета|погреб|утоп|отруб|трагед|ад |страшн|апокалипс|избиен|гнев|самоубий|юдифь|олеферн|плот|медуз)/.test(title)) return 'tragic';
+    if (/(мадонн|христ|бог|свят|апостол|троиц|благовещ|поклонен|икон|ангел|рай|грехопад|сотворен|воскрес|крещен|тайная вечеря|молен)/.test(title)) return 'sacred';
+    if (/(любов|венер|флор|поцел|свадьб|невест|возлюбл|купидон|адонис|даная|леда|нимф|галант|паломничество|танец)/.test(title)) return 'romantic';
+    if (/(пейзаж|поле|лес|море|горы|сад|река|озер|зим|лето|осень|весн|кувшинк|стог|облак|небо|улиц|город|мельниц|пруд|берег|волна|долин|роща|луг|снег)/.test(title)) return 'landscape';
+    if (/(натюрморт|цвет|фрукт|яблок|ваза|сыр|виноград|рыб|стол)/.test(title)) return 'still';
+    if (/(композиц|импровизац|абстракт|квадрат|круг|номер|супремат|кубизм|констру|белое на белом|цветовые)/.test(title)) return 'modern';
+    if (/(портрет|автопортрет|дама|женщин|мужчин|девушк|юнош|ребен|семья|мать|отец|мона лиза|джоконда)/.test(title)) return 'portrait';
+    if (era === 'modern' || era === 'contemporary') return 'modern';
+    return 'gallery';
+  }
+
   function paintingPage(id) {
     const p = PAINTING.get(id);
     if (!p) { gallery(); return; }
     const artist = ARTIST.get(p.artist);
+    if (window.Ambient) {
+      window.Ambient.setMood(moodFor(p));
+      if (sound) window.Ambient.start();
+    }
+    const rawHash = location.hash.replace(/^#\/?/, '');
+    const query = rawHash.includes('?') ? rawHash.slice(rawHash.indexOf('?') + 1) : '';
+    const from = new URLSearchParams(query).get('from') || '';
+    const [fromType, fromId] = from.split('/');
+    const context = (fromType === 'museum' || fromType === 'artist') && fromId ? { type: fromType, id: fromId } : null;
+    const sequence = paintingSequence(context, id);
+    const index = sequence.findIndex((item) => item.id === p.id);
+    const prev = index > 0 ? sequence[index - 1] : null;
+    const next = index >= 0 && index < sequence.length - 1 ? sequence[index + 1] : null;
     main.innerHTML = `
       <section class="painting-page">
         <figure class="painting-page__figure">
@@ -184,6 +232,10 @@
             ${(p.about || p.fact) ? `<p class="painting-page__about">${esc([p.about, p.fact].filter(Boolean).join(' '))}</p>` : ''}
           </div>
           <div class="painting-page__actions">
+            ${context && sequence.length > 1 ? `<div class="painting-nav" aria-label="Соседние картины">
+              <button class="painting-nav__btn" type="button" id="prevPainting" aria-label="Предыдущая картина" ${prev ? '' : 'disabled'}>←</button>
+              <button class="painting-nav__btn" type="button" id="nextPainting" aria-label="Следующая картина" ${next ? '' : 'disabled'}>→</button>
+            </div>` : ''}
             ${p.audio ? `<button class="btn btn--secondary" type="button" id="playBtn">Воспроизвести</button>` : `<span class="painting-page__soon">Аудиогид скоро</span>`}
           </div>
         </div>
@@ -210,8 +262,22 @@
     const play = document.getElementById('playBtn');
     if (play) play.addEventListener('click', () => {
       lastTrigger = play;
+      if (sound) window.Ambient.start();
       openWatch(p);
     });
+    const goToPainting = (target) => {
+      if (!target) return;
+      try {
+        const suffix = context ? `?from=${context.type}/${context.id}` : '';
+        history.pushState({}, '', `#/painting/${target.id}${suffix}`);
+      } catch (e) { /* ignore */ }
+      paintingPage(target.id);
+      window.scrollTo(0, 0);
+    };
+    const prevBtn = document.getElementById('prevPainting');
+    const nextBtn = document.getElementById('nextPainting');
+    if (prevBtn) prevBtn.addEventListener('click', () => goToPainting(prev));
+    if (nextBtn) nextBtn.addEventListener('click', () => goToPainting(next));
   }
 
   /* ---------- просмотр ---------- */
@@ -344,7 +410,9 @@
   function route() {
     closeWatch(true);
     const raw = location.hash.replace(/^#\/?/, '');
-    const [kind, id] = raw.split('/');
+    const [kind, rawId] = raw.split('/');
+    const [id] = String(rawId || '').split('?');
+    if (kind !== 'painting' && window.Ambient) window.Ambient.setMood('gallery');
     if (['artist', 'painting', 'museums', 'museum'].includes(kind) && !document.getElementById('intro').classList.contains('is-done')) {
       if (window.Intro && window.Intro.skip) window.Intro.skip();
     }
@@ -371,6 +439,7 @@
   function goHome() {
     closeWatch(true);
     try { history.replaceState(null, '', '#/'); } catch (e) { /* ignore */ }
+    if (window.Ambient) window.Ambient.setMood('gallery');
     gallery();
     window.scrollTo(0, 0);
   }
