@@ -3528,5 +3528,124 @@
   "color": "#42392c",
   "source": "Wikimedia Commons",
   "lqip": ""
+ },
+ "michelangelo-doni": {
+  "w": 1748,
+  "h": 1800,
+  "color": "#867b75",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "caravaggio-medusa": {
+  "w": 1756,
+  "h": 1800,
+  "color": "#554b39",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "caravaggio-isaac": {
+  "w": 1800,
+  "h": 1387,
+  "color": "#3c2918",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "raphael-goldfinch": {
+  "w": 1288,
+  "h": 1800,
+  "color": "#50473f",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "raphael-leo": {
+  "w": 1360,
+  "h": 1800,
+  "color": "#7a534f",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "piero-urbino": {
+  "w": 1800,
+  "h": 1230,
+  "color": "#6d5e44",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "uccello-sanromano": {
+  "w": 1800,
+  "h": 1018,
+  "color": "#6c5442",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "lippi-madonna": {
+  "w": 1227,
+  "h": 1800,
+  "color": "#7c6950",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "gentile-adoration": {
+  "w": 1646,
+  "h": 1800,
+  "color": "#a68f6e",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "botticelli-calumny": {
+  "w": 1800,
+  "h": 1205,
+  "color": "#7c6853",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "botticelli-adoration": {
+  "w": 1800,
+  "h": 1467,
+  "color": "#624d3b",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "parmigianino-madonna": {
+  "w": 1148,
+  "h": 1800,
+  "color": "#695038",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "tintoretto-leda": {
+  "w": 550,
+  "h": 409,
+  "color": "#846844",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "titian-flora": {
+  "w": 1447,
+  "h": 1800,
+  "color": "#816d59",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "andrea-sarto-harpies": {
+  "w": 1604,
+  "h": 1800,
+  "color": "#5e4635",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "bronzino-eleonora": {
+  "w": 1483,
+  "h": 1800,
+  "color": "#3a3538",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "rembrandt-rabbi": {
+  "w": 1256,
+  "h": 1518,
+  "color": "#523022",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  }
 }

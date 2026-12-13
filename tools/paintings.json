@@ -4538,5 +4538,175 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "michelangelo-doni",
+    "artist": "michelangelo",
+    "title": "Мадонна Дони",
+    "year": "1506–1508",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "caravaggio-medusa",
+    "artist": "caravaggio",
+    "title": "Медуза",
+    "year": "1597",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "caravaggio-isaac",
+    "artist": "caravaggio",
+    "title": "Жертвоприношение Исаака",
+    "year": "1603",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "raphael-goldfinch",
+    "artist": "raphael",
+    "title": "Мадонна со щеглом",
+    "year": "1506",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "raphael-leo",
+    "artist": "raphael",
+    "title": "Портрет папы Льва X с кардиналами",
+    "year": "1518",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "piero-urbino",
+    "artist": "piero-della-francesca",
+    "title": "Урбинский диптих",
+    "year": "1465–1472",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "uccello-sanromano",
+    "artist": "uccello",
+    "title": "Битва при Сан-Романо",
+    "year": "1438–1440",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "lippi-madonna",
+    "artist": "filippo-lippi",
+    "title": "Мадонна с младенцем и двумя ангелами",
+    "year": "1465",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "gentile-adoration",
+    "artist": "gentile",
+    "title": "Поклонение волхвов",
+    "year": "1423",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "botticelli-calumny",
+    "artist": "botticelli",
+    "title": "Клевета",
+    "year": "1494–1495",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "botticelli-adoration",
+    "artist": "botticelli",
+    "title": "Поклонение волхвов",
+    "year": "1475",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "parmigianino-madonna",
+    "artist": "parmigianino",
+    "title": "Мадонна с длинной шеей",
+    "year": "1534–1540",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "tintoretto-leda",
+    "artist": "tintoretto",
+    "title": "Леда и лебедь",
+    "year": "1550s",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "titian-flora",
+    "artist": "titian",
+    "title": "Флора",
+    "year": "1515–1520",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "andrea-sarto-harpies",
+    "artist": "andrea-sarto",
+    "title": "Мадонна гарпий",
+    "year": "1517",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bronzino-eleonora",
+    "artist": "bronzino",
+    "title": "Портрет Элеоноры Толедской с сыном",
+    "year": "1545",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "rembrandt-rabbi",
+    "artist": "rembrandt",
+    "title": "Раввин",
+    "year": "1650s",
+    "focus": [
+      0.5,
+      0.4
+    ]
   }
 ]
