@@ -115,7 +115,7 @@
         </div>
         <div class="wrap museum-grid">
           ${museums.map((m, index) => `
-            <a class="museum-card" href="#/museum/${m.id}">
+            <a class="museum-card" href="#/museum/${m.id}" data-museum-id="${m.id}">
               <div class="museum-card__media">
                 <img src="${m.photo}" alt="${esc(m.photoAlt)}" loading="lazy" decoding="async">
               </div>
@@ -321,6 +321,26 @@
     return true;
   }
 
+  function restoreMuseums(state) {
+    if (!state || state.museumsScroll == null) return false;
+    const card = state.museumsCard
+      ? document.querySelector(`.museum-card[data-museum-id="${state.museumsCard}"]`)
+      : null;
+    const saved = Number(state.museumsScroll) || 0;
+    requestAnimationFrame(() => {
+      window.scrollTo(0, saved);
+      requestAnimationFrame(() => {
+        if (!card) return;
+        const head = document.querySelector('.head')?.offsetHeight || 0;
+        const rect = card.getBoundingClientRect();
+        if (rect.top < head || rect.bottom > window.innerHeight) {
+          window.scrollTo(0, Math.max(0, window.scrollY + rect.top - head - 24));
+        }
+      });
+    });
+    return true;
+  }
+
   function route() {
     closeWatch(true);
     const raw = location.hash.replace(/^#\/?/, '');
@@ -330,8 +350,13 @@
     }
     if (kind === 'artist') artistPage(id);
     else if (kind === 'painting') paintingPage(id);
-    else if (kind === 'museums') museumsPage();
-    else if (kind === 'museum') museumPage(id);
+    else if (kind === 'museums') {
+      museumsPage();
+      if (restoreMuseums(history.state)) {
+        main.focus({ preventScroll: true });
+        return;
+      }
+    } else if (kind === 'museum') museumPage(id);
     else {
       gallery();
       if (restoreGallery(history.state)) {
@@ -362,6 +387,18 @@
         ...(history.state || {}),
         galleryScroll: window.scrollY,
         galleryArtist: card.dataset.artistId,
+      }, '');
+    } catch (e) { /* history may be unavailable */ }
+  });
+
+  main.addEventListener('click', (event) => {
+    const card = event.target.closest('.museum-card');
+    if (!card || !card.dataset.museumId) return;
+    try {
+      history.replaceState({
+        ...(history.state || {}),
+        museumsScroll: window.scrollY,
+        museumsCard: card.dataset.museumId,
       }, '');
     } catch (e) { /* history may be unavailable */ }
   });
