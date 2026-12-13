@@ -5568,5 +5568,285 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "picasso-absinthe",
+    "artist": "picasso",
+    "title": "Любительница абсента",
+    "year": "1901",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "picasso-oldjew",
+    "artist": "picasso",
+    "title": "Старый еврей с мальчиком",
+    "year": "1903",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "vangogh-redvineyards",
+    "artist": "van-gogh",
+    "title": "Красные виноградники в Арле",
+    "year": "1888",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vangogh-prisoners",
+    "artist": "van-gogh",
+    "title": "Прогулка заключённых",
+    "year": "1890",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vangogh-rey",
+    "artist": "van-gogh",
+    "title": "Портрет доктора Рея",
+    "year": "1889",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "monet-breakfast-pushkin",
+    "artist": "monet",
+    "title": "Завтрак на траве",
+    "year": "1866",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "monet-white-lilies",
+    "artist": "monet",
+    "title": "Белые кувшинки",
+    "year": "1899",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "monet-boulevard",
+    "artist": "monet",
+    "title": "Бульвар Капуцинок в Париже",
+    "year": "1873",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "monet-rouen-evening",
+    "artist": "monet",
+    "title": "Руанский собор вечером",
+    "year": "1894",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "renoir-samary",
+    "artist": "renoir",
+    "title": "Портрет актрисы Жанны Самари",
+    "year": "1877",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "renoir-nude",
+    "artist": "renoir",
+    "title": "Обнажённая",
+    "year": "1876",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "cezanne-pierrot",
+    "artist": "cezanne",
+    "title": "Пьеро и Арлекин",
+    "year": "1888",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "cezanne-saintevictoire-pushkin",
+    "artist": "cezanne",
+    "title": "Гора Святой Виктории",
+    "year": "1904–1906",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "gauguin-ahaoe",
+    "artist": "gauguin",
+    "title": "А, ты ревнуешь?",
+    "year": "1892",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "gauguin-mango",
+    "artist": "gauguin",
+    "title": "Женщина с манго",
+    "year": "1892",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "gauguin-cafe-arles",
+    "artist": "gauguin",
+    "title": "Кафе в Арле",
+    "year": "1888",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "matisse-redfish",
+    "artist": "matisse",
+    "title": "Красные рыбки",
+    "year": "1912",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "matisse-studio",
+    "artist": "matisse",
+    "title": "Мастерская художника",
+    "year": "1911",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rousseau-jaguar",
+    "artist": "rousseau",
+    "title": "Нападение ягуара на лошадь",
+    "year": "1910",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rousseau-poet",
+    "artist": "rousseau",
+    "title": "Поэт и муза",
+    "year": "1909",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rembrandt-artaxerxes",
+    "artist": "rembrandt",
+    "title": "Артаксеркс, Аман и Эсфирь",
+    "year": "1660",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rembrandt-oldwoman",
+    "artist": "rembrandt",
+    "title": "Портрет старушки",
+    "year": "1654",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "rembrandt-thomas",
+    "artist": "rembrandt",
+    "title": "Неверие святого Фомы",
+    "year": "1634",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rubens-bacchanal",
+    "artist": "rubens",
+    "title": "Вакханалия",
+    "year": "1615",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "botticelli-annunciation-pushkin",
+    "artist": "botticelli",
+    "title": "Благовещение",
+    "year": "1489–1490",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "perugino-madonna",
+    "artist": "perugino",
+    "title": "Мадонна с младенцем",
+    "year": "1490s",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "titian-ecce",
+    "artist": "titian",
+    "title": "Се, человек",
+    "year": "1543",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "poussin-rinaldo",
+    "artist": "poussin",
+    "title": "Ринальдо и Армида",
+    "year": "1625–1627",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]

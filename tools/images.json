@@ -4243,5 +4243,201 @@
   "color": "#606864",
   "source": "Wikimedia Commons",
   "lqip": ""
+ },
+ "picasso-absinthe": {
+  "w": 264,
+  "h": 366,
+  "color": "#4b4b4b",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "picasso-oldjew": {
+  "w": 468,
+  "h": 650,
+  "color": "#154b60",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "vangogh-redvineyards": {
+  "w": 1800,
+  "h": 1435,
+  "color": "#7d6434",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "vangogh-prisoners": {
+  "w": 592,
+  "h": 737,
+  "color": "#7c7a67",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "vangogh-rey": {
+  "w": 1490,
+  "h": 1800,
+  "color": "#4f5c4a",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-breakfast-pushkin": {
+  "w": 1800,
+  "h": 1272,
+  "color": "#5b5536",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-white-lilies": {
+  "w": 1800,
+  "h": 1738,
+  "color": "#8d948d",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-boulevard": {
+  "w": 1800,
+  "h": 1502,
+  "color": "#7f643d",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-rouen-evening": {
+  "w": 1107,
+  "h": 1800,
+  "color": "#a58e70",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "renoir-samary": {
+  "w": 806,
+  "h": 1000,
+  "color": "#c27956",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "renoir-nude": {
+  "w": 947,
+  "h": 1200,
+  "color": "#76735f",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "cezanne-pierrot": {
+  "w": 551,
+  "h": 709,
+  "color": "#5c4e4e",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "cezanne-saintevictoire-pushkin": {
+  "w": 1800,
+  "h": 1476,
+  "color": "#757260",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "gauguin-ahaoe": {
+  "w": 1800,
+  "h": 1337,
+  "color": "#96735b",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "gauguin-mango": {
+  "w": 1106,
+  "h": 1800,
+  "color": "#4d4646",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "gauguin-cafe-arles": {
+  "w": 1800,
+  "h": 1414,
+  "color": "#534d3c",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "matisse-redfish": {
+  "w": 490,
+  "h": 700,
+  "color": "#677359",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "matisse-studio": {
+  "w": 1200,
+  "h": 976,
+  "color": "#a18278",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "rousseau-jaguar": {
+  "w": 779,
+  "h": 600,
+  "color": "#345c37",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "rousseau-poet": {
+  "w": 1285,
+  "h": 1800,
+  "color": "#4a4e3b",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "rembrandt-artaxerxes": {
+  "w": 300,
+  "h": 226,
+  "color": "#302419",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "rembrandt-oldwoman": {
+  "w": 1583,
+  "h": 1800,
+  "color": "#51443f",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "rembrandt-thomas": {
+  "w": 1742,
+  "h": 1800,
+  "color": "#494539",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "rubens-bacchanal": {
+  "w": 1800,
+  "h": 1492,
+  "color": "#3d2f14",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "botticelli-annunciation-pushkin": {
+  "w": 1407,
+  "h": 1800,
+  "color": "#594934",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "perugino-madonna": {
+  "w": 1800,
+  "h": 1451,
+  "color": "#946c43",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "titian-ecce": {
+  "w": 1800,
+  "h": 1199,
+  "color": "#4f3d2b",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
+ },
+ "poussin-rinaldo": {
+  "w": 1800,
+  "h": 1272,
+  "color": "#713e36",
+  "source": "ГМИИ / Wikimedia Commons",
+  "lqip": ""
  }
 }
