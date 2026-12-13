@@ -51,15 +51,15 @@ window.Ambient = (function () {
   };
 
   const CHARACTER = {
-    gallery: { wave: 'sine', over: 'triangle', filter: 900, lead: null, leadEvery: 0, leadGain: 0, pulse: 0 },
-    romantic: { wave: 'triangle', over: 'sine', filter: 1500, lead: [293.66, 349.23, 440.0, 523.25, 440.0, 349.23], leadEvery: 4.0, leadGain: 0.03, pulse: 0 },
-    military: { wave: 'sawtooth', over: 'square', filter: 380, lead: [146.83, 164.81, 220.0, 196.0], leadEvery: 7.5, leadGain: 0.012, pulse: 1.55 },
-    tragic: { wave: 'sawtooth', over: 'sine', filter: 300, lead: [146.83, 155.56, 146.83, 130.81], leadEvery: 7.0, leadGain: 0.018, pulse: 0 },
-    sacred: { wave: 'sine', over: 'triangle', filter: 1200, lead: [261.63, 329.63, 392.0, 523.25], leadEvery: 5.2, leadGain: 0.02, pulse: 0 },
-    landscape: { wave: 'sine', over: 'triangle', filter: 1700, lead: [440.0, 523.25, 587.33, 783.99, 659.25], leadEvery: 3.6, leadGain: 0.018, pulse: 0 },
-    still: { wave: 'triangle', over: 'sine', filter: 1300, lead: [349.23, 440.0, 523.25], leadEvery: 5.5, leadGain: 0.022, pulse: 0 },
-    modern: { wave: 'square', over: 'sawtooth', filter: 1100, lead: [233.08, 311.13, 392.0, 466.16], leadEvery: 2.4, leadGain: 0.014, pulse: 1.15 },
-    portrait: { wave: 'triangle', over: 'sine', filter: 1400, lead: [293.66, 349.23, 440.0, 392.0], leadEvery: 4.6, leadGain: 0.02, pulse: 0 },
+    gallery: { wave: 'sine', over: 'triangle', filter: 900, attack: 3.2, release: 3.6, lead: null, leadEvery: 0, leadGain: 0, pulse: 0 },
+    romantic: { wave: 'triangle', over: 'sine', filter: 1500, attack: 2.1, release: 2.2, lead: [293.66, 349.23, 440.0, 523.25, 440.0, 349.23], leadEvery: 4.0, leadGain: 0.03, pulse: 0 },
+    military: { wave: 'sawtooth', over: 'square', filter: 380, attack: 0.12, release: 0.35, lead: [146.83, 164.81, 220.0, 196.0], leadEvery: 7.5, leadGain: 0.012, pulse: 1.55 },
+    tragic: { wave: 'sawtooth', over: 'sine', filter: 300, attack: 4.8, release: 4.2, lead: [146.83, 155.56, 146.83, 130.81], leadEvery: 7.0, leadGain: 0.018, pulse: 0 },
+    sacred: { wave: 'sine', over: 'triangle', filter: 1200, attack: 3.8, release: 3.4, lead: [261.63, 329.63, 392.0, 523.25], leadEvery: 5.2, leadGain: 0.02, pulse: 0 },
+    landscape: { wave: 'sine', over: 'triangle', filter: 1700, attack: 2.5, release: 2.6, lead: [440.0, 523.25, 587.33, 783.99, 659.25], leadEvery: 3.6, leadGain: 0.018, pulse: 0 },
+    still: { wave: 'triangle', over: 'sine', filter: 1300, attack: 0.7, release: 1.2, lead: [349.23, 440.0, 523.25], leadEvery: 5.5, leadGain: 0.022, pulse: 0 },
+    modern: { wave: 'square', over: 'sawtooth', filter: 1100, attack: 0.08, release: 0.3, lead: [233.08, 311.13, 392.0, 466.16], leadEvery: 2.4, leadGain: 0.014, pulse: 1.15 },
+    portrait: { wave: 'triangle', over: 'sine', filter: 1400, attack: 2.2, release: 2.4, lead: [293.66, 349.23, 440.0, 392.0], leadEvery: 4.6, leadGain: 0.02, pulse: 0 },
   };
 
   let scene = SCENES.gallery;
@@ -80,6 +80,29 @@ window.Ambient = (function () {
   let leadTimer = 0;
   let pulseTimer = 0;
   let leadIndex = 0;
+  const activeVoices = [];
+
+  function trackVoice(osc, gain) {
+    if (!ctx) return;
+    activeVoices.push({ osc, gain });
+    osc.addEventListener('ended', () => {
+      const i = activeVoices.findIndex((v) => v.osc === osc);
+      if (i >= 0) activeVoices.splice(i, 1);
+    }, { once: true });
+  }
+
+  function stopVoices() {
+    if (!ctx) return;
+    const now = ctx.currentTime;
+    activeVoices.splice(0).forEach(({ osc, gain }) => {
+      try {
+        gain.gain.cancelScheduledValues(now);
+        gain.gain.setValueAtTime(gain.gain.value, now);
+        gain.gain.linearRampToValueAtTime(0.0001, now + 0.14);
+        osc.stop(now + 0.16);
+      } catch (e) { /* already stopped */ }
+    });
+  }
 
   function traits() { return CHARACTER[sceneName] || CHARACTER.gallery; }
 
@@ -141,8 +164,8 @@ window.Ambient = (function () {
 
     const peak = gainValue;
     gain.gain.setValueAtTime(0.0001, at);
-    gain.gain.linearRampToValueAtTime(peak, at + 3.2);
-    gain.gain.setValueAtTime(peak, at + duration - 3.6);
+    gain.gain.linearRampToValueAtTime(peak, at + (traits().attack || 3.2));
+    gain.gain.setValueAtTime(peak, at + Math.max(duration - 0.1, duration - (traits().release || 3.6)));
     gain.gain.linearRampToValueAtTime(0.0001, at + duration);
 
     osc.connect(filter);
@@ -156,6 +179,7 @@ window.Ambient = (function () {
       gain.connect(dry);
       gain.connect(convolverSend());
     }
+    trackVoice(osc, gain);
     osc.start(at);
     osc.stop(at + duration + 0.2);
   }
@@ -217,6 +241,8 @@ window.Ambient = (function () {
       gain.connect(dry);
       gain.connect(convolverSend());
     }
+    trackVoice(osc, gain);
+    trackVoice(osc2, gain);
     osc.start(at);
     osc2.start(at);
     osc.stop(at + 5.6);
@@ -248,6 +274,7 @@ window.Ambient = (function () {
       gain.connect(dry);
       gain.connect(convolverSend());
     }
+    trackVoice(osc, gain);
     osc.start(at);
     osc.stop(at + duration + 0.1);
   }
@@ -286,6 +313,7 @@ window.Ambient = (function () {
     gain.gain.exponentialRampToValueAtTime(0.0001, at + 0.34);
     osc.connect(gain);
     gain.connect(dry);
+    trackVoice(osc, gain);
     osc.start(at);
     osc.stop(at + 0.36);
     pulseTimer = window.setTimeout(pulse, t.pulse * 1000);
@@ -339,6 +367,7 @@ window.Ambient = (function () {
     clearTimeout(bellTimer);
     clearTimeout(leadTimer);
     clearTimeout(pulseTimer);
+    stopVoices();
     chordIndex = 0;
     leadIndex = 0;
     chord();
@@ -360,6 +389,7 @@ window.Ambient = (function () {
       clearTimeout(bellTimer);
       clearTimeout(leadTimer);
       clearTimeout(pulseTimer);
+      stopVoices();
       chordTimer = 0;
       started = false;
       window.setTimeout(() => {
