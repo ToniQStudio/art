@@ -10,6 +10,7 @@
   const WORKS = new Map(D.artists.map((a) => [a.id, D.paintings.filter((p) => p.artist === a.id)]));
   let paintingRO = null;
   let watchRO = null;
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
   const main = document.getElementById('main');
   const soundBtn = document.getElementById('soundToggle');
@@ -46,7 +47,7 @@
             </header>
             <div class="artist-grid">
               ${artists.map((a) => `
-                <a class="artist-card" href="#/artist/${a.id}">
+                <a class="artist-card" href="#/artist/${a.id}" data-artist-id="${a.id}">
                   <div class="artist-card__img">
                     <img src="${a.portrait}" alt="${esc(a.name)}" loading="lazy" decoding="async">
                   </div>
@@ -237,6 +238,26 @@
 
   /* ---------- маршруты ---------- */
 
+  function restoreGallery(state) {
+    if (!state || state.galleryScroll == null) return false;
+    const card = state.galleryArtist
+      ? document.querySelector(`.artist-card[data-artist-id="${state.galleryArtist}"]`)
+      : null;
+    const saved = Number(state.galleryScroll) || 0;
+    requestAnimationFrame(() => {
+      window.scrollTo(0, saved);
+      requestAnimationFrame(() => {
+        if (!card) return;
+        const head = document.querySelector('.head')?.offsetHeight || 0;
+        const rect = card.getBoundingClientRect();
+        if (rect.top < head || rect.bottom > window.innerHeight) {
+          window.scrollTo(0, Math.max(0, window.scrollY + rect.top - head - 24));
+        }
+      });
+    });
+    return true;
+  }
+
   function route() {
     closeWatch(true);
     const raw = location.hash.replace(/^#\/?/, '');
@@ -246,7 +267,13 @@
     }
     if (kind === 'artist') artistPage(id);
     else if (kind === 'painting') paintingPage(id);
-    else gallery();
+    else {
+      gallery();
+      if (restoreGallery(history.state)) {
+        main.focus({ preventScroll: true });
+        return;
+      }
+    }
     window.scrollTo(0, 0);
     main.focus({ preventScroll: true });
   }
@@ -261,6 +288,18 @@
   window.ArtHome = goHome;
 
   /* ---------- события ---------- */
+
+  main.addEventListener('click', (event) => {
+    const card = event.target.closest('.artist-card');
+    if (!card || !card.dataset.artistId) return;
+    try {
+      history.replaceState({
+        ...(history.state || {}),
+        galleryScroll: window.scrollY,
+        galleryArtist: card.dataset.artistId,
+      }, '');
+    } catch (e) { /* history may be unavailable */ }
+  });
 
   soundBtn.addEventListener('click', () => {
     setSound(!sound);
