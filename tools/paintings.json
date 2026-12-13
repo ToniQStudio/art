@@ -4778,5 +4778,245 @@
       0.5,
       0.45
     ]
+  },
+  {
+    "id": "leonardo-benois",
+    "artist": "leonardo",
+    "title": "Мадонна Бенуа",
+    "year": "1478–1480",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "leonardo-litta",
+    "artist": "leonardo",
+    "title": "Мадонна Литта",
+    "year": "1490–1491",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "giorgione-judith",
+    "artist": "giorgione",
+    "title": "Юдифь",
+    "year": "1504",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "caravaggio-lute",
+    "artist": "caravaggio",
+    "title": "Лютнист",
+    "year": "1595–1596",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "raphael-conestabile",
+    "artist": "raphael",
+    "title": "Мадонна Конестабиле",
+    "year": "1502–1504",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "raphael-holy-family",
+    "artist": "raphael",
+    "title": "Святое семейство",
+    "year": "1506",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "titian-danae-hermitage",
+    "artist": "titian",
+    "title": "Даная",
+    "year": "1553–1554",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "titian-magdalene",
+    "artist": "titian",
+    "title": "Кающаяся Мария Магдалина",
+    "year": "1565",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "titian-sebastian",
+    "artist": "titian",
+    "title": "Святой Себастьян",
+    "year": "1576",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "rubens-union",
+    "artist": "rubens",
+    "title": "Союз Земли и Воды",
+    "year": "1618",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rubens-perseus",
+    "artist": "rubens",
+    "title": "Персей и Андромеда",
+    "year": "1622",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rubens-bacchus",
+    "artist": "rubens",
+    "title": "Вакх",
+    "year": "1638–1640",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "rembrandt-flora",
+    "artist": "rembrandt",
+    "title": "Флора",
+    "year": "1634",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "rembrandt-oldman-red",
+    "artist": "rembrandt",
+    "title": "Портрет старика в красном",
+    "year": "1652–1654",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "rembrandt-descent",
+    "artist": "rembrandt",
+    "title": "Снятие с креста",
+    "year": "1634",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "elgreco-apostles",
+    "artist": "el-greco",
+    "title": "Апостолы Пётр и Павел",
+    "year": "1587–1592",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "velazquez-breakfast",
+    "artist": "velazquez",
+    "title": "Завтрак",
+    "year": "1617–1618",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "velazquez-olivares",
+    "artist": "velazquez",
+    "title": "Портрет графа-герцога Оливареса",
+    "year": "1638",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "gainsborough-blue",
+    "artist": "gainsborough",
+    "title": "Дама в голубом",
+    "year": "1770s",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "vangogh-bush",
+    "artist": "van-gogh",
+    "title": "Куст",
+    "year": "1889",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vangogh-huts",
+    "artist": "van-gogh",
+    "title": "Хижины",
+    "year": "1883",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "gauguin-woman-fruit",
+    "artist": "gauguin",
+    "title": "Женщина, держащая плод",
+    "year": "1893",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "monet-lady-garden",
+    "artist": "monet",
+    "title": "Дама в саду",
+    "year": "1867",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "monet-poppies-hermitage",
+    "artist": "monet",
+    "title": "Поле маков",
+    "year": "1873",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]

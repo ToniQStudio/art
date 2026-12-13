@@ -3696,5 +3696,173 @@
   "color": "#a8b4a2",
   "source": "Wikimedia Commons",
   "lqip": ""
+ },
+ "leonardo-benois": {
+  "w": 1124,
+  "h": 1800,
+  "color": "#65584e",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "leonardo-litta": {
+  "w": 1411,
+  "h": 1800,
+  "color": "#5a5853",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "giorgione-judith": {
+  "w": 792,
+  "h": 1800,
+  "color": "#7a5a4b",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "caravaggio-lute": {
+  "w": 1800,
+  "h": 1426,
+  "color": "#5b3a20",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "raphael-conestabile": {
+  "w": 967,
+  "h": 966,
+  "color": "#726c65",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "raphael-holy-family": {
+  "w": 1800,
+  "h": 1350,
+  "color": "#716c58",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "titian-danae-hermitage": {
+  "w": 1476,
+  "h": 937,
+  "color": "#634d31",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "titian-magdalene": {
+  "w": 1477,
+  "h": 1800,
+  "color": "#453c35",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "titian-sebastian": {
+  "w": 976,
+  "h": 1800,
+  "color": "#64584b",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "rubens-union": {
+  "w": 1435,
+  "h": 1800,
+  "color": "#776a67",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "rubens-perseus": {
+  "w": 1800,
+  "h": 1284,
+  "color": "#68482d",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "rubens-bacchus": {
+  "w": 1057,
+  "h": 1255,
+  "color": "#553c1f",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "rembrandt-flora": {
+  "w": 1463,
+  "h": 1800,
+  "color": "#3d3023",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "rembrandt-oldman-red": {
+  "w": 1345,
+  "h": 1800,
+  "color": "#33231f",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "rembrandt-descent": {
+  "w": 1307,
+  "h": 1800,
+  "color": "#2a221a",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "elgreco-apostles": {
+  "w": 1068,
+  "h": 1255,
+  "color": "#43261a",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "velazquez-breakfast": {
+  "w": 1179,
+  "h": 1255,
+  "color": "#3f250f",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "velazquez-olivares": {
+  "w": 1363,
+  "h": 1800,
+  "color": "#625d4c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "gainsborough-blue": {
+  "w": 1436,
+  "h": 1800,
+  "color": "#524842",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vangogh-bush": {
+  "w": 1800,
+  "h": 1339,
+  "color": "#54604e",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vangogh-huts": {
+  "w": 1800,
+  "h": 1501,
+  "color": "#363021",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "gauguin-woman-fruit": {
+  "w": 1415,
+  "h": 1800,
+  "color": "#a16f56",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-lady-garden": {
+  "w": 1800,
+  "h": 1440,
+  "color": "#3e442c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-poppies-hermitage": {
+  "w": 1800,
+  "h": 1164,
+  "color": "#b3a897",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  }
 }

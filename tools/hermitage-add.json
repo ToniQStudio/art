@@ -1,0 +1,44 @@
+{
+  "artists": [
+    {"id": "giorgione", "name": "Джорджоне", "original": "Giorgione", "years": "1477/1478–1510", "country": "italy", "era": "renaissance", "portrait": "giorgione-judith", "note": "Тихая поэзия венецианского Возрождения.", "bio": "Джорджоне родился около 1478 года в Кастельфранко и стал одним из самых загадочных мастеров венецианского Возрождения. Он писал небольшие картины с мягким светом и задумчивыми фигурами, где сюжет важнее действия. «Юдифь» из Эрмитажа показывает героиню не в момент удара, а после него, в тишине. Джорджоне умер в Венеции в 1510 году, оставив всего несколько достоверных работ."},
+    {"id": "gainsborough", "name": "Томас Гейнсборо", "original": "Thomas Gainsborough", "years": "1727–1788", "country": "england", "era": "romanticism", "portrait": "gainsborough-blue", "note": "Английский портрет: лёгкость кисти и аристократическая меланхолия.", "bio": "Томас Гейнсборо родился в Садбери в 1727 году и стал одним из главных портретистов Англии XVIII века. Он писал аристократов легко и подвижно, уделяя не меньше внимания тканям, деревьям и облакам, чем лицам. «Портрет дамы в голубом» из Эрмитажа — образец его изысканной живописной манеры. Гейнсборо умер в Бате в 1788 году."},
+    {"id": "gauguin", "name": "Поль Гоген", "original": "Paul Gauguin", "years": "1848–1903", "country": "france", "era": "modern", "portrait": "gauguin-woman-fruit", "note": "Цвет как символ, Таити как мечта и утопия.", "bio": "Поль Гоген родился в Париже в 1848 году и начинал как биржевой маклер, а затем стал художником. Он искал новый цвет и новые сюжеты, уехал на Таити и создал образы, в которых реальность смешивается с мифом. «Женщина, держащая плод» из Эрмитажа построена на плоских цветовых пятнах и ритме. Гоген умер на Маркизских островах в 1903 году."}
+  ],
+  "works": [
+    {"id": "leonardo-benois", "artist": "leonardo", "title": "Мадонна Бенуа", "year": "1478–1480", "focus": [0.5, 0.45]},
+    {"id": "leonardo-litta", "artist": "leonardo", "title": "Мадонна Литта", "year": "1490–1491", "focus": [0.5, 0.45]},
+    {"id": "giorgione-judith", "artist": "giorgione", "title": "Юдифь", "year": "1504", "focus": [0.5, 0.45]},
+    {"id": "caravaggio-lute", "artist": "caravaggio", "title": "Лютнист", "year": "1595–1596", "focus": [0.5, 0.45]},
+    {"id": "raphael-conestabile", "artist": "raphael", "title": "Мадонна Конестабиле", "year": "1502–1504", "focus": [0.5, 0.45]},
+    {"id": "raphael-holy-family", "artist": "raphael", "title": "Святое семейство", "year": "1506", "focus": [0.5, 0.45]},
+    {"id": "titian-danae-hermitage", "artist": "titian", "title": "Даная", "year": "1553–1554", "focus": [0.5, 0.5]},
+    {"id": "titian-magdalene", "artist": "titian", "title": "Кающаяся Мария Магдалина", "year": "1565", "focus": [0.5, 0.4]},
+    {"id": "titian-sebastian", "artist": "titian", "title": "Святой Себастьян", "year": "1576", "focus": [0.5, 0.45]},
+    {"id": "rubens-union", "artist": "rubens", "title": "Союз Земли и Воды", "year": "1618", "focus": [0.5, 0.5]},
+    {"id": "rubens-perseus", "artist": "rubens", "title": "Персей и Андромеда", "year": "1622", "focus": [0.5, 0.5]},
+    {"id": "rubens-bacchus", "artist": "rubens", "title": "Вакх", "year": "1638–1640", "focus": [0.5, 0.45]},
+    {"id": "rembrandt-flora", "artist": "rembrandt", "title": "Флора", "year": "1634", "focus": [0.5, 0.4]},
+    {"id": "rembrandt-oldman-red", "artist": "rembrandt", "title": "Портрет старика в красном", "year": "1652–1654", "focus": [0.5, 0.4]},
+    {"id": "rembrandt-descent", "artist": "rembrandt", "title": "Снятие с креста", "year": "1634", "focus": [0.5, 0.5]},
+    {"id": "elgreco-apostles", "artist": "el-greco", "title": "Апостолы Пётр и Павел", "year": "1587–1592", "focus": [0.5, 0.45]},
+    {"id": "velazquez-breakfast", "artist": "velazquez", "title": "Завтрак", "year": "1617–1618", "focus": [0.5, 0.5]},
+    {"id": "velazquez-olivares", "artist": "velazquez", "title": "Портрет графа-герцога Оливареса", "year": "1638", "focus": [0.5, 0.4]},
+    {"id": "gainsborough-blue", "artist": "gainsborough", "title": "Дама в голубом", "year": "1770s", "focus": [0.5, 0.4]},
+    {"id": "vangogh-bush", "artist": "van-gogh", "title": "Куст", "year": "1889", "focus": [0.5, 0.5]},
+    {"id": "vangogh-huts", "artist": "van-gogh", "title": "Хижины", "year": "1883", "focus": [0.5, 0.5]},
+    {"id": "gauguin-woman-fruit", "artist": "gauguin", "title": "Женщина, держащая плод", "year": "1893", "focus": [0.5, 0.45]},
+    {"id": "monet-lady-garden", "artist": "monet", "title": "Дама в саду", "year": "1867", "focus": [0.5, 0.45]},
+    {"id": "monet-poppies-hermitage", "artist": "monet", "title": "Поле маков", "year": "1873", "focus": [0.5, 0.5]}
+  ],
+  "hermitage_works": [
+    "rembrandt-prodigal", "rembrandt-danae", "leonardo-benois", "leonardo-litta",
+    "matisse-dance", "matisse-music", "giorgione-judith", "caravaggio-lute",
+    "raphael-conestabile", "raphael-holy-family", "titian-danae-hermitage",
+    "titian-magdalene", "titian-sebastian", "rubens-union", "rubens-perseus",
+    "rubens-bacchus", "rembrandt-flora", "rembrandt-oldman-red", "rembrandt-descent",
+    "elgreco-apostles", "velazquez-breakfast", "velazquez-olivares",
+    "gainsborough-blue", "matisse-redroom", "vangogh-bush", "vangogh-huts",
+    "gauguin-woman-fruit", "monet-lady-garden", "monet-poppies-hermitage",
+    "kandinsky-comp6"
+  ]
+}
