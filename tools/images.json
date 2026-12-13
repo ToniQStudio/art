@@ -3249,12 +3249,11 @@
   "w": 375
  },
  "warhol-self": {
-  "color": "#5c332d",
-  "h": 1800,
-  "id": "warhol-self",
-  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACQBQCdASoWABwAPt1mrFEopSQiqAgBEBuJagCxHy/BfsFRmJJO/pWre7+Rlxui1m+fYrOcAAD+5Eva0CaUIBD2JA6XwSZjPRt5HgyfQyHHhxuk8ySyJaHW/Wu4C1NMQFfiwiCljpByKJzJTKPBrjrL6tYaUrMn/0RmZtcje1yht/4z+yiD/fyWGv4HvBw0YFtwv/ijH4uepJn28F8Zyo7lP/YcxUrNVz6C34ly2Zn8jKIaUc4y3OU7fV+XQAAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Joseph_Ducreux_%28French%29_-_Self-Portrait%2C_Yawning_-_Google_Art_Project.jpg/1920px-Joseph_Ducreux_%28French%29_-_Self-Portrait%2C_Yawning_-_Google_Art_Project.jpg",
-  "w": 1384
+  "w": 1200,
+  "h": 1267,
+  "color": "#55342c",
+  "source": "Philadelphia Museum of Art",
+  "lqip": ""
  },
  "warhol-soup": {
   "color": "#b99d94",
