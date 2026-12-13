@@ -8,18 +8,13 @@
   const ARTIST = new Map(D.artists.map((a) => [a.id, a]));
   const PAINTING = new Map(D.paintings.map((p) => [p.id, p]));
   const WORKS = new Map(D.artists.map((a) => [a.id, D.paintings.filter((p) => p.artist === a.id)]));
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let paintingRO = null;
+  let watchRO = null;
 
   const main = document.getElementById('main');
   const soundBtn = document.getElementById('soundToggle');
   const watch = document.getElementById('watch');
   const watchImg = document.getElementById('watchImg');
-  const watchMotion = document.getElementById('watchMotion');
-  const watchTitle = document.getElementById('watchTitle');
-  const watchMeta = document.getElementById('watchMeta');
-  const stopBtn = document.getElementById('stopBtn');
-  const exitBtn = document.getElementById('exitBtn');
   const audio = new Audio();
   audio.preload = 'auto';
 
@@ -121,13 +116,11 @@
           <div class="painting-page__copy">
             <h1 class="painting-page__title">${esc(p.title)}</h1>
             <p class="painting-page__meta">${esc(artist.name)} · ${esc(p.year)}</p>
+            <p class="painting-page__details">${esc(ERA.get(p.era)?.name || '')}${ERA.get(p.era)?.years ? ` · ${esc(ERA.get(p.era).years)}` : ''} · ${esc(artist.years)}</p>
             ${p.about ? `<p class="painting-page__about">${esc(p.about)}</p>` : ''}
           </div>
           <div class="painting-page__actions">
-            ${p.audio ? `<button class="btn" type="button" id="playBtn">
-              <span class="play-icon" aria-hidden="true"></span>
-              Воспроизвести
-            </button>` : `<span class="painting-page__soon">Аудиогид скоро</span>`}
+            ${p.audio ? `<button class="btn btn--secondary" type="button" id="playBtn">Воспроизвести</button>` : `<span class="painting-page__soon">Аудиогид скоро</span>`}
           </div>
         </div>
       </section>`;
@@ -159,67 +152,54 @@
 
   /* ---------- просмотр ---------- */
 
-  function buildMotion(p) {
-    watchMotion.innerHTML = '';
-    if (reduced || !p.motion) return;
-    const width = watchImg.clientWidth;
-    const height = watchImg.clientHeight;
-    if (!width || !height) return;
-    p.motion.forEach((region, i) => {
-      const layer = document.createElement('div');
-      layer.className = 'motion-layer';
-      layer.style.left = `${region.x}%`;
-      layer.style.top = `${region.y}%`;
-      layer.style.width = `${region.w}%`;
-      layer.style.height = `${region.h}%`;
-      layer.style.backgroundImage = `url("${p.image}")`;
-      layer.style.backgroundSize = `${(10000 / region.w).toFixed(2)}% ${(10000 / region.h).toFixed(2)}%`;
-      layer.style.backgroundPosition = `${((region.x / (100 - region.w)) * 100).toFixed(2)}% ${((region.y / (100 - region.h)) * 100).toFixed(2)}%`;
-      layer.style.setProperty('--dx', `${(region.dx * width).toFixed(1)}px`);
-      layer.style.setProperty('--dy', `${(region.dy * height).toFixed(1)}px`);
-      layer.style.setProperty('--rot', `${(i % 2 ? -0.09 : 0.09)}deg`);
-      layer.style.setProperty('--dur', `${region.dur || 20}s`);
-      layer.style.setProperty('--delay', `${region.delay || 0}s`);
-      watchMotion.appendChild(layer);
-    });
+  function fitWatch() {
+    if (watch.hidden || !watchPainting) return;
+    const cs = getComputedStyle(watch);
+    const cw = watch.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    const ch = watch.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    const nw = watchImg.naturalWidth || watchPainting.w;
+    const nh = watchImg.naturalHeight || watchPainting.h;
+    if (!cw || !ch || !nw || !nh) return;
+    const scale = Math.min(cw / nw, ch / nh);
+    watchImg.style.width = `${Math.max(1, Math.floor(nw * scale))}px`;
+    watchImg.style.height = `${Math.max(1, Math.floor(nh * scale))}px`;
   }
 
   function setPlaying(playing) {
-    stopBtn.hidden = !playing;
-    exitBtn.hidden = playing;
     window.Ambient.duck(playing);
   }
 
   function openWatch(p) {
     if (!p) return;
     watchPainting = p;
-    watchTitle.textContent = p.title;
-    watchMeta.textContent = `${ARTIST.get(p.artist).name} · ${p.year}`;
     watchImg.alt = `«${p.title}», ${ARTIST.get(p.artist).name}, ${p.year}`;
     watchImg.src = p.image;
     watch.hidden = false;
     document.body.classList.add('is-watch');
     setPlaying(true);
-    const play = () => {
-      buildMotion(p);
-      if (p.audio) {
-        audio.src = p.audio;
-        audio.currentTime = 0;
-        audio.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
-      } else {
-        setPlaying(false);
-      }
+    if (watchRO) watchRO.disconnect();
+    watchRO = new ResizeObserver(fitWatch);
+    watchRO.observe(watch);
+    if (watchImg.complete && watchImg.naturalWidth) fitWatch();
+    else watchImg.onload = fitWatch;
+    requestAnimationFrame(fitWatch);
+    if (p.audio) {
+      audio.src = p.audio;
+      audio.currentTime = 0;
+      audio.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+    }
+    const tryFullscreen = (fn, arg) => {
+      if (!fn) return false;
+      try {
+        const result = fn.call(watch, arg);
+        if (result && result.catch) result.catch(() => {});
+        return true;
+      } catch (e) { return false; }
     };
-    if (watchImg.complete && watchImg.naturalWidth) play();
-    else watchImg.onload = play;
-    stopBtn.focus({ preventScroll: true });
-  }
-
-  function stopGuide() {
-    audio.pause();
-    audio.currentTime = 0;
-    setPlaying(false);
-    if (watchPainting) exitBtn.focus({ preventScroll: true });
+    if (!tryFullscreen(watch.requestFullscreen, { navigationUI: 'hide' })) {
+      if (!tryFullscreen(watch.requestFullscreen)) tryFullscreen(watch.webkitRequestFullscreen);
+    }
+    watchImg.focus({ preventScroll: true });
   }
 
   function closeWatch(silent) {
@@ -228,9 +208,15 @@
     audio.currentTime = 0;
     watch.hidden = true;
     document.body.classList.remove('is-watch');
-    watchMotion.innerHTML = '';
+    if (watchRO) { watchRO.disconnect(); watchRO = null; }
+    watchImg.removeAttribute('style');
     watchPainting = null;
     setPlaying(false);
+    const full = document.fullscreenElement || document.webkitFullscreenElement;
+    const exit = document.exitFullscreen || document.webkitExitFullscreen;
+    if (full && exit) {
+      try { const result = exit.call(document); if (result && result.catch) result.catch(() => {}); } catch (e) { /* ignore */ }
+    }
     if (!silent && lastTrigger && document.contains(lastTrigger)) {
       lastTrigger.focus({ preventScroll: true });
     }
@@ -281,31 +267,34 @@
     if (sound) window.Ambient.start();
   });
 
-  exitBtn.addEventListener('click', () => closeWatch(false));
-  stopBtn.addEventListener('click', stopGuide);
+  watchImg.addEventListener('click', () => closeWatch(false));
+  watchImg.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      closeWatch(false);
+    }
+  });
   audio.addEventListener('ended', () => {
-    setPlaying(false);
+    if (!watch.hidden) closeWatch(false);
   });
 
   document.addEventListener('keydown', (event) => {
     if (watch.hidden) return;
     if (event.key === 'Escape') {
-      if (!stopBtn.hidden) stopGuide();
-      else closeWatch(false);
-      return;
-    }
-    if (event.key === 'Tab') {
-      const focusable = [...watch.querySelectorAll('button, a[href]')].filter((node) => !node.hidden);
-      const first = focusable[0];
-      const last = focusable[focusable.length - 1];
-      if (!first) return;
-      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
-      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+      event.preventDefault();
+      closeWatch(false);
     }
   });
 
+  const onFullscreenChange = () => {
+    const full = document.fullscreenElement || document.webkitFullscreenElement;
+    if (!full && !watch.hidden) closeWatch(true);
+  };
+  document.addEventListener('fullscreenchange', onFullscreenChange);
+  document.addEventListener('webkitfullscreenchange', onFullscreenChange);
+
   window.addEventListener('resize', () => {
-    if (watchPainting) buildMotion(watchPainting);
+    if (watchPainting) fitWatch();
   });
 
   document.addEventListener('art:enter', (event) => {

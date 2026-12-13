@@ -114,38 +114,24 @@ await evaluate(`document.getElementById('playBtn').click()`);
 await sleep(900);
 report.watch = await evaluate(`(() => ({
   open: !document.getElementById('watch').hidden,
-  stop: !document.getElementById('stopBtn').hidden,
-  exit: document.getElementById('exitBtn').hidden,
-  title: document.getElementById('watchTitle')?.textContent,
   img: document.getElementById('watchImg').naturalWidth,
-  motion: document.querySelectorAll('.motion-layer').length,
-  body: document.body.classList.contains('is-watch')
+  body: document.body.classList.contains('is-watch'),
+  fullscreen: !!document.fullscreenElement
 }))()`);
 await shot('05-watch');
 
-await evaluate(`document.getElementById('stopBtn').click()`);
-await sleep(300);
-report.stopped = await evaluate(`(() => ({
-  stop: !document.getElementById('stopBtn').hidden,
-  exit: document.getElementById('exitBtn').hidden
-}))()`);
-await shot('06-stopped');
-
-await evaluate(`document.getElementById('exitBtn').click()`);
-await sleep(400);
+await evaluate(`document.getElementById('watchImg').click()`);
+await sleep(600);
 report.exited = await evaluate(`(() => ({
   hidden: document.getElementById('watch').hidden,
-  painting: !!document.querySelector('.painting-page')
+  painting: !!document.querySelector('.painting-page'),
+  audioPaused: (() => { const a=document.querySelector('audio'); return !a || a.paused; })()
 }))()`);
 
-// play again and leave through the watch logo
-await evaluate(`document.getElementById('playBtn').click()`);
+await evaluate(`document.querySelector('.brand').click()`);
 await sleep(600);
-await evaluate(`document.querySelector('.watch__brand').click()`);
-await sleep(600);
-report.watchHome = await evaluate(`(() => ({
+report.home = await evaluate(`(() => ({
   hash: location.hash,
-  watchHidden: document.getElementById('watch').hidden,
   intro: !document.getElementById('intro').classList.contains('is-done'),
   eras: document.querySelectorAll('.era').length
 }))()`);
@@ -158,14 +144,6 @@ report.landscape = await evaluate(`(() => {
   const r = img.getBoundingClientRect();
   return { w: Math.round(r.width), h: Math.round(r.height), overflow: document.documentElement.scrollWidth - window.innerWidth };
 })()`);
-
-await evaluate(`document.querySelector('.brand').click()`);
-await sleep(600);
-report.home = await evaluate(`(() => ({
-  hash: location.hash,
-  intro: !document.getElementById('intro').classList.contains('is-done'),
-  eras: document.querySelectorAll('.era').length
-}))()`);
 
 await viewport(390, 844);
 await goto(`${BASE}/#/artist/rembrandt`, 1600);
@@ -180,6 +158,8 @@ await shot('09-mobile-painting');
 await evaluate(`document.getElementById('playBtn').click()`);
 await sleep(700);
 await shot('10-mobile-watch');
+await evaluate(`document.getElementById('watchImg').click()`);
+await sleep(400);
 
 report.errors = errors;
 await fs.writeFile(new URL('report.json', OUT), JSON.stringify(report, null, 2));
