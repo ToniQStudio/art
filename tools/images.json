@@ -5374,5 +5374,40 @@
   "color": "#6b6c5f",
   "source": "Public domain",
   "lqip": ""
+ },
+ "van-eyck-ghent": {
+  "w": 2200,
+  "h": 1622,
+  "color": "#5f4a33",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "van-eyck-paele": {
+  "w": 2200,
+  "h": 1715,
+  "color": "#463128",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "van-eyck-margaret": {
+  "w": 1722,
+  "h": 2200,
+  "color": "#77584c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "van-eyck-annunciation": {
+  "w": 834,
+  "h": 2200,
+  "color": "#4d3e34",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "van-eyck-church": {
+  "w": 1059,
+  "h": 2200,
+  "color": "#4b3826",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  }
 }
