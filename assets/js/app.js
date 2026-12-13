@@ -225,10 +225,7 @@
     const p = PAINTING.get(id);
     if (!p) { gallery(); return; }
     const artist = ARTIST.get(p.artist);
-    if (window.Ambient) {
-      window.Ambient.setMood(moodFor(p));
-      if (sound) window.Ambient.start();
-    }
+    if (window.Ambient) window.Ambient.setMood('gallery');
     const rawHash = location.hash.replace(/^#\/?/, '');
     const query = rawHash.includes('?') ? rawHash.slice(rawHash.indexOf('?') + 1) : '';
     const from = new URLSearchParams(query).get('from') || '';
@@ -326,6 +323,10 @@
 
   function openWatch(p) {
     if (!p) return;
+    if (window.Ambient) {
+      window.Ambient.setMood(moodFor(p));
+      if (sound) window.Ambient.start();
+    }
     watchPainting = p;
     watchImg.alt = `«${p.title}», ${ARTIST.get(p.artist).name}, ${p.year}`;
     watchImg.src = p.image;
@@ -367,6 +368,7 @@
     watchImg.removeAttribute('style');
     watchPainting = null;
     setPlaying(false);
+    if (window.Ambient) window.Ambient.setMood('gallery');
     const full = document.fullscreenElement || document.webkitFullscreenElement;
     const exit = document.exitFullscreen || document.webkitExitFullscreen;
     if (full && exit) {
