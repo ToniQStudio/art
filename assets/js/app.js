@@ -117,14 +117,11 @@
           ${museums.map((m, index) => `
             <a class="museum-card" href="#/museum/${m.id}">
               <div class="museum-card__media">
-                <img src="${m.cover}" alt="${esc(m.coverAlt)}" loading="lazy" decoding="async">
-                <span class="museum-card__index">${String(index + 1).padStart(2, '0')}</span>
+                <img src="${m.photo}" alt="${esc(m.photoAlt)}" loading="lazy" decoding="async">
               </div>
               <div class="museum-card__body">
-                <p class="museum-card__place">${esc(m.city)} · ${esc(m.country)}</p>
                 <h2 class="museum-card__name">${esc(m.name)}</h2>
-                <p class="museum-card__desc">${esc(m.description)}</p>
-                <span class="museum-card__link">Смотреть музей <span aria-hidden="true">→</span></span>
+                <p class="museum-card__place">${esc(m.city)} · ${esc(m.country)}</p>
               </div>
             </a>`).join('')}
         </div>
@@ -142,8 +139,8 @@
           <a class="museum-page__back" href="#/museums">← Все музеи</a>
           <div class="museum-page__hero">
             <figure class="museum-page__figure">
-              <img src="${museum.coverFull}" alt="${esc(museum.coverAlt)}" decoding="async" fetchpriority="high">
-              <figcaption>${esc(museum.coverAlt)}</figcaption>
+              <img src="${museum.photo}" alt="${esc(museum.photoAlt)}" decoding="async" fetchpriority="high">
+              <figcaption>${esc(museum.photoAlt)}</figcaption>
             </figure>
             <div class="museum-page__copy">
               <p class="eyebrow">${esc(museum.city)} · ${esc(museum.country)}</p>

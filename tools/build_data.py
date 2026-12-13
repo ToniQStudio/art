@@ -234,6 +234,7 @@ def main() -> None:
             "cover": f"assets/img/thumb/{cover['id']}.webp",
             "coverFull": f"assets/img/full/{cover['id']}.webp",
             "coverAlt": cover["title"],
+            "photoAlt": f"{museum['name']}, {museum['city']}",
         })
 
     data = {

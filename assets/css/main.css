@@ -135,7 +135,7 @@ a { color: inherit; text-decoration: none; }
 }
 .tile-hole {
   position: absolute;
-  z-index: 0;
+  z-index: 2;
   background: #000;
   pointer-events: none;
 }
@@ -230,6 +230,7 @@ a { color: inherit; text-decoration: none; }
   position: relative;
   display: flex;
   flex-direction: column;
+  justify-content: center;
   min-height: 196px;
   padding: 24px 24px 22px;
   border: 1px solid rgba(243, 238, 228, 0.22);
@@ -243,13 +244,8 @@ a { color: inherit; text-decoration: none; }
   border-color: rgba(200, 164, 92, 0.7);
   transform: translateY(-3px);
 }
-.intro-choice__index {
-  color: var(--gold);
-  font-size: 10px;
-  letter-spacing: 0.2em;
-}
 .intro-choice__name {
-  margin-top: 10px;
+  margin-top: 0;
   font-family: var(--display);
   font-size: clamp(26px, 2.8vw, 36px);
   line-height: 1;
@@ -262,15 +258,6 @@ a { color: inherit; text-decoration: none; }
   font-size: 13px;
   line-height: 1.45;
 }
-.intro-choice__arrow {
-  position: absolute;
-  right: 20px;
-  bottom: 16px;
-  color: var(--gold);
-  font-size: 22px;
-  line-height: 1;
-}
-
 /* --- музеи --- */
 
 .eyebrow {
@@ -302,81 +289,52 @@ a { color: inherit; text-decoration: none; }
 }
 .museum-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(28px, 4vw, 56px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(60px, 7.5vw, 108px) clamp(24px, 3vw, 44px);
   margin-top: clamp(44px, 6vw, 72px);
 }
 .museum-card {
   display: block;
+  min-width: 0;
   color: var(--paper);
   text-decoration: none;
-  border: 1px solid var(--line);
-  background: var(--ink-2);
-  transition: border-color 0.3s var(--ease), transform 0.3s var(--ease);
-}
-.museum-card:hover {
-  border-color: rgba(200, 164, 92, 0.65);
-  transform: translateY(-4px);
 }
 .museum-card__media {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
-  background: #16130f;
+  background: var(--ink-2);
+  border: 1px solid var(--line);
 }
 .museum-card__media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 50% 42%;
-  transition: transform 1s var(--ease), filter 0.4s;
+  object-position: 50% 45%;
+  transition: transform 1.2s var(--ease), filter 0.6s;
 }
 .museum-card:hover .museum-card__media img {
-  transform: scale(1.035);
-  filter: brightness(1.06);
-}
-.museum-card__index {
-  position: absolute;
-  top: 14px;
-  left: 16px;
-  color: var(--paper);
-  font-size: 10px;
-  letter-spacing: 0.18em;
-  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.9);
+  transform: scale(1.04);
+  filter: brightness(1.04);
 }
 .museum-card__body {
-  padding: clamp(16px, 2vw, 24px);
-}
-.museum-card__place {
-  margin: 0;
-  color: var(--gold);
-  font-size: 10px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  padding-top: 16px;
 }
 .museum-card__name {
-  margin: 7px 0 0;
+  margin: 0;
   font-family: var(--display);
-  font-size: clamp(26px, 2.8vw, 38px);
-  line-height: 1.05;
+  font-size: clamp(22px, 1.9vw, 28px);
+  line-height: 1.12;
   font-weight: 400;
+  transition: color 0.25s;
 }
-.museum-card__desc {
-  max-width: 52ch;
-  margin: 10px 0 0;
+.museum-card:hover .museum-card__name { color: var(--gold); }
+.museum-card__place {
+  margin: 4px 0 0;
   color: var(--paper-2);
   font-size: 14px;
-  line-height: 1.55;
+  letter-spacing: 0.01em;
 }
-.museum-card__link {
-  display: inline-block;
-  margin-top: 16px;
-  color: var(--paper);
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-.museum-card__link span { color: var(--gold); margin-left: 4px; }
 
 .museum-page {
   padding: clamp(48px, 6vw, 88px) 0 120px;
@@ -779,7 +737,7 @@ a { color: inherit; text-decoration: none; }
   .intro-choice__text { font-size: 12px; }
   .museums { padding: 48px 0 80px; }
   .museums__title { font-size: clamp(58px, 12vw, 90px); }
-  .museum-grid { grid-template-columns: 1fr; gap: 30px; margin-top: 36px; }
+  .museum-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(55px, 7vw, 80px) clamp(20px, 3vw, 36px); margin-top: 36px; }
   .museum-page { padding: 32px 0 80px; }
   .museum-page__hero { grid-template-columns: 1fr; gap: 26px; }
   .museum-page__name { font-size: clamp(46px, 10vw, 72px); }
@@ -806,14 +764,14 @@ a { color: inherit; text-decoration: none; }
   .intro__logo { width: min(82vw, 360px); }
   .intro__choices { grid-template-columns: 1fr; gap: 10px; margin-top: 24px; }
   .intro-choice { min-height: 134px; padding: 18px 18px 16px; }
-  .intro-choice__name { margin-top: 7px; font-size: 25px; }
+  .intro-choice__name { margin-top: 0; font-size: 25px; }
   .intro-choice__text { margin-top: 6px; font-size: 12px; max-width: 28ch; }
-  .intro-choice__arrow { bottom: 13px; }
   .museums__title { font-size: 56px; }
   .museums__intro { font-size: 16px; }
-  .museum-card__name { font-size: 28px; }
+  .museum-card__name { font-size: 24px; }
   .museum-page__meta { gap: 24px; }
   .museum-page__collection-head { align-items: flex-start; flex-direction: column; gap: 10px; }
+  .museum-grid { grid-template-columns: 1fr; gap: 64px; margin-top: 32px; }
   .intro__lede { font-size: 17px; max-width: 30ch; }
   .intro .btn { width: 100%; }
   .era__name { font-size: 38px; }
