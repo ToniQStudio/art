@@ -70,7 +70,9 @@ window.Ambient = (function () {
   let dry = null;
   let wet = null;
   let started = false;
-  let enabled = false;
+  let enabled = (() => {
+    try { return localStorage.getItem('art.sound') !== '0'; } catch (e) { return true; }
+  })();
   let ducked = false;
   let chordIndex = 0;
   let chordTimer = 0;
