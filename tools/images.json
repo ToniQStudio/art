@@ -536,12 +536,11 @@
   "w": 1800
  },
  "courbet-studio": {
-  "color": "#53463a",
+  "w": 1800,
   "h": 1061,
-  "id": "courbet-studio",
-  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABQBQCdASocABEAPt1aqE6opKOiMBgIARAbiUAToAI+122V7q2lS6ouyjYwuKeN0+IfTAAA/nbEb6qUJsoNYQnycWN90WWox3y2eMvc+q8EF0/kenGRv1lgnpT9ih0d3JwbngRDPqSKA2aEg5GcgEXonUPbb6C+zl5KauHd5TVJU7tCBa6KulkDV7XZWL3bOlHvzP+dd98h7ExWMtBmxOGopAoaRHrydlp4+6JbeAmAprnpZ8sIAA==",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Courbet_LAtelier_du_peintre.jpg/3840px-Courbet_LAtelier_du_peintre.jpg",
-  "w": 1800
+  "color": "#55483b",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "courbet-wheat": {
   "color": "#857756",
@@ -1654,20 +1653,18 @@
   "w": 1800
  },
  "millet-angelus": {
-  "color": "#554c3a",
+  "w": 1800,
   "h": 1497,
-  "id": "millet-angelus",
-  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBQCdASocABcAPt1gp04opaOiMBgIARAbiUAWHYId9gpxHwbHyHL3TMaCLitPYS0SgAD+4M/Ee781GaSRLIWG0pk/F98XYlCR8SaxDDrYT9+TNXu4Y1k5+DQRgQz05HsHmLILAHOPjIoYmGFDAvSxxMtsDxdQXimxRHqQhCdIxEeEDu1DxBrjJzJaCQisAAA=",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_%28Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm%29.jpg/3840px-JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_%28Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm%29.jpg",
-  "w": 1800
+  "color": "#534a39",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "millet-gleaners": {
-  "color": "#7f7260",
+  "w": 1800,
   "h": 1347,
-  "id": "millet-gleaners",
-  "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADQBACdASocABUAPt1iq08opSQiKAqpEBuJQBadAemw97HuZWGVi9u62Eq/3QmuAAD+3ySMKCUp8AuQW3PzgdcDQIvh4YVOa6Qol2obzMvS6zRqbVtwwjFAFmQ5nsz+fS8Uo5KPL5mPIyhYgHp88Os1pYcS1iNhB9IF5yT05Tyle7tSymLUKHS/JgxbZulosN6qpEfO3K61+4QcOaA+ze0niZIAAA==",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg/3840px-Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
-  "w": 1800
+  "color": "#7e725e",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "millet-sower": {
   "color": "#423d2f",
@@ -2818,12 +2815,11 @@
   "w": 1800
  },
  "toulouse-moulin": {
-  "color": "#4c3d2d",
+  "w": 1392,
   "h": 1218,
-  "id": "toulouse-moulin",
-  "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAABwBQCdASocABkAPt1apE2opKMiMBgMARAbiUAVheoHCAD0ZtkVs7MSJtXp4mvdcRz/RNZgAP7MVUEfmjpygQrGXpRNTYb5htInNfzRBRSeLAlW4Zwb0ss+TYqDGWbLoiWAX6vyQbIuJFFg+xg0tiIU/DbQWUHblNmQlMdRbrgxN4s283abqlgh+GpXSjmN1KbLlt3a0G83aQtNOe2PIooNoNi+oA56sxpCat9xC/YqeG6GXUZaWoRXMDTuJiIXNeCYQ8tDjliNgOjXzYIAAA==",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri_de_Toulouse-Lautrec%2C_At_the_Moulin_Rouge.jpg?width=1800",
-  "w": 1392
+  "color": "#4b3c2c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "toulouse-self": {
   "color": "#7a6f60",
@@ -3862,6 +3858,111 @@
   "w": 1800,
   "h": 1164,
   "color": "#b3a897",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vangogh-rhone": {
+  "w": 1800,
+  "h": 1391,
+  "color": "#2a322f",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vangogh-auvers": {
+  "w": 1394,
+  "h": 1800,
+  "color": "#5b5e6f",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vangogh-gachet": {
+  "w": 819,
+  "h": 1008,
+  "color": "#6a644c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "manet-flutist": {
+  "w": 1055,
+  "h": 1800,
+  "color": "#6d5e50",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "courbet-origin": {
+  "w": 1800,
+  "h": 1491,
+  "color": "#897154",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "courbet-ornans": {
+  "w": 1800,
+  "h": 827,
+  "color": "#464037",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-lilies-blue": {
+  "w": 1800,
+  "h": 1028,
+  "color": "#908176",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-woman-parasol": {
+  "w": 1449,
+  "h": 1800,
+  "color": "#78837e",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-magpie": {
+  "w": 1800,
+  "h": 1221,
+  "color": "#9aa1a1",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "gauguin-tahitian-beach": {
+  "w": 1800,
+  "h": 1343,
+  "color": "#87655c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "gauguin-arearea": {
+  "w": 1800,
+  "h": 1418,
+  "color": "#837a54",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "cezanne-cardplayers": {
+  "w": 1800,
+  "h": 1477,
+  "color": "#523b24",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "cezanne-apples-oranges": {
+  "w": 1800,
+  "h": 1381,
+  "color": "#837977",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "seurat-circus": {
+  "w": 1249,
+  "h": 1560,
+  "color": "#96887b",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "whistler-mother": {
+  "w": 1800,
+  "h": 1602,
+  "color": "#4d4b3e",
   "source": "Wikimedia Commons",
   "lqip": ""
  }

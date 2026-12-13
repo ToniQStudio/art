@@ -1,0 +1,36 @@
+{
+  "artists": [
+    {"id": "cezanne", "name": "Поль Сезанн", "original": "Paul Cézanne", "years": "1839–1906", "country": "france", "era": "modern", "portrait": "cezanne-cardplayers", "note": "Форма, цвет и медленное построение мира из мазков.", "bio": "Поль Сезанн родился в Экс-ан-Провансе в 1839 году и стал одним из главных предшественников модернизма. Он строил картину из цветовых плоскостей и постепенно сжимал пространство, пока предметы не начинали держаться на холсте без привычной перспективы. «Игроки в карты» и натюрморты с яблоками стали его главными темами. Сезанн умер в Эксе в 1906 году."},
+    {"id": "seurat", "name": "Жорж Сёра", "original": "Georges Seurat", "years": "1859–1891", "country": "france", "era": "impressionism", "portrait": "seurat-circus", "note": "Точка, цвет и наука о свете.", "bio": "Жорж Сёра родился в Париже в 1859 году и стал создателем пуантилизма. Он разлагал цвет на маленькие точки и строил картину как оптическую систему, где глаз сам смешивает оттенки. «Воскресенье на Гранд-Жатт» и «Цирк» превращают современную жизнь в почти геометрическую сцену. Сёра умер в Париже в 1891 году, не дожив до полного признания."},
+    {"id": "whistler", "name": "Джеймс Макнейл Уистлер", "original": "James McNeill Whistler", "years": "1834–1903", "country": "usa", "era": "modern", "portrait": "whistler-mother", "note": "Живопись как музыка: тон, силуэт и тишина.", "bio": "Джеймс Макнейл Уистлер родился в США в 1834 году и работал в Лондоне и Париже. Он называл картины «ноктюрнами» и «симфониями», подчёркивая, что цвет и композиция важнее сюжета. «Мать Уистлера» стала одним из самых известных портретов XIX века. Уистлер умер в Лондоне в 1903 году."}
+  ],
+  "works": [
+    {"id": "vangogh-rhone", "artist": "van-gogh", "title": "Звёздная ночь над Роной", "year": "1888", "focus": [0.5, 0.5]},
+    {"id": "vangogh-auvers", "artist": "van-gogh", "title": "Церковь в Овере", "year": "1890", "focus": [0.5, 0.45]},
+    {"id": "vangogh-gachet", "artist": "van-gogh", "title": "Портрет доктора Гаше", "year": "1890", "focus": [0.5, 0.4]},
+    {"id": "manet-flutist", "artist": "manet", "title": "Флейтист", "year": "1866", "focus": [0.5, 0.45]},
+    {"id": "courbet-origin", "artist": "courbet", "title": "Происхождение мира", "year": "1866", "focus": [0.5, 0.5]},
+    {"id": "courbet-ornans", "artist": "courbet", "title": "Похороны в Орнане", "year": "1849–1850", "focus": [0.5, 0.5]},
+    {"id": "courbet-studio", "artist": "courbet", "title": "Мастерская художника", "year": "1855", "focus": [0.5, 0.5]},
+    {"id": "monet-lilies-blue", "artist": "monet", "title": "Голубые кувшинки", "year": "1916–1919", "focus": [0.5, 0.5]},
+    {"id": "monet-woman-parasol", "artist": "monet", "title": "Женщина с зонтиком", "year": "1875", "focus": [0.5, 0.45]},
+    {"id": "monet-magpie", "artist": "monet", "title": "Сорока", "year": "1868–1869", "focus": [0.5, 0.5]},
+    {"id": "millet-gleaners", "artist": "millet", "title": "Сборщицы колосьев", "year": "1857", "focus": [0.5, 0.5]},
+    {"id": "millet-angelus", "artist": "millet", "title": "Анжелюс", "year": "1857–1859", "focus": [0.5, 0.5]},
+    {"id": "gauguin-tahitian-beach", "artist": "gauguin", "title": "Таитянские женщины на пляже", "year": "1891", "focus": [0.5, 0.5]},
+    {"id": "gauguin-arearea", "artist": "gauguin", "title": "Ареареа", "year": "1892", "focus": [0.5, 0.5]},
+    {"id": "cezanne-cardplayers", "artist": "cezanne", "title": "Игроки в карты", "year": "1890–1895", "focus": [0.5, 0.5]},
+    {"id": "cezanne-apples-oranges", "artist": "cezanne", "title": "Яблоки и апельсины", "year": "1895–1900", "focus": [0.5, 0.5]},
+    {"id": "seurat-circus", "artist": "seurat", "title": "Цирк", "year": "1890–1891", "focus": [0.5, 0.5]},
+    {"id": "toulouse-moulin", "artist": "toulouse-lautrec", "title": "Танец в Мулен Руж", "year": "1890", "focus": [0.5, 0.5]},
+    {"id": "whistler-mother", "artist": "whistler", "title": "Мать Уистлера", "year": "1871", "focus": [0.5, 0.45]}
+  ],
+  "orsay_works": [
+    "vangogh-rhone", "vangogh-selfportrait", "vangogh-bedroom", "vangogh-auvers", "vangogh-gachet",
+    "renoir-galette", "manet-dejeuner", "manet-olympia", "manet-flutist", "courbet-origin",
+    "courbet-ornans", "courbet-studio", "monet-poppies", "monet-stlazare", "monet-rouen",
+    "monet-lilies-blue", "monet-woman-parasol", "monet-magpie", "degas-absinthe", "degas-blue",
+    "degas-dance", "millet-gleaners", "millet-angelus", "gauguin-tahitian-beach", "gauguin-arearea",
+    "cezanne-cardplayers", "cezanne-apples-oranges", "seurat-circus", "toulouse-moulin", "whistler-mother"
+  ]
+}

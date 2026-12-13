@@ -5018,5 +5018,155 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "vangogh-rhone",
+    "artist": "van-gogh",
+    "title": "Звёздная ночь над Роной",
+    "year": "1888",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vangogh-auvers",
+    "artist": "van-gogh",
+    "title": "Церковь в Овере",
+    "year": "1890",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "vangogh-gachet",
+    "artist": "van-gogh",
+    "title": "Портрет доктора Гаше",
+    "year": "1890",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "manet-flutist",
+    "artist": "manet",
+    "title": "Флейтист",
+    "year": "1866",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "courbet-origin",
+    "artist": "courbet",
+    "title": "Происхождение мира",
+    "year": "1866",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "courbet-ornans",
+    "artist": "courbet",
+    "title": "Похороны в Орнане",
+    "year": "1849–1850",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "monet-lilies-blue",
+    "artist": "monet",
+    "title": "Голубые кувшинки",
+    "year": "1916–1919",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "monet-woman-parasol",
+    "artist": "monet",
+    "title": "Женщина с зонтиком",
+    "year": "1875",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "monet-magpie",
+    "artist": "monet",
+    "title": "Сорока",
+    "year": "1868–1869",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "gauguin-tahitian-beach",
+    "artist": "gauguin",
+    "title": "Таитянские женщины на пляже",
+    "year": "1891",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "gauguin-arearea",
+    "artist": "gauguin",
+    "title": "Ареареа",
+    "year": "1892",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "cezanne-cardplayers",
+    "artist": "cezanne",
+    "title": "Игроки в карты",
+    "year": "1890–1895",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "cezanne-apples-oranges",
+    "artist": "cezanne",
+    "title": "Яблоки и апельсины",
+    "year": "1895–1900",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "seurat-circus",
+    "artist": "seurat",
+    "title": "Цирк",
+    "year": "1890–1891",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "whistler-mother",
+    "artist": "whistler",
+    "title": "Мать Уистлера",
+    "year": "1871",
+    "focus": [
+      0.5,
+      0.45
+    ]
   }
 ]
