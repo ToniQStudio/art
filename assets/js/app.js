@@ -233,8 +233,12 @@
           </div>
           <div class="painting-page__actions">
             ${context && sequence.length > 1 ? `<div class="painting-nav" aria-label="Соседние картины">
-              <button class="painting-nav__btn" type="button" id="prevPainting" aria-label="Предыдущая картина" ${prev ? '' : 'disabled'}>←</button>
-              <button class="painting-nav__btn" type="button" id="nextPainting" aria-label="Следующая картина" ${next ? '' : 'disabled'}>→</button>
+              <button class="painting-nav__btn" type="button" id="prevPainting" aria-label="Предыдущая картина" ${prev ? '' : 'disabled'}>
+                <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M23 6H1M1 6l6-5M1 6l6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="painting-nav__btn" type="button" id="nextPainting" aria-label="Следующая картина" ${next ? '' : 'disabled'}>
+                <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M1 6h22M23 6l-6-5M23 6l-6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
             </div>` : ''}
             ${p.audio ? `<button class="btn btn--secondary" type="button" id="playBtn">Воспроизвести</button>` : `<span class="painting-page__soon">Аудиогид скоро</span>`}
           </div>
