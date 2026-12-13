@@ -116,7 +116,7 @@
           <div class="painting-page__copy">
             <h1 class="painting-page__title">${esc(p.title)}</h1>
             <p class="painting-page__meta">${esc(p.year)}</p>
-            <p class="painting-page__details">Автор: ${esc(artist.name)}. Даты жизни: ${esc(artist.years)}</p>
+            <p class="painting-page__details">${esc(artist.name)} · ${esc(artist.years)}</p>
             ${(p.about || p.fact) ? `<p class="painting-page__about">${esc([p.about, p.fact].filter(Boolean).join(' '))}</p>` : ''}
           </div>
           <div class="painting-page__actions">
