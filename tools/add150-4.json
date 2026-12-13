@@ -1,31 +1,238 @@
 [
-{"id":"monet-rouen","artist":"monet","title":"Руанский собор","year":"1892–1894","wiki_en":"Rouen Cathedral (Monet series)","query":"Monet Rouen Cathedral"},
-{"id":"monet-stlazare","artist":"monet","title":"Вокзал Сен-Лазар","year":"1877","wiki_en":"Gare Saint-Lazare (Monet)","query":"Monet Gare Saint-Lazare"},
-{"id":"monet-poppies","artist":"monet","title":"Поле маков","year":"1873","wiki_en":"Poppy Field (Monet)","query":"Monet Poppy Field"},
-{"id":"levitan-bells","artist":"levitan","title":"Вечерний звон","year":"1892","wiki_en":"Evening Bells (Levitan)","query":"Levitan Evening Bells"},
-{"id":"levitan-birch","artist":"levitan","title":"Берёзовая роща","year":"1885–1889","wiki_en":"Birch Grove (Levitan)","query":"Levitan Birch Grove"},
-{"id":"levitan-flood","artist":"levitan","title":"Весна. Большая вода","year":"1897","wiki_en":"Spring Flood (Levitan)","query":"Levitan Spring Flood"},
-{"id":"levitan-wind","artist":"levitan","title":"Свежий ветер. Волга","year":"1895","wiki_en":"Fresh Wind (Levitan)","query":"Levitan Fresh Wind Volga"},
-{"id":"levitan-lake","artist":"levitan","title":"Озеро. Русь","year":"1899–1900","wiki_en":"Lake (Levitan)","query":"Levitan Lake Russia"},
-{"id":"levitan-stacks","artist":"levitan","title":"Сумерки. Стога","year":"1899","wiki_en":"Twilight Haystacks (Levitan)","query":"Levitan Twilight Haystacks"},
-{"id":"vangogh-cafe","artist":"van-gogh","title":"Ночное кафе","year":"1888","wiki_en":"Café Terrace at Night","query":"Van Gogh Cafe Terrace Night"},
-{"id":"vangogh-bedroom","artist":"van-gogh","title":"Спальня в Арле","year":"1888","wiki_en":"Bedroom in Arles","query":"Van Gogh Bedroom Arles"},
-{"id":"vangogh-irises","artist":"van-gogh","title":"Ирисы","year":"1889","wiki_en":"Irises (painting)","query":"Van Gogh Irises"},
-{"id":"vangogh-crows","artist":"van-gogh","title":"Пшеничное поле с воронами","year":"1890","wiki_en":"Wheatfield with Crows","query":"Van Gogh Wheatfield Crows"},
-{"id":"vangogh-potatoes","artist":"van-gogh","title":"Едоки картофеля","year":"1885","wiki_en":"The Potato Eaters","query":"Van Gogh Potato Eaters"},
-{"id":"vangogh-almond","artist":"van-gogh","title":"Миндальное дерево","year":"1890","wiki_en":"Almond Blossom","query":"Van Gogh Almond Blossom"},
-{"id":"vasnetsov-snowmaiden","artist":"vasnetsov","title":"Снегурочка","year":"1899","wiki_en":"Snow Maiden (Vasnetsov)","query":"Vasnetsov Snow Maiden"},
-{"id":"vasnetsov-princesses","artist":"vasnetsov","title":"Три царевны подземного царства","year":"1884","wiki_en":"Three Princesses of the Underground Kingdom","query":"Vasnetsov Three Princesses"},
-{"id":"vasnetsov-sirin","artist":"vasnetsov","title":"Сирин и Алконост","year":"1896","wiki_en":"Sirin and Alkonost","query":"Vasnetsov Sirin Alkonost"},
-{"id":"serov-sunlight","artist":"serov","title":"Девушка, освещённая солнцем","year":"1888","wiki_en":"Girl in Sunlight (Serov)","query":"Serov Girl in Sunlight"},
-{"id":"serov-orlova","artist":"serov","title":"Портрет княгини Ольги Орловой","year":"1911","wiki_en":"Portrait of Princess Olga Orlova","query":"Serov Olga Orlova"},
-{"id":"serov-peter","artist":"serov","title":"Пётр I","year":"1907","wiki_en":"Peter I (Serov)","query":"Serov Peter I"},
-{"id":"vrubel-demon-down","artist":"vrubel","title":"Демон поверженный","year":"1902","wiki_en":"The Demon Downcast","query":"Vrubel Demon Downcast"},
-{"id":"vrubel-lilac","artist":"vrubel","title":"Сирень","year":"1900","wiki_en":"Lilac (Vrubel)","query":"Vrubel Lilac"},
-{"id":"vrubel-pearl","artist":"vrubel","title":"Жемчужина","year":"1904","wiki_en":"Pearl (Vrubel)","query":"Vrubel Pearl"},
-{"id":"vrubel-bogatyr","artist":"vrubel","title":"Богатырь","year":"1898","wiki_en":"Bogatyr (Vrubel)","query":"Vrubel Bogatyr"},
-{"id":"vrubel-seraph","artist":"vrubel","title":"Шестикрылый серафим","year":"1904","wiki_en":"Six-Winged Seraph (Vrubel)","query":"Vrubel Six-Winged Seraph"},
-{"id":"vrubel-self","artist":"vrubel","title":"Автопортрет","year":"1904","wiki_en":"Self-Portrait (Vrubel)","query":"Vrubel Self-Portrait"},
-{"id":"petrov-mother","artist":"petrov-vodkin","title":"Богоматерь Умиление злых сердец","year":"1914–1915","wiki_en":"Our Lady of Tenderness (Petrov-Vodkin)","query":"Petrov-Vodkin Our Lady Tenderness"},
-{"id":"petrov-self","artist":"petrov-vodkin","title":"Автопортрет","year":"1918","wiki_en":"Self-Portrait (Petrov-Vodkin, 1918)","query":"Petrov-Vodkin Self-Portrait 1918"}
+  {
+    "id": "monet-rouen",
+    "artist": "monet",
+    "title": "Руанский собор",
+    "year": "1892–1894",
+    "wiki_en": "Rouen Cathedral (Monet series)",
+    "query": "Monet Rouen Cathedral"
+  },
+  {
+    "id": "monet-stlazare",
+    "artist": "monet",
+    "title": "Вокзал Сен-Лазар",
+    "year": "1877",
+    "wiki_en": "Gare Saint-Lazare (Monet)",
+    "query": "Monet Gare Saint-Lazare"
+  },
+  {
+    "id": "monet-poppies",
+    "artist": "monet",
+    "title": "Поле маков",
+    "year": "1873",
+    "wiki_en": "Poppy Field (Monet)",
+    "query": "Monet Poppy Field"
+  },
+  {
+    "id": "levitan-bells",
+    "artist": "levitan",
+    "title": "Вечерний звон",
+    "year": "1892",
+    "wiki_en": "Evening Bells (Levitan)",
+    "query": "Levitan Evening Bells"
+  },
+  {
+    "id": "levitan-birch",
+    "artist": "levitan",
+    "title": "Берёзовая роща",
+    "year": "1885–1889",
+    "wiki_en": "Birch Grove (Levitan)",
+    "query": "Levitan Birch Grove"
+  },
+  {
+    "id": "levitan-flood",
+    "artist": "levitan",
+    "title": "Весна. Большая вода",
+    "year": "1897",
+    "wiki_en": "Spring Flood (Levitan)",
+    "query": "Levitan Spring Flood"
+  },
+  {
+    "id": "levitan-lake",
+    "artist": "levitan",
+    "title": "Озеро. Русь",
+    "year": "1899–1900",
+    "wiki_en": "Lake (Levitan)",
+    "query": "Levitan Lake Russia"
+  },
+  {
+    "id": "levitan-stacks",
+    "artist": "levitan",
+    "title": "Сумерки. Стога",
+    "year": "1899",
+    "wiki_en": "Twilight Haystacks (Levitan)",
+    "query": "Levitan Twilight Haystacks"
+  },
+  {
+    "id": "vangogh-cafe",
+    "artist": "van-gogh",
+    "title": "Ночное кафе",
+    "year": "1888",
+    "wiki_en": "Café Terrace at Night",
+    "query": "Van Gogh Cafe Terrace Night"
+  },
+  {
+    "id": "vangogh-bedroom",
+    "artist": "van-gogh",
+    "title": "Спальня в Арле",
+    "year": "1888",
+    "wiki_en": "Bedroom in Arles",
+    "query": "Van Gogh Bedroom Arles"
+  },
+  {
+    "id": "vangogh-irises",
+    "artist": "van-gogh",
+    "title": "Ирисы",
+    "year": "1889",
+    "wiki_en": "Irises (painting)",
+    "query": "Van Gogh Irises"
+  },
+  {
+    "id": "vangogh-crows",
+    "artist": "van-gogh",
+    "title": "Пшеничное поле с воронами",
+    "year": "1890",
+    "wiki_en": "Wheatfield with Crows",
+    "query": "Van Gogh Wheatfield Crows"
+  },
+  {
+    "id": "vangogh-potatoes",
+    "artist": "van-gogh",
+    "title": "Едоки картофеля",
+    "year": "1885",
+    "wiki_en": "The Potato Eaters",
+    "query": "Van Gogh Potato Eaters"
+  },
+  {
+    "id": "vangogh-almond",
+    "artist": "van-gogh",
+    "title": "Миндальное дерево",
+    "year": "1890",
+    "wiki_en": "Almond Blossom",
+    "query": "Van Gogh Almond Blossom"
+  },
+  {
+    "id": "vasnetsov-snowmaiden",
+    "artist": "vasnetsov",
+    "title": "Снегурочка",
+    "year": "1899",
+    "wiki_en": "Snow Maiden (Vasnetsov)",
+    "query": "Vasnetsov Snow Maiden"
+  },
+  {
+    "id": "vasnetsov-princesses",
+    "artist": "vasnetsov",
+    "title": "Три царевны подземного царства",
+    "year": "1884",
+    "wiki_en": "Three Princesses of the Underground Kingdom",
+    "query": "Vasnetsov Three Princesses"
+  },
+  {
+    "id": "vasnetsov-sirin",
+    "artist": "vasnetsov",
+    "title": "Сирин и Алконост",
+    "year": "1896",
+    "wiki_en": "Sirin and Alkonost",
+    "query": "Vasnetsov Sirin Alkonost"
+  },
+  {
+    "id": "serov-sunlight",
+    "artist": "serov",
+    "title": "Девушка, освещённая солнцем",
+    "year": "1888",
+    "wiki_en": "Girl in Sunlight (Serov)",
+    "query": "Serov Girl in Sunlight"
+  },
+  {
+    "id": "serov-orlova",
+    "artist": "serov",
+    "title": "Портрет княгини Ольги Орловой",
+    "year": "1911",
+    "wiki_en": "Portrait of Princess Olga Orlova",
+    "query": "Serov Olga Orlova"
+  },
+  {
+    "id": "serov-peter",
+    "artist": "serov",
+    "title": "Пётр I",
+    "year": "1907",
+    "wiki_en": "Peter I (Serov)",
+    "query": "Serov Peter I"
+  },
+  {
+    "id": "vrubel-demon-down",
+    "artist": "vrubel",
+    "title": "Демон поверженный",
+    "year": "1902",
+    "wiki_en": "The Demon Downcast",
+    "query": "Vrubel Demon Downcast"
+  },
+  {
+    "id": "vrubel-lilac",
+    "artist": "vrubel",
+    "title": "Сирень",
+    "year": "1900",
+    "wiki_en": "Lilac (Vrubel)",
+    "query": "Vrubel Lilac"
+  },
+  {
+    "id": "vrubel-pearl",
+    "artist": "vrubel",
+    "title": "Жемчужина",
+    "year": "1904",
+    "wiki_en": "Pearl (Vrubel)",
+    "query": "Vrubel Pearl"
+  },
+  {
+    "id": "vrubel-bogatyr",
+    "artist": "vrubel",
+    "title": "Богатырь",
+    "year": "1898",
+    "wiki_en": "Bogatyr (Vrubel)",
+    "query": "Vrubel Bogatyr"
+  },
+  {
+    "id": "vrubel-seraph",
+    "artist": "vrubel",
+    "title": "Шестикрылый серафим",
+    "year": "1904",
+    "wiki_en": "Six-Winged Seraph (Vrubel)",
+    "query": "Vrubel Six-Winged Seraph"
+  },
+  {
+    "id": "vrubel-self",
+    "artist": "vrubel",
+    "title": "Автопортрет",
+    "year": "1904",
+    "wiki_en": "Self-Portrait (Vrubel)",
+    "query": "Vrubel Self-Portrait"
+  },
+  {
+    "id": "petrov-mother",
+    "artist": "petrov-vodkin",
+    "title": "Богоматерь Умиление злых сердец",
+    "year": "1914–1915",
+    "wiki_en": "Our Lady of Tenderness (Petrov-Vodkin)",
+    "query": "Petrov-Vodkin Our Lady Tenderness"
+  },
+  {
+    "id": "petrov-self",
+    "artist": "petrov-vodkin",
+    "title": "Автопортрет",
+    "year": "1918",
+    "wiki_en": "Self-Portrait (Petrov-Vodkin, 1918)",
+    "query": "Petrov-Vodkin Self-Portrait 1918"
+  },
+  {
+    "id": "repin-fresh-wind",
+    "artist": "repin",
+    "title": "Свежий ветер. Волга",
+    "year": "1895",
+    "wiki_en": "Fresh Wind Volga Repin",
+    "query": "Repin Fresh Wind Volga",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  }
 ]

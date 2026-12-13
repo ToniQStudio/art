@@ -3843,14 +3843,6 @@
     "query": "Levitan Spring Flood"
   },
   {
-    "id": "levitan-wind",
-    "artist": "levitan",
-    "title": "Свежий ветер. Волга",
-    "year": "1895",
-    "wiki_en": "Fresh Wind (Levitan)",
-    "query": "Levitan Fresh Wind Volga"
-  },
-  {
     "id": "levitan-lake",
     "artist": "levitan",
     "title": "Озеро. Русь",
@@ -7374,5 +7366,16 @@
       0.5
     ],
     "about": "Поздний Тёрнер: буря, пар и растворение формы в свете."
+  },
+  {
+    "id": "repin-fresh-wind",
+    "artist": "repin",
+    "title": "Свежий ветер. Волга",
+    "year": "1895",
+    "focus": [
+      0.5,
+      0.5
+    ],
+    "about": "Илья Репин. Государственная Третьяковская галерея."
   }
 ]

@@ -1308,12 +1308,11 @@
   "w": 1800
  },
  "levitan-flood": {
-  "color": "#a2a9a7",
-  "h": 1114,
-  "id": "levitan-flood",
-  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABQBQCdASocABIAPt1gqEyopaQiMAgBEBuJZwDN/CP7twyIb11gpUCKaCNNXN77nz5rxAAA/uem+nnIU6aqEJ7gbiiGMPlV1HfqoPQ7bdpADfHOrGX3iD+yLQr3QcOQhCY1qTYRImBTO8AKAi8/Furk786VyPlYkGrWAq0fGs5mWQe5NlbOOtARXldJGuVqKPsBLkCy8zct2+pezlwKilGn7gKb/ZjVVWOONizGnQ26b+4WBVuCkFkZ2ggsRzTLz9WAAA==",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Spring_flood_in_Lithuania_2010.jpg?width=1800",
-  "w": 1700
+  "w": 1547,
+  "h": 1800,
+  "color": "#b4ab93",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "levitan-lake": {
   "color": "#7e8d8e",
@@ -1346,14 +1345,6 @@
   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwBACdASocABEAPt1epkyopSOiMAgBEBuJZQDDNCHb4FKwn5AA1MM/QTbtCCSz9gAA/uWpgYSbEkCME1iZAAVQ1+we3VWZTHLU8dembpgj2Z7HEzDQDjk11ssUYrcTLfBUWOkNhZU8Dbn8Oj2Fbcx5pmppraAA",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Levitan%20-%20Autumn%20%281889%2C%20National%20Art%20Museum%20of%20Belarus%29.jpg?width=1800",
   "w": 470
- },
- "levitan-wind": {
-  "color": "#988c82",
-  "h": 1350,
-  "id": "levitan-wind",
-  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAQBQCdASocABUAPt1gokyopiMiMBgMARAbiWMAnTLCgaoEobCH8p2iHVHY4zeFB8AAAP6briuYzklQu1ft7wpapjqPUUHR4gIObEoGtY+AcyDesGF6WUYFsrThe3jygj2vpPwoQfXbejqbsE8PJaKKYVjuWm/ykXSKtXSe2NizQ7ULSfYfAj3EGlTAPjOPQAA=",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/A_fresh_breeze_On_the_Volga_by_Isaac_Levitan_in_the_State_Tretyakov_Gallery_IMG_6306_rot.jpg/1920px-A_fresh_breeze_On_the_Volga_by_Isaac_Levitan_in_the_State_Tretyakov_Gallery_IMG_6306_rot.jpg",
-  "w": 1800
  },
  "magritte-empire": {
   "color": "#647276",
@@ -1812,12 +1803,11 @@
   "w": 1672
  },
  "petrov-self": {
-  "color": "#5c332d",
-  "h": 1800,
-  "id": "petrov-self",
-  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACQBQCdASoWABwAPt1mrFEopSQiqAgBEBuJagCxHy/BfsFRmJJO/pWre7+Rlxui1m+fYrOcAAD+5Eva0CaUIBD2JA6XwSZjPRt5HgyfQyHHhxuk8ySyJaHW/Wu4C1NMQFfiwiCljpByKJzJTKPBrjrL6tYaUrMn/0RmZtcje1yht/4z+yiD/fyWGv4HvBw0YFtwv/ijH4uepJn28F8Zyo7lP/YcxUrNVz6C34ly2Zn8jKIaUc4y3OU7fV+XQAAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Joseph_Ducreux_%28French%29_-_Self-Portrait%2C_Yawning_-_Google_Art_Project.jpg/1920px-Joseph_Ducreux_%28French%29_-_Self-Portrait%2C_Yawning_-_Google_Art_Project.jpg",
-  "w": 1384
+  "w": 1276,
+  "h": 1784,
+  "color": "#8d8677",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "petrov-still": {
   "color": "#ad8773",
@@ -2403,12 +2393,11 @@
   "w": 1400
  },
  "serov-chaliapin": {
-  "color": "#857761",
+  "w": 1043,
   "h": 1800,
-  "id": "serov-chaliapin",
-  "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBQCdASoUABwAPt1ip02opaOiMBgIARAbiWMAwoAPHL/SyuzN7dwayGYN+K8P/hrO4AD+gyzW9F2X7+uDtZBQopiei1LGK9CYdV2TlK4tv51pEXZOWcvDlCzv7g1lUSvf1PrebP6Sjti8YpZbq19Tyik7mFbjRsEt/SAv1Gy1b8eUe3ot2CqhTWl0fC5/8tcSSelGYlKPrAAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Portrait_of_Shalyapin_by_Serov_1905_%28frame%29.jpg/1920px-Portrait_of_Shalyapin_by_Serov_1905_%28frame%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1286
+  "color": "#847b62",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "serov-europa": {
   "color": "#6d6d7a",
@@ -2826,12 +2815,11 @@
   "w": 1426
  },
  "van-dyck-self": {
-  "color": "#52433f",
+  "w": 1505,
   "h": 1800,
-  "id": "van-dyck-self",
-  "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAAAQBQCdASoZABwAPt1gqk8opSOiKAqpEBuJQBOkKYArSfUSoZiAzmDAi7YBTp6P4tQgAP58hK0J/oEn2qNR0TEewbACgpfXBTbV54El9gHbaLxujKsYuIlnP2wHdD6hv5qu824rm9hm62HraETMErI1hQ6cbPbtZB4BfYHEYFOJUvd6k5JdKLfetx00uLvMhzQCZo/M2RwkL96n/KeL49AtEpceMz4+n3hpwHve+kxf39f5pQAJJYbV85Jef7yyEiVuQpSGgSKvAAAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Self-portrait_-_Anthony_Van_Dyck_%281621-1627%29.jpg/1920px-Self-portrait_-_Anthony_Van_Dyck_%281621-1627%29.jpg",
-  "w": 1583
+  "color": "#242023",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "van-eyck-arnolfini": {
   "color": "#3b331f",
@@ -5443,6 +5431,13 @@
   "w": 1800,
   "h": 1353,
   "color": "#7d7667",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "repin-fresh-wind": {
+  "w": 1800,
+  "h": 1025,
+  "color": "#8daab6",
   "source": "Wikimedia Commons",
   "lqip": ""
  }
