@@ -3416,5 +3416,117 @@
   "color": "#514941",
   "source": "Wikimedia Commons",
   "lqip": ""
+ },
+ "goya-second-may": {
+  "w": 1800,
+  "h": 1392,
+  "color": "#685842",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "velazquez-spinners": {
+  "w": 1800,
+  "h": 1242,
+  "color": "#554a3d",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "velazquez-vulcan": {
+  "w": 1800,
+  "h": 1398,
+  "color": "#504429",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "weyden-descent": {
+  "w": 1800,
+  "h": 1396,
+  "color": "#362e21",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "bruegel-triumph-death": {
+  "w": 1800,
+  "h": 1381,
+  "color": "#7f684d",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "elgreco-knight": {
+  "w": 1420,
+  "h": 1800,
+  "color": "#484437",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "elgreco-trinity": {
+  "w": 1038,
+  "h": 1800,
+  "color": "#82785e",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "elgreco-shepherds": {
+  "w": 1010,
+  "h": 1800,
+  "color": "#4c3e36",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "titian-charles-v": {
+  "w": 992,
+  "h": 1800,
+  "color": "#463a2a",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "titian-venus-adonis": {
+  "w": 1800,
+  "h": 1625,
+  "color": "#685b4e",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "titian-danae": {
+  "w": 1800,
+  "h": 1257,
+  "color": "#695447",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "tintoretto-washing": {
+  "w": 1800,
+  "h": 699,
+  "color": "#625d55",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "rembrandt-artemisia": {
+  "w": 1800,
+  "h": 1674,
+  "color": "#2b2316",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "caravaggio-david-goliath": {
+  "w": 1596,
+  "h": 1800,
+  "color": "#353426",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "fra-angelico-annunciation": {
+  "w": 1800,
+  "h": 1440,
+  "color": "#816f5d",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "rubens-adoration-prado": {
+  "w": 1800,
+  "h": 1257,
+  "color": "#42392c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  }
 }
