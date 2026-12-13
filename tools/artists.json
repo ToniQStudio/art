@@ -1754,5 +1754,93 @@
     "portrait": "gugg-28-dining-room-in-the-country",
     "note": "Тихие интерьеры, цвет и свет домашней жизни.",
     "hidden": true
+  },
+  {
+    "id": "shevandronova",
+    "name": "Ирина Шевандронова",
+    "original": "Irina Shevandronova",
+    "years": "1928–1993",
+    "country": "russia",
+    "era": "modern",
+    "portrait": "shevandronova-street",
+    "note": "Детская тема и социальная острота в советской живописи.",
+    "hidden": true
+  },
+  {
+    "id": "plastov",
+    "name": "Аркадий Пластов",
+    "original": "Arkady Plastov",
+    "years": "1893–1972",
+    "country": "russia",
+    "era": "realism",
+    "portrait": "plastov-spring",
+    "note": "Деревенская Россия, свет и полнота жизни.",
+    "hidden": true
+  },
+  {
+    "id": "korin",
+    "name": "Павел Корин",
+    "original": "Pavel Korin",
+    "years": "1892–1967",
+    "country": "russia",
+    "era": "realism",
+    "portrait": "korin-zhukov",
+    "note": "Портрет, монументальность и русская традиция.",
+    "hidden": true
+  },
+  {
+    "id": "pimenov",
+    "name": "Юрий Пименов",
+    "original": "Yuri Pimenov",
+    "years": "1903–1977",
+    "country": "russia",
+    "era": "realism",
+    "portrait": "pimenov-newmoscow",
+    "note": "Город, движение и свет новой Москвы.",
+    "hidden": true
+  },
+  {
+    "id": "grigoriev",
+    "name": "Сергей Григорьев",
+    "original": "Sergei Grigoriev",
+    "years": "1910–1988",
+    "country": "russia",
+    "era": "realism",
+    "portrait": "grigoriev-goalkeeper",
+    "note": "Советская жанровая картина о детстве и игре.",
+    "hidden": true
+  },
+  {
+    "id": "neprintsev",
+    "name": "Юрий Непринцев",
+    "original": "Yuri Neprintsev",
+    "years": "1909–1996",
+    "country": "russia",
+    "era": "realism",
+    "portrait": "neprintsev-rest",
+    "note": "Война, товарищество и передышка между боями.",
+    "hidden": true
+  },
+  {
+    "id": "yaroshenko",
+    "name": "Николай Ярошенко",
+    "original": "Nikolai Yaroshenko",
+    "years": "1846–1898",
+    "country": "russia",
+    "era": "realism",
+    "portrait": "yaroshenko-everywhere",
+    "note": "Передвижник: социальная правда и человеческое достоинство.",
+    "hidden": true
+  },
+  {
+    "id": "moller",
+    "name": "Фёдор Моллер",
+    "original": "Fyodor Moller",
+    "years": "1812–1874",
+    "country": "russia",
+    "era": "romanticism",
+    "portrait": "moller-gogol",
+    "note": "Академический портрет и романтическая традиция.",
+    "hidden": true
   }
 ]
