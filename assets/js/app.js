@@ -36,7 +36,7 @@
   function gallery() {
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     const sections = D.eras.map((era) => {
-      const artists = D.artists.filter((a) => a.era === era.id);
+      const artists = D.artists.filter((a) => a.era === era.id && !a.hidden);
       if (!artists.length) return '';
       return `
         <section class="era" aria-labelledby="era-${era.id}">
@@ -73,7 +73,7 @@
   function artistPage(id) {
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     const artist = ARTIST.get(id);
-    if (!artist) { gallery(); return; }
+    if (!artist || artist.hidden) { gallery(); return; }
     const works = WORKS.get(id) || [];
     main.innerHTML = `
       <section class="artist-page">

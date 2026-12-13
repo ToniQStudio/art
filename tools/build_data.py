@@ -221,6 +221,7 @@ def main() -> None:
             ),
             "portraitId": a.get("portrait") or works[0]["id"],
             "color": portrait_img.get("color", "#141210") if portrait_img else "#141210",
+            "hidden": bool(a.get("hidden", False)),
             "works": [w["id"] for w in works],
         })
 
@@ -238,6 +239,8 @@ def main() -> None:
             "works": [wid for wid in museum.get("works", []) if wid in painting_by_id],
         })
 
+    visible_artists = [a for a in out_artists if not a.get("hidden")]
+
     data = {
         "eras": eras,
         "artists": out_artists,
@@ -245,7 +248,7 @@ def main() -> None:
         "museums": out_museums,
         "intro": [{"src": f"assets/img/intro/{i['id']}.webp", "title": i["title"]} for i in intro],
         "meta": {
-            "artists": len(out_artists),
+            "artists": len(visible_artists),
             "paintings": len(out_paintings),
             "eras": len(eras),
             "audio": sum(1 for p in out_paintings if p["audio"]),
