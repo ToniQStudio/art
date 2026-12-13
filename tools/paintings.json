@@ -6348,5 +6348,245 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "matisse-dance-moma",
+    "artist": "matisse",
+    "title": "Танец (первая версия)",
+    "year": "1909",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "warhol-gold-marilyn",
+    "artist": "warhol",
+    "title": "Золотая Мэрилин Монро",
+    "year": "1962",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "rousseau-sleeping-gypsy",
+    "artist": "rousseau",
+    "title": "Спящая цыганка",
+    "year": "1897",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "wyeth-christina",
+    "artist": "wyeth",
+    "title": "Мир Кристины",
+    "year": "1948",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "monet-lilies-triptych",
+    "artist": "monet",
+    "title": "Водяные лилии (триптих)",
+    "year": "1920",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "lichtenstein-drowning",
+    "artist": "lichtenstein",
+    "title": "Утопленница",
+    "year": "1963",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "johns-flag",
+    "artist": "johns",
+    "title": "Флаг",
+    "year": "1954–1955",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "matisse-redstudio",
+    "artist": "matisse",
+    "title": "Красная мастерская",
+    "year": "1911",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "mondrian-broadway",
+    "artist": "mondrian",
+    "title": "Бродвей Буги-Вуги",
+    "year": "1942–1943",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "pollock-number1a",
+    "artist": "pollock",
+    "title": "Номер 1A, 1948",
+    "year": "1948",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-false-mirror",
+    "artist": "magritte",
+    "title": "Ложные зеркала",
+    "year": "1928",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-lovers",
+    "artist": "magritte",
+    "title": "Любовники",
+    "year": "1928",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "chagall-village",
+    "artist": "chagall",
+    "title": "Я и деревня",
+    "year": "1911",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kahlo-cropped",
+    "artist": "kahlo",
+    "title": "Автопортрет с остриженными волосами",
+    "year": "1940",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "rousseau-dream",
+    "artist": "rousseau",
+    "title": "Сон",
+    "year": "1910",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "cezanne-bather",
+    "artist": "cezanne",
+    "title": "Купальщик",
+    "year": "1885",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "newman-vir",
+    "artist": "newman",
+    "title": "Vir Heroicus Sublimis",
+    "year": "1950–1951",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "picasso-girl-mirror",
+    "artist": "picasso",
+    "title": "Девушка перед зеркалом",
+    "year": "1932",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "hopper-gas",
+    "artist": "hopper",
+    "title": "Бензиновая заправка",
+    "year": "1940",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "hopper-house",
+    "artist": "hopper",
+    "title": "Дом у железной дороги",
+    "year": "1925",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vangogh-olive",
+    "artist": "van-gogh",
+    "title": "Оливковые деревья",
+    "year": "1889",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "klimt-hope2",
+    "artist": "klimt",
+    "title": "Надежда II",
+    "year": "1907–1908",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "kirchner-berlin",
+    "artist": "kirchner",
+    "title": "Улица, Берлин",
+    "year": "1913",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "pollock-one31",
+    "artist": "pollock",
+    "title": "Один: Номер 31, 1950",
+    "year": "1950",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]

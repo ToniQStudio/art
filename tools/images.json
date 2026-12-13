@@ -1476,12 +1476,11 @@
   "w": 1441
  },
  "malevich-white": {
-  "color": "#d7d2c1",
+  "w": 1800,
   "h": 1800,
-  "id": "malevich-white",
-  "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAwCdASocABwAPt1mq1ErpSOiqAgBcBuJZwC7M1XCNPStE6wAAP7u+PI5GNjtAau3yuMRC5HFTzo7NStThbBjcmOZAAAA",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/White_on_White_%28Malevich%2C_1918%29.png?width=1800",
-  "w": 1800
+  "color": "#d8d3c3",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
  },
  "manet-dejeuner": {
   "color": "#43412e",
@@ -1905,11 +1904,11 @@
   "w": 1208
  },
  "picasso-three-musicians": {
-  "color": "#43362e",
-  "h": 1620,
-  "lqip": "",
-  "source": "Wikimedia Commons",
-  "w": 1800
+  "w": 1350,
+  "h": 1800,
+  "color": "#806f60",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
  },
  "picasso-vollard": {
   "color": "#666059",
@@ -4786,6 +4785,174 @@
   "h": 1625,
   "color": "#4f402a",
   "source": "Wikimedia Commons / National Gallery",
+  "lqip": ""
+ },
+ "matisse-dance-moma": {
+  "w": 1800,
+  "h": 1208,
+  "color": "#6b6b78",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "warhol-gold-marilyn": {
+  "w": 246,
+  "h": 360,
+  "color": "#997a54",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "rousseau-sleeping-gypsy": {
+  "w": 1800,
+  "h": 1150,
+  "color": "#546869",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "wyeth-christina": {
+  "w": 395,
+  "h": 265,
+  "color": "#7f785a",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-lilies-triptych": {
+  "w": 1800,
+  "h": 1028,
+  "color": "#908176",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "lichtenstein-drowning": {
+  "w": 314,
+  "h": 318,
+  "color": "#7a747d",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "johns-flag": {
+  "w": 377,
+  "h": 264,
+  "color": "#a28179",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "matisse-redstudio": {
+  "w": 1744,
+  "h": 1440,
+  "color": "#935340",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "mondrian-broadway": {
+  "w": 1797,
+  "h": 1800,
+  "color": "#dbceaa",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "pollock-number1a": {
+  "w": 1170,
+  "h": 767,
+  "color": "#94897b",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "magritte-false-mirror": {
+  "w": 1800,
+  "h": 1211,
+  "color": "#585b56",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "magritte-lovers": {
+  "w": 1800,
+  "h": 1324,
+  "color": "#504a47",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "chagall-village": {
+  "w": 1414,
+  "h": 1800,
+  "color": "#7a7981",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "kahlo-cropped": {
+  "w": 1393,
+  "h": 1800,
+  "color": "#7b684b",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "rousseau-dream": {
+  "w": 1800,
+  "h": 1225,
+  "color": "#2c372d",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "cezanne-bather": {
+  "w": 1365,
+  "h": 1800,
+  "color": "#757d7a",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "newman-vir": {
+  "w": 450,
+  "h": 202,
+  "color": "#bc332e",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "picasso-girl-mirror": {
+  "w": 282,
+  "h": 352,
+  "color": "#6d645d",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "hopper-gas": {
+  "w": 1800,
+  "h": 1168,
+  "color": "#7c6f5d",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "hopper-house": {
+  "w": 1800,
+  "h": 1490,
+  "color": "#6f8387",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "vangogh-olive": {
+  "w": 1800,
+  "h": 1432,
+  "color": "#57716a",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "klimt-hope2": {
+  "w": 1775,
+  "h": 1800,
+  "color": "#715b2c",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "kirchner-berlin": {
+  "w": 1329,
+  "h": 1800,
+  "color": "#625756",
+  "source": "MoMA / Wikimedia Commons",
+  "lqip": ""
+ },
+ "pollock-one31": {
+  "w": 1800,
+  "h": 1257,
+  "color": "#9e9583",
+  "source": "MoMA / Wikimedia Commons",
   "lqip": ""
  }
 }

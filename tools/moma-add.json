@@ -1,0 +1,373 @@
+{
+  "artists": [
+    {
+      "id": "hopper",
+      "name": "Эдвард Хоппер",
+      "original": "Edward Hopper",
+      "years": "1882–1967",
+      "country": "usa",
+      "era": "modern",
+      "portrait": "hopper-gas",
+      "note": "Одиночество в американском свете.",
+      "bio": "Эдвард Хоппер родился в Нью-Йорке в 1882 году и стал одним из главных американских реалистов XX века. Он писал пустые улицы, придорожные кафе и дома, где тишина важнее действия. Умер в Нью-Йорке в 1967 году."
+    },
+    {
+      "id": "newman",
+      "name": "Барнетт Ньюман",
+      "original": "Barnett Newman",
+      "years": "1905–1970",
+      "country": "usa",
+      "era": "contemporary",
+      "portrait": "newman-vir",
+      "note": "Цветовое поле как пространство для взгляда.",
+      "bio": "Барнетт Ньюман родился в Нью-Йорке в 1905 году и стал одним из ключевых художников абстрактного экспрессионизма. Его большие цветовые поля с вертикальными «молниями» обращаются к зрителю напрямую. Умер в Нью-Йорке в 1970 году."
+    },
+    {
+      "id": "lichtenstein",
+      "name": "Рой Лихтенштейн",
+      "original": "Roy Lichtenstein",
+      "years": "1923–1997",
+      "country": "usa",
+      "era": "contemporary",
+      "portrait": "lichtenstein-drowning",
+      "note": "Комикс как живопись и ирония массовой культуры.",
+      "bio": "Рой Лихтенштейн родился в Нью-Йорке в 1923 году и стал одним из главных представителей поп-арта. Он увеличивал кадры комиксов, превращая точки и контуры в живописную систему. Умер в Нью-Йорке в 1997 году."
+    },
+    {
+      "id": "johns",
+      "name": "Джаспер Джонс",
+      "original": "Jasper Johns",
+      "years": "1930",
+      "country": "usa",
+      "era": "contemporary",
+      "portrait": "johns-flag",
+      "note": "Знак, вещь и живопись на границе.",
+      "bio": "Джаспер Джонс родился в Огасте, штат Джорджия, в 1930 году. Он писал флаги, мишени и цифры, заставляя привычные знаки стать предметом живописи."
+    },
+    {
+      "id": "kirchner",
+      "name": "Эрнст Людвиг Кирхнер",
+      "original": "Ernst Ludwig Kirchner",
+      "years": "1880–1938",
+      "country": "germany",
+      "era": "modern",
+      "portrait": "kirchner-berlin",
+      "note": "Городской ритм и тревожный цвет экспрессионизма.",
+      "bio": "Эрнст Людвиг Кирхнер родился в Ашаффенбурге в 1880 году и стал одним из основателей группы «Мост». Он писал берлинские улицы резкими, угловатыми формами. Умер в Давосе в 1938 году."
+    },
+    {
+      "id": "wyeth",
+      "name": "Эндрю Уайет",
+      "original": "Andrew Wyeth",
+      "years": "1917–2009",
+      "country": "usa",
+      "era": "realism",
+      "portrait": "wyeth-christina",
+      "note": "Тихий американский реализм и одиночество."
+    },
+    {
+      "id": "mondrian",
+      "name": "Пит Мондриан",
+      "original": "Piet Mondrian",
+      "years": "1872–1944",
+      "country": "netherlands",
+      "era": "modern",
+      "portrait": "mondrian-broadway",
+      "note": "Сетка, цвет и равновесие."
+    }
+  ],
+  "works": [
+    {
+      "id": "matisse-dance-moma",
+      "artist": "matisse",
+      "title": "Танец (первая версия)",
+      "year": "1909",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "warhol-gold-marilyn",
+      "artist": "warhol",
+      "title": "Золотая Мэрилин Монро",
+      "year": "1962",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "id": "rousseau-sleeping-gypsy",
+      "artist": "rousseau",
+      "title": "Спящая цыганка",
+      "year": "1897",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "wyeth-christina",
+      "artist": "wyeth",
+      "title": "Мир Кристины",
+      "year": "1948",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "monet-lilies-triptych",
+      "artist": "monet",
+      "title": "Водяные лилии (триптих)",
+      "year": "1920",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "lichtenstein-drowning",
+      "artist": "lichtenstein",
+      "title": "Утопленница",
+      "year": "1963",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "id": "johns-flag",
+      "artist": "johns",
+      "title": "Флаг",
+      "year": "1954–1955",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "matisse-redstudio",
+      "artist": "matisse",
+      "title": "Красная мастерская",
+      "year": "1911",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "picasso-three-musicians",
+      "artist": "picasso",
+      "title": "Три музыканта",
+      "year": "1921",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "mondrian-broadway",
+      "artist": "mondrian",
+      "title": "Бродвей Буги-Вуги",
+      "year": "1942–1943",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "pollock-number1a",
+      "artist": "pollock",
+      "title": "Номер 1A, 1948",
+      "year": "1948",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "magritte-false-mirror",
+      "artist": "magritte",
+      "title": "Ложные зеркала",
+      "year": "1928",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "magritte-lovers",
+      "artist": "magritte",
+      "title": "Любовники",
+      "year": "1928",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "chagall-village",
+      "artist": "chagall",
+      "title": "Я и деревня",
+      "year": "1911",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kahlo-cropped",
+      "artist": "kahlo",
+      "title": "Автопортрет с остриженными волосами",
+      "year": "1940",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "id": "rousseau-dream",
+      "artist": "rousseau",
+      "title": "Сон",
+      "year": "1910",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "cezanne-bather",
+      "artist": "cezanne",
+      "title": "Купальщик",
+      "year": "1885",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "id": "newman-vir",
+      "artist": "newman",
+      "title": "Vir Heroicus Sublimis",
+      "year": "1950–1951",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "malevich-white",
+      "artist": "malevich",
+      "title": "Супрематическая композиция: Белое на белом",
+      "year": "1918",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "picasso-girl-mirror",
+      "artist": "picasso",
+      "title": "Девушка перед зеркалом",
+      "year": "1932",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "id": "hopper-gas",
+      "artist": "hopper",
+      "title": "Бензиновая заправка",
+      "year": "1940",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "hopper-house",
+      "artist": "hopper",
+      "title": "Дом у железной дороги",
+      "year": "1925",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "vangogh-olive",
+      "artist": "van-gogh",
+      "title": "Оливковые деревья",
+      "year": "1889",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "klimt-hope2",
+      "artist": "klimt",
+      "title": "Надежда II",
+      "year": "1907–1908",
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "id": "kirchner-berlin",
+      "artist": "kirchner",
+      "title": "Улица, Берлин",
+      "year": "1913",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "pollock-one31",
+      "artist": "pollock",
+      "title": "Один: Номер 31, 1950",
+      "year": "1950",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "moma_works": [
+    "vangogh-starry",
+    "dali-persistence",
+    "picasso-demoiselles",
+    "matisse-dance-moma",
+    "warhol-soup",
+    "rousseau-sleeping-gypsy",
+    "warhol-gold-marilyn",
+    "wyeth-christina",
+    "monet-lilies-triptych",
+    "lichtenstein-drowning",
+    "johns-flag",
+    "matisse-redstudio",
+    "picasso-three-musicians",
+    "mondrian-broadway",
+    "pollock-number1a",
+    "magritte-false-mirror",
+    "magritte-lovers",
+    "chagall-village",
+    "kahlo-cropped",
+    "rousseau-dream",
+    "cezanne-bather",
+    "newman-vir",
+    "malevich-white",
+    "picasso-girl-mirror",
+    "hopper-gas",
+    "hopper-house",
+    "vangogh-olive",
+    "klimt-hope2",
+    "kirchner-berlin",
+    "pollock-one31"
+  ]
+}
