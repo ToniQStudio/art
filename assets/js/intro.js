@@ -112,6 +112,7 @@
     mosaic.querySelectorAll('.tile--flying').forEach((tile) => {
       tile.classList.remove('tile--flying');
     });
+    mosaic.querySelectorAll('.tile-hole').forEach((hole) => hole.remove());
   }
 
   function scheduleShuffle(delay = 4600) {
@@ -120,7 +121,18 @@
     shuffleTimer = window.setTimeout(shuffleTiles, delay);
   }
 
-  function flyTile(tile, dx, dy) {
+  function makeHole(x, y, width, height) {
+    const hole = document.createElement('div');
+    hole.className = 'tile-hole';
+    hole.style.left = `${x}px`;
+    hole.style.top = `${y}px`;
+    hole.style.width = `${width}px`;
+    hole.style.height = `${height}px`;
+    mosaic.appendChild(hole);
+    return hole;
+  }
+
+  function flyTile(tile, dx, dy, hole) {
     tile.classList.add('tile--flying');
     const tilt = (Math.random() * 8 - 4).toFixed(1);
     const lift = 18 + Math.random() * 22;
@@ -139,6 +151,7 @@
       flights.delete(anim);
       tile.classList.remove('tile--flying');
       anim.cancel();
+      if (hole && hole.isConnected) hole.remove();
     };
   }
 
@@ -167,12 +180,18 @@
       const bx = parseFloat(b.style.left);
       const by = parseFloat(b.style.top);
       if (![ax, ay, bx, by].every(Number.isFinite)) continue;
+      const aw = parseFloat(a.style.width) || 0;
+      const ah = parseFloat(a.style.height) || 0;
+      const bw = parseFloat(b.style.width) || 0;
+      const bh = parseFloat(b.style.height) || 0;
+      const holeA = makeHole(ax, ay, aw, ah);
+      const holeB = makeHole(bx, by, bw, bh);
       a.style.left = `${bx}px`;
       a.style.top = `${by}px`;
       b.style.left = `${ax}px`;
       b.style.top = `${ay}px`;
-      flyTile(a, ax - bx, ay - by);
-      flyTile(b, bx - ax, by - ay);
+      flyTile(a, ax - bx, ay - by, holeB);
+      flyTile(b, bx - ax, by - ay, holeA);
     }
     scheduleShuffle(4400 + Math.random() * 1800);
   }
