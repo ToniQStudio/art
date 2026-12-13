@@ -50,7 +50,20 @@ window.Ambient = (function () {
     },
   };
 
+  const CHARACTER = {
+    gallery: { wave: 'sine', over: 'triangle', filter: 900, lead: null, leadEvery: 0, leadGain: 0, pulse: 0 },
+    romantic: { wave: 'triangle', over: 'sine', filter: 1500, lead: [293.66, 349.23, 440.0, 523.25, 440.0, 349.23], leadEvery: 4.0, leadGain: 0.03, pulse: 0 },
+    military: { wave: 'sawtooth', over: 'square', filter: 380, lead: [146.83, 164.81, 220.0, 196.0], leadEvery: 7.5, leadGain: 0.012, pulse: 1.55 },
+    tragic: { wave: 'sawtooth', over: 'sine', filter: 300, lead: [146.83, 155.56, 146.83, 130.81], leadEvery: 7.0, leadGain: 0.018, pulse: 0 },
+    sacred: { wave: 'sine', over: 'triangle', filter: 1200, lead: [261.63, 329.63, 392.0, 523.25], leadEvery: 5.2, leadGain: 0.02, pulse: 0 },
+    landscape: { wave: 'sine', over: 'triangle', filter: 1700, lead: [440.0, 523.25, 587.33, 783.99, 659.25], leadEvery: 3.6, leadGain: 0.018, pulse: 0 },
+    still: { wave: 'triangle', over: 'sine', filter: 1300, lead: [349.23, 440.0, 523.25], leadEvery: 5.5, leadGain: 0.022, pulse: 0 },
+    modern: { wave: 'square', over: 'sawtooth', filter: 1100, lead: [233.08, 311.13, 392.0, 466.16], leadEvery: 2.4, leadGain: 0.014, pulse: 1.15 },
+    portrait: { wave: 'triangle', over: 'sine', filter: 1400, lead: [293.66, 349.23, 440.0, 392.0], leadEvery: 4.6, leadGain: 0.02, pulse: 0 },
+  };
+
   let scene = SCENES.gallery;
+  let sceneName = 'gallery';
 
   let ctx = null;
   let master = null;
@@ -62,6 +75,11 @@ window.Ambient = (function () {
   let chordIndex = 0;
   let chordTimer = 0;
   let bellTimer = 0;
+  let leadTimer = 0;
+  let pulseTimer = 0;
+  let leadIndex = 0;
+
+  function traits() { return CHARACTER[sceneName] || CHARACTER.gallery; }
 
   function makeImpulse(seconds, decay) {
     const rate = ctx.sampleRate;
@@ -116,7 +134,7 @@ window.Ambient = (function () {
     osc.frequency.value = freq;
     osc.detune.value = (Math.random() - 0.5) * 7;
     filter.type = 'lowpass';
-    filter.frequency.value = 900 + Math.random() * 500;
+    filter.frequency.value = traits().filter + Math.random() * 420;
     filter.Q.value = 0.4;
 
     const peak = gainValue;
@@ -159,10 +177,10 @@ window.Ambient = (function () {
     const notes = scene.chords[chordIndex % scene.chords.length];
     chordIndex += 1;
     notes.forEach((freq, i) => {
-      voice(freq, at, scene.chordLen, i === 0 ? 0.032 : 0.022, (i % 2 ? 0.35 : -0.35), 'sine');
-      voice(freq * 2, at, scene.chordLen, 0.008, (i % 2 ? -0.3 : 0.3), 'triangle');
+      voice(freq, at, scene.chordLen, i === 0 ? 0.032 : 0.022, (i % 2 ? 0.35 : -0.35), traits().wave);
+      voice(freq * 2, at, scene.chordLen, 0.008, (i % 2 ? -0.3 : 0.3), traits().over);
     });
-    if (notes[0]) voice(notes[0] / 2, at, scene.chordLen, 0.022, 0, 'sine');
+    if (notes[0]) voice(notes[0] / 2, at, scene.chordLen, 0.022, 0, traits().wave);
   }
 
   function bell() {
@@ -204,6 +222,80 @@ window.Ambient = (function () {
     scheduleBell();
   }
 
+  function pluck(freq, at, duration, gainValue, panValue, type) {
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    const filter = ctx.createBiquadFilter();
+    const panner = ctx.createStereoPanner ? ctx.createStereoPanner() : null;
+    osc.type = type;
+    osc.frequency.value = freq;
+    filter.type = 'lowpass';
+    filter.frequency.value = traits().filter * 1.7;
+    filter.Q.value = 0.7;
+    gain.gain.setValueAtTime(0.0001, at);
+    gain.gain.linearRampToValueAtTime(gainValue, at + 0.015);
+    gain.gain.exponentialRampToValueAtTime(0.0001, at + duration);
+    osc.connect(filter);
+    filter.connect(gain);
+    if (panner) {
+      panner.pan.value = panValue;
+      gain.connect(panner);
+      panner.connect(dry);
+      panner.connect(convolverSend());
+    } else {
+      gain.connect(dry);
+      gain.connect(convolverSend());
+    }
+    osc.start(at);
+    osc.stop(at + duration + 0.1);
+  }
+
+  function lead() {
+    if (!ctx || !enabled) return;
+    const t = traits();
+    if (!t.lead || !t.lead.length) return;
+    const at = ctx.currentTime + 0.04;
+    const freq = t.lead[leadIndex % t.lead.length];
+    leadIndex += 1;
+    pluck(freq, at, 2.4, t.leadGain, (leadIndex % 2 ? 0.3 : -0.3), t.wave);
+    scheduleLead();
+  }
+
+  function scheduleLead() {
+    clearTimeout(leadTimer);
+    if (!enabled) return;
+    const t = traits();
+    if (!t.leadEvery) return;
+    leadTimer = window.setTimeout(lead, t.leadEvery * 1000 + Math.random() * 700);
+  }
+
+  function pulse() {
+    if (!ctx || !enabled) return;
+    const t = traits();
+    if (!t.pulse) return;
+    const at = ctx.currentTime + 0.02;
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(58, at);
+    osc.frequency.exponentialRampToValueAtTime(38, at + 0.22);
+    gain.gain.setValueAtTime(0.0001, at);
+    gain.gain.linearRampToValueAtTime(0.07, at + 0.015);
+    gain.gain.exponentialRampToValueAtTime(0.0001, at + 0.34);
+    osc.connect(gain);
+    gain.connect(dry);
+    osc.start(at);
+    osc.stop(at + 0.36);
+    pulseTimer = window.setTimeout(pulse, t.pulse * 1000);
+  }
+
+  function schedulePulse() {
+    clearTimeout(pulseTimer);
+    if (!enabled) return;
+    if (!traits().pulse) return;
+    pulseTimer = window.setTimeout(pulse, 300);
+  }
+
   function scheduleBell() {
     clearTimeout(bellTimer);
     if (!enabled) return;
@@ -228,6 +320,8 @@ window.Ambient = (function () {
       chord();
       chordTimer = window.setInterval(chord, scene.chordLen * 1000 - 2600);
       scheduleBell();
+      scheduleLead();
+      schedulePulse();
     }
     applyGain(4.5);
   }
@@ -236,13 +330,19 @@ window.Ambient = (function () {
     const next = SCENES[name] || SCENES.gallery;
     if (next === scene) return;
     scene = next;
+    sceneName = name in SCENES ? name : 'gallery';
     if (!enabled || !started) return;
     clearInterval(chordTimer);
     clearTimeout(bellTimer);
+    clearTimeout(leadTimer);
+    clearTimeout(pulseTimer);
     chordIndex = 0;
+    leadIndex = 0;
     chord();
     chordTimer = window.setInterval(chord, scene.chordLen * 1000 - 2600);
     scheduleBell();
+    scheduleLead();
+    schedulePulse();
     applyGain(1.4);
   }
 
@@ -255,6 +355,8 @@ window.Ambient = (function () {
       applyGain(1.2);
       clearInterval(chordTimer);
       clearTimeout(bellTimer);
+      clearTimeout(leadTimer);
+      clearTimeout(pulseTimer);
       chordTimer = 0;
       started = false;
       window.setTimeout(() => {
@@ -275,5 +377,6 @@ window.Ambient = (function () {
     duck,
     get enabled() { return enabled; },
     get ready() { return Boolean(ctx); },
+    get mood() { return sceneName; },
   };
 })();

@@ -35,6 +35,7 @@
 
   function gallery() {
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
+    if (window.Ambient) window.Ambient.setMood('gallery');
     const sections = D.eras.map((era) => {
       const artists = D.artists.filter((a) => a.era === era.id && !a.hidden);
       if (!artists.length) return '';
@@ -72,6 +73,7 @@
 
   function artistPage(id) {
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
+    if (window.Ambient) window.Ambient.setMood('gallery');
     const artist = ARTIST.get(id);
     if (!artist || artist.hidden) { gallery(); return; }
     const works = WORKS.get(id) || [];
@@ -105,6 +107,7 @@
 
   function museumsPage() {
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
+    if (window.Ambient) window.Ambient.setMood('gallery');
     const museums = D.museums || [];
     main.innerHTML = `
       <section class="museums">
@@ -131,6 +134,7 @@
 
   function museumPage(id) {
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
+    if (window.Ambient) window.Ambient.setMood('gallery');
     const museum = MUSEUM.get(id);
     if (!museum) { museumsPage(); return; }
     const works = (museum.works || []).map((wid) => PAINTING.get(wid)).filter(Boolean);
@@ -184,10 +188,27 @@
     return list;
   }
 
+  const MOOD_OVERRIDES = {
+    'leonardo-mona': 'portrait',
+    'delacroix-liberty': 'military',
+    'gericault-raft': 'tragic',
+    'goya-third-may': 'military',
+    'goya-second-may': 'military',
+    'goya-saturn': 'tragic',
+    'picasso-demoiselles': 'modern',
+    'matisse-dance': 'romantic',
+    'klimt-kiss': 'romantic',
+    'warhol-marilyn': 'modern',
+    'vangogh-starry': 'landscape',
+    'munch-scream': 'tragic',
+  };
+
   function moodFor(p) {
-    const title = String(p.title || '').toLowerCase();
+    if (MOOD_OVERRIDES[p.id]) return MOOD_OVERRIDES[p.id];
     const artist = ARTIST.get(p.artist);
     const era = artist?.era || '';
+    const text = [p.title, p.about, p.fact, artist?.name].filter(Boolean).join(' ').toLowerCase();
+    const title = text;
     if (/(битв|сраж|батал|войн|воен|солдат|арми|полк|переход|ватерлоо|бородин|полтав|ганнибал|сдача|бред|революц|бунт|восстани|казн|расстрел|суворов|ермак|свобод)/.test(title)) return 'military';
     if (/(смерт|убий|оплак|распят|мучен|страдан|пьета|погреб|утоп|отруб|трагед|ад |страшн|апокалипс|избиен|гнев|самоубий|юдифь|олеферн|плот|медуз)/.test(title)) return 'tragic';
     if (/(мадонн|христ|бог|свят|апостол|троиц|благовещ|поклонен|икон|ангел|рай|грехопад|сотворен|воскрес|крещен|тайная вечеря|молен)/.test(title)) return 'sacred';
