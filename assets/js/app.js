@@ -8,6 +8,7 @@
   const ARTIST = new Map(D.artists.map((a) => [a.id, a]));
   const PAINTING = new Map(D.paintings.map((p) => [p.id, p]));
   const WORKS = new Map(D.artists.map((a) => [a.id, D.paintings.filter((p) => p.artist === a.id)]));
+  const MUSEUM = new Map((D.museums || []).map((m) => [m.id, m]));
   let paintingRO = null;
   let watchRO = null;
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -98,6 +99,78 @@
         </div>
       </section>`;
     document.title = `${artist.name} — art!`;
+  }
+
+  /* ---------- музеи ---------- */
+
+  function museumsPage() {
+    if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
+    const museums = D.museums || [];
+    main.innerHTML = `
+      <section class="museums">
+        <div class="wrap museums__head">
+          <p class="eyebrow">собрания мира</p>
+          <h1 class="museums__title">Музеи</h1>
+          <p class="museums__intro">Десять музеев, без которых трудно представить историю искусства. Начните с собрания — а внутри вас ждёт коллекция.</p>
+        </div>
+        <div class="wrap museum-grid">
+          ${museums.map((m, index) => `
+            <a class="museum-card" href="#/museum/${m.id}">
+              <div class="museum-card__media">
+                <img src="${m.cover}" alt="${esc(m.coverAlt)}" loading="lazy" decoding="async">
+                <span class="museum-card__index">${String(index + 1).padStart(2, '0')}</span>
+              </div>
+              <div class="museum-card__body">
+                <p class="museum-card__place">${esc(m.city)} · ${esc(m.country)}</p>
+                <h2 class="museum-card__name">${esc(m.name)}</h2>
+                <p class="museum-card__desc">${esc(m.description)}</p>
+                <span class="museum-card__link">Смотреть музей <span aria-hidden="true">→</span></span>
+              </div>
+            </a>`).join('')}
+        </div>
+      </section>`;
+    document.title = 'Музеи — art!';
+  }
+
+  function museumPage(id) {
+    if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
+    const museum = MUSEUM.get(id);
+    if (!museum) { museumsPage(); return; }
+    main.innerHTML = `
+      <section class="museum-page">
+        <div class="wrap">
+          <a class="museum-page__back" href="#/museums">← Все музеи</a>
+          <div class="museum-page__hero">
+            <figure class="museum-page__figure">
+              <img src="${museum.coverFull}" alt="${esc(museum.coverAlt)}" decoding="async" fetchpriority="high">
+              <figcaption>${esc(museum.coverAlt)}</figcaption>
+            </figure>
+            <div class="museum-page__copy">
+              <p class="eyebrow">${esc(museum.city)} · ${esc(museum.country)}</p>
+              <h1 class="museum-page__name">${esc(museum.name)}</h1>
+              <p class="museum-page__desc">${esc(museum.description)}</p>
+              <dl class="museum-page__meta">
+                <div><dt>Основан</dt><dd>${esc(museum.founded)}</dd></div>
+                <div><dt>Город</dt><dd>${esc(museum.city)}</dd></div>
+              </dl>
+            </div>
+          </div>
+          <section class="museum-page__collection">
+            <div class="museum-page__collection-head">
+              <div>
+                <p class="eyebrow">коллекция</p>
+                <h2>Лента картин</h2>
+              </div>
+              <span class="museum-page__soon">скоро</span>
+            </div>
+            <div class="museum-page__empty">
+              <p>Лента картин этого музея готовится. Пока можно вернуться к списку музеев или посмотреть художников.</p>
+              <a class="btn" href="#/">К художникам</a>
+            </div>
+          </section>
+        </div>
+      </section>`;
+    document.title = `${museum.name} — art!`;
   }
 
   /* ---------- картина ---------- */
@@ -262,11 +335,13 @@
     closeWatch(true);
     const raw = location.hash.replace(/^#\/?/, '');
     const [kind, id] = raw.split('/');
-    if ((kind === 'artist' || kind === 'painting') && !document.getElementById('intro').classList.contains('is-done')) {
+    if (['artist', 'painting', 'museums', 'museum'].includes(kind) && !document.getElementById('intro').classList.contains('is-done')) {
       if (window.Intro && window.Intro.skip) window.Intro.skip();
     }
     if (kind === 'artist') artistPage(id);
     else if (kind === 'painting') paintingPage(id);
+    else if (kind === 'museums') museumsPage();
+    else if (kind === 'museum') museumPage(id);
     else {
       gallery();
       if (restoreGallery(history.state)) {

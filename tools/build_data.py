@@ -109,6 +109,7 @@ def main() -> None:
     images = json.loads((TOOLS / "images.json").read_text())
     audio = json.loads((TOOLS / "audio.json").read_text())
     intro = json.loads((TOOLS / "intro.json").read_text())
+    museums = json.loads((TOOLS / "museums.json").read_text())
 
     artist_by_id = {a["id"]: a for a in artists}
     painting_by_id = {p["id"]: p for p in paintings}
@@ -223,10 +224,23 @@ def main() -> None:
             "works": [w["id"] for w in works],
         })
 
+    out_museums = []
+    for museum in museums:
+        cover = painting_by_id.get(museum.get("cover"))
+        if cover is None:
+            continue
+        out_museums.append({
+            **museum,
+            "cover": f"assets/img/thumb/{cover['id']}.webp",
+            "coverFull": f"assets/img/full/{cover['id']}.webp",
+            "coverAlt": cover["title"],
+        })
+
     data = {
         "eras": eras,
         "artists": out_artists,
         "paintings": out_paintings,
+        "museums": out_museums,
         "intro": [{"src": f"assets/img/intro/{i['id']}.webp", "title": i["title"]} for i in intro],
         "meta": {
             "artists": len(out_artists),

@@ -6,7 +6,7 @@
   const main = document.getElementById('main');
   const data = window.ART || { intro: [] };
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const deepLink = /^#\/(artist|painting)/.test(location.hash);
+  const deepLink = /^#\/(artist|painting|museums|museum)/.test(location.hash);
   let built = false;
   let entering = false;
   let shuffleTimer = 0;
@@ -184,7 +184,7 @@
     });
   }
 
-  function enter() {
+  function enter(route = '#/') {
     if (entering) return;
     entering = true;
     stopShuffle();
@@ -202,6 +202,7 @@
       intro.classList.add('is-done');
       intro.setAttribute('aria-hidden', 'true');
       document.dispatchEvent(new CustomEvent('art:enter', { detail: { sound: withSound } }));
+      if (route && location.hash !== route) location.hash = route;
       main.focus({ preventScroll: true });
     }, reduced ? 250 : 950);
   }
@@ -252,7 +253,10 @@
   }
 
   intro.addEventListener('click', (event) => {
-    if (event.target.closest('[data-enter]')) enter();
+    const choice = event.target.closest('[data-enter]');
+    if (!choice) return;
+    event.preventDefault();
+    enter(choice.dataset.target || '#/');
   });
 
   document.addEventListener('click', (event) => {

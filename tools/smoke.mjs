@@ -78,7 +78,7 @@ report.intro = await evaluate(`(() => ({
 }))()`);
 await shot('01-intro');
 
-await evaluate(`document.querySelector('[data-enter]').click()`);
+await evaluate(`document.querySelector('[data-enter][data-target="#/"]').click()`);
 await sleep(1400);
 report.gallery = await evaluate(`(() => ({
   introDone: document.getElementById('intro').classList.contains('is-done'),
@@ -160,6 +160,25 @@ await sleep(700);
 await shot('10-mobile-watch');
 await evaluate(`document.getElementById('watch').click()`);
 await sleep(400);
+
+await goto(`${BASE}/#/museums`, 1400);
+report.museums = await evaluate(`(() => ({
+  hash: location.hash,
+  cards: document.querySelectorAll('.museum-card').length,
+  title: document.querySelector('.museums__title')?.textContent,
+  first: document.querySelector('.museum-card')?.getAttribute('href')
+}))()`);
+await shot('11-museums');
+
+await evaluate(`document.querySelector('.museum-card').click()`);
+await sleep(900);
+report.museum = await evaluate(`(() => ({
+  hash: location.hash,
+  name: document.querySelector('.museum-page__name')?.textContent,
+  placeholder: document.querySelector('.museum-page__empty')?.textContent.trim().slice(0, 40),
+  cards: document.querySelectorAll('.museum-card').length
+}))()`);
+await shot('12-museum');
 
 report.errors = errors;
 await fs.writeFile(new URL('report.json', OUT), JSON.stringify(report, null, 2));
