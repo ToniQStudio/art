@@ -5848,5 +5848,275 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "rembrandt-jewish-bride",
+    "artist": "rembrandt",
+    "title": "Еврейская невеста",
+    "year": "1665–1669",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "vermeer-little-street",
+    "artist": "vermeer",
+    "title": "Маленькая улочка",
+    "year": "1657–1661",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vangogh-selfportrait-rijks",
+    "artist": "van-gogh",
+    "title": "Автопортрет",
+    "year": "1887",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "vermeer-woman-blue-letter",
+    "artist": "vermeer",
+    "title": "Женщина в голубом, читающая письмо",
+    "year": "1662–1665",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "vermeer-love-letter",
+    "artist": "vermeer",
+    "title": "Любовное письмо",
+    "year": "1669–1670",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "hals-merry-drinker",
+    "artist": "frans-hals",
+    "title": "Весёлый собутыльник",
+    "year": "1628–1630",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "hals-married-couple",
+    "artist": "frans-hals",
+    "title": "Портрет молодой пары",
+    "year": "1622",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "avercamp-winter",
+    "artist": "avercamp",
+    "title": "Зимний пейзаж с конькобежцами",
+    "year": "1608",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "asselijn-swan",
+    "artist": "asselijn",
+    "title": "Угрожающий лебедь",
+    "year": "1650",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "ruisdael-mill",
+    "artist": "ruisdael",
+    "title": "Ветряная мельница в Вейк-бей-Дюрстеде",
+    "year": "1670",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "geertgen-holy-family",
+    "artist": "geertgen",
+    "title": "Святая родня",
+    "year": "1490–1495",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rembrandt-paul",
+    "artist": "rembrandt",
+    "title": "Автопортрет в образе апостола Павла",
+    "year": "1661",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "rembrandt-jeremiah",
+    "artist": "rembrandt",
+    "title": "Иеремия, оплакивающий разрушение Иерусалима",
+    "year": "1630",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "steen-happy-family",
+    "artist": "jan-steen",
+    "title": "Весёлая семья",
+    "year": "1668",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "steen-st-nicholas",
+    "artist": "jan-steen",
+    "title": "День святого Николая",
+    "year": "1665–1668",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "pijneman-waterloo",
+    "artist": "pijneman",
+    "title": "Битва при Ватерлоо",
+    "year": "1824",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "floris-still-cheese",
+    "artist": "floris-van-dyck",
+    "title": "Натюрморт с сырами",
+    "year": "1615",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "ruysch-flowers",
+    "artist": "rachel-ruysch",
+    "title": "Натюрморт с цветами в стеклянной вазе",
+    "year": "1710",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "oudry-rhino",
+    "artist": "oudry",
+    "title": "Носорог Клара",
+    "year": "1749",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rembrandt-solmans",
+    "artist": "rembrandt",
+    "title": "Портрет Мартена Солманса",
+    "year": "1634",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "rembrandt-copit",
+    "artist": "rembrandt",
+    "title": "Портрет Опьен Коппит",
+    "year": "1634",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "dehooch-mother",
+    "artist": "de-hooch",
+    "title": "Материнская забота",
+    "year": "1658–1660",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "sanredam-church",
+    "artist": "sanredam",
+    "title": "Интерьер церкви Святого Одульфа в Ассенделфте",
+    "year": "1630s",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "hals-codde-meagre",
+    "artist": "frans-hals",
+    "title": "Тощая рота",
+    "year": "1633–1637",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rembrandt-stone-bridge",
+    "artist": "rembrandt",
+    "title": "Каменный мост",
+    "year": "1637",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "geertgen-adoration",
+    "artist": "geertgen",
+    "title": "Поклонение волхвов",
+    "year": "1490",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rembrandt-deyman",
+    "artist": "rembrandt",
+    "title": "Урок анатомии доктора Деймана",
+    "year": "1656",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]
