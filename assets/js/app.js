@@ -30,6 +30,7 @@
   const esc = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (c) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
   }[c]));
+  const norm = (value) => String(value == null ? '' : value).toLowerCase().replace(/ё/g, 'е').trim();
 
   /* ---------- галерея ---------- */
 
@@ -61,12 +62,82 @@
         </section>`;
     }).join('');
 
+    const savedQuery = history.state && history.state.gallerySearch ? history.state.gallerySearch : '';
     main.innerHTML = `
       <div class="gallery">
         <h1 class="visually-hidden">Галерея art!</h1>
+        <div class="wrap">
+          <div class="artist-search" role="search">
+            <label class="artist-search__label" for="artistSearch">Поиск по художникам и картинам</label>
+            <div class="artist-search__field">
+              <svg class="artist-search__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              <input class="artist-search__input" id="artistSearch" type="search" placeholder="Например, Рембрандт или «Ночной дозор»" autocomplete="off" spellcheck="false" value="${esc(savedQuery)}">
+            </div>
+            <div class="artist-search__results" id="artistSearchResults" aria-live="polite" hidden></div>
+          </div>
+        </div>
         ${sections}
       </div>`;
     document.title = 'art! — галерея';
+    bindArtistSearch(savedQuery);
+  }
+
+  function bindArtistSearch(initialQuery) {
+    const input = document.getElementById('artistSearch');
+    const results = document.getElementById('artistSearchResults');
+    if (!input || !results) return;
+    const visibleArtists = D.artists.filter((a) => !a.hidden);
+    const render = () => {
+      const query = norm(input.value);
+      if (!query) { results.hidden = true; results.innerHTML = ''; return; }
+      const artists = visibleArtists
+        .map((a) => ({ a, hay: norm([a.name, a.original, a.years].filter(Boolean).join(' ')) }))
+        .filter((item) => item.hay.includes(query))
+        .sort((x, y) => Number(norm(y.a.name).startsWith(query)) - Number(norm(x.a.name).startsWith(query)))
+        .slice(0, 6);
+      const paintings = D.paintings
+        .map((p) => {
+          const artist = ARTIST.get(p.artist);
+          return { p, artist, hay: norm([p.title, artist?.name, artist?.original].filter(Boolean).join(' ')) };
+        })
+        .filter((item) => item.hay.includes(query))
+        .sort((x, y) => Number(norm(y.p.title).startsWith(query)) - Number(norm(x.p.title).startsWith(query)))
+        .slice(0, 10);
+      if (!artists.length && !paintings.length) {
+        results.hidden = false;
+        results.innerHTML = `<p class="artist-search__empty">Ничего не найдено. Попробуйте фамилию художника или название картины.</p>`;
+        return;
+      }
+      results.hidden = false;
+      results.innerHTML = `
+        ${artists.length ? `<section class="artist-search__group" aria-labelledby="search-artists-label">
+          <h2 class="artist-search__heading" id="search-artists-label">Художники <span>${artists.length}</span></h2>
+          <div class="artist-search__list">
+            ${artists.map(({ a }) => `<a class="artist-search__item" href="#/artist/${a.id}">
+              <img class="artist-search__thumb artist-search__thumb--artist" src="${a.portrait}" alt="" loading="lazy" decoding="async">
+              <span class="artist-search__copy"><span class="artist-search__name">${esc(a.name)}</span><span class="artist-search__meta">${esc(a.years)}</span></span>
+            </a>`).join('')}
+          </div>
+        </section>` : ''}
+        ${paintings.length ? `<section class="artist-search__group" aria-labelledby="search-paintings-label">
+          <h2 class="artist-search__heading" id="search-paintings-label">Картины <span>${paintings.length}</span></h2>
+          <div class="artist-search__list">
+            ${paintings.map(({ p, artist }) => `<a class="artist-search__item" href="#/painting/${p.id}">
+              <img class="artist-search__thumb" src="${p.thumb}" alt="" loading="lazy" decoding="async">
+              <span class="artist-search__copy"><span class="artist-search__name">${esc(p.title)}</span><span class="artist-search__meta">${esc(artist?.name || '')}${artist?.years ? ` · ${esc(artist.years)}` : ''}</span></span>
+            </a>`).join('')}
+          </div>
+        </section>` : ''}`;
+    };
+    input.addEventListener('input', render);
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') { input.value = ''; render(); input.blur(); }
+    });
+    results.addEventListener('click', (event) => {
+      if (!event.target.closest('.artist-search__item')) return;
+      try { history.replaceState({ ...(history.state || {}), gallerySearch: input.value }, ''); } catch (e) { /* ignore */ }
+    });
+    if (initialQuery) render();
   }
 
   /* ---------- художник ---------- */
