@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -127,6 +128,27 @@ def main() -> None:
         "contemporary": "эксперимент, ирония и новые медиа",
     }
 
+    def age_word(n: int, approximate: bool = False) -> str:
+        if 11 <= n % 100 <= 14:
+            return "лет"
+        if n % 10 == 1:
+            return "года" if approximate else "год"
+        if 2 <= n % 10 <= 4:
+            return "года"
+        return "лет"
+
+    def age_fact(artist: dict, painting: dict) -> str:
+        birth_match = re.search(r"\d{4}", artist.get("years", ""))
+        year_match = re.search(r"\d{4}", painting.get("year", ""))
+        if not birth_match or not year_match:
+            return ""
+        age = int(year_match.group()) - int(birth_match.group())
+        if not 12 <= age <= 95:
+            return ""
+        approximate = bool(re.search(r"около|–|—|-", painting.get("year", "")))
+        age_text = f"около {age}" if approximate else str(age)
+        return f"Картина датируется {painting['year']}; на момент создания автору было {age_text} {age_word(age, approximate)}."
+
     out_paintings = []
     for p in paintings:
         img = images[p["id"]]
@@ -138,6 +160,7 @@ def main() -> None:
             "artist": p["artist"],
             "title": p["title"],
             "year": p["year"],
+            "fact": age_fact(artist, p),
             "about": p.get("about") or (
                 f"«{p['title']}» — работа {artist['name']}, датируемая {p['year']}. "
                 f"Она относится к эпохе «{era_name.get(artist['era'], '')}», "

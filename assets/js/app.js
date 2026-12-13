@@ -118,6 +118,7 @@
             <p class="painting-page__meta">${esc(artist.name)} · ${esc(p.year)}</p>
             <p class="painting-page__details">${esc(ERA.get(p.era)?.name || '')}${ERA.get(p.era)?.years ? ` · ${esc(ERA.get(p.era).years)}` : ''} · ${esc(artist.years)}</p>
             ${p.about ? `<p class="painting-page__about">${esc(p.about)}</p>` : ''}
+            ${p.fact ? `<p class="painting-page__fact"><span class="painting-page__fact-label">Факт</span>${esc(p.fact)}</p>` : ''}
           </div>
           <div class="painting-page__actions">
             ${p.audio ? `<button class="btn btn--secondary" type="button" id="playBtn">Воспроизвести</button>` : `<span class="painting-page__soon">Аудиогид скоро</span>`}
@@ -267,7 +268,7 @@
     if (sound) window.Ambient.start();
   });
 
-  watchImg.addEventListener('click', () => closeWatch(false));
+  watch.addEventListener('click', () => closeWatch(false));
   watchImg.addEventListener('keydown', (event) => {
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault();
