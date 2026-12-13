@@ -1,0 +1,50 @@
+{
+  "artists": [
+    {"id": "leutze", "name": "Эмануэль Лойце", "original": "Emanuel Leutze", "years": "1816–1868", "country": "usa", "era": "romanticism", "portrait": "leutze-washington", "note": "Историческая картина как национальный миф.", "bio": "Эмануэль Лойце родился в Германии в 1816 году и вырос в США. Он писал большие исторические полотна, соединяя академическую композицию с романтическим пафосом. «Вашингтон переправляется через Делавэр» стала одним из самых известных образов американской революции. Лойце умер в Вашингтоне в 1868 году."},
+    {"id": "sargent", "name": "Джон Сингер Сарджент", "original": "John Singer Sargent", "years": "1856–1925", "country": "usa", "era": "modern", "portrait": "sargent-madamex", "note": "Светский портрет: блеск, поза и психологическая дистанция.", "bio": "Джон Сингер Сарджент родился во Флоренции в 1856 году в семье американцев и работал в Париже и Лондоне. Он стал самым модным портретистом своего времени, виртуозно писал ткани, свет и позу. «Мадам X» вызвала скандал в Париже и принесла ему славу. Сарджент умер в Лондоне в 1925 году."},
+    {"id": "duccio", "name": "Дуччо ди Буонинсенья", "original": "Duccio di Buoninsegna", "years": "1255–1319", "country": "italy", "era": "medieval", "portrait": "duccio-madonna", "note": "Сиенская школа: золото, нежность и интимность образа.", "bio": "Дуччо ди Буонинсенья родился в Сиене около 1255 года и стал главным мастером сиенской школы. Он соединял византийскую торжественность с мягкой человечностью, которая предвещает Возрождение. «Мадонна с младенцем» из Метрополитен-музея — один из его характерных образов. Дуччо умер в Сиене в 1319 году."},
+    {"id": "pollock", "name": "Джексон Поллок", "original": "Jackson Pollock", "years": "1912–1956", "country": "usa", "era": "contemporary", "portrait": "pollock-autumn", "note": "Живопись действия: линия, ритм и пространство без центра.", "bio": "Джексон Поллок родился в Вайоминге в 1912 году и стал главным представителем абстрактного экспрессионизма. Он писал, разливая и разбрызгивая краску на холсте, превращая живопись в след движения. «Осенний ритм (Номер 30)» — один из его самых известных «капельных» холстов. Поллок погиб в автомобильной катастрофе в 1956 году."},
+    {"id": "homer", "name": "Уинслоу Хомер", "original": "Winslow Homer", "years": "1836–1910", "country": "usa", "era": "realism", "portrait": "homer-gulfstream", "note": "Американский пейзаж и море: человек против стихии.", "bio": "Уинслоу Хомер родился в Бостоне в 1836 году и начинал как иллюстратор. Он писал море, рыбаков и природу, где человек показан наедине со стихией. «Гольфстрим» соединяет морской пейзаж с драмой выживания. Хомер умер в штате Мэн в 1910 году."}
+  ],
+  "works": [
+    {"id": "leutze-washington", "artist": "leutze", "title": "Вашингтон переправляется через Делавэр", "year": "1851", "focus": [0.5, 0.5]},
+    {"id": "vangogh-strawhat", "artist": "van-gogh", "title": "Автопортрет в соломенной шляпе", "year": "1887", "focus": [0.5, 0.4]},
+    {"id": "vangogh-wheatcypress", "artist": "van-gogh", "title": "Пшеничное поле с кипарисами", "year": "1889", "focus": [0.5, 0.5]},
+    {"id": "vangogh-irises", "artist": "van-gogh", "title": "Ирисы", "year": "1889", "focus": [0.5, 0.45]},
+    {"id": "sargent-madamex", "artist": "sargent", "title": "Мадам X", "year": "1883–1884", "focus": [0.5, 0.4]},
+    {"id": "bruegel-harvesters", "artist": "bruegel", "title": "Жатва", "year": "1565", "focus": [0.5, 0.5]},
+    {"id": "rembrandt-aristotle", "artist": "rembrandt", "title": "Аристотель перед бюстом Гомера", "year": "1653", "focus": [0.5, 0.4]},
+    {"id": "vermeer-pitcher", "artist": "vermeer", "title": "Молодая женщина с кувшином воды", "year": "1664–1665", "focus": [0.5, 0.45]},
+    {"id": "vermeer-faith", "artist": "vermeer", "title": "Аллегория католической веры", "year": "1670–1672", "focus": [0.5, 0.45]},
+    {"id": "velazquez-pareja", "artist": "velazquez", "title": "Портрет Хуана де Парехи", "year": "1650", "focus": [0.5, 0.4]},
+    {"id": "david-socrates", "artist": "david", "title": "Смерть Сократа", "year": "1787", "focus": [0.5, 0.5]},
+    {"id": "david-lavoisier", "artist": "david", "title": "Портрет Антуана-Лорана Лавуазье с женой", "year": "1788", "focus": [0.5, 0.45]},
+    {"id": "elgreco-toledo", "artist": "el-greco", "title": "Вид Толедо", "year": "1596–1600", "focus": [0.5, 0.5]},
+    {"id": "elgreco-fifthsseal", "artist": "el-greco", "title": "Снятие пятой печати", "year": "1608–1614", "focus": [0.5, 0.5]},
+    {"id": "monet-bridge", "artist": "monet", "title": "Мост через пруд с водяными лилиями", "year": "1899", "focus": [0.5, 0.5]},
+    {"id": "monet-terrace", "artist": "monet", "title": "Терраса в Сент-Адрессе", "year": "1867", "focus": [0.5, 0.5]},
+    {"id": "monet-haystacks", "artist": "monet", "title": "Стога сена (эффект снега и солнца)", "year": "1891", "focus": [0.5, 0.5]},
+    {"id": "raphael-madonna-saints", "artist": "raphael", "title": "Мадонна с младенцем на троне и святыми", "year": "1504–1505", "focus": [0.5, 0.45]},
+    {"id": "titian-venus-lute", "artist": "titian", "title": "Венера и лютнист", "year": "1565–1570", "focus": [0.5, 0.5]},
+    {"id": "caravaggio-musicians", "artist": "caravaggio", "title": "Музыканты", "year": "1595", "focus": [0.5, 0.5]},
+    {"id": "caravaggio-peter", "artist": "caravaggio", "title": "Отречение святого Петра", "year": "1610", "focus": [0.5, 0.5]},
+    {"id": "duccio-madonna", "artist": "duccio", "title": "Мадонна с младенцем", "year": "1290–1300", "focus": [0.5, 0.4]},
+    {"id": "cezanne-cardplayers-met", "artist": "cezanne", "title": "Игроки в карты", "year": "1890–1895", "focus": [0.5, 0.5]},
+    {"id": "cezanne-saintevictoire", "artist": "cezanne", "title": "Гора Сент-Виктуар", "year": "1902–1904", "focus": [0.5, 0.5]},
+    {"id": "cezanne-apples-primroses", "artist": "cezanne", "title": "Натюрморт с яблоками и горшком первоцветов", "year": "1890", "focus": [0.5, 0.5]},
+    {"id": "gauguin-iaorana", "artist": "gauguin", "title": "Я приветствую тебя, Мария", "year": "1891", "focus": [0.5, 0.5]},
+    {"id": "picasso-stein", "artist": "picasso", "title": "Портрет Гертруды Стайн", "year": "1905–1906", "focus": [0.5, 0.45]},
+    {"id": "pollock-autumn", "artist": "pollock", "title": "Осенний ритм (Номер 30)", "year": "1950", "focus": [0.5, 0.5]},
+    {"id": "homer-gulfstream", "artist": "homer", "title": "Гольфстрим", "year": "1899", "focus": [0.5, 0.5]}
+  ],
+  "met_works": [
+    "leutze-washington", "vangogh-strawhat", "vangogh-wheatcypress", "vangogh-irises",
+    "sargent-madamex", "bruegel-harvesters", "rembrandt-aristotle", "vermeer-pitcher",
+    "vermeer-faith", "velazquez-pareja", "david-socrates", "david-lavoisier",
+    "elgreco-toledo", "elgreco-fifthsseal", "monet-bridge", "monet-terrace",
+    "monet-haystacks", "degas-dance", "raphael-madonna-saints", "titian-venus-lute",
+    "caravaggio-musicians", "caravaggio-peter", "duccio-madonna", "cezanne-cardplayers-met",
+    "cezanne-saintevictoire", "cezanne-apples-primroses", "gauguin-iaorana",
+    "picasso-stein", "pollock-autumn", "homer-gulfstream"
+  ]
+}

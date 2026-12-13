@@ -1989,12 +1989,11 @@
   "w": 1024
  },
  "pollock-autumn": {
-  "color": "#93816a",
+  "w": 444,
   "h": 224,
-  "id": "pollock-autumn",
-  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABwBACdASocAA4APt1apkyopSOiMAgBEBuJYwCw7YwwhT95kmGjXYgB/ZHEwAD972bEfsFqYzS9rxzbtPHimHhvy5AAdhqGNRGwJ5wTGlK1EdBSk6UgxGGjRhWLJ7RAQfoj5jTmQqVuQO8SnuhdMBjS89v2h8Evk4F2CdhBVB8Fsh5h4O3fZTrvZNNHDcQbqMnx4ocD4EF8K4qoKraVKkfpW7vmBicBAAA=",
-  "source": "https://upload.wikimedia.org/wikipedia/en/f/fa/Autumn_Rhythm.jpg",
-  "w": 444
+  "color": "#907f69",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "pollock-lavender": {
   "color": "#958f84",
@@ -2934,12 +2933,11 @@
   "w": 1800
  },
  "vangogh-irises": {
-  "color": "#687b6e",
-  "h": 1376,
-  "id": "vangogh-irises",
-  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAAAQBQCdASocABUAPt1gpk4opaMiKA1REBuJaACdMoABbjOY0T0Tw9VKXKSci+x1booAAP0fiU2Mho1qMFUWexg5cCM1e/YUOh4ucylqUxB1XhBE3x5nNnq3kw6Vu2uorlP2sT/8LBAnt6uQAMu/Gf4S2O5HGFdMxr7jyokYQkaNCYBNYz7Y4J72AOJjhjoi2BMu9he1aiKB8iO0szT6hNY9eGhGzxgNVquonkf+0ynv0yaTef2TqnXobz2LfgtJc505aAAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Irises-Vincent_van_Gogh.jpg/3840px-Irises-Vincent_van_Gogh.jpg",
-  "w": 1800
+  "w": 1430,
+  "h": 1800,
+  "color": "#8b8b4c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "vangogh-potatoes": {
   "color": "#1d2012",
@@ -4054,6 +4052,195 @@
   "w": 1007,
   "h": 1195,
   "color": "#998f7e",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "leutze-washington": {
+  "w": 1800,
+  "h": 1153,
+  "color": "#68605d",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vangogh-strawhat": {
+  "w": 1425,
+  "h": 1800,
+  "color": "#a99469",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vangogh-wheatcypress": {
+  "w": 1800,
+  "h": 1410,
+  "color": "#848b75",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "sargent-madamex": {
+  "w": 927,
+  "h": 1800,
+  "color": "#3e3529",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "bruegel-harvesters": {
+  "w": 1800,
+  "h": 1311,
+  "color": "#715f43",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "rembrandt-aristotle": {
+  "w": 1714,
+  "h": 1800,
+  "color": "#2f2c30",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vermeer-pitcher": {
+  "w": 1595,
+  "h": 1800,
+  "color": "#6e6b60",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "vermeer-faith": {
+  "w": 1403,
+  "h": 1800,
+  "color": "#38352b",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "velazquez-pareja": {
+  "w": 1549,
+  "h": 1800,
+  "color": "#312b20",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "david-socrates": {
+  "w": 1800,
+  "h": 1182,
+  "color": "#413121",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "david-lavoisier": {
+  "w": 1351,
+  "h": 1800,
+  "color": "#524940",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "elgreco-toledo": {
+  "w": 1595,
+  "h": 1800,
+  "color": "#445848",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "elgreco-fifthsseal": {
+  "w": 1587,
+  "h": 1800,
+  "color": "#534d46",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-bridge": {
+  "w": 1435,
+  "h": 1800,
+  "color": "#797f61",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-terrace": {
+  "w": 1800,
+  "h": 1349,
+  "color": "#5f6567",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "monet-haystacks": {
+  "w": 1800,
+  "h": 1067,
+  "color": "#9e9d8f",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "raphael-madonna-saints": {
+  "w": 1393,
+  "h": 1800,
+  "color": "#554941",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "titian-venus-lute": {
+  "w": 1800,
+  "h": 1424,
+  "color": "#5f4b31",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "caravaggio-musicians": {
+  "w": 1800,
+  "h": 1369,
+  "color": "#584234",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "caravaggio-peter": {
+  "w": 1800,
+  "h": 1298,
+  "color": "#4a3d2b",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "duccio-madonna": {
+  "w": 1357,
+  "h": 1800,
+  "color": "#7f6647",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "cezanne-cardplayers-met": {
+  "w": 1800,
+  "h": 1477,
+  "color": "#523b24",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "cezanne-saintevictoire": {
+  "w": 1800,
+  "h": 858,
+  "color": "#7b8189",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "cezanne-apples-primroses": {
+  "w": 1800,
+  "h": 1427,
+  "color": "#6c7d78",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "gauguin-iaorana": {
+  "w": 1397,
+  "h": 1800,
+  "color": "#73725c",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "picasso-stein": {
+  "w": 1456,
+  "h": 1800,
+  "color": "#4c3f37",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "homer-gulfstream": {
+  "w": 1800,
+  "h": 1082,
+  "color": "#606864",
   "source": "Wikimedia Commons",
   "lqip": ""
  }
