@@ -313,6 +313,7 @@ window.Ambient = (function () {
   }
 
   function start() {
+    enabled = true;
     if (!ctx && !init()) return;
     if (ctx.state === 'suspended') ctx.resume();
     if (!started) {
