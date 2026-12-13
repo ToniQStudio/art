@@ -7,7 +7,13 @@
     "founded": "1793",
     "cover": "leonardo-mona",
     "description": "Бывший королевский дворец и крупнейший музей мира. Здесь встречаются античность, итальянское Возрождение и «Мона Лиза».",
-    "photo": "assets/img/museums/louvre.webp"
+    "photo": "assets/img/museums/louvre.webp",
+    "works": [
+      "leonardo-mona",
+      "delacroix-liberty",
+      "gericault-raft",
+      "delacroix-dante"
+    ]
   },
   {
     "id": "prado",
@@ -17,7 +23,13 @@
     "founded": "1819",
     "cover": "velazquez-meninas",
     "description": "Королевская коллекция испанских Габсбургов и Бурбонов. Веласкес, Гойя и Эль Греко собраны здесь с музейной полнотой.",
-    "photo": "assets/img/museums/prado.webp"
+    "photo": "assets/img/museums/prado.webp",
+    "works": [
+      "velazquez-meninas",
+      "goya-maja",
+      "goya-family",
+      "bosch-garden"
+    ]
   },
   {
     "id": "uffizi",
@@ -27,7 +39,13 @@
     "founded": "1581",
     "cover": "botticelli-venus",
     "description": "Галерея Медичи в здании бывших канцелярий. Главный маршрут по итальянскому Возрождению — от Боттичелли до Леонардо.",
-    "photo": "assets/img/museums/uffizi.webp"
+    "photo": "assets/img/museums/uffizi.webp",
+    "works": [
+      "botticelli-venus",
+      "botticelli-primavera",
+      "leonardo-annunciation",
+      "titian-venus"
+    ]
   },
   {
     "id": "rijksmuseum",
@@ -37,7 +55,12 @@
     "founded": "1885",
     "cover": "rembrandt-nightwatch",
     "description": "Национальный музей Нидерландов и дом «Ночного дозора». Здесь голландский золотой век показан в портретах, пейзажах и предметах.",
-    "photo": "assets/img/museums/rijksmuseum.webp"
+    "photo": "assets/img/museums/rijksmuseum.webp",
+    "works": [
+      "rembrandt-nightwatch",
+      "vermeer-milkmaid",
+      "rembrandt-syndics"
+    ]
   },
   {
     "id": "national-gallery",
@@ -47,7 +70,14 @@
     "founded": "1824",
     "cover": "vangogh-sunflowers",
     "description": "Собрание европейской живописи на Трафальгарской площади. От ван Эйка и Тициана до Ван Гога и импрессионистов.",
-    "photo": "assets/img/museums/national-gallery.webp"
+    "photo": "assets/img/museums/national-gallery.webp",
+    "works": [
+      "vangogh-sunflowers",
+      "turner-temeraire",
+      "constable-haywain",
+      "van-eyck-arnolfini",
+      "botticelli-mars"
+    ]
   },
   {
     "id": "moma",
@@ -57,7 +87,13 @@
     "founded": "1929",
     "cover": "vangogh-starry",
     "description": "Музей современного искусства, где модернизм стал историей. «Звёздная ночь» соседствует здесь с кубизмом, сюрреализмом и поп-артом.",
-    "photo": "assets/img/museums/moma.webp"
+    "photo": "assets/img/museums/moma.webp",
+    "works": [
+      "vangogh-starry",
+      "picasso-demoiselles",
+      "dali-persistence",
+      "warhol-soup"
+    ]
   },
   {
     "id": "hermitage",
@@ -67,7 +103,12 @@
     "founded": "1764",
     "cover": "rembrandt-prodigal",
     "description": "Императорская коллекция в Зимнем дворце. Один из крупнейших музеев мира: Рембрандт, Леонардо, Тициан и русский дворцовый интерьер.",
-    "photo": "assets/img/museums/hermitage.webp"
+    "photo": "assets/img/museums/hermitage.webp",
+    "works": [
+      "rembrandt-prodigal",
+      "matisse-dance",
+      "matisse-music"
+    ]
   },
   {
     "id": "tretyakov",
@@ -77,7 +118,15 @@
     "founded": "1856",
     "cover": "rublev-trinity",
     "description": "Собрание Павла Третьякова и главный музей русского искусства. От Рублёва и передвижников до Врубеля и русского авангарда.",
-    "photo": "assets/img/museums/tretyakov.webp"
+    "photo": "assets/img/museums/tretyakov.webp",
+    "works": [
+      "rublev-trinity",
+      "savrasov-rooks",
+      "repin-ivan",
+      "vasnetsov-bogatyrs",
+      "kramskoi-christ",
+      "perov-troika"
+    ]
   },
   {
     "id": "orsay",
@@ -87,7 +136,13 @@
     "founded": "1986",
     "cover": "monet-poppies",
     "description": "Бывший вокзал, ставший музеем искусства 1848–1914 годов. Импрессионизм и постимпрессионизм здесь показаны как единый поток.",
-    "photo": "assets/img/museums/orsay.webp"
+    "photo": "assets/img/museums/orsay.webp",
+    "works": [
+      "monet-poppies",
+      "monet-stlazare",
+      "manet-olympia",
+      "renoir-galette"
+    ]
   },
   {
     "id": "guggenheim",
@@ -97,7 +152,10 @@
     "founded": "1959",
     "cover": "kandinsky-comp8",
     "description": "Спираль Фрэнка Ллойда Райта и коллекция абстракции. Кандинский, Мондриан и современное искусство в пространстве, которое само стало экспонатом.",
-    "photo": "assets/img/museums/guggenheim.webp"
+    "photo": "assets/img/museums/guggenheim.webp",
+    "works": [
+      "kandinsky-comp8"
+    ]
   },
   {
     "id": "met",
@@ -107,7 +165,11 @@
     "founded": "1870",
     "cover": "vermeer-milkmaid",
     "photo": "assets/img/museums/met.webp",
-    "description": "Энциклопедическое собрание в Центральном парке: от древнеегипетских древностей до европейской живописи и американского искусства. Один из крупнейших музеев мира."
+    "description": "Энциклопедическое собрание в Центральном парке: от древнеегипетских древностей до европейской живописи и американского искусства. Один из крупнейших музеев мира.",
+    "works": [
+      "monet-lilies",
+      "degas-dance"
+    ]
   },
   {
     "id": "russian-museum",
@@ -117,7 +179,12 @@
     "founded": "1895",
     "cover": "repin-barge",
     "photo": "assets/img/museums/russian-museum.webp",
-    "description": "Русское искусство в Михайловском дворце: иконы, передвижники, Врубель и авангард. Главный музей национальной художественной традиции."
+    "description": "Русское искусство в Михайловском дворце: иконы, передвижники, Врубель и авангард. Главный музей национальной художественной традиции.",
+    "works": [
+      "repin-barge",
+      "repin-zaporozhye",
+      "bryullov-pompeii"
+    ]
   },
   {
     "id": "pushkin",
@@ -127,7 +194,10 @@
     "founded": "1912",
     "cover": "picasso-girl-ball",
     "photo": "assets/img/museums/pushkin.webp",
-    "description": "Музей европейского искусства в Москве: импрессионисты, старые мастера и одна из главных коллекций Пикассо в России. Здание специально построено для музея."
+    "description": "Музей европейского искусства в Москве: импрессионисты, старые мастера и одна из главных коллекций Пикассо в России. Здание специально построено для музея.",
+    "works": [
+      "picasso-girl-ball"
+    ]
   },
   {
     "id": "vatican",
@@ -137,6 +207,11 @@
     "founded": "1506",
     "cover": "michelangelo-last-judgment",
     "photo": "assets/img/museums/vatican.webp",
-    "description": "Папские коллекции, Рафаэлевы станцы и Сикстинская капелла. Один из старейших и самых посещаемых музейных комплексов мира."
+    "description": "Папские коллекции, Рафаэлевы станцы и Сикстинская капелла. Один из старейших и самых посещаемых музейных комплексов мира.",
+    "works": [
+      "michelangelo-last-judgment",
+      "michelangelo-adam",
+      "raphael-athens"
+    ]
   }
 ]

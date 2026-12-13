@@ -235,6 +235,7 @@ def main() -> None:
             "coverFull": f"assets/img/full/{cover['id']}.webp",
             "coverAlt": cover["title"],
             "photoAlt": f"{museum['name']}, {museum['city']}",
+            "works": [wid for wid in museum.get("works", []) if wid in painting_by_id],
         })
 
     data = {

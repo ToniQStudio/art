@@ -133,38 +133,32 @@
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     const museum = MUSEUM.get(id);
     if (!museum) { museumsPage(); return; }
+    const works = (museum.works || []).map((wid) => PAINTING.get(wid)).filter(Boolean);
     main.innerHTML = `
       <section class="museum-page">
         <div class="wrap">
           <a class="museum-page__back" href="#/museums">← Все музеи</a>
-          <div class="museum-page__hero">
-            <figure class="museum-page__figure">
-              <img src="${museum.photo}" alt="${esc(museum.photoAlt)}" decoding="async" fetchpriority="high">
-              <figcaption>${esc(museum.photoAlt)}</figcaption>
-            </figure>
-            <div class="museum-page__copy">
-              <p class="eyebrow">${esc(museum.city)} · ${esc(museum.country)}</p>
-              <h1 class="museum-page__name">${esc(museum.name)}</h1>
-              <p class="museum-page__desc">${esc(museum.description)}</p>
-              <dl class="museum-page__meta">
-                <div><dt>Основан</dt><dd>${esc(museum.founded)}</dd></div>
-                <div><dt>Город</dt><dd>${esc(museum.city)}</dd></div>
-              </dl>
-            </div>
+          <figure class="museum-page__figure">
+            <img src="${museum.photo}" alt="${esc(museum.photoAlt)}" decoding="async" fetchpriority="high">
+          </figure>
+          <h1 class="museum-page__name">${esc(museum.name)}</h1>
+          <p class="museum-page__place">${esc(museum.city)} · ${esc(museum.country)}</p>
+          <div class="museum-page__bio">
+            <p>${esc(museum.description)}</p>
+            <p>Основан в ${esc(museum.founded)} году.</p>
           </div>
-          <section class="museum-page__collection">
-            <div class="museum-page__collection-head">
-              <div>
-                <p class="eyebrow">коллекция</p>
-                <h2>Лента картин</h2>
-              </div>
-              <span class="museum-page__soon">скоро</span>
-            </div>
-            <div class="museum-page__empty">
-              <p>Лента картин этого музея готовится. Пока можно вернуться к списку музеев или посмотреть художников.</p>
-              <a class="btn" href="#/">К художникам</a>
-            </div>
-          </section>
+          ${works.length ? `<div class="works">
+            ${works.map((p) => {
+              const artist = ARTIST.get(p.artist);
+              return `<a class="work-card" href="#/painting/${p.id}">
+                <div class="work-card__img">
+                  <img src="${p.thumb}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" loading="lazy" decoding="async">
+                </div>
+                <h2 class="work-card__title">${esc(p.title)}</h2>
+                <p class="work-card__year">${esc(p.year)}</p>
+              </a>`;
+            }).join('')}
+          </div>` : `<p class="museum-page__empty">Лента картин этого музея готовится.</p>`}
         </div>
       </section>`;
     document.title = `${museum.name} — art!`;

@@ -176,7 +176,7 @@ report.museum = await evaluate(`(() => ({
   hash: location.hash,
   name: document.querySelector('.museum-page__name')?.textContent,
   placeholder: document.querySelector('.museum-page__empty')?.textContent.trim().slice(0, 40),
-  cards: document.querySelectorAll('.museum-card').length
+  works: document.querySelectorAll('.work-card').length
 }))()`);
 await shot('12-museum');
 
