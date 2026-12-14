@@ -192,7 +192,10 @@
                   <img src="${p.thumb}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" loading="lazy" decoding="async">
                   ${p.adult ? '<span class="work-card__adult">18+</span>' : ''}
                 </div>
-                <h2 class="work-card__title">${esc(p.title)}</h2>
+                <div class="work-card__head">
+                  <h2 class="work-card__title">${esc(p.title)}</h2>
+                  ${p.audio ? `<span class="work-card__audio" role="img" aria-label="Есть аудиогид" title="Есть аудиогид"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.8a4.4 4.4 0 0 1 0 6.4M18.7 6.3a8.2 8.2 0 0 1 0 11.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>` : ''}
+                </div>
                 <p class="work-card__year">${esc(p.year)}</p>
               </a>`).join('')}
           </div>
@@ -255,7 +258,10 @@
                   <img src="${p.thumb}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" loading="lazy" decoding="async">
                   ${p.adult ? '<span class="work-card__adult">18+</span>' : ''}
                 </div>
-                <h2 class="work-card__title">${esc(p.title)}</h2>
+                <div class="work-card__head">
+                  <h2 class="work-card__title">${esc(p.title)}</h2>
+                  ${p.audio ? `<span class="work-card__audio" role="img" aria-label="Есть аудиогид" title="Есть аудиогид"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.8a4.4 4.4 0 0 1 0 6.4M18.7 6.3a8.2 8.2 0 0 1 0 11.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>` : ''}
+                </div>
                 <p class="work-card__year">${esc(p.year)}</p>
                 <p class="work-card__author">${esc(artist.name)} · ${esc(artist.years)}</p>
               </a>`;
@@ -345,9 +351,10 @@
     const next = index >= 0 && index < sequence.length - 1 ? sequence[index + 1] : null;
     const hasNav = Boolean(context && sequence.length > 1);
     const adult = Boolean(p.adult);
+    document.body.classList.add('is-painting-page');
     main.innerHTML = `
       <section class="painting-page">
-        <button class="painting-page__back" id="backToFeed" type="button">
+        <button class="painting-page__back" id="backToFeed" type="button" aria-label="Назад">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M19 12H5M5 12l6-6M5 12l6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span>Назад</span>
         </button>
@@ -366,10 +373,10 @@
             <div class="painting-page__actions">
               ${hasNav ? `<div class="painting-nav" aria-label="Соседние картины">
                 <button class="painting-nav__btn" type="button" id="prevPainting" aria-label="Предыдущая картина" ${prev ? '' : 'disabled'}>
-                  <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M23 6H1M1 6l6-5M1 6l6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="painting-nav__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M18 12H6M6 12l5-5M6 12l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 </button>
                 <button class="painting-nav__btn" type="button" id="nextPainting" aria-label="Следующая картина" ${next ? '' : 'disabled'}>
-                  <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M1 6h22M23 6l-6-5M23 6l-6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="painting-nav__icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M6 12h12M18 12l-5-5M18 12l-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 </button>
               </div>` : ''}
               <button class="painting-page__text-btn" id="textBtn" type="button" aria-label="Текст о картине" aria-expanded="false" aria-controls="paintingDrawer">
@@ -694,6 +701,7 @@
     const [kind, rawId] = raw.split('/');
     const [id] = String(rawId || '').split('?');
     if (kind !== 'painting') {
+      document.body.classList.remove('is-painting-page');
       try { sessionStorage.removeItem('art.paintingFromFeed'); } catch (e) { /* ignore */ }
     }
     if (kind !== 'painting' && window.Ambient) window.Ambient.setMood('gallery');
