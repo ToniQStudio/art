@@ -39,7 +39,8 @@
       "poussin-germanicus",
       "poussin-arcadia",
       "ingres-turkish-bath"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/louvre.webp"
   },
   {
     "id": "prado",
@@ -81,7 +82,8 @@
       "rembrandt-artemisia",
       "caravaggio-david-goliath",
       "fra-angelico-annunciation"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/prado.webp"
   },
   {
     "id": "uffizi",
@@ -123,7 +125,8 @@
       "durer-adoration",
       "rubens-isabella",
       "rembrandt-rabbi"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/uffizi.webp"
   },
   {
     "id": "rijksmuseum",
@@ -165,7 +168,8 @@
       "rembrandt-stone-bridge",
       "geertgen-adoration",
       "rembrandt-deyman"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/rijksmuseum.webp"
   },
   {
     "id": "national-gallery",
@@ -207,7 +211,8 @@
       "turner-hannibal",
       "gainsborough-andrews",
       "titian-actaeon"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/national-gallery.webp"
   },
   {
     "id": "moma",
@@ -247,7 +252,8 @@
       "klimt-hope2",
       "kirchner-berlin",
       "pollock-one31"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/moma.webp"
   },
   {
     "id": "hermitage",
@@ -289,7 +295,8 @@
       "monet-poppies-hermitage",
       "kandinsky-comp6",
       "poussin-polyphemus"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/hermitage.webp"
   },
   {
     "id": "tretyakov",
@@ -343,7 +350,8 @@
       "yaroshenko-everywhere",
       "moller-gogol",
       "repin-fresh-wind"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/tretyakov.webp"
   },
   {
     "id": "orsay",
@@ -385,7 +393,8 @@
       "seurat-circus",
       "toulouse-moulin",
       "whistler-mother"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/orsay.webp"
   },
   {
     "id": "guggenheim",
@@ -427,7 +436,8 @@
       "gugg-28-dining-room-in-the-country",
       "gugg-29-fighting-forms",
       "gugg-30-still-life-cherries"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/guggenheim.webp"
   },
   {
     "id": "met",
@@ -469,7 +479,8 @@
       "picasso-stein",
       "pollock-autumn",
       "homer-gulfstream"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/met.webp"
   },
   {
     "id": "russian-museum",
@@ -511,7 +522,8 @@
       "angel-golden-hair",
       "malevich-black-1923",
       "malevich-girl-comb"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/russian-museum.webp"
   },
   {
     "id": "pushkin",
@@ -553,7 +565,8 @@
       "perugino-madonna",
       "titian-ecce",
       "poussin-rinaldo"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/pushkin.webp"
   },
   {
     "id": "vatican",
@@ -595,6 +608,7 @@
       "vatican-28-punishment-of-korah",
       "vatican-29-calling-of-the-apostles",
       "vatican-30-last-supper-rosselli"
-    ]
+    ],
+    "panorama": "assets/img/museums/panoramas/vatican.webp"
   }
 ]

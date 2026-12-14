@@ -232,7 +232,7 @@
       <section class="museum-page">
         <div class="wrap">
           <figure class="museum-page__figure">
-            <img src="${museum.photo}" alt="${esc(museum.photoAlt)}" decoding="async" fetchpriority="high">
+            <img src="${museum.panorama || museum.photo}" alt="${esc(museum.photoAlt)}" width="1600" height="800" decoding="async" fetchpriority="high">
           </figure>
           <h1 class="museum-page__name">${esc(museum.name)}</h1>
           <p class="museum-page__place">${esc(museum.city)} · ${esc(museum.country)}</p>
