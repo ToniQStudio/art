@@ -1071,9 +1071,12 @@ a { color: inherit; text-decoration: none; }
   top: clamp(14px, 2.8vw, 30px);
   right: clamp(14px, 2.8vw, 30px);
   z-index: 3;
-  opacity: 0.88;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s var(--ease);
 }
-.watch__close:hover { opacity: 1; }
+.watch.is-controls .watch__close { opacity: 0.88; pointer-events: auto; }
+.watch.is-controls .watch__close:hover { opacity: 1; }
 .watch__icon--play { display: none; }
 .watch__btn.is-paused .watch__icon--pause { display: none; }
 .watch__btn.is-paused .watch__icon--play { display: block; }
