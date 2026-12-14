@@ -204,7 +204,7 @@
         <div class="wrap museums__head">
           <p class="eyebrow">собрания мира</p>
           <h1 class="museums__title">Музеи</h1>
-          <p class="museums__intro">Четырнадцать музеев, без которых трудно представить историю искусства. Начните с собрания — а внутри вас ждёт коллекция.</p>
+          <p class="museums__intro">От древности до XX века: собрания, без которых трудно представить историю искусства. Выберите музей — внутри вас ждёт коллекция.</p>
         </div>
         <div class="wrap museum-grid">
           ${museums.map((m, index) => `
