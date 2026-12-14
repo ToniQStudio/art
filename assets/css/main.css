@@ -299,7 +299,7 @@ a { color: inherit; text-decoration: none; }
 }
 .intro-sound {
   position: absolute;
-  top: clamp(18px, 3.2vh, 32px);
+  top: calc((var(--head) - 38px) / 2);
   right: var(--gut);
   z-index: 5;
 }
