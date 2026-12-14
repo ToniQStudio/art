@@ -1536,12 +1536,12 @@
   "w": 1400
  },
  "michelangelo-cumaean": {
-  "color": "#706236",
-  "h": 600,
   "id": "michelangelo-cumaean",
-  "lqip": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAACwBgCdASocABwAPt1ep04opSOiKA1REBuJbACdL7EmIqM5YFU0G8pRnZUroPZVt121C89citKsSJBU1zPAAAD+9CUSfkT2jhsYONz6KOS4y0EPBzb8QbiwV4cJoYT9WbYhwN93cdNVtZPh+5ETXKyJm0QEL2gTPK26l13EkMfpVb9vGN35P3ZunHawLcjfI7lEUsp1mtbUdi6/bQQkY7M60ZNIbA+bCYjCxDDd9e6IuMl94H32/Rm5gVHWkRZ+4KWW61vVSXPUqqNQW/r9dnz6xggwzivlq+dAOyDiD/uyY0K2YINVg9n5PMrYpeQAAAA=",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/INC-1813-r_%D0%90%D1%83%D1%80%D0%B5%D1%83%D1%81_%D0%BE%D0%BA._43_%D0%B3._%D0%B4%D0%BE_%D0%BD._%D1%8D._%D0%9C%D0%BE%D0%BD%D0%B5%D1%82%D0%B0%D1%80%D0%B8%D0%B8_%D0%9E%D0%BA%D1%82%D0%B0%D0%B2%D0%B8%D0%B0%D0%BD_%D0%9B%D1%8E%D1%86%D0%B8%D0%B9_%D0%A6%D0%B5%D1%81%D1%82%D0%B8%D0%B9_%D0%B8_%D0%93%D0%B0%D0%B9_%D0%9D%D0%BE%D1%80%D0%B1%D0%B0%D0%BD_%28%D1%80%D0%B5%D0%B2%D0%B5%D1%80%D1%81%29.png?width=1800",
-  "w": 600
+  "w": 864,
+  "h": 1040,
+  "color": "#8e7463",
+  "lqip": "data:image/webp;base64,UklGRhYBAABXRUJQVlA4IAoBAABQBgCdASoXABwAPt1iq08opaQiKAqpEBuJQBOl7s2f5eGzEArlbtBmgjwOeigxhYRHTzPgJj/urPGgAAD+l/wzJlDcqM8oV9JpgZpORm4kmDbVQMOLz3hCIEsXAFvFoOT69VdpFsdemgVXPS29saxqEZ4s1fCiwWXz46iv5NglTmkBjTufqkn+RULdI2qmeMSEU2x6EXVJy2l4beVJPX2yHzJ/G2jRWHJWdooNH9gXQ2eHY7tuTpUthrKnXDkAFqrd91Ny6IIloqHRM1zvfaSibqHgWgBI5tZz3txr+NqC18cXMI9Ks41xT2XSzbSVMV8x4mgnsp9r39OQebxx2/KusDwtX+f4FwAAAA==",
+  "source": "Wikimedia Commons"
  },
  "michelangelo-delphic": {
   "color": "#9b8363",
@@ -3357,11 +3357,12 @@
   "lqip": ""
  },
  "bruegel-triumph-death": {
+  "id": "bruegel-triumph-death",
   "w": 1400,
-  "h": 1074,
-  "color": "#7f684d",
-  "source": "Wikimedia Commons",
-  "lqip": ""
+  "h": 999,
+  "color": "#765e40",
+  "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAABQBQCdASocABQAPt1gqU4opaOiMBgIARAbiUATpmsdbIQiY+8Yg8ksidFxWo7yQ0cg9YAA/uRGq8U2Thc87H6ibI31u3yAjkXzrMc9n6n5D32N0B/+hwdEyUkRsq2wGpPofjTLfiEargo3LHVTIa8w3INHhHDIl/j91NUYzmWXMJ0r2YYgUCKjPVYO/BbS+JTY6UqE4g432t8vISgUt/nZpsfMTV82tWRQw99ch5t8pZSPN9ozaJlgO4J+TFTZObiPIeSzlvpKJdwhpHaQtN3tCBUoSB7MZVlwyZyKEx0LOpZaC8FcJoAA",
+  "source": "Wikimedia Commons"
  },
  "elgreco-knight": {
   "w": 1104,
