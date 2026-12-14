@@ -27,6 +27,7 @@
   let watchPainting = null;
   let watchPaused = false;
   let watchControlsTimer = 0;
+  let watchAudioTimer = 0;
   let lastTrigger = null;
   try {
     sound = localStorage.getItem('art.sound') !== '0';
@@ -340,16 +341,18 @@
     const prev = index > 0 ? sequence[index - 1] : null;
     const next = index >= 0 && index < sequence.length - 1 ? sequence[index + 1] : null;
     const hasNav = Boolean(context && sequence.length > 1);
+    const adult = p.id === 'courbet-origin';
     main.innerHTML = `
       <section class="painting-page">
         <button class="painting-page__back" id="backToFeed" type="button">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M19 12H5M5 12l6-6M5 12l6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span>Назад</span>
         </button>
-        <figure class="painting-page__figure">
+        <figure class="painting-page__figure${adult ? ' is-adult' : ''}">
           <div class="painting-page__canvas">
             <img src="${p.image}" width="${p.w}" height="${p.h}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" decoding="async" fetchpriority="high">
           </div>
+          ${adult ? '<button class="painting-page__adult" id="adultReveal" type="button" aria-label="Показать картину без размытия">18+</button>' : ''}
           ${hasNav ? `<div class="painting-page__nav" aria-label="Соседние картины">
             <button class="painting-nav__btn" type="button" id="prevPainting" aria-label="Предыдущая картина" ${prev ? '' : 'disabled'}>
               <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M23 6H1M1 6l6-5M1 6l6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -416,6 +419,13 @@
     if (textBtn) textBtn.addEventListener('click', () => setDrawer(!drawer.classList.contains('is-open')));
     if (drawerClose) drawerClose.addEventListener('click', () => setDrawer(false));
 
+    const adultReveal = document.getElementById('adultReveal');
+    if (adultReveal) adultReveal.addEventListener('click', () => {
+      const figure = main.querySelector('.painting-page__figure');
+      figure.classList.add('is-revealed');
+      adultReveal.remove();
+    });
+
     const goBack = () => {
       let fromFeed = false;
       try { fromFeed = sessionStorage.getItem('art.paintingFromFeed') === '1'; } catch (e) { /* ignore */ }
@@ -468,14 +478,26 @@
     watchPause.setAttribute('aria-label', watchPaused ? 'Продолжить' : 'Пауза');
   }
 
+  function scheduleWatchAudio() {
+    clearTimeout(watchAudioTimer);
+    watchAudioTimer = window.setTimeout(() => {
+      if (!watchPainting || watchPaused) return;
+      audio.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+    }, 5000);
+  }
+
   function toggleWatchPause() {
     if (!watchPainting) return;
     watchPaused = !watchPaused;
     if (watchPaused) {
       audio.pause();
+      clearTimeout(watchAudioTimer);
       if (window.Ambient) window.Ambient.pause();
     } else {
-      if (audio.src) audio.play().catch(() => {});
+      if (audio.src) {
+        if (audio.currentTime > 0) audio.play().catch(() => {});
+        else scheduleWatchAudio();
+      }
       if (sound && window.Ambient) window.Ambient.resume();
     }
     updateWatchPause();
@@ -524,10 +546,11 @@
     if (watchImg.complete && watchImg.naturalWidth) fitWatch();
     else watchImg.onload = fitWatch;
     requestAnimationFrame(fitWatch);
+    clearTimeout(watchAudioTimer);
     if (p.audio) {
       audio.src = p.audio;
       audio.currentTime = 0;
-      audio.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+      scheduleWatchAudio();
     }
     const tryFullscreen = (fn, arg) => {
       if (!fn) return false;
@@ -547,6 +570,7 @@
     if (watch.hidden) return;
     audio.pause();
     audio.currentTime = 0;
+    clearTimeout(watchAudioTimer);
     watch.hidden = true;
     watchPaused = false;
     clearTimeout(watchControlsTimer);
