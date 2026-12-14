@@ -9,6 +9,7 @@
   const PAINTING = new Map(D.paintings.map((p) => [p.id, p]));
   const WORKS = new Map(D.artists.map((a) => [a.id, D.paintings.filter((p) => p.artist === a.id && p.artistWorks !== false)]));
   const MUSEUM = new Map((D.museums || []).map((m) => [m.id, m]));
+  const ARTIST_FEED = D.eras.flatMap((era) => D.artists.filter((a) => a.era === era.id && !a.hidden));
   let paintingRO = null;
   let watchRO = null;
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -75,6 +76,32 @@
   }
 
   const byYear = (a, b) => yearStart(a.year) - yearStart(b.year);
+
+  function detailNavigation(type, id) {
+    const list = type === 'artist' ? ARTIST_FEED : (D.museums || []);
+    const index = list.findIndex((item) => item.id === id);
+    if (index < 0) return '';
+    const prev = list[index - 1];
+    const next = list[index + 1];
+    if (!prev && !next) return '';
+    const base = type === 'artist' ? 'artist' : 'museum';
+    const labelPrev = type === 'artist' ? 'Предыдущий художник' : 'Предыдущий музей';
+    const labelNext = type === 'artist' ? 'Следующий художник' : 'Следующий музей';
+    const thumb = (item) => type === 'artist' ? item.portrait : item.photo;
+    const link = (item, direction, label) => {
+      const isNext = direction === 'next';
+      const arrow = isNext
+        ? '<svg class="detail-nav__arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+        : '<svg class="detail-nav__arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      const image = `<img class="detail-nav__thumb" src="${esc(thumb(item))}" alt="" loading="lazy" decoding="async">`;
+      const copy = `<span class="detail-nav__copy"><span class="detail-nav__label">${label}</span><span class="detail-nav__name">${esc(item.name)}</span></span>`;
+      return `<a class="detail-nav__item detail-nav__item--${direction}" href="#/${base}/${esc(item.id)}" rel="${direction}">${isNext ? `${copy}${image}${arrow}` : `${arrow}${image}${copy}`}</a>`;
+    };
+    return `<nav class="detail-nav" aria-label="Соседние ${type === 'artist' ? 'художники' : 'музеи'}">
+      ${prev ? link(prev, 'prev', labelPrev) : '<span class="detail-nav__spacer" aria-hidden="true"></span>'}
+      ${next ? link(next, 'next', labelNext) : '<span class="detail-nav__spacer" aria-hidden="true"></span>'}
+    </nav>`;
+  }
 
   /* ---------- галерея ---------- */
 
@@ -219,6 +246,7 @@
                 <p class="work-card__year">${esc(p.year)}</p>
               </a>`).join('')}
           </div>
+          ${detailNavigation('artist', artist.id)}
         </div>
       </section>`;
     document.title = `${artist.name} — art!`;
@@ -289,6 +317,7 @@
               </a>`;
             }).join('')}
           </div>` : `<p class="museum-page__empty">Лента картин этого музея готовится.</p>`}
+          ${detailNavigation('museum', museum.id)}
         </div>
       </section>`;
     document.title = `${museum.name} — art!`;
