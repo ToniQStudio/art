@@ -82,6 +82,13 @@ window.Ambient = (function () {
   let leadIndex = 0;
   const activeVoices = [];
 
+  function notify() {
+    const state = ctx ? ctx.state : 'none';
+    try {
+      document.dispatchEvent(new CustomEvent('art:audio', { detail: { enabled, state } }));
+    } catch (e) { /* ignore */ }
+  }
+
   function trackVoice(osc, gain) {
     if (!ctx) return;
     activeVoices.push({ osc, gain });
@@ -146,6 +153,8 @@ window.Ambient = (function () {
     wet.connect(comp);
     comp.connect(master);
     master.connect(ctx.destination);
+    ctx.addEventListener('statechange', notify);
+    notify();
     return true;
   }
 
@@ -345,7 +354,10 @@ window.Ambient = (function () {
   function start() {
     enabled = true;
     if (!ctx && !init()) return;
-    if (ctx.state === 'suspended') ctx.resume();
+    if (ctx.state === 'suspended') {
+      const resumed = ctx.resume();
+      if (resumed && resumed.then) resumed.then(notify).catch(() => {});
+    }
     if (!started) {
       started = true;
       chord();
@@ -355,6 +367,7 @@ window.Ambient = (function () {
       schedulePulse();
     }
     applyGain(4.5);
+    notify();
   }
 
   function setMood(name) {
@@ -396,6 +409,7 @@ window.Ambient = (function () {
         if (!enabled && ctx && ctx.state === 'running') ctx.suspend();
       }, 1400);
     }
+    notify();
   }
 
   function duck(value) {

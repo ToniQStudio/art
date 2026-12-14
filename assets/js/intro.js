@@ -18,6 +18,11 @@
     try { return localStorage.getItem('art.sound') !== '0'; } catch (e) { return true; }
   }
 
+  function soundPlaying() {
+    const ambient = window.Ambient;
+    return soundPref() && (!ambient || ambient.state === 'running' || ambient.state === 'none');
+  }
+
   function reflectSound(on) {
     if (!introSound) return;
     introSound.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -26,7 +31,10 @@
 
   function bindIntroSound() {
     if (!introSound) return;
-    reflectSound(soundPref());
+    reflectSound(soundPlaying());
+    document.addEventListener('art:audio', (event) => {
+      reflectSound(Boolean(event.detail && event.detail.state === 'running'));
+    });
     introSound.addEventListener('click', () => {
       const pressed = introSound.getAttribute('aria-pressed') === 'true';
       const ambient = window.Ambient;
@@ -284,7 +292,7 @@
     intro.removeAttribute('aria-hidden');
     document.body.classList.add('is-intro');
     setInert(true);
-    reflectSound(soundPref());
+    reflectSound(soundPlaying());
     mosaic.innerHTML = '';
     built = false;
     build();

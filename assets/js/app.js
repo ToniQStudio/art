@@ -481,7 +481,9 @@
   /* ---------- звук ---------- */
 
   function updateSound() {
-    soundBtn.setAttribute('aria-pressed', sound ? 'true' : 'false');
+    const pending = sound && window.Ambient && window.Ambient.state === 'suspended';
+    soundBtn.setAttribute('aria-pressed', sound && !pending ? 'true' : 'false');
+    soundBtn.setAttribute('aria-label', sound && !pending ? 'Выключить звук' : 'Включить звук');
   }
 
   function setSound(value) {
@@ -495,6 +497,7 @@
     sound = Boolean(event.detail && event.detail.sound);
     updateSound();
   });
+  document.addEventListener('art:audio', updateSound);
 
   /* ---------- маршруты ---------- */
 
