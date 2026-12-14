@@ -34,7 +34,7 @@
     <div class="intro__ui">
       <p class="intro__kicker">галерея, которая звучит</p>
       <h1 class="intro__title"><img class="intro__logo" src="assets/img/logo.svg" width="1240" height="660" alt="art!"></h1>
-      <p class="intro__lede">За слоями краски скрыты судьбы людей, их страсти, желания и истории, которые не увидеть глазами. Прислушайтесь — и они раскроют вам свои тайны</p>
+      <p class="intro__lede">За слоями краски скрыты судьбы людей, их страсти, желания и истории, которые не увидеть глазами<br>Прислушайтесь — и они раскроют вам свои тайны</p>
       <div class="intro__choices" role="group" aria-label="С чего начать">
         <a class="intro-choice" href="#/museums" data-enter data-target="#/museums">
           <span class="intro-choice__line" aria-hidden="true"></span>
@@ -83,14 +83,7 @@
   <div class="watch" id="watch" hidden role="dialog" aria-modal="true" aria-label="Просмотр картины">
     <img class="watch__img" id="watchImg" alt="" decoding="async" tabindex="0">
     <div class="watch__controls">
-      <button class="watch__btn" id="watchPause" type="button" aria-label="Пауза">
-        <svg class="watch__icon watch__icon--pause" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
-          <path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-        </svg>
-        <svg class="watch__icon watch__icon--play" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
-          <path d="M8 5v14l11-7z"/>
-        </svg>
-      </button>
+      <button class="btn btn--secondary watch__play" id="watchPause" type="button">Остановить</button>
     </div>
     <button class="watch__btn watch__close" id="watchClose" type="button" aria-label="Вернуться к картине">
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">

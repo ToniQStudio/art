@@ -174,13 +174,8 @@
     const artist = ARTIST.get(id);
     if (!artist || artist.hidden) { gallery(); return; }
     const works = (WORKS.get(id) || []).slice().sort(byYear);
-    document.body.classList.add('is-page-back');
     main.innerHTML = `
       <section class="artist-page">
-        <button class="painting-page__back" id="artistBack" type="button" aria-label="Назад">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M19 12H5M5 12l6-6M5 12l6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>Назад</span>
-        </button>
         <div class="wrap">
           <div class="artist-page__portrait">
             <img src="${artist.portrait}" alt="${esc(artist.name)}" decoding="async" fetchpriority="high">
@@ -207,13 +202,6 @@
         </div>
       </section>`;
     document.title = `${artist.name} — art!`;
-    const backBtn = document.getElementById('artistBack');
-    if (backBtn) backBtn.addEventListener('click', () => {
-      let fromFeed = false;
-      try { fromFeed = sessionStorage.getItem('art.artistFromFeed') === '1'; } catch (e) { /* ignore */ }
-      if (fromFeed && history.length > 1) history.back();
-      else location.hash = '#/';
-    });
   }
 
   /* ---------- музеи ---------- */
@@ -251,13 +239,8 @@
     const museum = MUSEUM.get(id);
     if (!museum) { museumsPage(); return; }
     const works = (museum.works || []).map((wid) => PAINTING.get(wid)).filter(Boolean).sort(byYear);
-    document.body.classList.add('is-page-back');
     main.innerHTML = `
       <section class="museum-page">
-        <button class="painting-page__back" id="museumBack" type="button" aria-label="Назад">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M19 12H5M5 12l6-6M5 12l6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>Назад</span>
-        </button>
         <div class="wrap">
           <figure class="museum-page__figure">
             <img src="${museum.panorama || museum.photo}" alt="${esc(museum.photoAlt)}" width="1600" height="800" decoding="async" fetchpriority="high">
@@ -287,13 +270,6 @@
         </div>
       </section>`;
     document.title = `${museum.name} — art!`;
-    const backBtn = document.getElementById('museumBack');
-    if (backBtn) backBtn.addEventListener('click', () => {
-      let fromFeed = false;
-      try { fromFeed = sessionStorage.getItem('art.museumFromFeed') === '1'; } catch (e) { /* ignore */ }
-      if (fromFeed && history.length > 1) history.back();
-      else location.hash = '#/museums';
-    });
   }
 
   /* ---------- картина ---------- */
@@ -375,14 +351,9 @@
     const next = index >= 0 && index < sequence.length - 1 ? sequence[index + 1] : null;
     const hasNav = Boolean(context && sequence.length > 1);
     const adult = Boolean(p.adult);
-    document.body.classList.add('is-painting-page');
     main.innerHTML = `
       <section class="painting-page">
-        <button class="painting-page__back" id="backToFeed" type="button" aria-label="Назад">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M19 12H5M5 12l6-6M5 12l6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>Назад</span>
-        </button>
-        <figure class="painting-page__figure${adult ? ' is-adult' : ''}">
+                <figure class="painting-page__figure${adult ? ' is-adult' : ''}">
           <div class="painting-page__canvas">
             <img src="${p.image}" width="${p.w}" height="${p.h}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" decoding="async" fetchpriority="high">
           </div>
@@ -460,19 +431,6 @@
       adultReveal.remove();
     });
 
-    const goBack = () => {
-      let fromFeed = false;
-      try { fromFeed = sessionStorage.getItem('art.paintingFromFeed') === '1'; } catch (e) { /* ignore */ }
-      if (fromFeed && history.length > 1) {
-        history.back();
-        return;
-      }
-      if (context) location.hash = `#/${context.type}/${context.id}`;
-      else location.hash = '#/';
-    };
-    const backBtn = document.getElementById('backToFeed');
-    if (backBtn) backBtn.addEventListener('click', goBack);
-
     const play = document.getElementById('playBtn');
     if (play) play.addEventListener('click', () => {
       setDrawer(false);
@@ -508,9 +466,9 @@
 
   function updateWatchPause() {
     if (!watchPause) return;
-    const showPlay = watchPaused || watchEnded;
-    watchPause.classList.toggle('is-paused', showPlay);
-    watchPause.setAttribute('aria-label', watchEnded ? 'Воспроизвести' : (watchPaused ? 'Продолжить' : 'Пауза'));
+    const stopped = watchPaused || watchEnded;
+    watchPause.textContent = stopped ? 'Воспроизвести' : 'Остановить';
+    watchPause.setAttribute('aria-label', stopped ? 'Воспроизвести' : 'Остановить');
   }
 
   function scheduleWatchAudio() {
@@ -725,15 +683,6 @@
     const [kind, rawId] = raw.split('/');
     const [id] = String(rawId || '').split('?');
     if (kind !== 'painting') {
-      document.body.classList.remove('is-painting-page');
-      try { sessionStorage.removeItem('art.paintingFromFeed'); } catch (e) { /* ignore */ }
-    }
-    if (!['artist', 'museum'].includes(kind)) document.body.classList.remove('is-page-back');
-    if (kind !== 'artist') {
-      try { sessionStorage.removeItem('art.artistFromFeed'); } catch (e) { /* ignore */ }
-    }
-    if (kind !== 'museum') {
-      try { sessionStorage.removeItem('art.museumFromFeed'); } catch (e) { /* ignore */ }
     }
     if (kind !== 'painting' && window.Ambient) window.Ambient.setMood('gallery');
     if (['artist', 'painting', 'museums', 'museum'].includes(kind) && !document.getElementById('intro').classList.contains('is-done')) {
@@ -785,7 +734,6 @@
     const paintingLink = event.target.closest('a[href*="#/painting/"]');
     if (paintingLink) {
       try {
-        sessionStorage.setItem('art.paintingFromFeed', '1');
         const rawHref = paintingLink.getAttribute('href') || '';
         const query = rawHref.includes('?') ? rawHref.slice(rawHref.indexOf('?') + 1) : '';
         const from = new URLSearchParams(query).get('from') || '';
@@ -800,7 +748,6 @@
     const card = event.target.closest('.artist-card');
     if (!card || !card.dataset.artistId) return;
     try {
-      sessionStorage.setItem('art.artistFromFeed', '1');
       history.replaceState({
         ...(history.state || {}),
         galleryScroll: window.scrollY,
@@ -813,7 +760,6 @@
     const card = event.target.closest('.museum-card');
     if (!card || !card.dataset.museumId) return;
     try {
-      sessionStorage.setItem('art.museumFromFeed', '1');
       history.replaceState({
         ...(history.state || {}),
         museumsScroll: window.scrollY,

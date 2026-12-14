@@ -821,33 +821,6 @@ a { color: inherit; text-decoration: none; }
   grid-template-rows: minmax(0, 1fr) auto;
   overflow: hidden;
 }
-.painting-page__back {
-  position: fixed;
-  top: calc((var(--head) - 38px) / 2);
-  left: 8px;
-  z-index: 41;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  height: 38px;
-  padding: 0 14px 0 11px;
-  border: 1px solid rgba(243, 238, 228, 0.24);
-  border-radius: 999px;
-  background: rgba(10, 8, 6, 0.55);
-  -webkit-backdrop-filter: blur(12px);
-  backdrop-filter: blur(12px);
-  color: var(--paper-2);
-  font-family: var(--body);
-  font-size: 11px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  transition: color 0.25s var(--ease), border-color 0.25s var(--ease), background 0.25s var(--ease);
-}
-.painting-page__back:hover {
-  color: var(--paper);
-  border-color: rgba(200, 164, 92, 0.55);
-  background: rgba(20, 16, 12, 0.72);
-}
 .painting-page__figure {
   position: relative;
   margin: 0;
@@ -1067,12 +1040,10 @@ a { color: inherit; text-decoration: none; }
 }
 .watch__controls {
   position: absolute;
-  left: 50%;
+  right: clamp(14px, 2.8vw, 30px);
   bottom: clamp(18px, 3vw, 34px);
   z-index: 2;
   display: flex;
-  gap: 10px;
-  transform: translateX(-50%);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.3s var(--ease);
@@ -1103,9 +1074,6 @@ a { color: inherit; text-decoration: none; }
 }
 .watch.is-controls .watch__close { opacity: 0.88; pointer-events: auto; }
 .watch.is-controls .watch__close:hover { opacity: 1; }
-.watch__icon--play { display: none; }
-.watch__btn.is-paused .watch__icon--pause { display: none; }
-.watch__btn.is-paused .watch__icon--play { display: block; }
 .watch:fullscreen { background: #050505; }
 body.is-watch .head,
 body.is-watch .main { visibility: hidden; }
@@ -1122,17 +1090,6 @@ body.is-watch .main { visibility: hidden; }
 
 @media (max-width: 1100px) {
   .artist-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(55px, 7vw, 80px) clamp(20px, 3vw, 36px); }
-}
-@media (max-width: 1550px) {
-  .painting-page__back { width: 38px; padding: 0; justify-content: center; }
-  .painting-page__back span { display: none; }
-}
-@media (max-width: 950px) {
-  body.is-painting-page .brand,
-  body.is-page-back .brand { margin-left: 40px; }
-  body.is-painting-page .painting-page__info { padding-left: calc(var(--gut) + 40px); }
-  body.is-page-back .artist-page .wrap,
-  body.is-page-back .museum-page .wrap { padding-left: calc(var(--gut) + 40px); }
 }
 @media (max-width: 820px) {
   :root { --head: 60px; }
