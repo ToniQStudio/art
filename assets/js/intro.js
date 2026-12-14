@@ -251,9 +251,14 @@
     try { sessionStorage.setItem('art.entered', '1'); } catch (e) { /* ignore */ }
     try {
       const state = { ...(history.state || {}) };
-      if (location.hash && location.hash === route) delete state.introEntry;
-      else state.introEntry = true;
-      history.replaceState(state, '', location.href);
+      if (location.hash && location.hash === route) {
+        // Same URL as the start screen: add a separate gallery entry,
+        // otherwise Back jumps over it to the previous museum page.
+        history.pushState({}, '', location.href);
+      } else {
+        state.introEntry = true;
+        history.replaceState(state, '', location.href);
+      }
     } catch (e) { /* ignore */ }
     window.Ambient.setEnabled(withSound);
 

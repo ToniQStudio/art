@@ -669,7 +669,16 @@
   document.addEventListener('pointerdown', primeAmbient, { once: true, capture: true });
   document.addEventListener('keydown', primeAmbient, { once: true, capture: true });
 
-  window.addEventListener('hashchange', route);
+  let routeHash = location.hash;
+  window.addEventListener('hashchange', () => {
+    routeHash = location.hash;
+    route();
+  });
+  window.addEventListener('popstate', () => {
+    // Same-URL history entries (start screen and gallery both live at #/)
+    // do not emit hashchange, so route them explicitly.
+    if (location.hash === routeHash) route();
+  });
 
   updateSound();
   route();
