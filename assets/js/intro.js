@@ -3,6 +3,7 @@
 (function () {
   const intro = document.getElementById('intro');
   const mosaic = document.getElementById('mosaic');
+  const introSound = document.getElementById('introSound');
   const main = document.getElementById('main');
   const data = window.ART || { intro: [] };
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -12,6 +13,27 @@
   let shuffleTimer = 0;
   let readyTimer = 0;
   const flights = new Set();
+
+  function soundPref() {
+    try { return localStorage.getItem('art.sound') !== '0'; } catch (e) { return true; }
+  }
+
+  function reflectSound(on) {
+    if (!introSound) return;
+    introSound.setAttribute('aria-pressed', on ? 'true' : 'false');
+    introSound.setAttribute('aria-label', on ? 'Выключить звук' : 'Включить звук');
+  }
+
+  function bindIntroSound() {
+    if (!introSound) return;
+    reflectSound(soundPref());
+    introSound.addEventListener('click', () => {
+      const on = introSound.getAttribute('aria-pressed') !== 'true';
+      if (window.Ambient) window.Ambient.setEnabled(on);
+      reflectSound(on);
+      document.dispatchEvent(new CustomEvent('art:sound', { detail: { sound: on } }));
+    });
+  }
 
   function tileSize() {
     const base = Math.min(window.innerWidth, 1700);
@@ -99,7 +121,7 @@
     } else {
       readyTimer = window.setTimeout(() => mosaic.classList.add('is-ready'), 2200);
     }
-    scheduleShuffle(3200);
+    scheduleShuffle(4200);
   }
 
   function stopShuffle() {
@@ -141,8 +163,8 @@
       { transform: `translate3d(${dx * 0.5}px, ${dy * 0.5 - lift}px, 0) rotate(${tilt}deg) scale(1.04)`, offset: 0.5 },
       { transform: 'translate3d(0, 0, 0) rotate(0deg) scale(1)' },
     ], {
-      duration: 1500 + Math.random() * 750,
-      delay: Math.random() * 220,
+      duration: 3200 + Math.random() * 1600,
+      delay: Math.random() * 420,
       easing: 'cubic-bezier(.22,.61,.36,1)',
       fill: 'both',
     });
@@ -158,12 +180,12 @@
   function shuffleTiles() {
     if (reduced || entering || !built || intro.classList.contains('is-done') ||
         intro.classList.contains('is-leaving') || document.hidden) {
-      scheduleShuffle(4200);
+      scheduleShuffle(6200);
       return;
     }
     const tiles = Array.from(mosaic.querySelectorAll('.tile:not(.tile--base)'));
     if (tiles.length < 10) {
-      scheduleShuffle(4200);
+      scheduleShuffle(6200);
       return;
     }
     for (let i = tiles.length - 1; i > 0; i -= 1) {
@@ -193,7 +215,7 @@
       flyTile(a, ax - bx, ay - by, holeB);
       flyTile(b, bx - ax, by - ay, holeA);
     }
-    scheduleShuffle(4400 + Math.random() * 1800);
+    scheduleShuffle(7200 + Math.random() * 2600);
   }
 
   function setInert(on) {
@@ -248,6 +270,7 @@
     intro.removeAttribute('aria-hidden');
     document.body.classList.add('is-intro');
     setInert(true);
+    reflectSound(soundPref());
     mosaic.innerHTML = '';
     built = false;
     build();
@@ -261,6 +284,7 @@
   }
 
   function init() {
+    bindIntroSound();
     let entered = false;
     try { entered = sessionStorage.getItem('art.entered') === '1'; } catch (e) { /* ignore */ }
     if (deepLink || entered) {

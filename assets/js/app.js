@@ -491,6 +491,11 @@
     updateSound();
   }
 
+  document.addEventListener('art:sound', (event) => {
+    sound = Boolean(event.detail && event.detail.sound);
+    updateSound();
+  });
+
   /* ---------- маршруты ---------- */
 
   function restoreGallery(state) {
