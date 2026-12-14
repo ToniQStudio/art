@@ -4,7 +4,7 @@
 художников и семьсот шестнадцать работ. У старых работ есть аудиогид, у новых
 он появится позже.
 
-- Демо: <https://work.toniqstudio.ru/art/>
+- Демо: <https://artseum.ru/>
 - Исходник: <https://github.com/ToniQStudio/art>
 - Кейс: <https://toniqstudio.ru/work-art.html>
 
@@ -97,17 +97,17 @@ node tools/smoke.mjs http://127.0.0.1:8123
 
 ## Деплой
 
-Демо живёт отдельно от основного сайта, на демо-хосте:
+Сайт живёт на собственном домене:
 
 ```bash
 rsync -az --delete --exclude=.git --exclude=.shots --exclude=tools \
-  Projects/art/ cloudru:/tmp/art-site/
-ssh cloudru 'sudo rsync -a --delete /tmp/art-site/ /srv/toniqstudio-work/art/ \
-  && sudo chown -R root:root /srv/toniqstudio-work/art \
-  && sudo chmod -R a+rX /srv/toniqstudio-work/art && rm -rf /tmp/art-site'
+  Projects/art/ cloudru:/tmp/artseum-site/
+ssh cloudru 'sudo rsync -a --delete /tmp/artseum-site/ /srv/artseum.ru/ \
+  && sudo chown -R root:root /srv/artseum.ru \
+  && sudo chmod -R a+rX /srv/artseum.ru && rm -rf /tmp/artseum-site'
 ```
 
-Адрес: <https://work.toniqstudio.ru/art/>. На основном сайте — только карточка
+Адрес: <https://artseum.ru/>. На основном сайте — только карточка
 работы и кейс.
 
 ## Источники и лицензии
@@ -116,7 +116,7 @@ ssh cloudru 'sudo rsync -a --delete /tmp/art-site/ /srv/toniqstudio-work/art/ \
 - Аудиогиды — оригинальные тексты, озвучены синтезом речи; музейные записи
   не используются.
 - Музыка генерируется в браузере, аудиофайлов нет.
-- Шрифты: Oranienbaum, Lora и Marck Script (SIL OFL).
+- Шрифты: Cormorant Garamond и Golos Text, self-hosted (SIL OFL).
 
 ## Статус
 
