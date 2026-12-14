@@ -15,6 +15,7 @@
 
   const main = document.getElementById('main');
   const soundBtn = document.getElementById('soundToggle');
+  const headNav = document.getElementById('headNav');
   const watch = document.getElementById('watch');
   const watchImg = document.getElementById('watchImg');
   const watchPause = document.getElementById('watchPause');
@@ -34,6 +35,13 @@
   try {
     sound = localStorage.getItem('art.sound') !== '0';
   } catch (e) { /* storage may be unavailable */ }
+
+  function setHeadNav(kind) {
+    if (!headNav) return;
+    if (kind === 'artists') headNav.innerHTML = '<a class="head-nav__link" href="#/museums">Музеи</a>';
+    else if (kind === 'museums') headNav.innerHTML = '<a class="head-nav__link" href="#/">Художники</a>';
+    else headNav.innerHTML = '';
+  }
 
   const esc = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (c) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -62,6 +70,7 @@
   /* ---------- галерея ---------- */
 
   function gallery() {
+    setHeadNav('artists');
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     if (window.Ambient) window.Ambient.setMood('gallery');
     const sections = D.eras.map((era) => {
@@ -170,6 +179,7 @@
   /* ---------- художник ---------- */
 
   function artistPage(id) {
+    setHeadNav('');
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     if (window.Ambient) window.Ambient.setMood('gallery');
     const artist = ARTIST.get(id);
@@ -208,6 +218,7 @@
   /* ---------- музеи ---------- */
 
   function museumsPage() {
+    setHeadNav('museums');
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     if (window.Ambient) window.Ambient.setMood('gallery');
     const museums = D.museums || [];
@@ -235,6 +246,7 @@
   }
 
   function museumPage(id) {
+    setHeadNav('');
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     if (window.Ambient) window.Ambient.setMood('gallery');
     const museum = MUSEUM.get(id);
@@ -337,6 +349,7 @@
   }
 
   function paintingPage(id) {
+    setHeadNav('');
     const p = PAINTING.get(id);
     if (!p) { gallery(); return; }
     const artist = ARTIST.get(p.artist);
@@ -356,7 +369,7 @@
       <section class="painting-page">
                 <figure class="painting-page__figure${adult ? ' is-adult' : ''}">
           <div class="painting-page__canvas">
-            <img src="${p.image}" width="${p.w}" height="${p.h}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" decoding="async" fetchpriority="high">
+            <img src="${p.image}" width="${p.w}" height="${p.h}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" decoding="async" fetchpriority="high" role="button" tabindex="0" aria-label="Открыть картину на весь экран">
           </div>
           ${adult ? '<button class="painting-page__adult" id="adultReveal" type="button" aria-label="Показать картину без размытия">18+</button>' : ''}
         </figure>
@@ -431,6 +444,22 @@
       figure.classList.add('is-revealed');
       adultReveal.remove();
     });
+
+    const paintingImg = main.querySelector('.painting-page__figure img');
+    if (paintingImg) {
+      const openImage = () => {
+        const figure = paintingImg.closest('.painting-page__figure');
+        if (figure.classList.contains('is-adult') && !figure.classList.contains('is-revealed')) return;
+        openWatch(p, true);
+      };
+      paintingImg.addEventListener('click', openImage);
+      paintingImg.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openImage();
+        }
+      });
+    }
 
     const play = document.getElementById('playBtn');
     if (play) play.addEventListener('click', () => {
@@ -541,9 +570,9 @@
     window.Ambient.duck(playing);
   }
 
-  function openWatch(p) {
+  function openWatch(p, imageOnly = false) {
     if (!p) return;
-    if (window.Ambient) {
+    if (!imageOnly && window.Ambient) {
       window.Ambient.setMood(moodFor(p));
       if (sound) window.Ambient.start();
     }
@@ -558,10 +587,14 @@
     updateWatchPause();
     watchImg.alt = `«${p.title}», ${ARTIST.get(p.artist).name}, ${p.year}`;
     watchImg.src = p.image;
+    watchImg.setAttribute('aria-label', `«${p.title}», закрыть просмотр`);
+    watch.classList.toggle('watch--image-only', imageOnly);
     watch.hidden = false;
     document.body.classList.add('is-watch');
-    setPlaying(true);
-    showWatchControls();
+    if (!imageOnly) {
+      setPlaying(true);
+      showWatchControls();
+    }
     if (watchRO) watchRO.disconnect();
     watchRO = new ResizeObserver(fitWatch);
     watchRO.observe(watch);
@@ -569,7 +602,7 @@
     else watchImg.onload = fitWatch;
     requestAnimationFrame(fitWatch);
     clearTimeout(watchAudioTimer);
-    if (p.audio) {
+    if (!imageOnly && p.audio) {
       audio.src = p.audio;
       audio.currentTime = 0;
       scheduleWatchAudio();
@@ -582,7 +615,7 @@
         return true;
       } catch (e) { return false; }
     };
-    if (!tryFullscreen(watch.requestFullscreen, { navigationUI: 'hide' })) {
+    if (!imageOnly && !tryFullscreen(watch.requestFullscreen, { navigationUI: 'hide' })) {
       if (!tryFullscreen(watch.requestFullscreen)) tryFullscreen(watch.webkitRequestFullscreen);
     }
     watchImg.focus({ preventScroll: true });
@@ -598,7 +631,7 @@
     watchEnded = false;
     watchAudioStarted = false;
     clearTimeout(watchControlsTimer);
-    watch.classList.remove('is-controls');
+    watch.classList.remove('is-controls', 'watch--image-only');
     document.body.classList.remove('is-watch');
     if (watchRO) { watchRO.disconnect(); watchRO = null; }
     watchImg.removeAttribute('style');
