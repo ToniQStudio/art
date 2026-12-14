@@ -21,6 +21,7 @@
   const watchClose = document.getElementById('watchClose');
   const audio = new Audio();
   audio.preload = 'auto';
+  audio.volume = 0.7;
 
   let sound = true;
   let watchPainting = null;

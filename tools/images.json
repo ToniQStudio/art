@@ -344,12 +344,11 @@
   "w": 1400
  },
  "bryullov-samoilova": {
-  "color": "#8e593a",
+  "w": 969,
   "h": 1400,
-  "id": "bryullov-samoilova",
-  "lqip": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAACwBQCdASoUABwAPt1kqE+opaOiKAqpEBuJagCsMzRA3tAAXOOkU3IRlbQwR6nlk5SgUa4QPAAAyvaC0e9hf0lDRm3FnpNJOiYF9ItC8f1126Hxwfzs1JOJByTYFT+iT+GrXHiJfsGhS7XcVi8sl9REPa66sW4iK7zm3fr4//X1kro0Iuzk0PmAs72Se46DiOByq+7Tj1KxhSTgk9TM3UZzVmfsiZDMyeMHiddyKBdbflC2VmwcnlXD/srMJQ96rucxAtiv0xmZAl5n827PisOgAAA=",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/0493Fc.%20Portrait%20of%20Countess%20Yu.P.%20Samoilova%20leaving%20a%20ball%20with%20her%20adopted%20daughter%2C%20Amacilia%20Pacini.jpg?width=1800",
-  "w": 980
+  "color": "#8f593b",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "bryullov-sisters": {
   "color": "#433018",
