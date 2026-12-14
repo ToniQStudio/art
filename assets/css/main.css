@@ -495,10 +495,11 @@ a { color: inherit; text-decoration: none; }
   left: 0;
   right: 0;
   height: calc(var(--head) + 96px);
-  z-index: -1;
+  z-index: 0;
   pointer-events: none;
   background: linear-gradient(to bottom, rgba(11, 10, 9, 0.98) 0%, rgba(11, 10, 9, 0.94) 38%, rgba(11, 10, 9, 0.62) 72%, rgba(11, 10, 9, 0) 100%);
 }
+.head > * { position: relative; z-index: 1; }
 .brand {
   display: inline-flex;
   align-items: center;
