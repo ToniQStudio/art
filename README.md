@@ -58,7 +58,7 @@ assets/js/data.js         сгенерированные данные
 assets/js/ambient.js      генеративная музыка
 assets/js/intro.js        мозаика и вход
 assets/js/app.js          галерея, художник, картина, просмотр
-assets/img/full/          холсты до 1800 px WebP
+assets/img/full/          холсты до 1400 px WebP (лёгкий WebP, q85)
 assets/img/thumb/         работы для карточек, 480 px
 assets/img/portraits/     портреты художников, 600×750
 assets/img/intro/         фрагменты для мозаики
