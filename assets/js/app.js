@@ -540,6 +540,13 @@
 
   function route() {
     closeWatch(true);
+    const atStart = !location.hash || location.hash === '#/';
+    if (atStart && history.state && history.state.introEntry) {
+      if (window.Intro && document.getElementById('intro').classList.contains('is-done')) {
+        window.Intro.show();
+      }
+      return;
+    }
     const raw = location.hash.replace(/^#\/?/, '');
     const [kind, rawId] = raw.split('/');
     const [id] = String(rawId || '').split('?');

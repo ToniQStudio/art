@@ -233,6 +233,12 @@
       try { return localStorage.getItem('art.sound') !== '0'; } catch (e) { return true; }
     })();
     try { sessionStorage.setItem('art.entered', '1'); } catch (e) { /* ignore */ }
+    try {
+      const state = { ...(history.state || {}) };
+      if (location.hash && location.hash === route) delete state.introEntry;
+      else state.introEntry = true;
+      history.replaceState(state, '', location.href);
+    } catch (e) { /* ignore */ }
     window.Ambient.setEnabled(withSound);
 
     document.body.classList.remove('is-intro');
