@@ -504,7 +504,7 @@
     }, 320);
   }
 
-  function showWatchNotice(message, duration = 6500) {
+  function showWatchNotice(message, duration = 5000) {
     if (!watchNotice) return;
     clearTimeout(watchNoticeTimer);
     clearTimeout(watchNoticeHideTimer);
@@ -525,7 +525,7 @@
     watch.classList.add('is-controls');
     clearTimeout(watchControlsTimer);
     if (!watchPaused && !watchEnded && watchAudioStarted) {
-      watchControlsTimer = window.setTimeout(() => watch.classList.remove('is-controls'), 2600);
+      watchControlsTimer = window.setTimeout(() => watch.classList.remove('is-controls'), 5000);
     }
   }
 
@@ -544,11 +544,9 @@
         watchAudioStarted = true;
         setPlaying(true);
         updateWatchPause();
-        showWatchControls();
-        showWatchNotice('Аудиогид воспроизводится', 3500);
       }).catch(() => {
         setPlaying(false);
-        showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 9000);
+        showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 5000);
       });
     }, 5000);
   }
@@ -564,10 +562,9 @@
         setPlaying(true);
         updateWatchPause();
         showWatchControls();
-        showWatchNotice('Аудиогид воспроизводится', 3500);
       }).catch(() => {
         setPlaying(false);
-        showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 9000);
+        showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 5000);
       });
       if (sound && window.Ambient) window.Ambient.resume();
       updateWatchPause();
@@ -588,9 +585,8 @@
             watchAudioStarted = true;
             updateWatchPause();
             showWatchControls();
-            showWatchNotice('Аудиогид воспроизводится', 3500);
           }).catch(() => {
-            showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 9000);
+            showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 5000);
           });
         } else {
           showCheckSoundNotice();
@@ -904,7 +900,6 @@
     setPlaying(false);
     updateWatchPause();
     showWatchControls();
-    showWatchNotice('Аудиогид завершён', 4000);
   });
 
   document.addEventListener('keydown', (event) => {
