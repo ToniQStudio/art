@@ -486,7 +486,18 @@ a { color: inherit; text-decoration: none; }
   align-items: center;
   justify-content: space-between;
   padding: 0 max(var(--gut), calc((100vw - var(--max)) / 2 + var(--gut)));
-  background: linear-gradient(to bottom, rgba(11, 10, 9, 0.94) 30%, rgba(11, 10, 9, 0));
+  background: none;
+}
+.head::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: calc(var(--head) + 96px);
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(11, 10, 9, 0.98) 0%, rgba(11, 10, 9, 0.94) 38%, rgba(11, 10, 9, 0.62) 72%, rgba(11, 10, 9, 0) 100%);
 }
 .brand {
   display: inline-flex;

@@ -1267,12 +1267,11 @@
   "w": 940
  },
  "leonardo-rocks": {
-  "color": "#554b3e",
+  "w": 875,
   "h": 1400,
-  "id": "leonardo-rocks",
-  "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAABwBgCdASoSABwAPt1eqE4opSOiMBgIARAbiWMAvln8B4Aypro4WJtLJgOuj3/n+8ORU6UvlStT2BltFCAA/uuxEsy50UXUwJPI9k3ARajVueqApK60RzdK0sOfzjGJlQ+HRpIGuwaF4yZJXchgMUujxW4Xp74pa6LWu+gbz9nt3NdKRZfO8l1uGBu63NidPOQeKOB3QjmKiaVttx+IYXr/rIcKstUO1BfiYqZ27VE96YTg8IY+D6yxgLT7Uf97q2xwZa+H3h2exQNH+AGu+NKzeQHop1XlQuYgErf+MAA=",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg?width=1800",
-  "w": 883
+  "color": "#4b3732",
+  "source": "Wikimedia Commons",
+  "lqip": ""
  },
  "leonardo-vitruvian": {
   "color": "#cfaf76",
