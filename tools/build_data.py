@@ -170,6 +170,7 @@ def main() -> None:
             "era": artist["era"],
             "country": artist["country"],
             "focus": p.get("focus", [0.5, 0.5]),
+            "adult": bool(p.get("adult", False)),
             "artistWorks": p.get("artistWorks", True),
             "image": f"assets/img/full/{p['id']}.webp",
             "thumb": f"assets/img/thumb/{p['id']}.webp",

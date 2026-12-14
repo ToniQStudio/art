@@ -26,6 +26,7 @@
   let sound = true;
   let watchPainting = null;
   let watchPaused = false;
+  let watchEnded = false;
   let watchControlsTimer = 0;
   let watchAudioTimer = 0;
   let lastTrigger = null;
@@ -186,9 +187,10 @@
           </div>
           <div class="works">
             ${works.map((p) => `
-              <a class="work-card" href="#/painting/${p.id}?from=artist/${artist.id}">
+              <a class="work-card${p.adult ? ' is-adult' : ''}" href="#/painting/${p.id}?from=artist/${artist.id}">
                 <div class="work-card__img">
                   <img src="${p.thumb}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" loading="lazy" decoding="async">
+                  ${p.adult ? '<span class="work-card__adult">18+</span>' : ''}
                 </div>
                 <h2 class="work-card__title">${esc(p.title)}</h2>
                 <p class="work-card__year">${esc(p.year)}</p>
@@ -248,9 +250,10 @@
           ${works.length ? `<div class="works">
             ${works.map((p) => {
               const artist = ARTIST.get(p.artist);
-              return `<a class="work-card" href="#/painting/${p.id}?from=museum/${museum.id}">
+              return `<a class="work-card${p.adult ? ' is-adult' : ''}" href="#/painting/${p.id}?from=museum/${museum.id}">
                 <div class="work-card__img">
                   <img src="${p.thumb}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" loading="lazy" decoding="async">
+                  ${p.adult ? '<span class="work-card__adult">18+</span>' : ''}
                 </div>
                 <h2 class="work-card__title">${esc(p.title)}</h2>
                 <p class="work-card__year">${esc(p.year)}</p>
@@ -341,7 +344,7 @@
     const prev = index > 0 ? sequence[index - 1] : null;
     const next = index >= 0 && index < sequence.length - 1 ? sequence[index + 1] : null;
     const hasNav = Boolean(context && sequence.length > 1);
-    const adult = p.id === 'courbet-origin';
+    const adult = Boolean(p.adult);
     main.innerHTML = `
       <section class="painting-page">
         <button class="painting-page__back" id="backToFeed" type="button">
@@ -467,15 +470,16 @@
     if (!watch || watch.hidden) return;
     watch.classList.add('is-controls');
     clearTimeout(watchControlsTimer);
-    if (!watchPaused) {
+    if (!watchPaused && !watchEnded) {
       watchControlsTimer = window.setTimeout(() => watch.classList.remove('is-controls'), 2600);
     }
   }
 
   function updateWatchPause() {
     if (!watchPause) return;
-    watchPause.classList.toggle('is-paused', watchPaused);
-    watchPause.setAttribute('aria-label', watchPaused ? 'Продолжить' : 'Пауза');
+    const showPlay = watchPaused || watchEnded;
+    watchPause.classList.toggle('is-paused', showPlay);
+    watchPause.setAttribute('aria-label', watchEnded ? 'Воспроизвести' : (watchPaused ? 'Продолжить' : 'Пауза'));
   }
 
   function scheduleWatchAudio() {
@@ -488,6 +492,16 @@
 
   function toggleWatchPause() {
     if (!watchPainting) return;
+    if (watchEnded) {
+      watchEnded = false;
+      watchPaused = false;
+      audio.currentTime = 0;
+      audio.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+      if (sound && window.Ambient) window.Ambient.resume();
+      updateWatchPause();
+      showWatchControls();
+      return;
+    }
     watchPaused = !watchPaused;
     if (watchPaused) {
       audio.pause();
@@ -533,6 +547,7 @@
     document.getElementById('textBtn')?.setAttribute('aria-expanded', 'false');
     watchPainting = p;
     watchPaused = false;
+    watchEnded = false;
     updateWatchPause();
     watchImg.alt = `«${p.title}», ${ARTIST.get(p.artist).name}, ${p.year}`;
     watchImg.src = p.image;
@@ -573,6 +588,7 @@
     clearTimeout(watchAudioTimer);
     watch.hidden = true;
     watchPaused = false;
+    watchEnded = false;
     clearTimeout(watchControlsTimer);
     watch.classList.remove('is-controls');
     document.body.classList.remove('is-watch');
@@ -787,7 +803,13 @@
     }
   });
   audio.addEventListener('ended', () => {
-    if (!watch.hidden) closeWatch(false);
+    if (watch.hidden || !watchPainting) return;
+    watchEnded = true;
+    watchPaused = false;
+    audio.currentTime = 0;
+    setPlaying(false);
+    updateWatchPause();
+    showWatchControls();
   });
 
   document.addEventListener('keydown', (event) => {

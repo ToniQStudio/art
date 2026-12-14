@@ -4993,7 +4993,8 @@
     "focus": [
       0.5,
       0.5
-    ]
+    ],
+    "adult": true
   },
   {
     "id": "courbet-ornans",
