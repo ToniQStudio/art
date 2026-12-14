@@ -3170,43 +3170,44 @@
   "w": 920
  },
  "warhol-coke": {
-  "color": "#a8b2ae",
-  "h": 378,
   "id": "warhol-coke",
-  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABwBACdASoTABwAPt1ep0yopSOiMAgBEBuJZwAAW9EhI2ll776g/PEv9gcIAAD91UeX7ENg8ADwb/9ROVHCxzAfH6PL4FzAMYOXDqQ18S3rlCk+5eivOtxAjaIfhca/gqx6CJGmPibjAT2sEn8UeufeichO0AAA",
-  "source": "https://upload.wikimedia.org/wikipedia/en/6/67/Greencocacola.jpg",
-  "w": 263
+  "w": 964,
+  "h": 1400,
+  "color": "#96aaa2",
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwBACdASoTABwAPtVWokyoJKMiMAwBABqJZQDBzCHMyQx/bJo/g3xMne7BVsRfdgAA/ltYbEW/P0w9EXsb82yr59zaK+AMyYAx71J9a7bPekv2HR9EGsKoBVAApF5NYuabx9UMjji7Kteqi0EKqwhHVxugGIydKagy8YkckcJOz4duitInVyPYAAA=",
+  "source": "https://whitney.org/collection/works/3253"
  },
  "warhol-elvis": {
-  "color": "#a2a3a4",
-  "h": 316,
   "id": "warhol-elvis",
-  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAACwBACdASoSABwAPtVWo0yoJLKiMAwCUBqJaQAFgwEokaAs6mphM+snySSQQkQAAP7TlDYYR5ia4HAHeLPU6jQwtK2laZTUKFlJqIW973WC0AiRuQVlSJsncu1iDR15U6CA38AE2n+ibCV/PHeA9P6K58y3iFdaIs+B30G2+eFJxcf8iQwVCKVPZ71/z0HudxtCAAAA",
-  "source": "https://upload.wikimedia.org/wikipedia/en/3/36/Double_Elvis_by_Andy_Warhol_1963.jpg",
-  "w": 200
+  "w": 877,
+  "h": 1400,
+  "color": "#a5a5a5",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADQBACdASoSABwAPtVWo0yoJLoiMAwDQBqJaQAD5gIdp6TpISUDlsQ2MTv4yxYIAAD+w9IQqi1+jRXaaK5Teb9dang7avYxlf8nOHJCQk8zwh5xUngd5Lp+b6JRB5dv3YE2FUMoo7BlhBXVDt6ZnxTEDCRkWDiBoxSbiz96b+46Skof326GpWUaHTuo5Yfl0wAAAA==",
+  "source": "https://www.moma.org/collection/works/82343"
  },
  "warhol-flowers": {
-  "color": "#6b5c4d",
-  "h": 281,
   "id": "warhol-flowers",
-  "lqip": "data:image/webp;base64,UklGRuABAABXRUJQVlA4INQBAADQCQCdASocABwAPt1apUyopSOiMAgBEBuJbACdMuxINcDgAbYDnc9Md59L2Pv2z9JnABGgfaVb3gBpfWeBV8p1+IsPy1+6tpvn8DenYMJm4cXd23RUzwAA/qG8LalGzDetEiiqnCZJyudg1sGiX0+bf9PLICxpBn+Hj+aOuC0SIAhekDI7s1qr5Kx4zW+P+wtXGj2NUrK4mhCz5hBGMUhwUtYPB+BrZIMfLiJlBXXPn1ggVReBj/niFustxkBMQui9Gd1yhQ82XrwnWXA6Tx/l7r0ld0NPkU7sdjsKWtfaO6teB3CSKAvuhkjTRXVc98amvWU++vSe0i+7nzGW4PcMedlOxuAbG0ivD7RddHf1Jf+D+gV6r+AlqnG7Ye7U2zJfHZYNCzqCaMcXsZOjnhJQEVbezOhjvHxVAS2HI/8ioBlPEz3PeP+ce768ZR4NRsrQJsV8GYI5zsLHb5O+Oy3WulnAZW8t3mbOy4twuy+PLfgHV5d5lyJ1ckg3RG2TK2b2NWJx70vjKtlRMOI2d3SWe1s5zwEIA7fxjV8k89Sa4hCqU6Meh35osd/AdtSD/9Z2SGizSXvNtHYclLPuKLq+DvxVQpf8I6QJgusjwlRHnNAAAAA=",
-  "source": "https://upload.wikimedia.org/wikipedia/en/5/54/Andy-Warhol-Flowers-1964.jpeg",
-  "w": 280
+  "w": 745,
+  "h": 745,
+  "color": "#726254",
+  "lqip": "data:image/webp;base64,UklGRqwBAABXRUJQVlA4IKABAADwCACdASocABwAPt1apkyopSOiMAgBEBuJbACdOUDIAuyPPHaZLvLNmCNIe2TD7oCV0N1x2Z/u20mXnOKexDCnvbqG/+MpXvOoM2PQ56qXYAD+JmpqJMrfOl57sHcSRq7g+o9v+zxsU3Nv3kePIdy6kixXiKMhneLMsbSR7kGjxBcDkNMoDCmrpCz78b0qZxk84oLvf86Onyfoi8urgu8xyBKn4bxckNJCg65gAr6bq/TNRHxmEepiHtjFuNrfvE2Ft9r5skqDfIhIkQjACHG2RH4a6DzW0If4POzqjr8+yeXdCYbrpW3nEkKMOz0qv28IxHL61cRs/Qok0zOKiX2R27BmHujBNpj0cyzoumzDjoEbzPY4wr2hZbATq24AmMSHaQ2pIrVjkAr2NszlFBNF78FpJ0Qrpw5n3b85Rj0wRU/Sc7DX109N++8bRYjosB9g1NWMwG6vVpIJgnIO8wg9cb2C16nlcWhiTVqEGU6ht4xAe9vgc3dKn1kX1crpf8nuJwz92Y97NxcrL5//vb/8u701pn/g94VYXKipvZ2AAA==",
+  "source": "https://www.eykynmaclean.com/exhibitions/andy-warhol-flowers"
  },
  "warhol-marilyn": {
-  "color": "#a8a09d",
-  "h": 265,
   "id": "warhol-marilyn",
-  "lqip": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAAAwBgCdASocABQAPt1YpU0opKMiMBgMARAbiWQAnTLRFaDsBrAt4w33e3jBbNXcN+F8b7k8Ln98PZVgAPx4gjDV4cm+YEPsWTxDyuYS/jo/iQ4C6vAoAETwEZHK2CpRu8QMYgMcwAp87kXKIstSPEdbasM2J8uUK9jE73SlRMK27WAD2AUwCmXgZggyJ7Rl5T1bgnFs+5X/9B2B+LteN0GZ9O7rmC+/PCHHSI7W8TfvV6p2OJwzP5kIjEM/Mzzvk9lTM7g1+y0L4TzIgJ1XtphytEp6ziChIK0qR/JWzdwAkQlp5pME3gLEOrVK17rt3/j4GSiFjpx0oL6V+24zcGpURIxXXPGU4sVfvAAA",
-  "source": "https://upload.wikimedia.org/wikipedia/en/8/87/Marilyndiptych.jpg",
-  "w": 375
+  "w": 660,
+  "h": 495,
+  "color": "#a79e9b",
+  "lqip": "data:image/webp;base64,UklGRiYBAABXRUJQVlA4IBoBAABQBgCdASocABUAPt1YpE0opKMiMBgMARAbiWQAnTKEgpwiDlZ95O1BMrbvcN5UDGbI73tinx8CrEdQAAD8i0kD/uaO+O5vIbAFCdTjztCceaJTfDd9etmciG596n1XYuMzIHxPv8urq8KeofoNuC66V0wUXdUhh2faKbM9cfpFYlGOSGXpMB5loQmooQUXfbW8/0uFSOJ+qj0pxqsLsME76vm0ikcE9C9c1X0BVPzDwiaXSFG6b3wSk24A3qbQyI4pUPJZLB/3MAHyJ9FO6yX1drbBaWumrZfjhyTP0+ox8aFHxNt7+cEzD/DLgkppPSpy2MCzSOli24djzJgu4LhOHgsDVJiVj818GblrML6Z2mbO5NeQzJoAAAA=",
+  "source": "https://www.artchive.com/artwork/marilyn-diptych-andy-warhol-1962/"
  },
  "warhol-self": {
-  "w": 1200,
-  "h": 1267,
-  "color": "#55342c",
-  "source": "Philadelphia Museum of Art",
-  "lqip": ""
+  "id": "warhol-self",
+  "w": 1326,
+  "h": 1400,
+  "color": "#482d25",
+  "lqip": "data:image/webp;base64,UklGRgYBAABXRUJQVlA4IPoAAAAQBgCdASobABwAPtFQokyoJKMiN/qoAQAaCWwAvndBn0kiOhhDwkk0/vKOYBov4VnaGCnQpl6Hb4AA/vMItjj0A8DNvbydJdy0aijmzne60c4xTpIrn6dZyLEzsg0riV0W2P7i1LtsWUu4PM8Hqn/tCbB4SYRsStgGj5rDlrtL6sPLbvX2VIU/rfuIwNBaB3jsyTNL09nZBC937dcTZFWSXcvbh4iAanwTlztBG2ykq84VmlHVHoJNhDbQN/Yi16LN6zIS511gUgeh7qbFcpN8J6E361U2G4jUjeHp1zvUB3P9EsgCVra1EDRepE9clt9SCDtlSInHuAAA",
+  "source": "https://www.philamuseum.org/objects/87487"
  },
  "warhol-soup": {
   "color": "#b99d94",
@@ -4689,11 +4690,12 @@
   "lqip": ""
  },
  "warhol-gold-marilyn": {
-  "w": 246,
-  "h": 360,
-  "color": "#997a54",
-  "source": "MoMA / Wikimedia Commons",
-  "lqip": ""
+  "id": "warhol-gold-marilyn",
+  "w": 951,
+  "h": 1400,
+  "color": "#9f8050",
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoTABwAPtVcoUyoJaMiMAwBABqJQBOgASYP3rPhY4xCcrdEANZ0tg8x/OtfGJF8toN/WrQ8O7m68nWMwMttidKBRbSPGFSUCHF+KY5gl0xkS06BzuBYkhn3UvI1gAAA",
+  "source": "https://www.moma.org/collection/works/79737"
  },
  "rousseau-sleeping-gypsy": {
   "w": 1400,
