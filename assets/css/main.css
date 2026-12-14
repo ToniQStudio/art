@@ -94,6 +94,7 @@ a { color: inherit; text-decoration: none; }
 }
 .intro.is-leaving { pointer-events: none; }
 .intro.is-done { display: none; }
+.intro:focus { outline: none; }
 
 .intro__mosaic {
   position: absolute;

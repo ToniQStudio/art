@@ -279,8 +279,7 @@
     void ui.offsetWidth;
     ui.style.animation = '';
     window.scrollTo(0, 0);
-    const button = intro.querySelector('[data-enter]');
-    if (button) window.setTimeout(() => button.focus({ preventScroll: true }), 300);
+    window.setTimeout(() => intro.focus({ preventScroll: true }), 300);
   }
 
   function init() {
@@ -294,8 +293,7 @@
     setInert(true);
     preload().then(() => {
       build();
-      const button = intro.querySelector('[data-enter]');
-      if (button) window.setTimeout(() => button.focus({ preventScroll: true }), 800);
+      window.setTimeout(() => intro.focus({ preventScroll: true }), 800);
     });
   }
 
