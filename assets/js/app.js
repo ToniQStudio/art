@@ -20,6 +20,7 @@
   const watchImg = document.getElementById('watchImg');
   const watchPause = document.getElementById('watchPause');
   const watchClose = document.getElementById('watchClose');
+  const watchNotice = document.getElementById('watchNotice');
   const audio = new Audio();
   audio.preload = 'auto';
   audio.volume = 0.7;
@@ -31,6 +32,8 @@
   let watchAudioStarted = false;
   let watchControlsTimer = 0;
   let watchAudioTimer = 0;
+  let watchNoticeTimer = 0;
+  let watchNoticeHideTimer = 0;
   let lastTrigger = null;
   try {
     sound = localStorage.getItem('art.sound') !== '0';
@@ -491,6 +494,32 @@
 
   /* ---------- просмотр ---------- */
 
+  function hideWatchNotice() {
+    if (!watchNotice) return;
+    clearTimeout(watchNoticeTimer);
+    clearTimeout(watchNoticeHideTimer);
+    watchNotice.classList.remove('is-visible');
+    watchNoticeHideTimer = window.setTimeout(() => {
+      if (!watchNotice.classList.contains('is-visible')) watchNotice.hidden = true;
+    }, 320);
+  }
+
+  function showWatchNotice(message, duration = 6500) {
+    if (!watchNotice) return;
+    clearTimeout(watchNoticeTimer);
+    clearTimeout(watchNoticeHideTimer);
+    watchNotice.textContent = message;
+    watchNotice.hidden = false;
+    requestAnimationFrame(() => watchNotice.classList.add('is-visible'));
+    if (duration) {
+      watchNoticeTimer = window.setTimeout(hideWatchNotice, duration);
+    }
+  }
+
+  function showCheckSoundNotice() {
+    showWatchNotice('Проверьте, что звук на устройстве включён — через 5 секунд начнётся аудиогид');
+  }
+
   function showWatchControls() {
     if (!watch || watch.hidden) return;
     watch.classList.add('is-controls');
@@ -516,7 +545,11 @@
         setPlaying(true);
         updateWatchPause();
         showWatchControls();
-      }).catch(() => setPlaying(false));
+        showWatchNotice('Аудиогид воспроизводится', 3500);
+      }).catch(() => {
+        setPlaying(false);
+        showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 9000);
+      });
     }, 5000);
   }
 
@@ -531,7 +564,11 @@
         setPlaying(true);
         updateWatchPause();
         showWatchControls();
-      }).catch(() => setPlaying(false));
+        showWatchNotice('Аудиогид воспроизводится', 3500);
+      }).catch(() => {
+        setPlaying(false);
+        showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 9000);
+      });
       if (sound && window.Ambient) window.Ambient.resume();
       updateWatchPause();
       showWatchControls();
@@ -542,6 +579,7 @@
       audio.pause();
       watchAudioStarted = false;
       clearTimeout(watchAudioTimer);
+      hideWatchNotice();
       if (window.Ambient) window.Ambient.pause();
     } else {
       if (audio.src) {
@@ -550,8 +588,14 @@
             watchAudioStarted = true;
             updateWatchPause();
             showWatchControls();
-          }).catch(() => {});
-        } else scheduleWatchAudio();
+            showWatchNotice('Аудиогид воспроизводится', 3500);
+          }).catch(() => {
+            showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 9000);
+          });
+        } else {
+          showCheckSoundNotice();
+          scheduleWatchAudio();
+        }
       }
       if (sound && window.Ambient) window.Ambient.resume();
     }
@@ -600,6 +644,9 @@
     if (!imageOnly) {
       setPlaying(true);
       showWatchControls();
+      showCheckSoundNotice();
+    } else {
+      hideWatchNotice();
     }
     if (watchRO) watchRO.disconnect();
     watchRO = new ResizeObserver(fitWatch);
@@ -637,6 +684,7 @@
     watchEnded = false;
     watchAudioStarted = false;
     clearTimeout(watchControlsTimer);
+    hideWatchNotice();
     watch.classList.remove('is-controls', 'watch--image-only');
     document.body.classList.remove('is-watch');
     if (watchRO) { watchRO.disconnect(); watchRO = null; }
@@ -856,6 +904,7 @@
     setPlaying(false);
     updateWatchPause();
     showWatchControls();
+    showWatchNotice('Аудиогид завершён', 4000);
   });
 
   document.addEventListener('keydown', (event) => {
