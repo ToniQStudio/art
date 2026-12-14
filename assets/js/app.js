@@ -38,9 +38,15 @@
 
   function setHeadNav(kind) {
     if (!headNav) return;
-    if (kind === 'artists') headNav.innerHTML = '<a class="head-nav__link" href="#/museums">Музеи</a>';
-    else if (kind === 'museums') headNav.innerHTML = '<a class="head-nav__link" href="#/">Художники</a>';
-    else headNav.innerHTML = '';
+    if (kind !== 'artists' && kind !== 'museums') {
+      headNav.innerHTML = '';
+      return;
+    }
+    const artistsActive = kind === 'artists';
+    headNav.innerHTML = `
+      <a class="head-tab${artistsActive ? '' : ' is-active'}" href="#/museums"${artistsActive ? '' : ' aria-current="page"'}>Музеи</a>
+      <a class="head-tab${artistsActive ? ' is-active' : ''}" href="#/"${artistsActive ? ' aria-current="page"' : ''}>Художники</a>
+    `;
   }
 
   const esc = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (c) => ({
