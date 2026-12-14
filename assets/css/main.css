@@ -1129,6 +1129,7 @@ body.is-watch .main { visibility: hidden; }
 }
 @media (max-width: 950px) {
   body.is-painting-page .brand { margin-left: 40px; }
+  body.is-painting-page .painting-page__info { padding-left: calc(var(--gut) + 40px); }
 }
 @media (max-width: 820px) {
   :root { --head: 60px; }
