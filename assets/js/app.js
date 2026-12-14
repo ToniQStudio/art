@@ -517,11 +517,24 @@
   }
 
   function showCheckSoundNotice() {
-    showWatchNotice('Проверьте, что звук на устройстве включён — через 5 секунд начнётся аудиогид');
+    showWatchNotice('Проверьте что звук на устройстве включен. Сейчас начнется воспроизведение.');
+  }
+
+  function handleWatchAudioError() {
+    setPlaying(false);
+    watchPaused = true;
+    watchAudioStarted = false;
+    updateWatchPause();
+    showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 5000);
+    showWatchControls();
   }
 
   function showWatchControls() {
     if (!watch || watch.hidden) return;
+    if (!watchPaused && !watchEnded && !watchAudioStarted) {
+      watch.classList.remove('is-controls');
+      return;
+    }
     watch.classList.add('is-controls');
     clearTimeout(watchControlsTimer);
     if (!watchPaused && !watchEnded) {
@@ -545,8 +558,7 @@
         setPlaying(true);
         updateWatchPause();
       }).catch(() => {
-        setPlaying(false);
-        showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 5000);
+        handleWatchAudioError();
       });
     }, 5000);
   }
@@ -563,8 +575,7 @@
         updateWatchPause();
         showWatchControls();
       }).catch(() => {
-        setPlaying(false);
-        showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 5000);
+        handleWatchAudioError();
       });
       if (sound && window.Ambient) window.Ambient.resume();
       updateWatchPause();
@@ -586,7 +597,7 @@
             updateWatchPause();
             showWatchControls();
           }).catch(() => {
-            showWatchNotice('Не удалось запустить аудиогид. Проверьте, что звук включён и разрешён автозапуск.', 5000);
+            handleWatchAudioError();
           });
         } else {
           showCheckSoundNotice();
@@ -639,7 +650,6 @@
     document.body.classList.add('is-watch');
     if (!imageOnly) {
       setPlaying(true);
-      showWatchControls();
       showCheckSoundNotice();
     } else {
       hideWatchNotice();

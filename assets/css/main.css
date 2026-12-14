@@ -1077,7 +1077,7 @@ a { color: inherit; text-decoration: none; }
   user-select: none;
   -webkit-user-drag: none;
 }
-.watch__controls {
+.watch__bottom {
   position: absolute;
   right: clamp(14px, 2.8vw, 30px);
   bottom: clamp(18px, 3vw, 34px);
@@ -1085,11 +1085,12 @@ a { color: inherit; text-decoration: none; }
   display: flex;
   align-items: center;
   gap: 12px;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.3s var(--ease);
 }
-.watch.is-controls .watch__controls { opacity: 1; pointer-events: auto; }
+.watch__controls {
+  display: none;
+  align-items: center;
+}
+.watch.is-controls .watch__controls { display: flex; }
 .watch.watch--image-only { padding: 0; }
 .watch.watch--image-only .watch__controls { display: none; }
 .watch.watch--image-only .watch__close { opacity: 0.88; pointer-events: auto; }
