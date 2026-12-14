@@ -356,14 +356,6 @@
             <img src="${p.image}" width="${p.w}" height="${p.h}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" decoding="async" fetchpriority="high">
           </div>
           ${adult ? '<button class="painting-page__adult" id="adultReveal" type="button" aria-label="Показать картину без размытия">18+</button>' : ''}
-          ${hasNav ? `<div class="painting-page__nav" aria-label="Соседние картины">
-            <button class="painting-nav__btn" type="button" id="prevPainting" aria-label="Предыдущая картина" ${prev ? '' : 'disabled'}>
-              <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M23 6H1M1 6l6-5M1 6l6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <button class="painting-nav__btn" type="button" id="nextPainting" aria-label="Следующая картина" ${next ? '' : 'disabled'}>
-              <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M1 6h22M23 6l-6-5M23 6l-6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-          </div>` : ''}
         </figure>
         <div class="painting-page__info">
           <div class="painting-page__head">
@@ -372,6 +364,14 @@
               <p class="painting-page__meta">${esc(p.year)}</p>
             </div>
             <div class="painting-page__actions">
+              ${hasNav ? `<div class="painting-nav" aria-label="Соседние картины">
+                <button class="painting-nav__btn" type="button" id="prevPainting" aria-label="Предыдущая картина" ${prev ? '' : 'disabled'}>
+                  <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M23 6H1M1 6l6-5M1 6l6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button class="painting-nav__btn" type="button" id="nextPainting" aria-label="Следующая картина" ${next ? '' : 'disabled'}>
+                  <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M1 6h22M23 6l-6-5M23 6l-6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>` : ''}
               <button class="painting-page__text-btn" id="textBtn" type="button" aria-label="Текст о картине" aria-expanded="false" aria-controls="paintingDrawer">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M5 6h14M5 10h14M5 14h9M5 18h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
               </button>
