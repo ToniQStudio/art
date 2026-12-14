@@ -501,7 +501,7 @@
     watchNotice.classList.remove('is-visible');
     watchNoticeHideTimer = window.setTimeout(() => {
       if (!watchNotice.classList.contains('is-visible')) watchNotice.hidden = true;
-    }, 320);
+    }, 650);
   }
 
   function showWatchNotice(message, duration = 5000) {
