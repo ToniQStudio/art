@@ -412,6 +412,20 @@ window.Ambient = (function () {
     notify();
   }
 
+  function pause() {
+    if (ctx && ctx.state === 'running') {
+      const suspended = ctx.suspend();
+      if (suspended && suspended.then) suspended.then(notify).catch(() => {});
+    }
+  }
+
+  function resume() {
+    if (enabled && ctx && ctx.state === 'suspended') {
+      const resumed = ctx.resume();
+      if (resumed && resumed.then) resumed.then(notify).catch(() => {});
+    }
+  }
+
   function duck(value) {
     ducked = Boolean(value);
     applyGain(0.5);
@@ -421,6 +435,8 @@ window.Ambient = (function () {
     start,
     setEnabled,
     setMood,
+    pause,
+    resume,
     duck,
     get enabled() { return enabled; },
     get ready() { return Boolean(ctx); },

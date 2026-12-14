@@ -17,11 +17,15 @@
   const soundBtn = document.getElementById('soundToggle');
   const watch = document.getElementById('watch');
   const watchImg = document.getElementById('watchImg');
+  const watchPause = document.getElementById('watchPause');
+  const watchClose = document.getElementById('watchClose');
   const audio = new Audio();
   audio.preload = 'auto';
 
   let sound = true;
   let watchPainting = null;
+  let watchPaused = false;
+  let watchControlsTimer = 0;
   let lastTrigger = null;
   try {
     sound = localStorage.getItem('art.sound') !== '0';
@@ -334,32 +338,48 @@
     const index = sequence.findIndex((item) => item.id === p.id);
     const prev = index > 0 ? sequence[index - 1] : null;
     const next = index >= 0 && index < sequence.length - 1 ? sequence[index + 1] : null;
+    const hasNav = Boolean(context && sequence.length > 1);
     main.innerHTML = `
       <section class="painting-page">
+        <button class="painting-page__back" id="backToFeed" type="button">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M19 12H5M5 12l6-6M5 12l6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Назад</span>
+        </button>
         <figure class="painting-page__figure">
           <div class="painting-page__canvas">
             <img src="${p.image}" width="${p.w}" height="${p.h}" alt="«${esc(p.title)}», ${esc(artist.name)}, ${esc(p.year)}" decoding="async" fetchpriority="high">
           </div>
+          ${hasNav ? `<div class="painting-page__nav" aria-label="Соседние картины">
+            <button class="painting-nav__btn" type="button" id="prevPainting" aria-label="Предыдущая картина" ${prev ? '' : 'disabled'}>
+              <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M23 6H1M1 6l6-5M1 6l6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="painting-nav__btn" type="button" id="nextPainting" aria-label="Следующая картина" ${next ? '' : 'disabled'}>
+              <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M1 6h22M23 6l-6-5M23 6l-6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>` : ''}
         </figure>
         <div class="painting-page__info">
-          <div class="painting-page__copy">
-            <h1 class="painting-page__title">${esc(p.title)}</h1>
-            <p class="painting-page__meta">${esc(p.year)}</p>
-            <p class="painting-page__details">${esc(artist.name)} · ${esc(artist.years)}</p>
-            ${(p.about || p.fact) ? `<p class="painting-page__about">${esc([p.about, p.fact].filter(Boolean).join(' '))}</p>` : ''}
-          </div>
-          <div class="painting-page__actions">
-            ${context && sequence.length > 1 ? `<div class="painting-nav" aria-label="Соседние картины">
-              <button class="painting-nav__btn" type="button" id="prevPainting" aria-label="Предыдущая картина" ${prev ? '' : 'disabled'}>
-                <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M23 6H1M1 6l6-5M1 6l6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div class="painting-page__head">
+            <div class="painting-page__copy">
+              <h1 class="painting-page__title">${esc(p.title)}</h1>
+              <p class="painting-page__meta">${esc(p.year)}</p>
+            </div>
+            <div class="painting-page__actions">
+              <button class="painting-page__text-btn" id="textBtn" type="button" aria-label="Текст о картине" aria-expanded="false" aria-controls="paintingDrawer">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M5 6h14M5 10h14M5 14h9M5 18h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
               </button>
-              <button class="painting-nav__btn" type="button" id="nextPainting" aria-label="Следующая картина" ${next ? '' : 'disabled'}>
-                <svg class="painting-nav__icon" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true" focusable="false"><path d="M1 6h22M23 6l-6-5M23 6l-6 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </button>
-            </div>` : ''}
-            ${p.audio ? `<button class="btn btn--secondary" type="button" id="playBtn">Воспроизвести</button>` : `<span class="painting-page__soon">Аудиогид скоро</span>`}
+              ${p.audio ? `<button class="btn btn--secondary" type="button" id="playBtn">Воспроизвести</button>` : `<span class="painting-page__soon">Аудиогид скоро</span>`}
+            </div>
           </div>
+          <p class="painting-page__details">${esc(artist.name)} · ${esc(artist.years)}</p>
+          ${(p.about || p.fact) ? `<p class="painting-page__about">${esc([p.about, p.fact].filter(Boolean).join(' '))}</p>` : ''}
         </div>
+        <aside class="painting-drawer" id="paintingDrawer" aria-hidden="true">
+          <button class="painting-drawer__close" id="drawerClose" type="button" aria-label="Закрыть текст">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+          <div class="painting-drawer__body" id="drawerBody"></div>
+        </aside>
       </section>`;
     document.title = `${p.title} — art!`;
     const canvas = main.querySelector('.painting-page__canvas');
@@ -380,8 +400,37 @@
     if (img.complete) fitPainting();
     else img.addEventListener('load', fitPainting, { once: true });
     requestAnimationFrame(fitPainting);
+
+    const drawer = document.getElementById('paintingDrawer');
+    const textBtn = document.getElementById('textBtn');
+    const drawerClose = document.getElementById('drawerClose');
+    const setDrawer = (open) => {
+      if (!drawer || !textBtn) return;
+      drawer.classList.toggle('is-open', open);
+      drawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+      textBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) drawerClose.focus({ preventScroll: true });
+      else textBtn.focus({ preventScroll: true });
+    };
+    if (textBtn) textBtn.addEventListener('click', () => setDrawer(!drawer.classList.contains('is-open')));
+    if (drawerClose) drawerClose.addEventListener('click', () => setDrawer(false));
+
+    const goBack = () => {
+      let fromFeed = false;
+      try { fromFeed = sessionStorage.getItem('art.paintingFromFeed') === '1'; } catch (e) { /* ignore */ }
+      if (fromFeed && history.length > 1) {
+        history.back();
+        return;
+      }
+      if (context) location.hash = `#/${context.type}/${context.id}`;
+      else location.hash = '#/';
+    };
+    const backBtn = document.getElementById('backToFeed');
+    if (backBtn) backBtn.addEventListener('click', goBack);
+
     const play = document.getElementById('playBtn');
     if (play) play.addEventListener('click', () => {
+      setDrawer(false);
       lastTrigger = play;
       if (sound) window.Ambient.start();
       openWatch(p);
@@ -390,7 +439,7 @@
       if (!target) return;
       try {
         const suffix = context ? `?from=${context.type}/${context.id}` : '';
-        history.pushState({}, '', `#/painting/${target.id}${suffix}`);
+        history.replaceState({}, '', `#/painting/${target.id}${suffix}`);
       } catch (e) { /* ignore */ }
       paintingPage(target.id);
       window.scrollTo(0, 0);
@@ -402,6 +451,35 @@
   }
 
   /* ---------- просмотр ---------- */
+
+  function showWatchControls() {
+    if (!watch || watch.hidden) return;
+    watch.classList.add('is-controls');
+    clearTimeout(watchControlsTimer);
+    if (!watchPaused) {
+      watchControlsTimer = window.setTimeout(() => watch.classList.remove('is-controls'), 2600);
+    }
+  }
+
+  function updateWatchPause() {
+    if (!watchPause) return;
+    watchPause.classList.toggle('is-paused', watchPaused);
+    watchPause.setAttribute('aria-label', watchPaused ? 'Продолжить' : 'Пауза');
+  }
+
+  function toggleWatchPause() {
+    if (!watchPainting) return;
+    watchPaused = !watchPaused;
+    if (watchPaused) {
+      audio.pause();
+      if (window.Ambient) window.Ambient.pause();
+    } else {
+      if (audio.src) audio.play().catch(() => {});
+      if (sound && window.Ambient) window.Ambient.resume();
+    }
+    updateWatchPause();
+    showWatchControls();
+  }
 
   function fitWatch() {
     if (watch.hidden || !watchPainting) return;
@@ -426,12 +504,19 @@
       window.Ambient.setMood(moodFor(p));
       if (sound) window.Ambient.start();
     }
+    const currentDrawer = document.getElementById('paintingDrawer');
+    currentDrawer?.classList.remove('is-open');
+    currentDrawer?.setAttribute('aria-hidden', 'true');
+    document.getElementById('textBtn')?.setAttribute('aria-expanded', 'false');
     watchPainting = p;
+    watchPaused = false;
+    updateWatchPause();
     watchImg.alt = `«${p.title}», ${ARTIST.get(p.artist).name}, ${p.year}`;
     watchImg.src = p.image;
     watch.hidden = false;
     document.body.classList.add('is-watch');
     setPlaying(true);
+    showWatchControls();
     if (watchRO) watchRO.disconnect();
     watchRO = new ResizeObserver(fitWatch);
     watchRO.observe(watch);
@@ -462,12 +547,18 @@
     audio.pause();
     audio.currentTime = 0;
     watch.hidden = true;
+    watchPaused = false;
+    clearTimeout(watchControlsTimer);
+    watch.classList.remove('is-controls');
     document.body.classList.remove('is-watch');
     if (watchRO) { watchRO.disconnect(); watchRO = null; }
     watchImg.removeAttribute('style');
     watchPainting = null;
     setPlaying(false);
-    if (window.Ambient) window.Ambient.setMood('gallery');
+    if (window.Ambient) {
+      window.Ambient.setMood('gallery');
+      if (sound) window.Ambient.resume();
+    }
     const full = document.fullscreenElement || document.webkitFullscreenElement;
     const exit = document.exitFullscreen || document.webkitExitFullscreen;
     if (full && exit) {
@@ -521,6 +612,13 @@
     return true;
   }
 
+  function restoreDetailScroll(state) {
+    if (!state || state.detailScroll == null) return false;
+    const saved = Number(state.detailScroll) || 0;
+    requestAnimationFrame(() => window.scrollTo(0, saved));
+    return true;
+  }
+
   function restoreMuseums(state) {
     if (!state || state.museumsScroll == null) return false;
     const card = state.museumsCard
@@ -554,20 +652,33 @@
     const raw = location.hash.replace(/^#\/?/, '');
     const [kind, rawId] = raw.split('/');
     const [id] = String(rawId || '').split('?');
+    if (kind !== 'painting') {
+      try { sessionStorage.removeItem('art.paintingFromFeed'); } catch (e) { /* ignore */ }
+    }
     if (kind !== 'painting' && window.Ambient) window.Ambient.setMood('gallery');
     if (['artist', 'painting', 'museums', 'museum'].includes(kind) && !document.getElementById('intro').classList.contains('is-done')) {
       if (window.Intro && window.Intro.skip) window.Intro.skip();
     }
-    if (kind === 'artist') artistPage(id);
-    else if (kind === 'painting') paintingPage(id);
+    if (kind === 'artist') {
+      artistPage(id);
+      if (restoreDetailScroll(history.state)) {
+        main.focus({ preventScroll: true });
+        return;
+      }
+    } else if (kind === 'painting') paintingPage(id);
     else if (kind === 'museums') {
       museumsPage();
       if (restoreMuseums(history.state)) {
         main.focus({ preventScroll: true });
         return;
       }
-    } else if (kind === 'museum') museumPage(id);
-    else {
+    } else if (kind === 'museum') {
+      museumPage(id);
+      if (restoreDetailScroll(history.state)) {
+        main.focus({ preventScroll: true });
+        return;
+      }
+    } else {
       gallery();
       if (restoreGallery(history.state)) {
         main.focus({ preventScroll: true });
@@ -591,6 +702,21 @@
   /* ---------- события ---------- */
 
   main.addEventListener('click', (event) => {
+    const paintingLink = event.target.closest('a[href*="#/painting/"]');
+    if (paintingLink) {
+      try {
+        sessionStorage.setItem('art.paintingFromFeed', '1');
+        const rawHref = paintingLink.getAttribute('href') || '';
+        const query = rawHref.includes('?') ? rawHref.slice(rawHref.indexOf('?') + 1) : '';
+        const from = new URLSearchParams(query).get('from') || '';
+        const [fromType, fromId] = from.split('/');
+        if (fromType === 'museum' || fromType === 'artist') {
+          history.replaceState({ ...(history.state || {}), detailScroll: window.scrollY, detailKind: fromType, detailId: fromId }, '');
+        } else {
+          history.replaceState({ ...(history.state || {}), galleryScroll: window.scrollY }, '');
+        }
+      } catch (e) { /* history/storage may be unavailable */ }
+    }
     const card = event.target.closest('.artist-card');
     if (!card || !card.dataset.artistId) return;
     try {
@@ -625,7 +751,10 @@
     if (sound) window.Ambient.start();
   });
 
-  watch.addEventListener('click', () => closeWatch(false));
+  watch.addEventListener('mousemove', showWatchControls);
+  watch.addEventListener('touchstart', showWatchControls, { passive: true });
+  if (watchPause) watchPause.addEventListener('click', toggleWatchPause);
+  if (watchClose) watchClose.addEventListener('click', () => closeWatch(false));
   watchImg.addEventListener('keydown', (event) => {
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault();
