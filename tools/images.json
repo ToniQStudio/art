@@ -3781,13 +3781,6 @@
   "source": "Wikimedia Commons",
   "lqip": ""
  },
- "gauguin-woman-fruit": {
-  "w": 1415,
-  "h": 1800,
-  "color": "#a16f56",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
  "monet-lady-garden": {
   "w": 1800,
   "h": 1440,
@@ -5437,6 +5430,13 @@
   "w": 1800,
   "h": 1025,
   "color": "#8daab6",
+  "source": "Wikimedia Commons",
+  "lqip": ""
+ },
+ "poussin-polyphemus": {
+  "w": 1800,
+  "h": 1319,
+  "color": "#5a6664",
   "source": "Wikimedia Commons",
   "lqip": ""
  }
