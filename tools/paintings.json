@@ -7081,7 +7081,7 @@
       0.5,
       0.5
     ],
-    "about": "официальное изображение Тейт, 600 px"
+    "about": "Репродукция высокого разрешения"
   },
   {
     "id": "gugg-26-woman-yellow-hair",
@@ -7379,5 +7379,17 @@
       0.45
     ],
     "about": "Никола Пуссен. Государственный Эрмитаж."
+  },
+  {
+    "id": "rembrandt-belshazzar",
+    "artist": "rembrandt",
+    "title": "Пир Валтасара",
+    "year": "1635–1638",
+    "wiki_en": "Belshazzar's Feast (Rembrandt)",
+    "query": "Rembrandt Belshazzar's Feast",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]

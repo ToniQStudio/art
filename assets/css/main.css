@@ -423,7 +423,7 @@ a { color: inherit; text-decoration: none; }
   letter-spacing: 0.01em;
 }
 
-.museum-page { padding: 34px 0 100px; }
+.museum-page { padding: 68px 0 100px; }
 .museum-page__figure {
   width: 100%;
   aspect-ratio: 2 / 1;
@@ -713,7 +713,7 @@ a { color: inherit; text-decoration: none; }
 
 /* --- художник --- */
 
-.artist-page { padding: 34px 0 100px; }
+.artist-page { padding: 68px 0 100px; }
 .artist-page__portrait {
   width: min(360px, 64vw);
   aspect-ratio: 4 / 5;
@@ -1128,8 +1128,11 @@ body.is-watch .main { visibility: hidden; }
   .painting-page__back span { display: none; }
 }
 @media (max-width: 950px) {
-  body.is-painting-page .brand { margin-left: 40px; }
+  body.is-painting-page .brand,
+  body.is-page-back .brand { margin-left: 40px; }
   body.is-painting-page .painting-page__info { padding-left: calc(var(--gut) + 40px); }
+  body.is-page-back .artist-page .wrap,
+  body.is-page-back .museum-page .wrap { padding-left: calc(var(--gut) + 40px); }
 }
 @media (max-width: 820px) {
   :root { --head: 60px; }
@@ -1141,7 +1144,7 @@ body.is-watch .main { visibility: hidden; }
   .museums { padding: 48px 0 80px; }
   .museums__title { font-size: clamp(58px, 12vw, 90px); }
   .museum-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(55px, 7vw, 80px) clamp(20px, 3vw, 36px); margin-top: 36px; }
-  .museum-page { padding: 18px 0 70px; }
+  .museum-page { padding: 36px 0 70px; }
   .museum-page__name { font-size: clamp(36px, 10vw, 56px); }
   .museum-page__figure { margin-bottom: 48px; }
   .museum-page__bio { margin: 22px auto 42px; font-size: 18px; }

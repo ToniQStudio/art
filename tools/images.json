@@ -3672,11 +3672,12 @@
   "lqip": ""
  },
  "rubens-union": {
-  "w": 1116,
+  "id": "rubens-union",
+  "w": 1124,
   "h": 1400,
-  "color": "#776a67",
-  "source": "Wikimedia Commons",
-  "lqip": ""
+  "color": "#714d25",
+  "lqip": "data:image/webp;base64,UklGRiwBAABXRUJQVlA4ICABAACwBgCdASoWABwAPt1iqU+opSOiKAqpEBuJbACdMuN1Z2BX5ywNJk0GGABTF7Wh6ZFpiwgBC0yNUGjcqrfTIAD6ZfEzl6+/qH45RSH7oVyiYE1Mf4nMqAmwAsRN5BWESNcj6bUVtFxfmeswC34aqEVb7N7Sb/cMs25l32xYz020LyzYVlxaaqk0vMJFYHiJcHGyQD6KkLtItjBXudCygHPrVoA03pcBc7dofWJSzKUYD1Qj8zldM/Lqm7Cg4a4zpdlfwoaikyQo8l45QUXi1gpnYKfPTLjsJT+xoawKR/hk6qTtJoUHfQChJrN8/mJ4U9JCsjLrCocugDowjOkxoW6bsf0FyjfkdvJh5Cm9DgdMcOqjNRStTKXovGcdQO/qQAA=",
+  "source": "Wikimedia Commons"
  },
  "rubens-perseus": {
   "w": 1400,
@@ -5219,11 +5220,12 @@
   "lqip": ""
  },
  "gugg-25-three-studies": {
-  "w": 600,
-  "h": 254,
-  "color": "#ac633f",
-  "source": "© Estate of Francis Bacon / Tate",
-  "lqip": ""
+  "id": "gugg-25-three-studies",
+  "w": 1400,
+  "h": 597,
+  "color": "#ae643f",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABwBACdASocAAwAPt1cpkyopSOiMAgBEBuJbACdMoR3DhTUaADXE9n1216gAADKzpKdWMyfUFVfdRATKuYBzJAMHNSweAfkVL2Y/LeM9iltg65SbyRFIHJX7PkBjj7DnLO5AtvH1fG1Wu8CRRMdGTjmDZvJHPzGG76nCTq5LwkI9JdcaxJ4G/C8uJw2A3qL1DVc43AE1L0KsCadaKg5XE3VxCh0cjcAAAA=",
+  "source": "© Estate of Francis Bacon / DACS"
  },
  "gugg-26-woman-yellow-hair": {
   "w": 1034,
@@ -5413,5 +5415,13 @@
   "color": "#4e4e3e",
   "source": "Web Gallery of Art / Wikimedia Commons",
   "lqip": ""
+ },
+ "rembrandt-belshazzar": {
+  "id": "rembrandt-belshazzar",
+  "w": 1400,
+  "h": 1115,
+  "color": "#403725",
+  "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBQCdASocABYAPt1eqU6opKQiMBgIARAbiWMArAAQ59Xr56K84SbL8h5c5xfTcOysoUULQ20AAP7yolxx7Drr/kHjf5OCtzfCLlY17lZ7O2FdjgGgxts9I+gEgnFH+wsS3ePw2BJqbChK+ynhsqXKqtyoLkDwQsrA5KgJ9ateJQUHeRo52WCMkvFk4Vx9PBLXodi6ndCivOVsnHfVVRrL8ykxlqZcTYWyaaulK6cPt1/25gQXs+qNklQAAA==",
+  "source": "Wikimedia Commons"
  }
 }
