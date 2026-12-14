@@ -543,6 +543,7 @@
     const atStart = !location.hash || location.hash === '#/';
     if (atStart && history.state && history.state.introEntry) {
       if (window.Intro && document.getElementById('intro').classList.contains('is-done')) {
+        gallery();
         window.Intro.show();
       }
       return;
@@ -611,6 +612,12 @@
   });
 
   soundBtn.addEventListener('click', () => {
+    const ambient = window.Ambient;
+    if (sound && ambient && ambient.state !== 'running') {
+      ambient.start();
+      updateSound();
+      return;
+    }
     setSound(!sound);
     if (sound) window.Ambient.start();
   });
@@ -663,4 +670,5 @@
 
   updateSound();
   route();
+  if (sound && window.Ambient) window.Ambient.start();
 })();

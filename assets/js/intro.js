@@ -28,8 +28,16 @@
     if (!introSound) return;
     reflectSound(soundPref());
     introSound.addEventListener('click', () => {
-      const on = introSound.getAttribute('aria-pressed') !== 'true';
-      if (window.Ambient) window.Ambient.setEnabled(on);
+      const pressed = introSound.getAttribute('aria-pressed') === 'true';
+      const ambient = window.Ambient;
+      if (pressed && ambient && ambient.state !== 'running') {
+        ambient.start();
+        reflectSound(true);
+        document.dispatchEvent(new CustomEvent('art:sound', { detail: { sound: true } }));
+        return;
+      }
+      const on = !pressed;
+      if (ambient) ambient.setEnabled(on);
       reflectSound(on);
       document.dispatchEvent(new CustomEvent('art:sound', { detail: { sound: on } }));
     });
@@ -37,7 +45,7 @@
 
   function tileSize() {
     const base = Math.min(window.innerWidth, 1700);
-    return Math.round(Math.max(54, Math.min(120, base / 20)));
+    return Math.round(Math.max(72, Math.min(150, base / 14)));
   }
 
   function preload() {
@@ -192,7 +200,7 @@
       const j = Math.floor(Math.random() * (i + 1));
       [tiles[i], tiles[j]] = [tiles[j], tiles[i]];
     }
-    const wanted = Math.min(tiles.length - (tiles.length % 2), Math.max(10, Math.round(tiles.length * 0.14)));
+    const wanted = Math.min(tiles.length - (tiles.length % 2), Math.max(8, Math.round(tiles.length * 0.1)));
     const count = wanted - (wanted % 2);
     for (let i = 0; i < count; i += 2) {
       const a = tiles[i];

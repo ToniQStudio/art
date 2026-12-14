@@ -117,7 +117,6 @@ a { color: inherit; text-decoration: none; }
   background-repeat: no-repeat;
   background-size: var(--bw) var(--bh);
   background-position: var(--bx) var(--by);
-  filter: saturate(0.94) brightness(0.82);
 }
 .tile--base {
   z-index: 0;
@@ -131,7 +130,6 @@ a { color: inherit; text-decoration: none; }
 .intro.is-leaving .tile--base { opacity: 0; }
 .tile.tile--flying {
   z-index: 8;
-  filter: brightness(1.16);
   box-shadow: 0 16px 34px rgba(0, 0, 0, 0.5);
 }
 .tile-hole {
@@ -144,10 +142,9 @@ a { color: inherit; text-decoration: none; }
   from {
     opacity: 0;
     transform: translate3d(var(--tx, 0), var(--ty, 0), 0) rotate(var(--rz, 0deg)) scale(0.7);
-    filter: blur(10px);
   }
   60% { opacity: 1; }
-  to { opacity: 1; transform: none; filter: blur(0); }
+  to { opacity: 1; transform: none; }
 }
 .tile-out {
   animation: tile-out 0.85s var(--ease) forwards !important;
