@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Фоновая музыка art! — предпрослушивание</title>
+  <style>
+    :root { --ink: #0b0a09; --paper: #f3eee4; --muted: #978e7f; --gold: #c8a45c; --line: rgba(243,238,228,.14); }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: var(--ink); color: var(--paper); font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    main { width: min(860px, 100% - 40px); margin: 0 auto; padding: 64px 0 80px; }
+    .eyebrow { margin: 0 0 14px; color: var(--gold); font-size: 10px; letter-spacing: .22em; text-transform: uppercase; }
+    h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(42px, 7vw, 76px); font-weight: 400; line-height: .96; letter-spacing: -.03em; }
+    .lede { max-width: 58ch; margin: 22px 0 0; color: #cbc3b5; font-size: 17px; }
+    .tracks { margin-top: 48px; border-top: 1px solid var(--line); }
+    .track { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 340px); gap: 28px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--line); }
+    h2 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: 28px; font-weight: 400; line-height: 1.05; }
+    .note { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+    audio { display: block; width: 100%; height: 40px; }
+    footer { margin-top: 30px; color: var(--muted); font-size: 12px; }
+    @media (max-width: 680px) { main { padding-top: 42px; } .track { grid-template-columns: 1fr; gap: 14px; } h2 { font-size: 24px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">art! · фоновая музыка</p>
+    <h1>Девять настроений</h1>
+    <p class="lede">30-секундные фрагменты генеративных сцен, которые звучат на сайте. Каждая сцена собрана из аккордов, редких колокольчиков и реверберации в <code>assets/js/ambient.js</code>.</p>
+    <section class="tracks" aria-label="Сцены фоновой музыки">
+      <article class="track"><div><h2>Галерея</h2><p class="note">Спокойный универсальный фон для страниц сайта.</p></div><audio controls preload="metadata" src="gallery.m4a"></audio></article>
+      <article class="track"><div><h2>Романтическая</h2><p class="note">Мягкие созвучия и плавная ведущая линия.</p></div><audio controls preload="metadata" src="romantic.m4a"></audio></article>
+      <article class="track"><div><h2>Военная</h2><p class="note">Низкие акценты и сдержанный пульс.</p></div><audio controls preload="metadata" src="military.m4a"></audio></article>
+      <article class="track"><div><h2>Трагическая</h2><p class="note">Медленная тёмная сцена с долгим эхом.</p></div><audio controls preload="metadata" src="tragic.m4a"></audio></article>
+      <article class="track"><div><h2>Сакральная</h2><p class="note">Светлые «храмовые» аккорды и колокольчики.</p></div><audio controls preload="metadata" src="sacred.m4a"></audio></article>
+      <article class="track"><div><h2>Пейзажная</h2><p class="note">Прозрачная, воздушная сцена для природы и пространства.</p></div><audio controls preload="metadata" src="landscape.m4a"></audio></article>
+      <article class="track"><div><h2>Натюрмортная</h2><p class="note">Тихая камерная фактура с редкими нотами.</p></div><audio controls preload="metadata" src="still.m4a"></audio></article>
+      <article class="track"><div><h2>Современная</h2><p class="note">Короткие синтетические импульсы и более плотный ритм.</p></div><audio controls preload="metadata" src="modern.m4a"></audio></article>
+      <article class="track"><div><h2>Портретная</h2><p class="note">Мягкая камерная сцена для портретов и крупных планов.</p></div><audio controls preload="metadata" src="portrait.m4a"></audio></article>
+    </section>
+    <footer>Файлы: AAC, 44,1 кГц, стерео, 30 секунд. Нормализованы по пику, с плавным появлением и затуханием.</footer>
+  </main>
+</body>
+</html>
