@@ -27,6 +27,7 @@
   let watchPainting = null;
   let watchPaused = false;
   let watchEnded = false;
+  let watchAudioStarted = false;
   let watchControlsTimer = 0;
   let watchAudioTimer = 0;
   let lastTrigger = null;
@@ -459,14 +460,14 @@
     if (!watch || watch.hidden) return;
     watch.classList.add('is-controls');
     clearTimeout(watchControlsTimer);
-    if (!watchPaused && !watchEnded) {
+    if (!watchPaused && !watchEnded && watchAudioStarted) {
       watchControlsTimer = window.setTimeout(() => watch.classList.remove('is-controls'), 2600);
     }
   }
 
   function updateWatchPause() {
     if (!watchPause) return;
-    const stopped = watchPaused || watchEnded;
+    const stopped = watchPaused || watchEnded || !watchAudioStarted;
     watchPause.textContent = stopped ? 'Воспроизвести' : 'Остановить';
     watchPause.setAttribute('aria-label', stopped ? 'Воспроизвести' : 'Остановить');
   }
@@ -475,7 +476,12 @@
     clearTimeout(watchAudioTimer);
     watchAudioTimer = window.setTimeout(() => {
       if (!watchPainting || watchPaused) return;
-      audio.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+      audio.play().then(() => {
+        watchAudioStarted = true;
+        setPlaying(true);
+        updateWatchPause();
+        showWatchControls();
+      }).catch(() => setPlaying(false));
     }, 5000);
   }
 
@@ -485,7 +491,12 @@
       watchEnded = false;
       watchPaused = false;
       audio.currentTime = 0;
-      audio.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+      audio.play().then(() => {
+        watchAudioStarted = true;
+        setPlaying(true);
+        updateWatchPause();
+        showWatchControls();
+      }).catch(() => setPlaying(false));
       if (sound && window.Ambient) window.Ambient.resume();
       updateWatchPause();
       showWatchControls();
@@ -494,12 +505,18 @@
     watchPaused = !watchPaused;
     if (watchPaused) {
       audio.pause();
+      watchAudioStarted = false;
       clearTimeout(watchAudioTimer);
       if (window.Ambient) window.Ambient.pause();
     } else {
       if (audio.src) {
-        if (audio.currentTime > 0) audio.play().catch(() => {});
-        else scheduleWatchAudio();
+        if (audio.currentTime > 0) {
+          audio.play().then(() => {
+            watchAudioStarted = true;
+            updateWatchPause();
+            showWatchControls();
+          }).catch(() => {});
+        } else scheduleWatchAudio();
       }
       if (sound && window.Ambient) window.Ambient.resume();
     }
@@ -537,6 +554,7 @@
     watchPainting = p;
     watchPaused = false;
     watchEnded = false;
+    watchAudioStarted = false;
     updateWatchPause();
     watchImg.alt = `«${p.title}», ${ARTIST.get(p.artist).name}, ${p.year}`;
     watchImg.src = p.image;
@@ -578,6 +596,7 @@
     watch.hidden = true;
     watchPaused = false;
     watchEnded = false;
+    watchAudioStarted = false;
     clearTimeout(watchControlsTimer);
     watch.classList.remove('is-controls');
     document.body.classList.remove('is-watch');
@@ -793,6 +812,7 @@
     if (watch.hidden || !watchPainting) return;
     watchEnded = true;
     watchPaused = false;
+    watchAudioStarted = false;
     audio.currentTime = 0;
     setPlaying(false);
     updateWatchPause();
