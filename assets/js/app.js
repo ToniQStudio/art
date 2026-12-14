@@ -524,7 +524,7 @@
     if (!watch || watch.hidden) return;
     watch.classList.add('is-controls');
     clearTimeout(watchControlsTimer);
-    if (!watchPaused && !watchEnded && watchAudioStarted) {
+    if (!watchPaused && !watchEnded) {
       watchControlsTimer = window.setTimeout(() => watch.classList.remove('is-controls'), 5000);
     }
   }
