@@ -414,8 +414,10 @@
         <div class="painting-page__info">
           <div class="painting-page__head">
             <div class="painting-page__copy">
-              <h1 class="painting-page__title">${esc(p.title)}</h1>
-              <p class="painting-page__meta">${esc(p.year)}</p>
+              <h1 class="painting-page__title">
+                <span class="painting-page__title-text">${esc(p.title)}</span>
+                <span class="painting-page__year">• ${esc(p.year)}</span>
+              </h1>
             </div>
             <div class="painting-page__actions">
               ${hasNav ? `<div class="painting-nav" aria-label="Соседние картины">
@@ -432,7 +434,7 @@
               ${p.audio ? `<button class="btn btn--secondary" type="button" id="playBtn">Воспроизвести</button>` : `<span class="painting-page__soon">Аудиогид скоро</span>`}
             </div>
           </div>
-          <p class="painting-page__details">${esc(artist.name)} · ${esc(artist.years)}</p>
+          <p class="painting-page__details">${esc(artist.name)} <span class="painting-page__sep">•</span> ${esc(String(artist.years || '').replace(/\s*[–-]\s*/g, ' – '))}</p>
           ${(p.about || p.fact) ? `<p class="painting-page__about">${esc([p.about, p.fact].filter(Boolean).join(' '))}</p>` : ''}
         </div>
         <aside class="painting-drawer" id="paintingDrawer" aria-hidden="true">
