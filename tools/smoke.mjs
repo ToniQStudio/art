@@ -5,7 +5,7 @@ import fs from 'node:fs/promises';
 
 const BASE = process.argv[2] || 'http://127.0.0.1:8123';
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const PORT = 9456;
+const PORT = 9300 + (process.pid % 500);
 const OUT = new URL('../.shots/', import.meta.url);
 await fs.mkdir(OUT, { recursive: true });
 
@@ -207,7 +207,9 @@ await goto(`${BASE}/#/museum/tretyakov`, 1400);
 report.tretyakov = await evaluate(`(() => ({
   hash: location.hash,
   works: document.querySelectorAll('.work-card').length,
-  audioIcons: document.querySelectorAll('.work-card__audio').length
+  audioIcons: document.querySelectorAll('.work-card__audio').length,
+  dataAudio: window.ART?.paintings.filter((p) => p.audio).length,
+  firstAudio: document.querySelector('.work-card[href*="bryullov-horsewoman"]')?.innerHTML.includes('work-card__audio')
 }))()`);
 
 report.errors = errors;
