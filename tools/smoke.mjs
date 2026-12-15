@@ -110,23 +110,28 @@ report.painting = await evaluate(`(() => ({
 }))()`);
 await shot('04-painting');
 
-await evaluate(`document.getElementById('playBtn').click()`);
-await sleep(900);
-report.watch = await evaluate(`(() => ({
-  open: !document.getElementById('watch').hidden,
-  img: document.getElementById('watchImg').naturalWidth,
-  body: document.body.classList.contains('is-watch'),
-  fullscreen: !!document.fullscreenElement
-}))()`);
-await shot('05-watch');
+const hasPlay = await evaluate(`!!document.getElementById('playBtn')`);
+if (hasPlay) {
+  await evaluate(`document.getElementById('playBtn').click()`);
+  await sleep(900);
+  report.watch = await evaluate(`(() => ({
+    open: !document.getElementById('watch').hidden,
+    img: document.getElementById('watchImg').naturalWidth,
+    body: document.body.classList.contains('is-watch'),
+    fullscreen: !!document.fullscreenElement
+  }))()`);
+  await shot('05-watch');
 
-await evaluate(`document.getElementById('watch').click()`);
-await sleep(600);
-report.exited = await evaluate(`(() => ({
-  hidden: document.getElementById('watch').hidden,
-  painting: !!document.querySelector('.painting-page'),
-  audioPaused: (() => { const a=document.querySelector('audio'); return !a || a.paused; })()
-}))()`);
+  await evaluate(`document.getElementById('watch').click()`);
+  await sleep(600);
+  report.exited = await evaluate(`(() => ({
+    hidden: document.getElementById('watch').hidden,
+    painting: !!document.querySelector('.painting-page'),
+    audioPaused: (() => { const a=document.querySelector('audio'); return !a || a.paused; })()
+  }))()`);
+} else {
+  report.watch = { skipped: 'у картины пока нет аудиогида' };
+}
 
 await evaluate(`document.querySelector('.brand').click()`);
 await sleep(600);
@@ -155,11 +160,13 @@ report.mobileArtist = await evaluate(`(() => ({
 
 await goto(`${BASE}/#/painting/vermeer-girl`, 1600);
 await shot('09-mobile-painting');
-await evaluate(`document.getElementById('playBtn').click()`);
-await sleep(700);
-await shot('10-mobile-watch');
-await evaluate(`document.getElementById('watch').click()`);
-await sleep(400);
+if (await evaluate(`!!document.getElementById('playBtn')`)) {
+  await evaluate(`document.getElementById('playBtn').click()`);
+  await sleep(700);
+  await shot('10-mobile-watch');
+  await evaluate(`document.getElementById('watch').click()`);
+  await sleep(400);
+}
 
 await goto(`${BASE}/#/museums`, 1400);
 report.museums = await evaluate(`(() => ({

@@ -6,7 +6,7 @@
 
 ## Утверждённый образец
 
-- Файл: `Projects/art/preview/voice/edge-svetlana-rate-8-pitch-8.m4a`
+- Файл: `.tools/art-voice-samples/edge-svetlana-rate-8-pitch-8.m4a` (в HUB — вложение с тем же именем)
 - Длительность: 113,2 секунды.
 - Текст: `Projects/art/tools/guides-text/savrasov-rooks.txt` («Грачи прилетели»).
 - Настройки: темп **−8%**, тон **−8 Гц**, громкость **+0%**.
@@ -58,7 +58,7 @@ PYTHONPATH=.tmp/tts-deps python3 -m edge_tts \
   --rate=-8% \
   --pitch=-8Hz \
   --volume=+0% \
-  --write-media Projects/art/preview/voice/<id>.mp3 \
+  --write-media .tools/art-voice-samples/<id>.mp3 \
   --no-progress
 ```
 
@@ -66,7 +66,7 @@ PYTHONPATH=.tmp/tts-deps python3 -m edge_tts \
 
 ```bash
 afconvert -f WAVE -d LEI16@44100 -c 1 \
-  Projects/art/preview/voice/<id>.mp3 /tmp/<id>.wav
+  .tools/art-voice-samples/<id>.mp3 /tmp/<id>.wav
 
 afconvert -f m4af -d aac -b 96000 \
   /tmp/<id>.wav Projects/art/assets/audio/<painting-id>.m4a

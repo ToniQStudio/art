@@ -11,7 +11,7 @@
 - громкость: `--volume=+0%`
 - формат сайта: M4A/AAC, моно, 44,1 кГц, 96 кбит/с; Edge TTS отдаёт MP3 24 кГц, 48 кбит/с, моно — нужна автоматическая конвертация.
 
-Эталон прослушан и принят: `preview/voice/edge-svetlana-rate-8-pitch-8.m4a` (113,2 с, текст «Грачи прилетели»). Полная инструкция для ИИ — [ai-audio-guide-instructions.md](ai-audio-guide-instructions.md). Chatterbox и Qwen3-TTS с клонированием отклонены.
+Эталон прослушан и принят: `.tools/art-voice-samples/edge-svetlana-rate-8-pitch-8.m4a` (113,2 с, текст «Грачи прилетели»). Полная инструкция для ИИ — [ai-audio-guide-instructions.md](ai-audio-guide-instructions.md). Chatterbox и Qwen3-TTS с клонированием отклонены.
 
 Edge TTS — неофициальный бесплатный доступ; для публичного сайта нужен официальный Azure Speech с тем же голосом.
 
