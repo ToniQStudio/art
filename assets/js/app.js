@@ -441,7 +441,11 @@
           <button class="painting-drawer__close" id="drawerClose" type="button" aria-label="Закрыть текст">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
           </button>
-          <div class="painting-drawer__body" id="drawerBody"></div>
+          <div class="painting-drawer__body" id="drawerBody">
+            <p class="painting-drawer__label">${p.guide ? 'Текст аудиогида' : 'О картине'}</p>
+            <h2 class="painting-drawer__title">${esc(p.title)}</h2>
+            <p class="painting-drawer__text">${esc(p.guide || [p.about, p.fact].filter(Boolean).join(' ') || 'Текст пока готовится.')}</p>
+          </div>
         </aside>
       </section>`;
     document.title = `${p.title} — art!`;

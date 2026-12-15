@@ -2,23 +2,26 @@
 
 **Статус:** утверждено 15.12.2026.  
 **Проект:** art! — галерея с аудиогидом, https://artseum.ru/  
-**Утверждённый женский голос:** `ru-RU-SvetlanaNeural` (Edge TTS).
+**Утверждённые голоса:** женский — `ru-RU-SvetlanaNeural`, мужской — `ru-RU-DmitryNeural` (Edge TTS).
 
 ## Утверждённый образец
 
-- Файл: `.tools/art-voice-samples/edge-svetlana-rate-8-pitch-8.m4a` (в HUB — вложение с тем же именем)
-- Длительность: 113,2 секунды.
+- Файлы: `.tools/art-voice-samples/edge-svetlana-rate-8-pitch-8.m4a` (женский) и `.tools/art-voice-samples/edge-dmitry-rate-8-pitch-8.m4a` (мужской); в HUB — вложения с теми же именами.
+- Длительность: 113,2 секунды (женский) и 115,4 секунды (мужской).
 - Текст: `Projects/art/tools/guides-text/savrasov-rooks.txt` («Грачи прилетели»).
 - Настройки: темп **−8%**, тон **−8 Гц**, громкость **+0%**.
 - Формат эталона: M4A/AAC, 44,1 кГц, стерео, 160 кбит/с (только для прослушивания).
 - Формат для сайта: **M4A/AAC, моно, 44,1 кГц, 96 кбит/с**.
 - Edge TTS отдаёт только **MP3 24 кГц, 48 кбит/с, моно**; M4A для сайта получается автоматической конвертацией.
 
-Этот файл выбран пользователем как эталон. Для новых аудиогидов **не менять голос, темп, тон и громкость** без отдельного согласования.
+Оба голоса выбраны пользователем как эталон. Для новых аудиогидов **не менять темп, тон и громкость**; голос выбирать по содержанию картины: женский — для женских, лирических и камерных сюжетов, мужской — для мужских, исторических, героических и драматических.
 
 ## Что использовать
 
-Только **Edge TTS**, пакет `edge-tts`, голос `ru-RU-SvetlanaNeural`.
+Только **Edge TTS**, пакет `edge-tts`. Голоса:
+
+- **Ж** — `ru-RU-SvetlanaNeural`;
+- **М** — `ru-RU-DmitryNeural`.
 
 В рабочей папке проекта зависимости уже лежат в `.tmp/tts-deps` (от корня `default-workspace`). Если папки нет:
 
@@ -26,10 +29,10 @@
 pip install edge-tts==7.4.2
 ```
 
-Голос, темп и тон должны быть ровно такими:
+Темп и тон должны быть ровно такими:
 
 ```text
---voice ru-RU-SvetlanaNeural
+--voice ru-RU-SvetlanaNeural   # или ru-RU-DmitryNeural
 --rate=-8%
 --pitch=-8Hz
 --volume=+0%
@@ -54,7 +57,7 @@ pip install edge-tts==7.4.2
 ```bash
 PYTHONPATH=.tmp/tts-deps python3 -m edge_tts \
   -f Projects/art/tools/guides-text/<text-file>.txt \
-  -v ru-RU-SvetlanaNeural \
+  -v <ru-RU-SvetlanaNeural или ru-RU-DmitryNeural> \
   --rate=-8% \
   --pitch=-8Hz \
   --volume=+0% \

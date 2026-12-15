@@ -84,6 +84,7 @@ report.gallery = await evaluate(`(() => ({
   introDone: document.getElementById('intro').classList.contains('is-done'),
   eras: document.querySelectorAll('.era').length,
   artists: document.querySelectorAll('.artist-card').length,
+  audioIcons: document.querySelectorAll('.work-card__audio').length,
   firstEra: document.querySelector('.era__name')?.textContent,
   h1: document.querySelector('#main h1')?.textContent.trim()
 }))()`);
@@ -168,6 +169,21 @@ if (await evaluate(`!!document.getElementById('playBtn') && !document.getElement
   await sleep(400);
 }
 
+await goto(`${BASE}/#/painting/bryullov-horsewoman`, 1400);
+await evaluate(`document.getElementById('textBtn').click()`);
+await sleep(350);
+report.textDrawer = await evaluate(`(() => ({
+  open: document.getElementById('paintingDrawer').classList.contains('is-open'),
+  label: document.querySelector('.painting-drawer__label')?.textContent,
+  title: document.querySelector('.painting-drawer__title')?.textContent,
+  textLength: document.querySelector('.painting-drawer__text')?.textContent.length,
+  expanded: document.getElementById('textBtn')?.getAttribute('aria-expanded'),
+  playEnabled: !document.getElementById('playBtn')?.disabled
+}))()`);
+await shot('10-text-drawer');
+await evaluate(`document.getElementById('drawerClose').click()`);
+await sleep(300);
+
 await goto(`${BASE}/#/museums`, 1400);
 report.museums = await evaluate(`(() => ({
   hash: location.hash,
@@ -186,6 +202,13 @@ report.museum = await evaluate(`(() => ({
   works: document.querySelectorAll('.work-card').length
 }))()`);
 await shot('12-museum');
+
+await goto(`${BASE}/#/museum/tretyakov`, 1400);
+report.tretyakov = await evaluate(`(() => ({
+  hash: location.hash,
+  works: document.querySelectorAll('.work-card').length,
+  audioIcons: document.querySelectorAll('.work-card__audio').length
+}))()`);
 
 report.errors = errors;
 await fs.writeFile(new URL('report.json', OUT), JSON.stringify(report, null, 2));
