@@ -110,7 +110,7 @@ report.painting = await evaluate(`(() => ({
 }))()`);
 await shot('04-painting');
 
-const hasPlay = await evaluate(`!!document.getElementById('playBtn')`);
+const hasPlay = await evaluate(`!!document.getElementById('playBtn') && !document.getElementById('playBtn').disabled`);
 if (hasPlay) {
   await evaluate(`document.getElementById('playBtn').click()`);
   await sleep(900);
@@ -160,7 +160,7 @@ report.mobileArtist = await evaluate(`(() => ({
 
 await goto(`${BASE}/#/painting/vermeer-girl`, 1600);
 await shot('09-mobile-painting');
-if (await evaluate(`!!document.getElementById('playBtn')`)) {
+if (await evaluate(`!!document.getElementById('playBtn') && !document.getElementById('playBtn').disabled`)) {
   await evaluate(`document.getElementById('playBtn').click()`);
   await sleep(700);
   await shot('10-mobile-watch');

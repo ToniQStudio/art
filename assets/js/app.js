@@ -431,7 +431,7 @@
               <button class="painting-page__text-btn" id="textBtn" type="button" aria-label="Текст о картине" aria-expanded="false" aria-controls="paintingDrawer">
                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M5 6h14M5 10h14M5 14h9M5 18h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
               </button>
-              ${p.audio ? `<button class="btn btn--secondary" type="button" id="playBtn">Воспроизвести</button>` : `<span class="painting-page__soon">Аудиогид скоро</span>`}
+              <button class="btn btn--secondary" type="button" id="playBtn" ${p.audio ? '' : 'disabled'}>Воспроизвести</button>
             </div>
           </div>
           <p class="painting-page__details">${esc(artist.name)} <span class="painting-page__sep">•</span> ${esc(String(artist.years || '').replace(/\s*[–-]\s*/g, ' – '))}</p>
@@ -502,7 +502,7 @@
     }
 
     const play = document.getElementById('playBtn');
-    if (play) play.addEventListener('click', () => {
+    if (play && !play.disabled) play.addEventListener('click', () => {
       setDrawer(false);
       lastTrigger = play;
       if (sound) window.Ambient.start();
