@@ -64,6 +64,16 @@ assets/audio/             102 аудиогида, AAC
 tools/                    контент и сборка
 ```
 
+## Озвучка новых аудиогидов
+
+Утверждённый стандарт женского голоса: **Edge TTS `ru-RU-SvetlanaNeural`**, темп **−8%**, тон **−8 Гц**, громкость **+0%**. Эталонная дорожка и полная инструкция для ИИ:
+
+- [docs/ai-audio-guide-instructions.md](docs/ai-audio-guide-instructions.md)
+- локальный эталон: `preview/voice/edge-svetlana-rate-8-pitch-8.m4a`
+- HUB: страница «artseum.ru — art! — галерея с аудиогидом» в базе знаний.
+
+Edge TTS — неофициальный бесплатный доступ; для публичного сайта нужен лицензированный Azure Speech с тем же голосом. Chatterbox и Qwen3-TTS с клонированием отклонены.
+
 ## Данные и медиа
 
 Контент лежит в `tools/*.json`, `assets/js/data.js` собирается из него:
