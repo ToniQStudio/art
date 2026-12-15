@@ -71,6 +71,7 @@ tools/                    контент и сборка
 - [docs/ai-audio-guide-instructions.md](docs/ai-audio-guide-instructions.md)
 - локальный эталон: `preview/voice/edge-svetlana-rate-8-pitch-8.m4a`
 - HUB: страница «artseum.ru — art! — галерея с аудиогидом» в базе знаний.
+- Формат сайта: M4A/AAC, моно, 44,1 кГц, 96 кбит/с. Edge TTS отдаёт MP3 24 кГц/48 кбит/с, поэтому нужна автоматическая конвертация.
 
 Edge TTS — неофициальный бесплатный доступ; для публичного сайта нужен лицензированный Azure Speech с тем же голосом. Chatterbox и Qwen3-TTS с клонированием отклонены.
 
