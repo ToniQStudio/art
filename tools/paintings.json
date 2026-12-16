@@ -7475,5 +7475,209 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "durer-self-1500",
+    "artist": "durer",
+    "title": "Автопортрет в возрасте двадцати восьми лет (Автопортрет в одежде, отделанной мехом)",
+    "year": "1500",
+    "wiki_en": "Self-Portrait (Dürer, Munich)",
+    "query": "Durer Self-Portrait 1500",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "durer-self-1498",
+    "artist": "durer",
+    "title": "Автопортрет в возрасте двадцати шести лет",
+    "year": "1498",
+    "wiki_en": "Self-Portrait (Dürer, Madrid)",
+    "query": "Durer Self-Portrait 1498 Prado",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "durer-rosary",
+    "artist": "durer",
+    "title": "Праздник четок",
+    "year": "1506",
+    "wiki_en": "Feast of the Rosary",
+    "query": "Durer Feast of the Rosary",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "durer-krell",
+    "artist": "durer",
+    "title": "Портрет Освольта Креля",
+    "year": "1499",
+    "wiki_en": "Portrait of Oswolt Krel",
+    "query": "Durer Portrait of Oswolt Krel",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "durer-venetian",
+    "artist": "durer",
+    "title": "Портрет венецианки",
+    "year": "1505",
+    "wiki_en": "Portrait of a Venetian Lady (Dürer)",
+    "query": "Durer Portrait of a Venetian Lady",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "durer-turf",
+    "artist": "durer",
+    "title": "Большой кусок дерна",
+    "year": "1503",
+    "wiki_en": "Great Piece of Turf",
+    "query": "Durer Large Piece of Turf",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "durer-horsemen",
+    "artist": "durer",
+    "title": "Четыре всадника Апокалипсиса",
+    "year": "1498",
+    "wiki_en": "Four Horsemen of the Apocalypse",
+    "query": "Durer Four Horsemen of the Apocalypse",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bruegel-icarus",
+    "artist": "bruegel",
+    "title": "Пейзаж с падением Икара",
+    "year": "около 1560",
+    "wiki_en": "Landscape with the Fall of Icarus",
+    "query": "Bruegel Landscape with the Fall of Icarus",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bruegel-proverbs",
+    "artist": "bruegel",
+    "title": "Нидерландские пословицы",
+    "year": "1559",
+    "wiki_en": "Netherlandish Proverbs",
+    "query": "Bruegel Netherlandish Proverbs",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bruegel-children",
+    "artist": "bruegel",
+    "title": "Игры детей",
+    "year": "1560",
+    "wiki_en": "Children's Games (Bruegel)",
+    "query": "Bruegel Children's Games",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bruegel-peasant-dance",
+    "artist": "bruegel",
+    "title": "Крестьянский танец",
+    "year": "около 1568",
+    "wiki_en": "The Peasant Dance",
+    "query": "Bruegel The Peasant Dance",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bruegel-blind",
+    "artist": "bruegel",
+    "title": "Слепые",
+    "year": "1568",
+    "wiki_en": "The Blind Leading the Blind",
+    "query": "Bruegel The Blind Leading the Blind",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bruegel-dull-gret",
+    "artist": "bruegel",
+    "title": "Безумная Грета",
+    "year": "1563",
+    "wiki_en": "Dull Gret",
+    "query": "Bruegel Dull Gret",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bruegel-carnival-lent",
+    "artist": "bruegel",
+    "title": "Битва Масленицы и Поста",
+    "year": "1559",
+    "wiki_en": "The Fight Between Carnival and Lent",
+    "query": "Bruegel Fight Between Carnival and Lent",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bruegel-rebel-angels",
+    "artist": "bruegel",
+    "title": "Падение мятежных ангелов",
+    "year": "1562",
+    "wiki_en": "The Fall of the Rebel Angels",
+    "query": "Bruegel Fall of the Rebel Angels",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bruegel-innocents",
+    "artist": "bruegel",
+    "title": "Избиение младенцев",
+    "year": "1565–1567",
+    "wiki_en": "Massacre of the Innocents (Bruegel)",
+    "query": "Bruegel Massacre of the Innocents",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bruegel-misanthrope",
+    "artist": "bruegel",
+    "title": "Мизантроп",
+    "year": "1568",
+    "wiki_en": "The Misanthrope (Bruegel)",
+    "query": "Bruegel The Misanthrope",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]

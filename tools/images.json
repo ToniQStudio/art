@@ -5503,5 +5503,141 @@
   "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAAAwBQCdASoVABwAPt1kqU+opaOiKAqpEBuJQBYj6rgsUAfZ35dKQz5gISIOg4/t/zjAAAD+vH/pNaLZwW5O/RGGcOa4f5vT4+4U/T00/FZHISuls/U6UuQZlBt0T9ZfK5RuJqLSKX3M/LQLJxHKve9V+VOeOhDTpsdXxUfMoart4sSpKYiHKyJA5o/6FAsgVoZ6LDSaKLOoMMjxwAPHLPx1j8V5Pwj9QZB8ptgDTPCK92MOBP2Wr7bXqraQBorYCbuxP8K92EY1+wAA",
   "id": "bosch-jerome",
   "source": "https://commons.wikimedia.org/wiki/File:St._Jerome_at_Prayer,_ca._1482.jpg"
+ },
+ "durer-self-1500": {
+  "w": 1302,
+  "h": 1800,
+  "color": "#271a0e",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADQBACdASoUABwAPt1gpEyopiOiMBgMARAbiWUAv+w0Xh2BSofAn8a1fXHKahSFgAD+9oiRptMqvLZ5IElBumn5NQTlLHqxbCqsbhRN/z2MlYK6R85OplnLewV4Kmabj+0xt1B2LiqQ27vK3z0Sf2kimmOEBdq/rwqsw8LnzGkSgAAA",
+  "id": "durer-self-1500",
+  "source": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_1500_self-portrait_(High_resolution_and_detail).jpg"
+ },
+ "durer-self-1498": {
+  "w": 1426,
+  "h": 1800,
+  "color": "#473d23",
+  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAACQBQCdASoWABwAPt1aqU6opKOiMBgIARAbiUAVw+WAGh+whi1aLDpF2yoJHv6kd6uaoYISwAD+8N/PBZUrl9/IcnpUp6vMb23ok7KOJcdPSxmZsPwSghXHIUbwPj0uE1doOyF5Yh2Obv5Cl1l3MJ0X1A3SCU/PYq+TdzWbnVmBtJ8VRAWyQC6SpdjSOiIyV7UcsCMM9bwskOEPWQXODXXaanrrN/EW866qb0jsaA22DzWypCTGcqWap4sEKAT/hdXUPFpb0qbqykgAAAA=",
+  "id": "durer-self-1498",
+  "source": "https://commons.wikimedia.org/wiki/File:Selbstportr%C3%A4t,_by_Albrecht_D%C3%BCrer,_from_Prado_in_Google_Earth.jpg"
+ },
+ "durer-rosary": {
+  "w": 1800,
+  "h": 1523,
+  "color": "#6d5e56",
+  "lqip": "data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAACwBgCdASocABgAPt1iqU+opSOiKAqpEBuJbACsMoSA/43XvoNDewN2Y0l2j3gG9FIVmFPqlDnW18L31dcGAAD+pkuxuMuSlpIAdDe9UL8RU8nGX7cSsgi4FLXB4gw5p+ZBtb7Uf4gBi16q/CfOzvpIkZ8q5Anqfjpmw2hZ4JZAULcCyftwNh+KKgcDfLMIV2ICXzeWNPU/KAkJKywTmqVLvFXCqDiN0tK57QGGgnMYV+1vTK4EU1atHucZhL4KZPMuLppZEcoyKg4uO947JKP4zdkFzps65kfdvCL2pXDynJ8ZWtlpI1RLf6kD332Nmf+PvlJgTMo6fg1f5czOk47fbBWwyBwbwNKQaXA+EroBQd4BUYqjACBRm1k6pAAA",
+  "id": "durer-rosary",
+  "source": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Feast_of_Rose_Garlands_-_Google_Art_Project.jpg"
+ },
+ "durer-krell": {
+  "w": 1398,
+  "h": 1800,
+  "color": "#694125",
+  "lqip": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAABQBgCdASoWABwAPt1cpUyopSOiMAgBEBuJbACdMoR1d7MFWAJVvoMPdmkOhCn69HacdQLks9cVEWpoAAD+fmyLKo/I32pvvBc+A78ZuAru99rjfLe934ymbkqwCEoaasCuxsSHY0uhzmKS14c/Z+n7R3+A6G/gISGSZMGGbEfy84fog91JeN/evmiWGuo5woganOpxzbuZ2+8o6Jf8ka+IzvwplApvPnHkob32Oy12hV8qx31Jmombw/w4eVgyaM1CP5OKQCPiHB+xNbhsgR4tzVTxvVCAZF8rR4pMhTclS8VqkcvkXzrB7csf+eMAKnF3DTKL0YAAAA==",
+  "id": "durer-krell",
+  "source": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Oswolt_Krel.jpg"
+ },
+ "durer-venetian": {
+  "w": 1356,
+  "h": 1800,
+  "color": "#604327",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAQBQCdASoVABwAPtVaokyoJSMiMAwBABqJZgCdMoM6AEmhS9k7G22EZWkQBNVYS1sAAP70JR7FrZoz1StBYzfpElkyYiawkQDxBRR85QEQ+yVJF1BhNgl5lYvii48ir5D2S2qqC0RIXK/mstiZVYx64+LRr+8hHPTWnRmI5f9XJcSewU0nrpolNz7T0dPjO0ZrjO4PsIAojZSmlNyIfRcDXVUW0wqXweHj8hDudecWFI1oAAA=",
+  "id": "durer-venetian",
+  "source": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Portrait_of_a_Young_Venetian_Woman_-_Google_Art_Project.jpg"
+ },
+ "durer-turf": {
+  "w": 1401,
+  "h": 1800,
+  "color": "#a09d8a",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABwBQCdASoWABwAPt1cpUyopSOiMAgBEBuJYwC06CKlr1D/VG/ZL1JNDBlSNpolSJ9RqIVwAP7qhbluiHkKv7w8KwuJGc3TkGYjcIudM4v+JtaNtMRduAErkPAxsc3sBa0yEz4qhDUsWvsaUwA09Twi1x0GTn+gO3RumTTbIVXQVD2M/ESkhAliaqQ0N206cE4ehmco8CrHWPNkHVoAAA==",
+  "id": "durer-turf",
+  "source": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_The_Large_Piece_of_Turf,_1503_-_Google_Art_Project.jpg"
+ },
+ "durer-horsemen": {
+  "w": 1284,
+  "h": 1800,
+  "color": "#8f8b80",
+  "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAABQBQCdASoUABwAPt1iq08opaQiKAqpEBuJZwDH5d3Le5H8Wofd+C5eIH7Au+yEcbZxIgAAzjkt77+BeKpOTDYpUU/zYghsqxNQ6hDocmXZx7MW/m9UBNIj1v3lcLUZjmmzt2ZGk9KrcHQaNUkqpMvab5L2g476ygHboMRV574lOPZ7tQZKBx2WLU74ku2dd0MMtn7TexehycK+4zZ09Tz/aN2AOcwPtEjiIY48sIidmcnDOZ2cqmcsGZCgGYIwbmOpcCI3D0BBU0f6qdpTESodENmbMSMCG4OaXxbz2+1qRte115w1IcoioAA=",
+  "id": "durer-horsemen",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Four_Horsemen_(CBL_WEp_0021).jpg"
+ },
+ "bruegel-icarus": {
+  "w": 1800,
+  "h": 1174,
+  "color": "#706841",
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABQBQCdASocABIAPt1mqE+opaOiKAqpEBuJQBOmcdg27ZZhdTjois9AP3052oHy/Uq2zoAA/oJZN0hd2BaG+mxMWn3jau26ixVWwzeO8hmppvwHObTqyoKk/A+KCPVC9+/hMnaqMr/XjWbYfqeJHh4nP20k+Vj15tZX+a8u0bvgDufXpfH2ucvXy/EswzDysttlAKsv00kID1bcAAA=",
+  "id": "bruegel-icarus",
+  "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels,_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg"
+ },
+ "bruegel-proverbs": {
+  "w": 1800,
+  "h": 1290,
+  "color": "#554b33",
+  "lqip": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAADQBQCdASocABQAPt1kqU+opaOiKAqpEBuJQBOmYdzgNMGzQFiuSHF/PZiytyZWDksRJjMWBW/AAP7l2oTh6mvZ/JJzY1VcO+MRyC3bp0ctYA9lmLSqTV6d1JnphOoXP2DTzBvlZU5ilXrM5mP0N21csN27l3gbnl6V0EiR7tDQgm1AnLgGODWsVUwzz7LyYv8LHBEpWROqK4ciQzVhXdIdCzGLGeAxaSKcX39+kpAWHdTETp5gdcm8yrOpJzlSD2v1vdzhAajtB+cTH0SqVKH0hy8yaxAdZ/3JlsOtokjA0aQCYvt7mNZHIDkXPWzokQFWnlZ4IYoAAA==",
+  "id": "bruegel-proverbs",
+  "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Netherlandish_Proverbs_(1559)_-_Gem%C3%A4ldegalerie_Berlin.jpg"
+ },
+ "bruegel-children": {
+  "w": 1800,
+  "h": 1308,
+  "color": "#6e532a",
+  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAACwBQCdASocABQAPt1iqU+opSOiKAqpEBuJYgCdM1XlzgjjXfVXzshuctTzc9BNydZnX7jhDngA/qX380lUv4Imq5R9OQdyEujAw3VZy1V8+zdybZTkoOVIUXO7YNxb0Bvvl6nJx7d7BiM9/Npf4sluj27PLcQPJA5a5sQr4R4YpKmiuJ8DKAvNUwoNqlFnw3qAwzN9iGJnWza3sWamN2li8U5/UPpObpTaNY0JnBAAppgUQ1H4UDRX1Ex9ChDguFMZGa3lCm6Zs600wAA=",
+  "id": "bruegel-children",
+  "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg"
+ },
+ "bruegel-peasant-dance": {
+  "w": 1800,
+  "h": 1253,
+  "color": "#705e46",
+  "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAABQBgCdASocABQAPt1eqE6opKOiMBgIARAbiUAWnWXTDds+hlfHMeHKde9bhY5vWBNYB3GRgltU/H8JAAD+uqDQQAgBD8ika3lLm7k1G9NJgx3UB4XhECyMl97pBoV0VhbwbNneSlBEZeuCiVXwhrR0U+WhQfRjFA6K+xft5O39UFJXTStnl7NEYp2NT6xebOHJfnrMS5t/aItQqC3VtWVZP3pQ6U1/ay1s3FKQeXDY/LviLhu/EDw0mF6jSIxIwDRmggVnIKT38DnpZ8bWfDDdTa0p1vh3AxMVh8VQNwAAAA==",
+  "id": "bruegel-peasant-dance",
+  "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Peasant_Dance_-_WGA3499.jpg"
+ },
+ "bruegel-blind": {
+  "w": 1800,
+  "h": 1013,
+  "color": "#715d48",
+  "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACQBACdASocABAAPt1apkyopSOiMAgBEBuJYgCdAdwLfmWvA7lcTSumRYlXKAAA/nistn6+rHk2TV+NzQNVJtUJ3khcRCHMa5bgn1wFMl7K01ByUsrgJSR5GpPrpQr/EpuzZernEjVwdiBup1k7ncPlDwJg2N2/U42TOHiLZ5qPfOOhqLYA5RHy4UBG+VF6OjYc60TyM0eDv+IKPgbhcqL2Qeitg9XOES5Aq/t0F1v3vUUcPhlt7XsFvZf59nJYlIhI3cKhrgA=",
+  "id": "bruegel-blind",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B8%D1%82%D1%87%D0%B0_%D0%BE_%D1%81%D0%BB%D0%B5%D0%BF%D1%8B%D1%85.jpeg"
+ },
+ "bruegel-dull-gret": {
+  "w": 1800,
+  "h": 1300,
+  "color": "#5b403a",
+  "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAwBQCdASocABQAPt1gp04opaOiMBgIARAbiUAXYAIcPtSaqV4M4bUXmFxJAz4BnqQ6AAD+3NRiH/Mh74/06kdKhAfFOAwzSWLhxAmGaaR2O/JtX998hhzAhaTyBhwPyoeFnbiLFi4PfRMjIvmyrPYV+13lyt9JwrcHfGBTJCkyDdUKfrIi3RIhpiEUdnj5AYN0UekxCW5OX32DbjCGW3pBttcvF8v+kn9NWKZNiTEzwhHzonscW7j4eAA=",
+  "id": "bruegel-dull-gret",
+  "source": "https://commons.wikimedia.org/wiki/File:Dulle_Griet,_by_Pieter_Brueghel_(I).jpg"
+ },
+ "bruegel-carnival-lent": {
+  "w": 1800,
+  "h": 1299,
+  "color": "#6e593d",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAAAwBQCdASocABQAPt1orVEopaQiqAgBEBuJQBbZgQHHYhcrQ7JDW3rRoebRyO2oU0QaAAD+41l0QsdnkzJub1pDANhayC5Mby90G5uVSbIJ4/7N0Ihi8r85eFfltiHKVU/OsOrnMQlGowccsSKXhrcJdTTh+NvycJuqrw8FNCx++VnpUhQdSyeHM4D1ySt6cvYKFy4AkCpEjw3RacloQWI6KGPOlpIPEUdzACaMw7r1SLrcFKVu+k9ATdn49j7M3mlK9GAA",
+  "id": "bruegel-carnival-lent",
+  "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84._066.jpg"
+ },
+ "bruegel-rebel-angels": {
+  "w": 1800,
+  "h": 1299,
+  "color": "#6f5d4a",
+  "lqip": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAABwBgCdASocABQAPt1irU8opaSiKAqpEBuJQBOmYZ7sgvlANnwPhkJtGzKehsQOs5XfCVPE7/EGIdk3FuAA99lAsl31xvzxTFfONUw3HkSaPo4SJEyZLdQQVvSVZz8gfkApK54H6i+rOKIdwJ6iAqBBvYUYwDcBeOMUlorOjkz2B0c4Kt6lIibbggRO/t4J+nHOKt2Ef0BXCj3AJenx+rYrdriEfVf+6XM0HBRNwRbx5G1Kzopnme8Kd/jCGZzc99DCtf5v9pPF8/Br39k68nX1hP2cwxct3+uW5e28veCWIq1BZFy3+9G/JHucsb9ZQJ2poHhRNdbaZ71+xh9DOWdQbKaQZ36WCs4bQAAA",
+  "id": "bruegel-rebel-angels",
+  "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Fall_of_the_Rebel_Angels_-_RMFAB_584_(derivative_work).jpg"
+ },
+ "bruegel-innocents": {
+  "w": 1800,
+  "h": 1234,
+  "color": "#a3927f",
+  "lqip": "data:image/webp;base64,UklGRjgBAABXRUJQVlA4ICwBAACwBQCdASocABMAPt1kqE2opiOiMBgIARAbiWgAnTNHPOnP3e3BOCP//RGcCQlBY3VU7G8u5ggA/teBnezfmQ0zrPeFjs46p0bMDlUMNEHdy1b78LONN/6mSANI/nnP4MpydRj1pO03zFYu7UdTxg1cKGDFiw23P9Pj4fnmcuM4hw9yC4wkpM5XinkjoXKRPd8S4YBPlQ5o06jgsDaVi4v/k0Gg0Gp21afO2j8R9cY5r3K8S8MjyeyJCEUMzDslVq8JHnZH9fvoE2ONDXjWI80ioVlmgFDouJ4pGpawkgl5BPTfSRcv8Kz+6tLzoU2wB99KJ6Ps5mKHyuJXuVwRebtocW5gVm7b67KtBAL2tYau/TbsSsLOyHUp4FsgDoORSxgzkgx0iAU1/PCUAAA=",
+  "id": "bruegel-innocents",
+  "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Massacre_of_the_Innocents_-_Google_Art_Project.jpg"
+ },
+ "bruegel-misanthrope": {
+  "w": 1800,
+  "h": 1778,
+  "color": "#937465",
+  "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAAAwBgCdASocABwAPt1kp1AopaMiqAqpEBuJZACw7mwHX/H/QdnXcOxjHz7Rd8JzMIJEYhWs0eSSQhwAAPrOLYK8bVOy4+JbyabLhy5iK25FoqNo2ajpIvYJ7Y9+VxgQN7uwAyMcGj9C9hlry3aKlouyMVRN4X/d8IFFPpGA5hSj0HlV3CPY2F+YS3dE0Hj43oc7KDOw29Q08dLybw4+9Fc96P8UzrKnS3sLbN+/QzkAjSSfuk1+gNWx/kzhESUU8xA7chmi6LpfgC6gVxdnIfztckvCmfqwjg/OAxd1pdv2P3JPcf6zUkZ1+y1RGGBVFBSTysAA",
+  "id": "bruegel-misanthrope",
+  "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84._035.jpg"
  }
 }
