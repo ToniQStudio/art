@@ -234,7 +234,17 @@ def main() -> None:
             if part and not re.search(r"[.!?…]$", part):
                 part += "."
             cleaned_parts.append(part)
-        return " ".join(part for part in cleaned_parts if part).strip()
+        text = " ".join(part for part in cleaned_parts if part).strip()
+        sentences = [part.strip() for part in re.split(r"(?<=[.!?…])\s+", text) if part.strip()]
+        if not sentences:
+            return ""
+        seed = sum(ord(ch) for ch in p.get("id", ""))
+        noun = ("Картина", "Полотно", "Работа")[seed % 3]
+        sentences = [re.sub(r"^Она(?=\s|[,.!?…]|$)", noun, sentence) for sentence in sentences]
+        if len(sentences) > 1:
+            rotation = (seed // 3) % len(sentences)
+            sentences = sentences[rotation:] + sentences[:rotation]
+        return " ".join(sentences)
 
     out_paintings = []
     for p in paintings:

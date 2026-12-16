@@ -502,7 +502,6 @@
     });
 
     const paintingImg = main.querySelector('.painting-page__figure img');
-    bindMagnifier(paintingImg);
     if (paintingImg) {
       const openImage = () => {
         const figure = paintingImg.closest('.painting-page__figure');
@@ -612,8 +611,7 @@
     const fallback = watchPainting && Number.isFinite(watchPainting.dur) ? watchPainting.dur : 0;
     const total = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : fallback;
     const current = Number.isFinite(audio.currentTime) ? Math.min(audio.currentTime, total || audio.currentTime) : 0;
-    const remaining = total > 0 ? Math.max(0, total - current) : 0;
-    watchTimes.textContent = `${formatWatchTime(current)} / ${formatWatchTime(total)} · осталось ${formatWatchTime(remaining)}`;
+    watchTimes.textContent = `${formatWatchTime(current)} / ${formatWatchTime(total)}`;
   }
 
   function hideMagnifier() {
@@ -635,7 +633,7 @@
     }
     const source = img.currentSrc || img.src;
     if (!source || !rect.width || !rect.height) return;
-    const size = magnifier.offsetWidth || 170;
+    const size = magnifier.offsetWidth || 340;
     const x = event.clientX - rect.left;
     const y = event.clientY - rect.top;
     magnifier.style.backgroundImage = `url(${JSON.stringify(source)})`;

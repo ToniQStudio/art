@@ -192,7 +192,8 @@ await send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: paintingBox.x, y
 await sleep(250);
 report.magnifier = await evaluate(`(() => ({
   visible: document.querySelector('.art-magnifier')?.classList.contains('is-visible'),
-  background: !!document.querySelector('.art-magnifier')?.style.backgroundImage
+  background: !!document.querySelector('.art-magnifier')?.style.backgroundImage,
+  size: document.querySelector('.art-magnifier')?.offsetWidth
 }))()`);
 
 await evaluate(`document.getElementById('playBtn').click()`);
@@ -201,7 +202,12 @@ report.watchHud = await evaluate(`(() => ({
   open: !document.getElementById('watch').hidden,
   status: document.getElementById('watchStatusText')?.textContent,
   times: document.getElementById('watchTimes')?.textContent,
-  state: document.getElementById('watchStatus')?.dataset.state
+  state: document.getElementById('watchStatus')?.dataset.state,
+  hudHeight: getComputedStyle(document.querySelector('.watch__hud')).height,
+  buttonHeight: getComputedStyle(document.getElementById('watchPause')).height,
+  fontSize: getComputedStyle(document.querySelector('.watch__times')).fontSize,
+  buttonFontSize: getComputedStyle(document.getElementById('watchPause')).fontSize,
+  lensSize: document.querySelector('.art-magnifier')?.getBoundingClientRect().width
 }))()`);
 const watchBox = await evaluate(`(() => {
   const r = document.getElementById('watchImg').getBoundingClientRect();
