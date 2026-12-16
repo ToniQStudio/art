@@ -23,7 +23,6 @@
   const watchClose = document.getElementById('watchClose');
   const watchNotice = document.getElementById('watchNotice');
   const watchStatus = document.getElementById('watchStatus');
-  const watchStatusText = document.getElementById('watchStatusText');
   const watchTimes = document.getElementById('watchTimes');
   const audio = new Audio();
   audio.preload = 'auto';
@@ -34,7 +33,7 @@
   const magnifier = document.createElement('div');
   magnifier.className = 'art-magnifier';
   magnifier.setAttribute('aria-hidden', 'true');
-  document.body.appendChild(magnifier);
+  watch.appendChild(magnifier);
   let magnifierTarget = null;
   const MAGNIFIER_ZOOM = 2.6;
 
@@ -604,10 +603,10 @@
   }
 
   function updateWatchHud() {
-    if (!watchStatus || !watchStatusText || !watchTimes) return;
+    if (!watchStatus || !watchTimes) return;
     const playing = Boolean(watchPainting && !watchPaused && !watchEnded && !audio.paused);
     watchStatus.dataset.state = playing ? 'playing' : 'stopped';
-    watchStatusText.textContent = playing ? 'Воспроизводится' : 'Остановлено';
+    watchStatus.setAttribute('aria-label', playing ? 'Аудио воспроизводится' : 'Аудио остановлено');
     const fallback = watchPainting && Number.isFinite(watchPainting.dur) ? watchPainting.dur : 0;
     const total = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : fallback;
     const current = Number.isFinite(audio.currentTime) ? Math.min(audio.currentTime, total || audio.currentTime) : 0;

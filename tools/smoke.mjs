@@ -200,7 +200,8 @@ await evaluate(`document.getElementById('playBtn').click()`);
 await sleep(6500);
 report.watchHud = await evaluate(`(() => ({
   open: !document.getElementById('watch').hidden,
-  status: document.getElementById('watchStatusText')?.textContent,
+  visibleText: document.querySelector('.watch__hud')?.innerText,
+  ariaLabel: document.getElementById('watchStatus')?.getAttribute('aria-label'),
   times: document.getElementById('watchTimes')?.textContent,
   state: document.getElementById('watchStatus')?.dataset.state,
   hudHeight: getComputedStyle(document.querySelector('.watch__hud')).height,
