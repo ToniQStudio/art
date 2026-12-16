@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 OUT = ROOT / "assets" / "js" / "data.js"
+MEDIA_VERSION = "20261216e"
 
 # Hand-tuned "living painting" regions for signature works.
 # x, y, w, h are percentages of the canvas; dx/dy are drift as a fraction of
@@ -269,8 +270,8 @@ def main() -> None:
             "focus": p.get("focus", [0.5, 0.5]),
             "adult": bool(p.get("adult", False)),
             "artistWorks": p.get("artistWorks", True),
-            "image": f"assets/img/full/{p['id']}.webp",
-            "thumb": f"assets/img/thumb/{p['id']}.webp",
+            "image": f"assets/img/full/{p['id']}.webp?v={MEDIA_VERSION}",
+            "thumb": f"assets/img/thumb/{p['id']}.webp?v={MEDIA_VERSION}",
             "w": img["w"],
             "h": img["h"],
             "color": img.get("color", "#141210"),
