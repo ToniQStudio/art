@@ -7391,5 +7391,89 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "bosch-seven-sins",
+    "artist": "bosch",
+    "title": "Семь смертных грехов и Четыре последние вещи",
+    "year": "1505–1510",
+    "wiki_en": "The Seven Deadly Sins and the Four Last Things",
+    "query": "Hieronymus Bosch Seven Deadly Sins Four Last Things",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bosch-carrying-cross",
+    "artist": "bosch",
+    "title": "Несение креста",
+    "year": "1510–1535",
+    "wiki_en": "Christ Carrying the Cross (Bosch, Ghent)",
+    "query": "Bosch Christ Carrying the Cross Ghent",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bosch-blessed-damned",
+    "artist": "bosch",
+    "title": "Блаженные и проклятые",
+    "year": "1504–1505",
+    "wiki_en": "Visions of the Hereafter",
+    "query": "Bosch Visions of the Hereafter",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bosch-adoration",
+    "artist": "bosch",
+    "title": "Поклонение волхвов",
+    "year": "1494",
+    "wiki_en": "Adoration of the Magi (Bosch, Madrid)",
+    "query": "Bosch Adoration of the Magi Prado",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bosch-wayfarer",
+    "artist": "bosch",
+    "title": "Путник («Блудный сын»)",
+    "year": "около 1500",
+    "wiki_en": "The Wayfarer (painting)",
+    "query": "Bosch Wayfarer Prodigal Son Rotterdam",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bosch-john-baptist",
+    "artist": "bosch",
+    "title": "Иоанн Креститель в пустыне",
+    "year": "около 1489",
+    "wiki_en": "St. John the Baptist in the Wilderness",
+    "query": "Bosch Saint John Baptist Wilderness",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bosch-jerome",
+    "artist": "bosch",
+    "title": "Святой Иероним за молитвой",
+    "year": "около 1482",
+    "wiki_en": "St. Jerome at Prayer (Bosch)",
+    "query": "Bosch Saint Jerome Prayer",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]

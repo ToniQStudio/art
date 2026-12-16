@@ -5447,5 +5447,61 @@
   "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAABwBQCdASocABUAPt1grE8opSSiKAqpEBuJYgCxDOZBO8AdF/venTO2mziCzUKvQmNaVN8AAP28S1agyDZUyqowBD3Mp0xLufpmGsB2iWa95o3HwG7A373ZqH+kNMCeuLVkmn/LozLhIzh5u1BS07EsvtAaWP8GQEslCXgyk82yv0wJN+C1Qc+cnUyazB4xSmLch0KQ9Fl9p1ebPve9dHnl22WsKOfaFUe8fAL9w4zNxhQtsWa/FuzRz41mqpXF0TLs4x+WUcRuAUgAAAA=",
   "id": "poussin-sabines-louvre",
   "source": "https://commons.wikimedia.org/wiki/File:L%27Enl%C3%A8vement_des_Sabines_%E2%80%93_Nicolas_Poussin_%E2%80%93_Mus%C3%A9e_du_Louvre%2C_INV_7290_%E2%80%93_Q3110586.jpg"
+ },
+ "bosch-seven-sins": {
+  "w": 1800,
+  "h": 1535,
+  "color": "#534834",
+  "lqip": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAABwBgCdASocABgAPt1iq08opaQiKAqpEBuJZACdAy7Aa9nEJzZ9QDz2uz4v5sYaZn5YUh7brXuqGF6gL4AA/uXwjyu3aVbudpuo7ITVFhmWKX2bc5gP/rsj9SbmyUAY9BYpZvV31KBCF+IJ8qoa9jrHIqtyFz8RmaNxciFBSPEQKNaoqk9gbYGTGOdG4RAslYek2hSbFxysqeX+cv+joh2DCnnTIIS0oI2rKfWD3xyhC0G8MXdnpGKrp/LP0wMkWrdOVtL5w3RmdHXSuLGCA22RRmWARjw7L8zSFTYB2zZegDxw8uh3krRGb8tQDsS81h9gSQEhgEmZ+ykmsiEmBVAA",
+  "id": "bosch-seven-sins",
+  "source": "https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch-_The_Seven_Deadly_Sins_and_the_Four_Last_Things.JPG"
+ },
+ "bosch-carrying-cross": {
+  "w": 1574,
+  "h": 1440,
+  "color": "#403829",
+  "lqip": "data:image/webp;base64,UklGRoYBAABXRUJQVlA4IHoBAABwBwCdASocABoAPt1UpkyopCOiN/VYARAbiWIAnTLiNfXgf9UagGk+ZiCueyGz56yfVZ9XfF+rFSX5AfnF0qmrePEQgAD+7QpDZYTQWpFvNAd8N2hqzTQcNvAfTrIZREPpFHEgGlplbHOoLklfmHCoBLKbRFoZPwBOIUX6cAziDhw+bUzS+M3iNIMPbzuB1ahFKYDiixaK5Zkrr/XnlmcoJcYsyYmBVAScymg8rGdyyo6BN678P+pAzH5bfFCgx2FCRkPXOZu5LfbRbUcM1O2Wo+4x+qePSJXACnOkeEdDhW88P/V0gKD25xO17uEP6TnXiQkKkw3ljJ0NwrZs8uaOzF66htquRubPsaInnWk0nf0THyQtbkE64kUn7bChQU5PerLl2XKM9aPZHThR/ajxJusyg0mbbcChQHne3FCbji9b9QS4IW+cWaJ1BbsRKz7q6yVCfh7HxgKH1ZHKoR/dqNYRHiclt72b4horkOxyBH7TpufuJWHgAAA=",
+  "id": "bosch-carrying-cross",
+  "source": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_or_follower_001.jpg"
+ },
+ "bosch-blessed-damned": {
+  "w": 1800,
+  "h": 1011,
+  "color": "#2f231b",
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBACdASocABAAPt1apkyopSOiMAgBEBuJYwCdAGluzvhpUmu4cPdZxBAA/v3oIypk8U9nUMzQLC+r62XSWxlm/ffCgl9OyEcKfbIFxT4QG9hDFo6v/TtOOZggH3eXgLWe9KDa9nJbxi4grpA2SvDYywAAAA==",
+  "id": "bosch-blessed-damned",
+  "source": "https://commons.wikimedia.org/wiki/File:Poliptyk_Hieronima_Bocha_Visions_of_the_Hereafter_(downsized_%26_contrasted).jpg"
+ },
+ "bosch-adoration": {
+  "w": 1800,
+  "h": 1568,
+  "color": "#94886a",
+  "lqip": "data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAABwBQCdASocABgAPt1aqU6opKOiMBgIARAbiUAWHeXYDptBA+3ETEHS8xB6XXSLCmXdbjPQAPzs7/8n9vBMG8n2m+iYj9YFvfDJoLTPDuUziqipUzTd/j5qIwmEYj/GBtSOJETvz9DUvdvF/moLctbdABZ1WDiI14zh/h8GKNw9auUBqC/LCRGls21BIzr/G9tBYldix93JSDWVqhZfkcJ0LeCpdJzsnw0AoadKdRjwclRHziFDOvNFSoD/SIix4rPcCN56MNrq3kzvd69cXLg32b2v1vmWJ9xJdlwxNcroOAfnyLnJUAArV1B1nMjlF4OvkM199cMs/qV13PN4SYyn33SO0RDdNXVvpHNtWYZlJrvSMAA=",
+  "id": "bosch-adoration",
+  "source": "https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_-_Triptych_of_the_Adoration_of_the_Magi_-_WGA2606.jpg"
+ },
+ "bosch-wayfarer": {
+  "w": 1776,
+  "h": 1800,
+  "color": "#524a3e",
+  "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAAAwBgCdASocABwAPt1ipk6opaMiKA1REBuJZQCsBa0A0D/ff59fcF1EbxpktUT/QhPp0CxoIvYL/HTAAP70MIpH8bxXLwkMp98bRwymlE74ndjzp7uH1lef3AjvC4wQUks1LvcBvUod7IB759fFlurVRXdSj3vu3B1NzQBnQJmwFgkMLlICSkmhw2YyGMgS+Xr6M+0pH6e/zcJ92I8yCqqdiPWJWHAxar1Im17fI1fqfhsD+tlDxP3kUL+VC1DlRf4NehDWAAA=",
+  "id": "bosch-wayfarer",
+  "source": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_-_The_Pedlar_-_Google_Art_Project.jpg"
+ },
+ "bosch-john-baptist": {
+  "w": 1484,
+  "h": 1800,
+  "color": "#847248",
+  "lqip": "data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAACwBgCdASoXABwAPt1ep06opKMiMBgIARAbiWwAnTLrofp/zwBlk3SgsUBiv3AXeGLHAtqBY+33hWS813DBgADgKMlPvV4wK8hIVZAwihT/C74wlDroxnXAyy1JLDMH1Q4cpqgf4YVR/XDFLHAC0seQEnZe0mKd9+QIN3JSN02POmC/fM29z4jqf1FfJ0qprSPfrwFZzmgGjACwTqxkmLgg7u0wOKJ+iTDC8/g6EgV9NAHonu8dmNir34Bvedtwug9EuaFIG21fVYLUH8LY65zYVCUiVyFiifEdkksvHx/wivFVVBabv5My4JHFeEvVnbw0HHLf2Xyoyx/Is/9lrOTDJ+Hk1xi7pSP8ItcwnwGx2hAHb3bXYbzCCcE6iAAA",
+  "id": "bosch-john-baptist",
+  "source": "https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_-_Saint_John_the_Baptist_in_the_Desert_-_Google_Art_Project.jpg"
+ },
+ "bosch-jerome": {
+  "w": 1324,
+  "h": 1800,
+  "color": "#484134",
+  "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAAAwBQCdASoVABwAPt1kqU+opaOiKAqpEBuJQBYj6rgsUAfZ35dKQz5gISIOg4/t/zjAAAD+vH/pNaLZwW5O/RGGcOa4f5vT4+4U/T00/FZHISuls/U6UuQZlBt0T9ZfK5RuJqLSKX3M/LQLJxHKve9V+VOeOhDTpsdXxUfMoart4sSpKYiHKyJA5o/6FAsgVoZ6LDSaKLOoMMjxwAPHLPx1j8V5Pwj9QZB8ptgDTPCK92MOBP2Wr7bXqraQBorYCbuxP8K92EY1+wAA",
+  "id": "bosch-jerome",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Jerome_at_Prayer,_ca._1482.jpg"
  }
 }
