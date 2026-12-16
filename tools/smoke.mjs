@@ -184,6 +184,36 @@ await shot('10-text-drawer');
 await evaluate(`document.getElementById('drawerClose').click()`);
 await sleep(300);
 
+const paintingBox = await evaluate(`(() => {
+  const r = document.querySelector('.painting-page__figure img').getBoundingClientRect();
+  return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+})()`);
+await send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: paintingBox.x, y: paintingBox.y });
+await sleep(250);
+report.magnifier = await evaluate(`(() => ({
+  visible: document.querySelector('.art-magnifier')?.classList.contains('is-visible'),
+  background: !!document.querySelector('.art-magnifier')?.style.backgroundImage
+}))()`);
+
+await evaluate(`document.getElementById('playBtn').click()`);
+await sleep(6500);
+report.watchHud = await evaluate(`(() => ({
+  open: !document.getElementById('watch').hidden,
+  status: document.getElementById('watchStatusText')?.textContent,
+  times: document.getElementById('watchTimes')?.textContent,
+  state: document.getElementById('watchStatus')?.dataset.state
+}))()`);
+const watchBox = await evaluate(`(() => {
+  const r = document.getElementById('watchImg').getBoundingClientRect();
+  return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+})()`);
+await send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: watchBox.x, y: watchBox.y });
+await sleep(250);
+report.watchMagnifier = await evaluate(`document.querySelector('.art-magnifier')?.classList.contains('is-visible')`);
+await shot('10-watch-hud');
+await evaluate(`document.getElementById('watchClose').click()`);
+await sleep(400);
+
 await goto(`${BASE}/#/museums`, 1400);
 report.museums = await evaluate(`(() => ({
   hash: location.hash,

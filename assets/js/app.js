@@ -22,9 +22,21 @@
   const watchPause = document.getElementById('watchPause');
   const watchClose = document.getElementById('watchClose');
   const watchNotice = document.getElementById('watchNotice');
+  const watchStatus = document.getElementById('watchStatus');
+  const watchStatusText = document.getElementById('watchStatusText');
+  const watchTimes = document.getElementById('watchTimes');
   const audio = new Audio();
   audio.preload = 'auto';
   audio.volume = 0.7;
+  audio.loop = false;
+  audio.autoplay = false;
+
+  const magnifier = document.createElement('div');
+  magnifier.className = 'art-magnifier';
+  magnifier.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(magnifier);
+  let magnifierTarget = null;
+  const MAGNIFIER_ZOOM = 2.6;
 
   let sound = true;
   let watchPainting = null;
@@ -435,7 +447,7 @@
             </div>
           </div>
           <p class="painting-page__details">${esc(artist.name)} <span class="painting-page__sep">•</span> ${esc(String(artist.years || '').replace(/\s*[–-]\s*/g, ' – '))}</p>
-          ${(p.about || p.fact) ? `<p class="painting-page__about">${esc([p.about, p.fact].filter(Boolean).join(' '))}</p>` : ''}
+          ${(p.caption || p.about || p.fact) ? `<p class="painting-page__about">${esc(p.caption || [p.about, p.fact].filter(Boolean).join(' '))}</p>` : ''}
         </div>
         <aside class="painting-drawer" id="paintingDrawer" aria-hidden="true">
           <button class="painting-drawer__close" id="drawerClose" type="button" aria-label="Закрыть текст">
@@ -444,7 +456,7 @@
           <div class="painting-drawer__body" id="drawerBody">
             <p class="painting-drawer__label">${p.guide ? 'Текст аудиогида' : 'О картине'}</p>
             <h2 class="painting-drawer__title">${esc(p.title)}</h2>
-            <p class="painting-drawer__text">${esc(p.guide || [p.about, p.fact].filter(Boolean).join(' ') || 'Текст пока готовится.')}</p>
+            <p class="painting-drawer__text">${esc(p.guide || p.caption || [p.about, p.fact].filter(Boolean).join(' ') || 'Текст пока готовится.')}</p>
           </div>
         </aside>
       </section>`;
@@ -490,6 +502,7 @@
     });
 
     const paintingImg = main.querySelector('.painting-page__figure img');
+    bindMagnifier(paintingImg);
     if (paintingImg) {
       const openImage = () => {
         const figure = paintingImg.closest('.painting-page__figure');
@@ -582,6 +595,67 @@
     const stopped = watchPaused || watchEnded || !watchAudioStarted;
     watchPause.textContent = stopped ? 'Воспроизвести' : 'Остановить';
     watchPause.setAttribute('aria-label', stopped ? 'Воспроизвести' : 'Остановить');
+    updateWatchHud();
+  }
+
+  function formatWatchTime(value) {
+    if (!Number.isFinite(value) || value < 0) return '0:00';
+    const total = Math.floor(value);
+    return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`;
+  }
+
+  function updateWatchHud() {
+    if (!watchStatus || !watchStatusText || !watchTimes) return;
+    const playing = Boolean(watchPainting && !watchPaused && !watchEnded && !audio.paused);
+    watchStatus.dataset.state = playing ? 'playing' : 'stopped';
+    watchStatusText.textContent = playing ? 'Воспроизводится' : 'Остановлено';
+    const fallback = watchPainting && Number.isFinite(watchPainting.dur) ? watchPainting.dur : 0;
+    const total = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : fallback;
+    const current = Number.isFinite(audio.currentTime) ? Math.min(audio.currentTime, total || audio.currentTime) : 0;
+    const remaining = total > 0 ? Math.max(0, total - current) : 0;
+    watchTimes.textContent = `${formatWatchTime(current)} / ${formatWatchTime(total)} · осталось ${formatWatchTime(remaining)}`;
+  }
+
+  function hideMagnifier() {
+    magnifierTarget = null;
+    magnifier.classList.remove('is-visible');
+  }
+
+  function updateMagnifier(img, event) {
+    if (!img || event.pointerType === 'touch') return;
+    const figure = img.closest('.painting-page__figure');
+    if (figure && figure.classList.contains('is-adult') && !figure.classList.contains('is-revealed')) {
+      hideMagnifier();
+      return;
+    }
+    const rect = img.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) {
+      hideMagnifier();
+      return;
+    }
+    const source = img.currentSrc || img.src;
+    if (!source || !rect.width || !rect.height) return;
+    const size = magnifier.offsetWidth || 170;
+    const x = event.clientX - rect.left;
+    const y = event.clientY - rect.top;
+    magnifier.style.backgroundImage = `url(${JSON.stringify(source)})`;
+    magnifier.style.backgroundSize = `${rect.width * MAGNIFIER_ZOOM}px ${rect.height * MAGNIFIER_ZOOM}px`;
+    magnifier.style.backgroundPosition = `${size / 2 - x * MAGNIFIER_ZOOM}px ${size / 2 - y * MAGNIFIER_ZOOM}px`;
+    magnifier.style.transform = `translate(${event.clientX - size / 2}px, ${event.clientY - size / 2}px)`;
+    magnifier.classList.add('is-visible');
+  }
+
+  function bindMagnifier(img) {
+    if (!img || img.dataset.magnifierBound === '1') return;
+    img.dataset.magnifierBound = '1';
+    img.addEventListener('pointermove', (event) => {
+      magnifierTarget = img;
+      updateMagnifier(img, event);
+    });
+    img.addEventListener('pointerleave', () => {
+      if (magnifierTarget === img) hideMagnifier();
+    });
+    img.addEventListener('pointercancel', hideMagnifier);
   }
 
   function scheduleWatchAudio() {
@@ -664,6 +738,7 @@
 
   function openWatch(p, imageOnly = false) {
     if (!p) return;
+    hideMagnifier();
     if (!imageOnly && window.Ambient) {
       window.Ambient.setMood(moodFor(p));
       if (sound) window.Ambient.start();
@@ -701,6 +776,7 @@
       audio.currentTime = 0;
       scheduleWatchAudio();
     }
+    updateWatchHud();
     const tryFullscreen = (fn, arg) => {
       if (!fn) return false;
       try {
@@ -717,6 +793,7 @@
 
   function closeWatch(silent) {
     if (watch.hidden) return;
+    hideMagnifier();
     audio.pause();
     audio.currentTime = 0;
     clearTimeout(watchAudioTimer);
@@ -936,12 +1013,25 @@
       closeWatch(false);
     }
   });
+  bindMagnifier(watchImg);
+  audio.addEventListener('timeupdate', updateWatchHud);
+  audio.addEventListener('loadedmetadata', updateWatchHud);
+  audio.addEventListener('durationchange', updateWatchHud);
+  audio.addEventListener('pause', updateWatchHud);
+  audio.addEventListener('play', () => {
+    if (watchEnded) {
+      audio.pause();
+      audio.currentTime = 0;
+      return;
+    }
+    updateWatchHud();
+  });
   audio.addEventListener('ended', () => {
     if (watch.hidden || !watchPainting) return;
     watchEnded = true;
     watchPaused = false;
     watchAudioStarted = false;
-    audio.currentTime = 0;
+    audio.pause();
     setPlaying(false);
     updateWatchPause();
     showWatchControls();

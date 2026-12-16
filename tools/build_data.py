@@ -150,6 +150,72 @@ def main() -> None:
         age_text = f"около {age}" if approximate else str(age)
         return f"Картина датируется {painting['year']}; на момент создания автору было {age_text} {age_word(age, approximate)}."
 
+    def age_fact_clean(artist: dict, painting: dict) -> str:
+        birth_match = re.search(r"\d{4}", artist.get("years", ""))
+        year_match = re.search(r"\d{4}", painting.get("year", ""))
+        if not birth_match or not year_match:
+            return ""
+        age = int(year_match.group()) - int(birth_match.group())
+        if not 12 <= age <= 95:
+            return ""
+        approximate = bool(re.search(r"около|–|—|-", painting.get("year", "")))
+        age_text = f"около {age}" if approximate else str(age)
+        return f"К моменту создания художнику было {age_text} {age_word(age, approximate)}."
+
+    def clean_about(p: dict, artist: dict) -> str:
+        about = (p.get("about") or "").strip()
+        if about.startswith(artist.get("name", "") + "."):
+            about = about[len(artist.get("name", "")) + 1:].strip()
+        # Remove the generated metadata opening: «Title» — работа Author, датируемая Year.
+        about = re.sub(r'^«[^»]+»\s*—\s*работа\s+.*?\.\s*', '', about)
+        sentences = re.split(r'(?<=[.!?])\s+', about)
+        while sentences and (
+            "датируем" in sentences[0].lower()
+            or "датируется" in sentences[0].lower()
+            or (
+                p.get("year", "").split("–")[0].split("-")[0] in sentences[0]
+                and p.get("title", "").lower() in sentences[0].lower()
+            )
+        ):
+            sentences.pop(0)
+        about = " ".join(sentences).strip()
+        if not about:
+            about = (
+                f"Она относится к эпохе «{era_name.get(artist['era'], '')}», "
+                f"где важны {era_focus.get(artist['era'], 'цвет, форма и взгляд художника')}."
+            )
+        return about
+
+    def caption_for(p: dict, artist: dict) -> str:
+        parts = [clean_about(p, artist)]
+        guide_insight = ""
+        guide_text = guides.get(p["id"], "")
+        if guide_text:
+            title_lower = p.get("title", "").lower()
+            name_tokens = [token.lower() for token in artist.get("name", "").split() if len(token) > 3]
+            for sentence in re.split(r"(?<=[.!?])\s+", guide_text):
+                lower = sentence.lower()
+                if title_lower and title_lower in lower:
+                    continue
+                if any(token in lower for token in name_tokens):
+                    continue
+                if re.search(r"\d", sentence):
+                    continue
+                if any(word in lower for word in ("написал", "написала", "родился", "родилась", "датируется", "году", "веке")):
+                    continue
+                if 70 <= len(sentence) <= 240:
+                    guide_insight = sentence.strip()
+                    break
+        if guide_insight:
+            parts.append(guide_insight)
+        note = (artist.get("note") or "").strip()
+        if note and note.lower() not in parts[0].lower():
+            parts.append(note)
+        age = age_fact_clean(artist, p)
+        if age:
+            parts.append(age)
+        return " ".join(part for part in parts if part).strip()
+
     out_paintings = []
     for p in paintings:
         img = images[p["id"]]
@@ -162,6 +228,7 @@ def main() -> None:
             "title": p["title"],
             "year": p["year"],
             "fact": age_fact(artist, p),
+            "caption": caption_for(p, artist),
             "about": p.get("about") or (
                 f"«{p['title']}» — работа {artist['name']}, датируемая {p['year']}. "
                 f"Она относится к эпохе «{era_name.get(artist['era'], '')}», "
