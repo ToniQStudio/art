@@ -517,12 +517,12 @@
   "w": 1400
  },
  "dali-dream": {
-  "color": "#aeb5b0",
-  "h": 354,
+  "color": "#abb6af",
+  "h": 1800,
   "id": "dali-dream",
-  "lqip": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAAAQBgCdASoWABwAPt1irE8opaSiKAqpEBuJZgCdMoMuun/Uw+h/HErfVlhB+I9Ldm0BdE2DTECfYAAA/pCAQ5FQ8dREwKWdql7Dcrk/o4VVv7fGNGJnQHjDTm4WgE2o53uhgTaj6i8xRavDs4LdYQhyanY/njsDbMkjp4Cbu8AkLpP1uv7lnMPV2nXA+s96WZsiKQwq/x9KsFmhVf2P0pSw9eNfcdA97grbK+nxlx4WHlLOMYeKIwjx9AZoJi4GGDpDCirzadSHX/bRZFJ8DYkUXIITjHFrE+e70ZJPyP2T1bnrxgAAAA==",
-  "source": "https://upload.wikimedia.org/wikipedia/en/d/df/Dream_Caused_by_the_Flight_of_a_Bumblebee_around_a_Pomegranate_a_Second_Before_Awakening.jpg",
-  "w": 281
+  "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAACwBQCdASoWABwAPt1grE6opSSiKAqpEBuJbACdMoMsmn/AvK/s0h6n6axoCEDmd9VFisoXMAAA/pe3zhbw4E0adutzBL2c2QP2YxIDEvHTBrFvkYZMyETa00ftW5JFqVKrfRQHcQYLZu4vF+xShUcAKfmi+Dhj2NmGOwzD5J/tyI3D2H+8QB7qWkHEtlofD2JqhgWZck8weQ5HHTzQA3hTL9AVvBoMBub5tFTu9he48ZU9pnzrn3Mu5fdPmNsaY9cYxCcA7ZBq1UeqILpVNm1SKFq4mklII4r6Q2xcq7Uz0EKAlAYFMvlz8AAAAA==",
+  "source": "Локальный файл: Dream_Caused_by_the_Flight_of_a_Bumblebee_around_a_Pomegranate_a_Second_Before_Awakening.jpg",
+  "w": 1429
  },
  "dali-elephants": {
   "color": "#58452c",
@@ -5366,11 +5366,11 @@
   "lqip": ""
  },
  "pimenov-newmoscow": {
-  "w": 1800,
-  "h": 1517,
-  "color": "#968a7e",
-  "source": "https://www.arts-dnevnik.ru/wp-content/uploads/2021/10/IMG_7545-scaled.jpg",
-  "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAACwBQCdASocABgAPt1cqU6opKOiMBgIARAbiWMAnSFtIM8LDo8ANObDRhkdml1bSNJhlgGqvWAA/Gc7CBcVs8FRqH6XHST31ht9w6Gsj5MQoi8dFJnv2TmBID9cQR5t9JZqqiHpwJy2i4EFwOdQaN5MMGLUeyCc+FeDM/RE5hQrbpIXYOMTwQr+Wqp3YvjCmRyuNHOaCgNeKDvJWDs/GGVUr3TGrgZcJAQ7jOCO9DKZu2RvRFdwd7KY4slfARFUEsU2VubbTO04zlGVwGlbd/crm5PmFclIZ5sMkIJEGMDjrn+dJENDpLggAAA=",
+  "w": 1024,
+  "h": 832,
+  "color": "#a1958d",
+  "source": "Локальный файл: 2c0b9dbcef66a2969d901161717064e1_x1.jpg",
+  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAAAwBQCdASocABcAPt1irE8opaQiKAqpEBuJYwCuPSABd5naJ8U7U55CmL713sPHLfVMaAD+k81wzf9LGAjEo/uQTfpUYTvk2q4oACRC18+JRzPsz3r/Rq5M0/FLbSJ1eqbmmBIJsoBteO4yULjpPGcXiDSxPoKocwRqJ7L+anvEptj5oLyoMe1Q2an6mhFCXd1FwbaXmYxxxVO4C1Bu0gbSswuewO5/eldpAMEptyHSUulc0UiXdqmv7hk/dyoKncj3GhiuUJ+apX0AAAA=",
   "id": "pimenov-newmoscow"
  },
  "grigoriev-goalkeeper": {
