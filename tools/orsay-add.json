@@ -9,7 +9,6 @@
     {"id": "vangogh-auvers", "artist": "van-gogh", "title": "Церковь в Овере", "year": "1890", "focus": [0.5, 0.45]},
     {"id": "vangogh-gachet", "artist": "van-gogh", "title": "Портрет доктора Гаше", "year": "1890", "focus": [0.5, 0.4]},
     {"id": "manet-flutist", "artist": "manet", "title": "Флейтист", "year": "1866", "focus": [0.5, 0.45]},
-    {"id": "courbet-origin", "artist": "courbet", "title": "Происхождение мира", "year": "1866", "focus": [0.5, 0.5]},
     {"id": "courbet-ornans", "artist": "courbet", "title": "Похороны в Орнане", "year": "1849–1850", "focus": [0.5, 0.5]},
     {"id": "courbet-studio", "artist": "courbet", "title": "Мастерская художника", "year": "1855", "focus": [0.5, 0.5]},
     {"id": "monet-lilies-blue", "artist": "monet", "title": "Голубые кувшинки", "year": "1916–1919", "focus": [0.5, 0.5]},
@@ -27,7 +26,7 @@
   ],
   "orsay_works": [
     "vangogh-rhone", "vangogh-selfportrait", "vangogh-bedroom", "vangogh-auvers", "vangogh-gachet",
-    "renoir-galette", "manet-dejeuner", "manet-olympia", "manet-flutist", "courbet-origin",
+    "renoir-galette", "manet-dejeuner", "manet-olympia", "manet-flutist",
     "courbet-ornans", "courbet-studio", "monet-poppies", "monet-stlazare", "monet-rouen",
     "monet-lilies-blue", "monet-woman-parasol", "monet-magpie", "degas-absinthe", "degas-blue",
     "degas-dance", "millet-gleaners", "millet-angelus", "gauguin-tahitian-beach", "gauguin-arearea",

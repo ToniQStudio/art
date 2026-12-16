@@ -4986,17 +4986,6 @@
     ]
   },
   {
-    "id": "courbet-origin",
-    "artist": "courbet",
-    "title": "Происхождение мира",
-    "year": "1866",
-    "focus": [
-      0.5,
-      0.5
-    ],
-    "adult": true
-  },
-  {
     "id": "courbet-ornans",
     "artist": "courbet",
     "title": "Похороны в Орнане",
@@ -7915,6 +7904,714 @@
     "year": "1666–1668",
     "wiki_en": "The Art of Painting",
     "query": "Vermeer The Art of Painting",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kiprensky-readers",
+    "artist": "kiprensky",
+    "title": "Читатели газет в Неаполе",
+    "year": "1831",
+    "wiki_en": "",
+    "query": "Читатели газет в Неаполе",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kiprensky-evgraf-davydov",
+    "artist": "kiprensky",
+    "title": "Портрет Евграфа Давыдова",
+    "year": "1809",
+    "wiki_en": "",
+    "query": "Портрет Евграфа Давыдова",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kiprensky-kushelev",
+    "artist": "kiprensky",
+    "title": "Портрет графа Григория Григорьевича Кушелева",
+    "year": "1827",
+    "wiki_en": "",
+    "query": "Портрет графа Григория Григорьевича Кушелева",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kiprensky-volkonskaya",
+    "artist": "kiprensky",
+    "title": "Портрет Зинаиды Александровны Волконской",
+    "year": "1830",
+    "wiki_en": "",
+    "query": "Портрет Зинаиды Александровны Волконской",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kiprensky-fisherboys",
+    "artist": "kiprensky",
+    "title": "Неаполитанские мальчики-рыбаки",
+    "year": "1829",
+    "wiki_en": "",
+    "query": "Неаполитанские мальчики-рыбаки",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kiprensky-filosofov",
+    "artist": "kiprensky",
+    "title": "Портрет Д.Н. Философова",
+    "year": "1826",
+    "wiki_en": "",
+    "query": "Портрет Д.Н. Философова",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "repin-nicholas",
+    "artist": "repin",
+    "title": "Николай Мирликийский избавляет от смерти трёх невинно осуждённых",
+    "year": "1888",
+    "wiki_en": "",
+    "query": "Николай Мирликийский избавляет от смерти трёх невинно осуждённых",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "repin-slavic-composers",
+    "artist": "repin",
+    "title": "Славянские композиторы",
+    "year": "1872",
+    "wiki_en": "",
+    "query": "Славянские композиторы",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "repin-duel",
+    "artist": "repin",
+    "title": "Дуэль",
+    "year": "1896",
+    "wiki_en": "",
+    "query": "Дуэль",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "repin-sofya",
+    "artist": "repin",
+    "title": "Царевна Софья",
+    "year": "1879",
+    "wiki_en": "",
+    "query": "Царевна Софья",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "repin-recruit",
+    "artist": "repin",
+    "title": "Проводы новобранца",
+    "year": "1879",
+    "wiki_en": "",
+    "query": "Проводы новобранца",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "surikov-convent-visit",
+    "artist": "surikov",
+    "title": "Посещение царевной женского монастыря",
+    "year": "1912",
+    "wiki_en": "",
+    "query": "Посещение царевной женского монастыря",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "surikov-streltsy-wife",
+    "artist": "surikov",
+    "title": "Жена чернобородого стрелка",
+    "year": "1879",
+    "wiki_en": "",
+    "query": "Жена чернобородого стрелка",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "surikov-self",
+    "artist": "surikov",
+    "title": "Автопортрет",
+    "year": "1913",
+    "wiki_en": "",
+    "query": "Автопортрет",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "surikov-olga-daughter",
+    "artist": "surikov",
+    "title": "Портрет дочери Ольги (Девочка с куклой)",
+    "year": "1888",
+    "wiki_en": "",
+    "query": "Портрет дочери Ольги (Девочка с куклой)",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "surikov-krachkovsky",
+    "artist": "surikov",
+    "title": "Портрет И.Е. Крачковского",
+    "year": "1884",
+    "wiki_en": "",
+    "query": "Портрет И.Е. Крачковского",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "surikov-khakasska",
+    "artist": "surikov",
+    "title": "Портрет хакаски",
+    "year": "1909",
+    "wiki_en": "",
+    "query": "Портрет хакаски",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kramskoi-beekeeper",
+    "artist": "kramskoi",
+    "title": "Пасечник",
+    "year": "1872",
+    "wiki_en": "",
+    "query": "Пасечник",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kramskoi-grief",
+    "artist": "kramskoi",
+    "title": "Неутешное горе",
+    "year": "1884",
+    "wiki_en": "",
+    "query": "Неутешное горе",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "kramskoi-forester",
+    "artist": "kramskoi",
+    "title": "Полесовщик",
+    "year": "1879",
+    "wiki_en": "",
+    "query": "Полесовщик",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "perov-dostoevsky",
+    "artist": "perov",
+    "title": "Портрет Ф.М. Достоевского",
+    "year": "1872",
+    "wiki_en": "",
+    "query": "Портрет Ф.М. Достоевского",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "perov-nikita",
+    "artist": "perov",
+    "title": "Никита Пустосвят. Спор о вере",
+    "year": "1881",
+    "wiki_en": "",
+    "query": "Никита Пустосвят. Спор о вере",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "perov-tavern",
+    "artist": "perov",
+    "title": "Последний кабак у заставы",
+    "year": "1868",
+    "wiki_en": "",
+    "query": "Последний кабак у заставы",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "perov-tea-mytishchi",
+    "artist": "perov",
+    "title": "Чаепитие в Мытищах, близ Москвы",
+    "year": "1862",
+    "wiki_en": "",
+    "query": "Чаепитие в Мытищах, близ Москвы",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "perov-funeral",
+    "artist": "perov",
+    "title": "Проводы покойника",
+    "year": "1865",
+    "wiki_en": "",
+    "query": "Проводы покойника",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "perov-governess",
+    "artist": "perov",
+    "title": "Приезд гувернантки в купеческий дом",
+    "year": "1866",
+    "wiki_en": "",
+    "query": "Приезд гувернантки в купеческий дом",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vereshchagin-kirghiz-hunter",
+    "artist": "vereshchagin",
+    "title": "Богатый киргизский охотник с соколом",
+    "year": "1871",
+    "wiki_en": "",
+    "query": "Богатый киргизский охотник с соколом",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vereshchagin-india",
+    "artist": "vereshchagin",
+    "title": "Подавление индийского восстания англичанами",
+    "year": "1884",
+    "wiki_en": "",
+    "query": "Подавление индийского восстания англичанами",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vereshchagin-turkish-morgue",
+    "artist": "vereshchagin",
+    "title": "В турецкой покойницкой",
+    "year": "1881",
+    "wiki_en": "",
+    "query": "В турецкой покойницкой",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vereshchagin-surprise",
+    "artist": "vereshchagin",
+    "title": "Нападают врасплох",
+    "year": "1871",
+    "wiki_en": "",
+    "query": "Нападают врасплох",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vereshchagin-triumph",
+    "artist": "vereshchagin",
+    "title": "Торжествуют",
+    "year": "1872",
+    "wiki_en": "",
+    "query": "Торжествуют",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vereshchagin-napoleon",
+    "artist": "vereshchagin",
+    "title": "Наполеон на Бородинских высотах",
+    "year": "1897",
+    "wiki_en": "",
+    "query": "Наполеон на Бородинских высотах",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "polenov-early-snow",
+    "artist": "polenov",
+    "title": "Ранний снег",
+    "year": "1891",
+    "wiki_en": "",
+    "query": "Ранний снег",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "polenov-golden-autumn",
+    "artist": "polenov",
+    "title": "Золотая осень",
+    "year": "1893",
+    "wiki_en": "",
+    "query": "Золотая осень",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "polenov-among-teachers",
+    "artist": "polenov",
+    "title": "Среди учителей",
+    "year": "1896",
+    "wiki_en": "",
+    "query": "Среди учителей",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "savrasov-country-view",
+    "artist": "savrasov",
+    "title": "Сельский вид",
+    "year": "1867",
+    "wiki_en": "",
+    "query": "Сельский вид",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "savrasov-oranienbaum",
+    "artist": "savrasov",
+    "title": "Вид в окрестностях Ораниенбаума",
+    "year": "1854",
+    "wiki_en": "",
+    "query": "Вид в окрестностях Ораниенбаума",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "savrasov-road",
+    "artist": "savrasov",
+    "title": "Просёлок",
+    "year": "1873",
+    "wiki_en": "",
+    "query": "Просёлок",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vasnetsov-baptism",
+    "artist": "vasnetsov",
+    "title": "Крещение Руси",
+    "year": "1890",
+    "wiki_en": "",
+    "query": "Крещение Руси",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vasnetsov-frog-princess",
+    "artist": "vasnetsov",
+    "title": "Царевна-лягушка",
+    "year": "1918",
+    "wiki_en": "",
+    "query": "Царевна-лягушка",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vasnetsov-ivan-terrible",
+    "artist": "vasnetsov",
+    "title": "Царь Иван Васильевич Грозный",
+    "year": "1897",
+    "wiki_en": "",
+    "query": "Царь Иван Васильевич Грозный",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vasnetsov-moving",
+    "artist": "vasnetsov",
+    "title": "С квартиры на квартиру",
+    "year": "1876",
+    "wiki_en": "",
+    "query": "С квартиры на квартиру",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vasnetsov-stone-age",
+    "artist": "vasnetsov",
+    "title": "Каменный век",
+    "year": "1882",
+    "wiki_en": "",
+    "query": "Каменный век",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vasnetsov-gamayun",
+    "artist": "vasnetsov",
+    "title": "Гамаюн, птица вещая",
+    "year": "1897",
+    "wiki_en": "",
+    "query": "Гамаюн, птица вещая",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "dali-face-war",
+    "artist": "dali",
+    "title": "Лицо войны",
+    "year": "1940",
+    "wiki_en": "",
+    "query": "Лицо войны",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "dali-burning-giraffe",
+    "artist": "dali",
+    "title": "Жираф в огне",
+    "year": "1937",
+    "wiki_en": "",
+    "query": "Жираф в огне",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "dali-christ-john-cross",
+    "artist": "dali",
+    "title": "Христос Святого Иоанна Креста",
+    "year": "1951",
+    "wiki_en": "",
+    "query": "Христос Святого Иоанна Креста",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "dali-temptation-anthony",
+    "artist": "dali",
+    "title": "Искушение святого Антония",
+    "year": "1946",
+    "wiki_en": "",
+    "query": "Искушение святого Антония",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "dali-swans",
+    "artist": "dali",
+    "title": "Лебеди, отражающиеся в слонах",
+    "year": "1937",
+    "wiki_en": "",
+    "query": "Лебеди, отражающиеся в слонах",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "dali-narcissus",
+    "artist": "dali",
+    "title": "Метаморфозы Нарцисса",
+    "year": "1937",
+    "wiki_en": "",
+    "query": "Метаморфозы Нарцисса",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-portrait",
+    "artist": "magritte",
+    "title": "Портрет",
+    "year": "1935",
+    "wiki_en": "",
+    "query": "Портрет",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-menaced-assassin",
+    "artist": "magritte",
+    "title": "Угрожающий убийца",
+    "year": "1927",
+    "wiki_en": "",
+    "query": "Угрожающий убийца",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-elective-affinities",
+    "artist": "magritte",
+    "title": "Избирательное сродство",
+    "year": "1933",
+    "wiki_en": "",
+    "query": "Избирательное сродство",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-time-transfixed",
+    "artist": "magritte",
+    "title": "Пронзённое время",
+    "year": "1938",
+    "wiki_en": "",
+    "query": "Пронзённое время",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-telescope",
+    "artist": "magritte",
+    "title": "Телескоп",
+    "year": "1963",
+    "wiki_en": "",
+    "query": "Телескоп",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-secret-player",
+    "artist": "magritte",
+    "title": "Тайный игрок",
+    "year": "1927",
+    "wiki_en": "",
+    "query": "Тайный игрок",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-human-condition",
+    "artist": "magritte",
+    "title": "Условия человеческого существования",
+    "year": "1935",
+    "wiki_en": "",
+    "query": "Условия человеческого существования",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-voice-space",
+    "artist": "magritte",
+    "title": "Голос пространства",
+    "year": "1931",
+    "wiki_en": "",
+    "query": "Голос пространства",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-meaning-night",
+    "artist": "magritte",
+    "title": "Значение ночи",
+    "year": "1927",
+    "wiki_en": "",
+    "query": "Значение ночи",
     "focus": [
       0.5,
       0.5

@@ -3789,13 +3789,6 @@
   "source": "Wikimedia Commons",
   "lqip": ""
  },
- "courbet-origin": {
-  "w": 1400,
-  "h": 1160,
-  "color": "#897153",
-  "source": "Musée d'Orsay",
-  "lqip": ""
- },
  "courbet-ornans": {
   "w": 1400,
   "h": 643,
@@ -5799,5 +5792,477 @@
   "lqip": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAADQBQCdASoYABwAPt1mp1AopaMiqAqpEBuJZQC2zrbLR3MuZKIeq/YGffXGFM+ykkmnBDmeF4nUAP7uoYkVAuNeCH2DjdoZbbyb7LmMbypCYUH3Yh61wX6NBIzasuE4FiBdBvkzLDAKc8uF4LVaEgP5HfpyhZWdUP8r1WGGm/3KduPw11rMr3tv12TZcz59+stmfZhw2jclAiAwfF156RY9LO+aEQgUgBzVQ3VZB/nlFLWoF+YZH1eANHAeC7aLYXk2tGWekzgePbdyNwKK1zL/hzP0AwEAAAA=",
   "id": "vermeer-art",
   "source": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg"
+ },
+ "kiprensky-readers": {
+  "w": 1800,
+  "h": 1514,
+  "color": "#584435",
+  "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAAAQBgCdASocABgAPt1eo0yopSMiMBgMARAbiWIArDKAJbkL95PAVY7HR1X7TDPmv1cXC2Ec1SLEsgAA/vDWjcEMAXEz/1ppH0CgblPZ+QarjJyN4COf7QDMF1IVcewO8XIzQMqvySik2vlvHU3Nb76CNF7RBJCHCvRLW6Pzy5EJRL7uLeJKSJkefTNbG0vfmr1dFr4/9+iwnkJDr7PQFfAVvJtFzxW5GAD7MK+NUz0AIGiAzCivJu84EJAJzLVPHiSwPWAhFeZ/iZd78T/Q+E7VSVgK8wssBPM5WWENnAA=",
+  "id": "kiprensky-readers",
+  "source": "https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_010.jpeg"
+ },
+ "kiprensky-evgraf-davydov": {
+  "w": 1293,
+  "h": 1800,
+  "color": "#533416",
+  "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADwBQCdASoUABwAPt1aqE6opKOiMBgIARAbiWwAnTKEeWvDAcsmajSaAnEsP/As26UTY/hbfHp9IAD+8QGDGdCaOhyaB1h3wzY27+ivrO/+3pHg/dZv0lkeW0XcroBVzpva2zeZOSz7qOjZwMSacSn/C+uQcmvzUaAW2Hy85rvsaqeQimnJMLfo75bPQY+Vk6h//0gnlfLGljcqXh7K6zBLces3pgdU658OpUNB1WrN62Pt/yRrPqE0NRs+qMx88sdKy0s1tynkAPqfzLSoKQAA",
+  "id": "kiprensky-evgraf-davydov",
+  "source": "https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_-_Portrait_of_Life_Guard_Colonel_Yevgraf_Davydov_-_Google_Art_Project.jpg"
+ },
+ "kiprensky-kushelev": {
+  "w": 1374,
+  "h": 1800,
+  "color": "#27201c",
+  "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACQBACdASoVABwAPt1kqE2opaQiMBgIARAbiWcAv+wQ72ufSLvC34TbzStGswAA/uvx/SKjOiyCfE85Tmi3Lz3fYAlUM0ewrNqQDdmmwP0XAuU8LWczyZL7n1cdEFoir9LR0LVKQgnSQDqRqiAAAA==",
+  "id": "kiprensky-kushelev",
+  "source": "https://commons.wikimedia.org/wiki/File:Орест_А._Кипренский_-_Портрет_графа_Григория_Г._Кушелева_(о.1827).jpg"
+ },
+ "kiprensky-volkonskaya": {
+  "w": 1408,
+  "h": 1800,
+  "color": "#4f3e24",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAADQBQCdASoWABwAPt1cpkyopSOiMAgBEBuJYgCsMzAOO6Zn16vvGED0GlvJjIj9PvT2DfiP5vCgAP7yo8gPdkn0D2mXU9whYXu0Y3Z9OyAzfebLTdRVxXaVvUuUqz1Tv9O3/6X3SAoJ4PN3YccL5ChDQeaFixAIaiueBN6Cw+IWfbJhLmHQSjj/tPfpciQCqt9E6mN4xTgKC0A/jWOR9wZZaMJ6S+gFMiEjadT5e0is5snSkTqr/GDBJ7V/RUxt2ZNBAAAA",
+  "id": "kiprensky-volkonskaya",
+  "source": "https://commons.wikimedia.org/wiki/File:Z.Volkonskaya_by_O.Kiprenskiy_(1830,_Hermitage).jpg"
+ },
+ "kiprensky-fisherboys": {
+  "w": 1401,
+  "h": 1178,
+  "color": "#574130",
+  "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAABQBgCdASocABgAPt1iq08opSQiKAqpEBuJYgCdMoGv/i2ci8EmvtUgG7Cm/HVeCgMn6m4QlqxhnxwWYAD9QmRnzsEdgfeZxrmF9piX7U1CKsrmvEaPRS8+TIMW5EWDFunQdjSxxE/xppYLx9klzrqUQpgMdPrXEI4h3mjmaKehYu0KAfxQuTrhjoMMOnuaVFv5Nf+DYPxX4aIwkznCtT4vg8ka2VPBw9oDzhRqH+qT+BswpgxF6B8uAj44zubgAlougG2lcthVkyqRjKBwJb3po5Xun17eqXb/adJAAAA=",
+  "id": "kiprensky-fisherboys",
+  "source": "https://commons.wikimedia.org/wiki/File:Кипренский_О._А._(1829)_Неаполитанские_мальчики-рыбаки.jpg"
+ },
+ "kiprensky-filosofov": {
+  "w": 470,
+  "h": 555,
+  "color": "#303023",
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBQCdASoYABwAPsVOn0ynpCKiN+gA8BiJS7AKaBXDtKPhbE3XHXI3ZkwsPpp7LqaAAP7wxv53H0I46LNHFILRtg53s4Kn17w0WdhXppxRTz/2nyJYLhJL8XvqMkKYPRtRAV5N60PgZw7x0ypBQ05mOdmoxfZK0MPyiJxzgfDYuzRKJ6KgkkPM8+I28RiuRdzeWXoa4KGTpbrF4AA=",
+  "id": "kiprensky-filosofov",
+  "source": "https://commons.wikimedia.org/wiki/File:D.N._Filosofov_by_O.Kiprensky_(1826,_Armenia).jpg"
+ },
+ "repin-nicholas": {
+  "w": 1093,
+  "h": 1200,
+  "color": "#705e4b",
+  "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAADQBQCdASoaABwAPt1ep0yopSOiMAgBEBuJQBajUAS5ovTn4ScXHo18a4r4oyOS4caoSQtEIbkAAP7T4ZZWv6PgbwdOO75myeSFGlL/OU5LdFNTEn0QZLOKpKLcuRTqXQMXwpcRC3Q5+51NFRDPZieWky6fuUk04Nh8RIp3eats8CB8lu/PLfXD3xZa1BOBRbHVVAyKMwRhdnonkkoI5Gt8X88EEPxLmC8wfDmNSLzK1ZWI0450yx1tnZ5TFB3WEUCnKb67rebA0mNO54XJK9S2JmXfKNXkv6HwFnwKgEoyiN8IkBX+CbEaRAA=",
+  "id": "repin-nicholas",
+  "source": "https://commons.wikimedia.org/wiki/File:Repin_Saint_Nicholas_of_Myra_saves_three_innocents_from_death_1888_grm.jpg"
+ },
+ "repin-slavic-composers": {
+  "w": 1369,
+  "h": 795,
+  "color": "#747578",
+  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACQBACdASocABAAPt1apkyopSOiMAgBEBuJZQDImYyUyArcyhQ/9BCYgv44N6AA/pSdEGcM4vByZgdNZSQqazWIWLO1LczgsDQf0FZwpyqOE3wo/mkXbDUzvQg3jQJyH5brY4Btz6px/IQPzAM355+934KvpM/8arCO7jToR9bpN1WYL97ZpyF+gvmNBe+7wzyNj9baUi+C7Nt5o8JE59t0A5mJrRvTGpkrlwBabvQAAA==",
+  "id": "repin-slavic-composers",
+  "source": "https://commons.wikimedia.org/wiki/File:Repin_Slavic_Composers_1872.jpg"
+ },
+ "repin-duel": {
+  "w": 900,
+  "h": 452,
+  "color": "#3b4523",
+  "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABwBACdASocAA4APt1cp0yopSOiMAgBEBuJZgC+aExDFreLuniu1UhmbaDb3AD+8RyGXyK3DOYg841vE85tV6vWf1/7X/YfpahttLF6XLwWJzaaXltUVK/J+BzmX3F/dVrEBYiX1xE3iVRxYKNiEI7c03nfBVZzn+XyG4TwRLceuwW//RGAAA==",
+  "id": "repin-duel",
+  "source": "https://commons.wikimedia.org/wiki/File:Repin_Duel.jpg"
+ },
+ "repin-sofya": {
+  "w": 1315,
+  "h": 1800,
+  "color": "#484037",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoUABwAPtFYpUyoJSOiMAwBABoJYwDBzYx23o8zPLZrXBLB0c4iZTUPAAD+7pgTG+9xgEj7WVMWFv3dobMTjvVde4esyrvCgoKE9rZu3+dKq7oflVTR6UIXvJADf749klNIZ+Rt+LuH37PA3xo73LtpZyoILi2VFNfY1RSOyKETzbCA591GzT+GdWExVoJjqxsRAMKndEwKKsUO73DBQxxqAAA=",
+  "id": "repin-sofya",
+  "source": "https://commons.wikimedia.org/wiki/File:Sophia_Alekseyevna,_by_Ilya_Repin.jpg"
+ },
+ "repin-recruit": {
+  "w": 1800,
+  "h": 1118,
+  "color": "#60472c",
+  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAADQBACdASocABEAPt1irU6opaSiKAqpEBuJQBOmXEaNgmOaQAbPb7/paqvySAYeAAD+7sL6p+A6MNAxUYvZv2O8bKa69NPW1crt/zo4cD68uiztxO3Q2X+FFcQCXwQQeVACN8VoMcplEx3B+2ZvNsouuLi+D3O8UsbX/bhMCYGWXfGcT+ZulPX1LNursyNiPc2+7L/8WZjSsZwzNqbn43FuIJz/1UwD4vKY5HE1MWihZKXRFxsm2Dz2TNe04AAA",
+  "id": "repin-recruit",
+  "source": "https://commons.wikimedia.org/wiki/File:Repin_Seeing_off_a_recruit_1879_grm.jpg"
+ },
+ "surikov-convent-visit": {
+  "w": 1000,
+  "h": 724,
+  "color": "#493d34",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAwBQCdASocABQAPt1gp0yopaOiMAgBEBuJZACuHBmasVGfxf71z/+47EnGZ59qJrPoAADKtxUduIX5iwXCUIUc7xuaRPxzB60ja/qNWDYlkdCZNXEHuIfhI5cOIisWZkiPFitA3mbFwImdWiy1jMSQsqykRKDayEHpAYVQlipqcjaGG/NvWUYj1UrpI8bWIJj3q8LUDxZmjDkGzNJjgOZ8jC4RdeNCAOdVzSwyLrxAAg6ngAA=",
+  "id": "surikov-convent-visit",
+  "source": "https://commons.wikimedia.org/wiki/File:Tsarevna_visiting_monastery_by_Surikov_(1912).jpg"
+ },
+ "surikov-streltsy-wife": {
+  "w": 1772,
+  "h": 1800,
+  "color": "#84705d",
+  "lqip": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAACwBgCdASocABwAPt1kp1AopSMiqAqpEBuJQBOgtgSlmSvW2kbVrlDvuycadkdtwyowNzDQPODzHZ3bxjIKgAD4Wl1qiBKoiGVfHTuKyzSUV9mNdomQr83xUvC1KWpk7Ig2vrnciUn74ogC9IzjCLEpiV9ae3rg/JcesUrYLDly0w/nZNA4p/1oEH6xKP1oI6PggMt/8Jge75Dr4WXyo/4YNWNRG/lyy9hXNTeE7jxTUxbQ3fURbfjN6SV5Skc3ego1kfrHSYYfK5m3by1eQXhgykC44jhXHO6sFEA1Ue6wryhkhOHodkXFS5NMuD6mbTkx77BNLcj2sNAZQAA=",
+  "id": "surikov-streltsy-wife",
+  "source": "https://commons.wikimedia.org/wiki/File:Жена_чернобородого_стрелка_(Суриков).jpg"
+ },
+ "surikov-self": {
+  "w": 800,
+  "h": 925,
+  "color": "#282529",
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQBACdASoYABwAPt1iq08opSSmqAqpEBuJZwDNhBEdGSovBwT+XrIPXIFAAP7wx90cfOs8M7G+P2DkxfJz+M7Uxy04uDoVjLvZmkNyeNExe4cerD+/BqfZiPlVix1GcAA=",
+  "id": "surikov-self",
+  "source": "https://commons.wikimedia.org/wiki/File:Surikov_Avtoportret_1913.jpg"
+ },
+ "surikov-olga-daughter": {
+  "w": 1034,
+  "h": 1800,
+  "color": "#876c5d",
+  "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAQBACdASoQABwAPt1apkyopSOiMAgBEBuJQBYdhAo7UNW+fF0tef2YAAD+w9f7HDh4rZcupsvpkDo+UTW8D66NMPDRVm+WsVxnRoCco+kX3yoXANJU5VbI3tTOCSLZVQfFyqioEBokD1lTzo/ujmc3uIWApkeYE4huqXIbalo+dpcg9z6F4qOBDicrpJ4P9/TlgCyFVufRYgrY7GJN7C6lMwI/sEdF0AAAAA==",
+  "id": "surikov-olga-daughter",
+  "source": "https://commons.wikimedia.org/wiki/File:Wassilij_Iwanowitsch_Surikow_007.jpg"
+ },
+ "surikov-krachkovsky": {
+  "w": 770,
+  "h": 960,
+  "color": "#6b6f6e",
+  "lqip": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAAAwBgCdASoWABwAPt1irU8opaSiKAqpEBuJYwC7AmwHXMIU/lcarCh0HVGUx9OoUGHeCiS4YegX7Nn4AP6OyvdES4jwt3ea7/j/lGsIsMx7KbHWszGCOo+s4TPI6IAYEzEYt3VC3J1Dh5yA7Yin4Puwa+5Ouk1XexQzAj35SgC1yKj0YLyDEjUMLlJmbFjLJ14szF5HdyNfirasiNYJO2/53zVmWZeWKgI+Sn9HfIPGT65JMu+53R4R1M0sDuracxRwM3irvUAwgS+4lYV4ieYJC8OUm0W/E9asSkmz5kV6AAAA",
+  "id": "surikov-krachkovsky",
+  "source": "https://commons.wikimedia.org/wiki/File:1884._Портрет_И.Е.Крачковского.jpg"
+ },
+ "surikov-khakasska": {
+  "w": 1374,
+  "h": 1800,
+  "color": "#788284",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAABQBQCdASoVABwAPt1iqU+opSOiKAqpEBuJYwC06BDhwqAVArylieRR1I/S2oXVhvMJboAA/u/BUbCllAWalkFvvZ1kn0wrYnZNIEaXH/GcMDukvnrHShGI1QaJz1rv3YNVPweAN94fVCyq1/iZblWNTpgdNHwZyoFrovJNNKu808LfTSJ8Hp72azRJFbAA/GUjyl6swxJ+IxgL425kBXSxLpz82e8n/mVJfk4ZLd3mOwHogAA=",
+  "id": "surikov-khakasska",
+  "source": "https://commons.wikimedia.org/wiki/File:Hakaska.jpg"
+ },
+ "kramskoi-beekeeper": {
+  "w": 775,
+  "h": 1000,
+  "color": "#696034",
+  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAACwBQCdASoWABwAPt1irE8opaSiKAqpEBuJZAC07AgAlYK1hbaxn4D/B6ALPpys9t1tt+b0FAAA/uXOvMxlsmMghiYaNF5UqtZl7JZcBENMn6FfHZjxRzY9ymGpTwS6btpC0wnMnY+tJDOkE4tMLBnflMFk6QEx2kSc+GI7mo2ole51Ypu4ZzmOvwvata0IrpbHl4HyeyAW5GFbD0B8JU7/1KVyx9aMKQSv3UPJP+j64VBjQ+ITD5bZcgmzGnHANO1Ur0EGH/yKN8I6AAA=",
+  "id": "kramskoi-beekeeper",
+  "source": "https://commons.wikimedia.org/wiki/File:Крамской_Пасечник_1872.jpg"
+ },
+ "kramskoi-grief": {
+  "w": 620,
+  "h": 1022,
+  "color": "#32241f",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBQCdASoRABwAPt1apkyopSOiMAgBEBuJYwCsMt8DTn5JV+GrUX1Nz2YXCSO6n9+8AAD+8tsy0OxQLkajRmu08fnKr2HFxfGhWakVws9K2BjWNgnItits5njuWcgiRZ6tLQN0fPJH54xNw8OhS3VdxRfcMTBCwXf0xW9SEpIi6Xemy8v+RUVkKUketZJWFAA=",
+  "id": "kramskoi-grief",
+  "source": "https://commons.wikimedia.org/wiki/File:Ivan_Nikolayevich_Kramskoi_-_Inconsolable_grief,_1884.jpg"
+ },
+ "kramskoi-forester": {
+  "w": 1315,
+  "h": 1800,
+  "color": "#5d5346",
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBQCdASoUABwAPt1epkyopSOiMAgBEBuJZQDE2CHhTDvIVNUDraDoJTJeRluEx7BYAAD+2TIS1A01DNbSS7c5Ls7tOMZh5JMnxz0qoBDe8kZnRs3pKhgte+sP1SuiLg1uXAsYmODkctrcHamZkmh8oQmIA/2t+U8+Q2MKXdvelo5DgP7epYAA",
+  "id": "kramskoi-forester",
+  "source": "https://commons.wikimedia.org/wiki/File:Forester_(Kramskoy).jpg"
+ },
+ "perov-dostoevsky": {
+  "w": 1440,
+  "h": 1800,
+  "color": "#291f13",
+  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBQCdASoWABwAPt1ep06opKMiMBgIARAbiUAYZoaN/eSvONy/0GPcNnXgn62Rfxf0gAD++EjPt77LBmzGMiVCSvgdiw5D20ZbzwfAJw3qdeLWa5lKsvCMjhUTHfnReWz3FiS5GKRChJPU053sF7n5nb9/QkYO5L+dlhSnIBj1vXvF5o21ID7GS9D6qQAA",
+  "id": "perov-dostoevsky",
+  "source": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_Портрет_Ф.М._Достоевского_-_Google_Art_Project.jpg"
+ },
+ "perov-nikita": {
+  "w": 1800,
+  "h": 1193,
+  "color": "#4b4331",
+  "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAADQBgCdASocABMAPt1kqk+opaOiKAqpEBuJQBOkLcYAFACOfHAUhEX6GMvUAcGYd3Y7HANp9jaqiW/dJMs43AAA/vFhXVo/cRSmQPazRZdQlq10kcmmFwswZeM7ZUPB0UAht3IVVTJZn7Z/wVjtL8WPx3ipzd/eD+RHP9v4yD6PicI8BTo163tdTpWJPnBn9IpGHAgDQbAGuF60/ASdpXWWfjxlHLBF2EnNXECwUdpkKZop+EaC7qARnE47AmwHfAt1TvdWwzPDWXakpMQ7EvtpiWzWZCqlBsj8RfN20uCqtx1KLRoIChFLuAA=",
+  "id": "perov-nikita",
+  "source": "https://commons.wikimedia.org/wiki/File:Nikita_Pustosviat._Dispute_on_the_Confession_of_Faith.jpg"
+ },
+ "perov-tavern": {
+  "w": 1800,
+  "h": 1414,
+  "color": "#6d5d46",
+  "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACQBQCdASocABYAPt1aqE8opKOiMBgIARAbiWMAsR8YAcOYnhJ0+PYt7xWzbfdktpvJNNCRmAD+QGEiPO9m+iuF0lH4JISM4kND0i32+RbKKKlBjOqlIN2ET/pnE22/pMfcTR0Woz8Nm+QU93dda08GPj+abUA6U2ltPyL/IooIi1F7pD1/8Lk+NmmWx7AXfOmUgv2LYVUdnN1a2+zjOmcrh8osua/lsoDhEAAA",
+  "id": "perov-tavern",
+  "source": "https://commons.wikimedia.org/wiki/File:Last_Tavern_at_Town_Gate_(Perov,_1868)_-_Google_Art_Project.jpg"
+ },
+ "perov-tea-mytishchi": {
+  "w": 1800,
+  "h": 1651,
+  "color": "#605648",
+  "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAACQBQCdASocABoAPt1ipk6opaMiKA1REBuJYwCw7A0YMySLL9CsFS5sGZQx18HIr8ykGiooAAD+pTG6oYR2LTo5Q2xcEOzIx6qZBB8RcW8DzZX6drZ043F6KNMmbno26EAosTZWejJddgWPMhVmQsGRaR+HMUBZpyLQUd8/uKAewvFCodbucWfjhLWoWdNEY+DXZkFJBDrOYQuF+xSRy8MJndPFLal795DdK7mKAQc0LXtAKjxxsiMnVDRzKWy6tPMnQaXK2A1RcirvxAWLvaYi/PKs1WLj/hdf2Fi4wRmjDEWwIiQpAAAA",
+  "id": "perov-tea-mytishchi",
+  "source": "https://commons.wikimedia.org/wiki/File:Чаепитие_в_Мытищах,_близ_Москвы.jpg"
+ },
+ "perov-funeral": {
+  "w": 460,
+  "h": 355,
+  "color": "#878464",
+  "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAACwBQCdASocABYAPt1iq08opaQiKAqpEBuJZAB4gDKSjMw4zCWHd3yiaIw0wa+B+N6hfUJlBoAA/iHXlaWRN64Q4lqhTr5q2l0cTOE0kFG1KAzby9OTSdqKKnDQCKS9rR3EXhMmGNN6dMZRIUvB/SVSwChjOsnNFkM+zDeqR8jNC8oyZHOBom3VK6J8baiEiVVfqdwH87U7zqWHzfS88vADOMvY2QNda6BQdTtGRmbfDfrouVD4C5myCyd1HtAdjA+8NqY7pPCUKvbCZDOrL2tpqvsbtQUhHZqTp5KrDngAAA==",
+  "id": "perov-funeral",
+  "source": "https://commons.wikimedia.org/wiki/File:Vasilij_Perov._Rural_funeral.jpg"
+ },
+ "perov-governess": {
+  "w": 1200,
+  "h": 982,
+  "color": "#675646",
+  "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAAAQBgCdASocABcAPt1gp04opaOiMBgIARAbiWQAsR8jL6oA508nXGkCFuTsBQrh/5+Zt6A8n5LDMwAA/qFgQfAjGmdkbbfvVzU5FSLm/TQbeF5Iy3K7iMTmtwa8ddWlrQ00a250kaMIsvv5t/F/R8L7VaSrG/QrYpw6RIolqBxFotvNNqJ0SH4Pay4wvTr2qO15fYRa3eX3qlQYEi73qMuiGV9jNnINhgSznaCjbwR8BgAdYGrdomY3YwgUSICnFkD2Bf1xuGHJA0n7G2leIS1pTagWknFZUP9QEenpQ4G5gRCZXynFNK55C0retquck08teK3XBIe07wMH04WW1mCL621UAAAA",
+  "id": "perov-governess",
+  "source": "https://commons.wikimedia.org/wiki/File:Perov_guvernanka_kupe.jpg"
+ },
+ "vereshchagin-kirghiz-hunter": {
+  "w": 1141,
+  "h": 1800,
+  "color": "#584b3c",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwBACdASoSABwAPtFWpkyoJKOoMAwBABoJZQDFC2QCs1/v1YnYUgMBWd0TD7/6CMAA/ujwQEdP4mQMGI0StjiXb0gY0Bn7Tq/Z9DVZVgjvx9VgoFst5z+nDSvHlPEiBQPRICY4ECdSSWDfONmYnM+xezFg6GCJedDgWSwjCr+tcAAA",
+  "id": "vereshchagin-kirghiz-hunter",
+  "source": "https://commons.wikimedia.org/wiki/File:A_Rich_Kirghiz_Huntsman_with_a_Falcon_(Vereshchagin).jpg"
+ },
+ "vereshchagin-india": {
+  "w": 600,
+  "h": 420,
+  "color": "#87776e",
+  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABQBQCdASocABQAPt1iqU4opaOiMBgIARAbiWUAvzncAFAstRA+VIACnAajfnw5PwcjbwAA/Qo7zQ5tGAOFrHiYCJ/YexhWEITTcMLQCldmOXxddo/hESiIsYlkP2dRp54pj4N2CccgXIERu5ZbVVfx0ianDQhhdGG4GO4SHhXfYHO7sZyq/FWwpNLoFjdVUv+1YydEab+hgHECafzmlAVEXOYjVWPVp2Bm1z4HA0Cc1UAMUAAAAA==",
+  "id": "vereshchagin-india",
+  "source": "https://commons.wikimedia.org/wiki/File:Vereshchagin-Blowing_from_Guns_in_British_India.jpg"
+ },
+ "vereshchagin-turkish-morgue": {
+  "w": 1400,
+  "h": 661,
+  "color": "#1b272e",
+  "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASocAA0APt1cpkyopSOiMAgBEBuJZQCw7CB77hbyZPEYQAD+5ugCFwgtratVqJt0wGiZOqltHeLeD9pz4YV2dEVbzi+AhOqT0PSgAA==",
+  "id": "vereshchagin-turkish-morgue",
+  "source": "https://commons.wikimedia.org/wiki/File:В_турецкой_покойницкой_.jpg"
+ },
+ "vereshchagin-surprise": {
+  "w": 1800,
+  "h": 714,
+  "color": "#aea389",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASocAAsAPt1cpkyopSOiMAgBEBuJaACdMoACwgnmdf7tdnHELVEAAP5G3+v38ciBTr6fKo5/SC4dHDyNxeXFkXFv/HO+zyIthW9FJOuJtxT9SiSibTL1Ax3ZykrImYsl9QltQ7gDpmSH24ZOoliNHHxOardVk8XxvgAAAA==",
+  "id": "vereshchagin-surprise",
+  "source": "https://commons.wikimedia.org/wiki/File:Wassilij_Wassiljewitsch_Wereschtschagin_002.jpg"
+ },
+ "vereshchagin-triumph": {
+  "w": 1800,
+  "h": 1342,
+  "color": "#8c8f84",
+  "lqip": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAADQBQCdASocABUAPt1apUyopSOiMAgBEBuJaACdM2c0bEo76RtyMHXDsSxMWO9HWb7BDl0Im3QAAP6QIs8D6gMDZ8Lu3S0tITU20PSLoQgcFxMTm9ccQQLeT9vbTRea14Oba4rk/2H+ZmG78G7f4B1zzcFws8GRpQR7yP7D2BjkCUH3cTLkrfcEDkbrBK1XOVWOpUw+EB2u71yZYfFC8u300/dK8q/vYCEyRrH7sZGtA7/q3fWlaHe8S3kTXd4j64qvUCh4jIMcw6AeDRly3AQjWzMf0a5T5PyqfnX3Ore7oH6OYvISq23lUZtlB37gAAA=",
+  "id": "vereshchagin-triumph",
+  "source": "https://commons.wikimedia.org/wiki/File:1872_Vereshchagin_Triumphierend_anagoria.JPG"
+ },
+ "vereshchagin-napoleon": {
+  "w": 1500,
+  "h": 1000,
+  "color": "#9c988a",
+  "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAADwBQCdASocABMAPt1gp04opaOiMBgIARAbiWIAgeGD7zCwnJ7jXXj0+Y+3rUQKXBCkMfTO189iAAD+4VWGds+Zi75AYOXtsoL/843nK9TSIcXlIycTX85meHzUfCSwQvSrVrMeqcEztcyqhoKLyKuCn/LTGcnJh93borxDLVKXeBCrJC5f9+4qguoTkz4VFFSWEhhYXRBqk1aPjRnIemL4tNC/EzWMqMNl0O3+EAzNJgTOMV2H4pYdoNVlnQUfZUzzMHtZkI5jCRuX5zzhEKVSRV3ZzGDo2TmYpSGskdSgn1f5dlJNmdZmAAA=",
+  "id": "vereshchagin-napoleon",
+  "source": "https://commons.wikimedia.org/wiki/File:Vereshchagin_Napoleon_near_Borodino.jpg"
+ },
+ "polenov-early-snow": {
+  "w": 1800,
+  "h": 956,
+  "color": "#74746c",
+  "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABQBACdASocAA8APt1apkyopSOiMAgBEBuJQBdgMZZbyQWNpUWOMGeaeBSgAMmpFCLGKu3PWbN8oFqLcHRm4U7zZj83xdNfEyjdMIpqqRhJymSBWRBpWbkYJdnmDCAlzmOqnr1NgtsBcgGwEZA3/AvpdT4UcaTBMzexQyMw0FHeq6r8yv0wK5F39QuPnHNl/QgEsm+o1cWj4Jl4XqF5FHHA7CzGxGyIi2AAAA==",
+  "id": "polenov-early-snow",
+  "source": "https://commons.wikimedia.org/wiki/File:Polenov_ranniy_sneg.jpg"
+ },
+ "polenov-golden-autumn": {
+  "w": 1800,
+  "h": 1102,
+  "color": "#7c7052",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACQBQCdASocABEAPt1aqE6opKOiMBgIARAbiWYAuzLaQYKrcZ5p2zlOHfZnLvnlC5QhVMX8AAD4n/aIz+1xJBCsyalj08kRiGbuBmRllCTH6EkYCFFiJneFs2LzdPtMwOoH7lRHshGj37XTneIFSml5H12fLj23auyPpfrs5cBEbm9l2flMGg6CIbQBi7PiQT5xfVQ2uH+4U7JNBLMK9I/gCH/RWGK2AAA=",
+  "id": "polenov-golden-autumn",
+  "source": "https://commons.wikimedia.org/wiki/File:Zolotaja_osen_by_Vasiliy_Polenov.jpg"
+ },
+ "polenov-among-teachers": {
+  "w": 1800,
+  "h": 968,
+  "color": "#868374",
+  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAAAwBACdASocAA8APt1cpkyopSOiMAgBEBuJQBWAA9IwR9e9IE4SCYb8cAAAzgumpTcSybKWDCHlLZUKEH6QEMWsqkiKWLsPv2DorV4txWbCmNkPwa1+6hzUpFObJ4J3a1vdHT+b+EcUK3I5vyJYNvWl17/6q6e2tFBLj5XmGuAdsGE6QVwQ3EO7rwSgLoSAphcDPj6jDwUB34/OgZ1MyoSscgzmBFZzXzahV+JhOAAAAA==",
+  "id": "polenov-among-teachers",
+  "source": "https://commons.wikimedia.org/wiki/File:1896_Polenow_Christus_unter_den_Lehrern_anagoria.JPG"
+ },
+ "savrasov-country-view": {
+  "w": 1800,
+  "h": 1134,
+  "color": "#b6ab91",
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACwBACdASocABIAPt1iq08opaQiKAqpEBuJQBdgAiM7fhqeHDOgUDCnMWSlzyTAAP7zeFHG4E4VB+V4Q7MPsZJav6RfEJ6EQBsczYRKiZZqgZ60YLmuthx7yFdgnG++gPLVxya7dWU0Muzn626ydr1caWZMTbE2IuPusf2Ht9czze7MLe2QgCAA",
+  "id": "savrasov-country-view",
+  "source": "https://commons.wikimedia.org/wiki/File:Алексей_К._Саврасов_-_Сельский_вид_(1867).jpg"
+ },
+ "savrasov-oranienbaum": {
+  "w": 1000,
+  "h": 678,
+  "color": "#4b4c3e",
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAQBQCdASocABMAPt1kqE+opSOiKAqpEBuJYwCw7A95AfwWxVi1buk0XvXpAu95Ee7QAPjWMpsV5lfEd5jnDq349A4uGBVlkKaAvW/F1vcLZ+sjIt7YzgM4WGh5Q229mObCDXu1KB6Sw5c2zxmPDR8dlVJvV1LyDv6HMEyZ77P5EclaulB7ua/Nh18egyqZ/G3qzhVn+CiXi8C2bIgBdAAA",
+  "id": "savrasov-oranienbaum",
+  "source": "https://commons.wikimedia.org/wiki/File:Savrasov_oranienbaum.JPG"
+ },
+ "savrasov-road": {
+  "w": 1457,
+  "h": 1800,
+  "color": "#af9a79",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACQBQCdASoXABwAPt1iqE2opaOiMBgIARAbiWIAnTKEhEhjAVLDDvtCtXygjNJt3JCFCaPIAAD+38Lm2LR3xSstb8Gekp5hLdGV1eTZCj6IzbEbzckGQYfBaUvQxrJllgeRdz3q68wg6efRoNzNd6EyuRfHlakNXkYZseA0NIKVSmsCHVfMx9OUVNCAKRbDM1RDFwGR5QVoja1ncnYeRXrF/ihxOgDwrRM4Xpwl1ILndgWMAAA=",
+  "id": "savrasov-road",
+  "source": "https://commons.wikimedia.org/wiki/File:Алексей_К._Саврасов_-_Проселок_(1873).jpg"
+ },
+ "vasnetsov-baptism": {
+  "w": 1000,
+  "h": 1200,
+  "color": "#675248",
+  "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAABQBgCdASoXABwAPt1iqE+opSOiKAqpEBuJYwC06y7AgNoYMr7a2F1zaRT2lX5O+cMFvyaPO2eVLiYsoAD+JMyxwvV8SMS1C+0QU9wxEJWS5N8mUnZc9CWo19bO6QfFulcn6NSgT5QB+DmqwhKoQHIbo6Hf5ucu+VoCQjY9wqOWfnF9EzmPAq/9tVBrfF8LoUky0ZbrRW3nme139bMRv4ko5aKreZQ6T6+XRR2Gzzs1b3udVceIhA8e4f1zYsL7nPjFRZX/VjHRnav9L2saxEQsux2H52xs4wslvDbiB2EuFunS37MjDOyMklw35wAA",
+  "id": "vasnetsov-baptism",
+  "source": "https://commons.wikimedia.org/wiki/File:Крещение_Руси.jpg"
+ },
+ "vasnetsov-frog-princess": {
+  "w": 1800,
+  "h": 1329,
+  "color": "#967250",
+  "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAACwBQCdASocABUAPt1iq08opaQiKAqpEBuJZgCdMtpBQmBBLetSBdzdtd3tAiSWpyspMVjCAzgA/P9Eq+9JzXsY69Nshwo0uugBZAm+TCFwEiZ7gCWhl6MpNZY7GQg6EGX9Qind6uzjgsWf4+t009DITMhm9c49wzPdEy01Mnb8XBJEupoev6vk/fgIQY2vrgx/ONqAzjMW9jsBtZX+TTPOtIUpe3onO7BOHDShYfDPn4788RqHVNj5PHpmux7Ueqa8wR7ljSqjhkkcbvvQbBjBXiazMKNImjf7q39PFiQHEf58vycLt+22Hj9QtUAA",
+  "id": "vasnetsov-frog-princess",
+  "source": "https://commons.wikimedia.org/wiki/File:Vasnetsov_Frog_Princess.jpg"
+ },
+ "vasnetsov-ivan-terrible": {
+  "w": 961,
+  "h": 1800,
+  "color": "#43392e",
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABwBACdASoPABwAPt1cp0yopSOiMAgBEBuJZQC2yCINzpN/3ehxZVEEMiwAAAD+7pkFmT/GvMwsTrTGrmn57wsp6EC/k7hDjM8KHnLte6yEeILulmsQw8T1WUmScwRtekZ84U8aD46DJnEDec+fG4gVz60c0NlUPK2+Her172FMKsMdhaat9NbwcAA=",
+  "id": "vasnetsov-ivan-terrible",
+  "source": "https://commons.wikimedia.org/wiki/File:Vasnetsov_Ioann_4.jpg"
+ },
+ "vasnetsov-moving": {
+  "w": 894,
+  "h": 720,
+  "color": "#878471",
+  "lqip": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABQBQCdASocABcAPt1irU8opaSiKAqpEBuJYwC90BEPojBjrJhJY/FLRXHepg/8m6n7lYAA/rH1UzOwxXAezQisoIFT3chdgQpTqtDDLsou1NwlIiifaH0tcoLY5gn6qh/0FZJ2TEkfcFWPmAs94AeKLFEflTu8dcUn875QmcZnLTNfPUwLMpgW55Eqt8osLesHMNn39+4rCnKMJd6hQe0UsNRHt2n3RP/IgB9rCkovQHfY1JRoqk2weo+q9aGBgAA=",
+  "id": "vasnetsov-moving",
+  "source": "https://commons.wikimedia.org/wiki/File:Vasnetsov_Moving_House.jpg"
+ },
+ "vasnetsov-stone-age": {
+  "w": 1000,
+  "h": 653,
+  "color": "#736b5f",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAwBQCdASocABIAPt1kqU+opaOiKAqpEBuJZQDGfBI35y5Tg4Y/jdxmDiAPiKrqhVoxMAD44G81ZIfti2uGVIIOZ+DBlXjOyJIMcxTC+RjoGOc2NYEisglzQ5+rvTvFlK/eijUGnBMvDu56YFtmx7LSIDtPcfl7mxI19FixXfc7c7HMquTdgSuAMK3sOzbhyS0Rq6fDIfAIFJzOORvO4/jzUg7KgLACwAA=",
+  "id": "vasnetsov-stone-age",
+  "source": "https://commons.wikimedia.org/wiki/File:Каменный_век_(2).jpg"
+ },
+ "vasnetsov-gamayun": {
+  "w": 1094,
+  "h": 1800,
+  "color": "#806247",
+  "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBQCdASoRABwAPt1iq08opSQiKAqpEBuJYgCdMzLfw8WAYXTMZJaCj9HMo787FTc/rSxAAP58CFGA2h/aG1AyOPvZxRUF8n+BiIYULmCsIyIKELI29hMgLW5d8B2Tzxb2fE47Hj1wstZ9orh7Li6RmlLrDdIvr0IPDHHjS/9Z2VhyvFPCDpa+AqH2VqzoXB0QHc8vWPu2LzaabxzBHymYIc99gAAA",
+  "id": "vasnetsov-gamayun",
+  "source": "https://commons.wikimedia.org/wiki/File:Gamaun.jpg"
+ },
+ "dali-face-war": {
+  "w": 367,
+  "h": 271,
+  "color": "#6b4b34",
+  "lqip": "data:image/webp;base64,UklGRv4AAABXRUJQVlA4IPIAAAAwBgCdASocABUAPt1ip04opaOiMBgIARAbiWwAnTLjem+N8QANxBLpLN7bsXDJd/mJj3oYRk8C3rIAAP1HFx8c/7irWYw+jQ3MUQX8WQcd8rXZpX8I0Bk6mXssVYXdSLIvgoMPdO5cCEkxye9/P42sqqK8Pc7BJrPAzqH/nUFiQFYVKJnR44l925lSjRgkDX8Uc3gUcYnIL6VLmheIMyRbjSkXM9ckG/Wzs6IzeeJXWzmD8U/0p3az1l+C9jiWY1VEkKMsyWFkqWXL9YWV7P6lQPvSnFY/N4s6U5fNIWiyUU5+fxfcOIrNuWgjqumLHAAAAA==",
+  "id": "dali-face-war",
+  "source": "https://en.wikipedia.org/wiki/File:The_Face_of_War.jpg"
+ },
+ "dali-burning-giraffe": {
+  "w": 270,
+  "h": 368,
+  "color": "#3e6f6c",
+  "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAAAQBgCdASoVABwAPt1cqU6opKOiMBgIARAbiWwAnTLjgsj9/gAZ4hTuEuB0H0cuHMCEBHpGZkh8r/gA/qoV4ZWY7GClp0hcTsARYooGdJoF6fp1x3ZICMFBPnX/3tppneoUMmdwCvgm5tBVDklqGOPMw2Z17hSbVQWcpZrivpxzVGJFcgXjLFu++ThQViVPFWq2bqU53manfORrfsYp1/Q9mXyiFNb1kZfU9Wq7Z8XhSYFR1WyOWSNOJpnjlQhfrQUwUaPW8TkmK+RcE7LyBCSZ2ncwIzkVbbbi8zeYux2DVvDbmYD/UEAHm6hKQAAA",
+  "id": "dali-burning-giraffe",
+  "source": "https://en.wikipedia.org/wiki/File:The_Burning_Giraffe.jpg"
+ },
+ "dali-christ-john-cross": {
+  "w": 237,
+  "h": 421,
+  "color": "#2a251f",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABwAPt1cp0yopSOiMAgBEBuJYwCdAB6sNe5g1b4CLoCnsAAA/u9n5pEKnMC/mno9hHfFHuC+qO3xs5bJjHQFss1WIX1c8TefS01ls5VXxRbcz1RD5p/NmTL8eKtdfousm5/KPRFlhGdDxReiL5IOEyjBmUxfU+wYAA==",
+  "id": "dali-christ-john-cross",
+  "source": "https://en.wikipedia.org/wiki/File:Christ_of_Saint_John_of_the_Cross.jpg"
+ },
+ "dali-temptation-anthony": {
+  "w": 300,
+  "h": 225,
+  "color": "#7e8b66",
+  "lqip": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABwBQCdASocABUAPt1kqU+opSOiKAqpEBuJZgC+aMh4gg5WMNMUTaglmAAqZeqZWtUNrXwAAP7c/wL0Df1oORPyaxPgensGIAG5yD4JpqNG7shPiU5dt9oiuu10zwrLYv9x5Xa0xIZMKEg8kZSO2SFNYNURcnee48SnPpJyDltOVNfmR8OjAFukbCUqeCZNCUAnP5Lo9PbFYuLI5nxOyN90prWRUO1I2JE269krUwm3KwN7ZSY8MUl9kjNhPNX6AAA=",
+  "id": "dali-temptation-anthony",
+  "source": "https://en.wikipedia.org/wiki/File:The_Temptation_of_St._Anthony.jpg"
+ },
+ "dali-swans": {
+  "w": 395,
+  "h": 252,
+  "color": "#756861",
+  "lqip": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAAAQBgCdASocABIAPt1kqk+opaOiKAqpEBuJYgCdMs81O0oYrwg5PPRaFgvi9R1xpNA6CfT4m1fV3wAA+OQ3r3GW7BDSJQyR5rj/6n9F22/PUiiQn2Rr6WivgHxHr7i9awluKNCmFx2A1eQT6GzaT57WC79C6J4hlMUW8ycAI9JbxRoXEI9OnmNh5bYIxgDsJqXu1hcOBzI+QC0Ip8pnG/zCWDbCwMhEJ7zrYt1p8I+s/umyNQMT05B8VxNcvCSqHHXIT5AwJmNBXdK8U0rT5IopmtPE3rzw72FG0mK/VJrYhsyHtZZDah8br1KCgkFYFB3OaNMvp2oAAA==",
+  "id": "dali-swans",
+  "source": "https://en.wikipedia.org/wiki/File:Swans_reflecting_elephants.jpg"
+ },
+ "dali-narcissus": {
+  "w": 391,
+  "h": 255,
+  "color": "#6d572d",
+  "lqip": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAADQBgCdASocABIAPt1epk4opSMiMBgIARAbiWgAnTMOOZiA+QA38BxEYCsr8vF7uMON8UGeUL3Q7uD2S1/JZgAA/kLCHM6QtN5GJMuHXU1Xsrq+u6W1Zw6Lww+1l69tQ4J68OCZtQ5bx23T79IUzBC8EwjlVWX4a5vdMVKN2sIW33zR96qeDEc7tciTjBGpoVrtwQfW3CktEapid4VaJ3lXChCggD9nqilVhvcYGnuhQphn8yKTcVvpvWR0qLY+W60atWu9pDA6QgZ79h9jYi+gw+MR/rC7YjTyBxJ2Ya4LP7wHoWIJuh1BvjEbVX5NuPt0/dMAAAA=",
+  "id": "dali-narcissus",
+  "source": "https://en.wikipedia.org/wiki/File:Metamorphosis_of_Narcissus.jpg"
+ },
+ "magritte-portrait": {
+  "w": 259,
+  "h": 384,
+  "color": "#867e64",
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoTABwAPt1apU0opSOiMAgBEBuJQBhmhDqI38S2ZMAqSi+bQAD+yx5nS6PoDmU86P5T5hpaNvr8F1PF3RutaC+7cTBBS97k1bJ0SgjnWiuZT72oC26X7BKDG05YvXR6apRHovRzv4fQMKJ9WxPyoh0AAAA=",
+  "id": "magritte-portrait",
+  "source": "https://en.wikipedia.org/wiki/File:The_Portrait_by_Ren%C3%A9_Magritte.jpg"
+ },
+ "magritte-menaced-assassin": {
+  "w": 1800,
+  "h": 1371,
+  "color": "#73706e",
+  "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAABwBQCdASocABUAPt1epkyopSOiMAgBEBuJZQDM0Yyopna2WTLz2VBLXI91VcMtFlpoqAgAAP3ieX10FQHk+XkhBhB+n8+6Cvl7JqoQVy9h612l7qeMKeNHdSNiHZAVOdNDZihRPRB9QPI9KGtOLohQf70lPt5jYyVxte+IfNqWmfGwd6mjjvvZPAzU4swr29qxwKecwmKDw5A4bObIFCNo9ZRvSx8cPWbCZ4j8v6kxPhI31M9PV0ikU8hvEN0zxZhpq37PCylPZUfG59KtI26/RKQAAA==",
+  "id": "magritte-menaced-assassin",
+  "source": "https://en.wikipedia.org/wiki/File:The_Menaced_Assassin.jpg"
+ },
+ "magritte-elective-affinities": {
+  "w": 279,
+  "h": 356,
+  "color": "#bca95a",
+  "lqip": "data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAAAwBgCdASoWABwAPt1cpkyopSOiMAgBEBuJbACdM5M//SARRIgg+7KyQ+EsLX0QyoMyXfyGpw7w934IAPpg1C0quf0uHeqaUldWs44yezDzE7XC19869IcP+w0j0eKwlYcRL5Gw2FWxUHuX0Kxy0aDMJf7wzE2+qX4Ex707EM63w6LLnQ1brCvlrZpqu4LyVzSI0nasUzRFINSyTRRVi8irrCf07MPSZyW23/49RgF/fyuWeiyqaWjo1TvK9rNz1spf4c7qLqxsBhg933TVI3Z0A+ieFwXeGtzkL5HHpv6FqhThcsfmHqKJCmcwKm6reMPsGzvxdGNQuqEHm7OBUdgCV7dNxMvQos+CuejC7/yb7+dAAAA=",
+  "id": "magritte-elective-affinities",
+  "source": "https://en.wikipedia.org/wiki/File:Magritte36.jpg"
+ },
+ "magritte-time-transfixed": {
+  "w": 256,
+  "h": 390,
+  "color": "#6c6052",
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQBACdASoSABwAPt1gp0yopaOiMAgBEBuJZQCnFCG7Z9r5ndimuinSQEu6w2EvAAD+qiqx1Co967q6ApzqiBhMD4u+nREuqV6ejywYW6/HeIA5jBXMm4UIYROry5NajDHOMWo6QVh1H+MPhjj6+4AA",
+  "id": "magritte-time-transfixed",
+  "source": "https://en.wikipedia.org/wiki/File:Time_transfixed.jpg"
+ },
+ "magritte-telescope": {
+  "w": 254,
+  "h": 393,
+  "color": "#695b4f",
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBQCdASoSABwAPt1cqU6opKOiMBgIARAbiWQAnTMcfiflAc3K3u0hVQPlrxojRkwiAAD+0fSQ19A6hKmWFPacW6zuoSW/Hund78ZUJ0nWlz3nJ5RlqBFvWchpwAuocYz+KLZf+CREej1qERSxlc5WGPxvJ8T0WbUMXeb+P02tAd0ilZIsdxQquyZeAfxt+z3rDhwD3UYySPAAAAA=",
+  "id": "magritte-telescope",
+  "source": "https://en.wikipedia.org/wiki/File:Magritte_The_Telescope.jpg"
+ },
+ "magritte-secret-player": {
+  "w": 1800,
+  "h": 1380,
+  "color": "#6b696a",
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAwBQCdASocABUAPt1kqU+opaOiKAqpEBuJZwDN/ywA4Acrpt0YJqgdH/1CCxCnOFrDgADOAnNYPDmsy6a6u/1gur8JJjePePnzvYfZztpXlZKBkwxYqzhaBKv3GdF+OL9GAhFIel15cMvuuhnpnS4d0UNr8YU2T6DntXPZQ/ViOzVokNo0AYqxbH3S1XQj14qACgRRcCYU27mgMbpMln5HnVQU/fiMkqffEmOQAAA=",
+  "id": "magritte-secret-player",
+  "source": "https://en.wikipedia.org/wiki/File:Magritte_-_The_Secret_Player_(Le_Joueur_secret)_1927.jpg"
+ },
+ "magritte-human-condition": {
+  "w": 271,
+  "h": 367,
+  "color": "#b8a88b",
+  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAAAQBgCdASoVABwAPt1ep02opSOiKA1REBuJbACdMzLw4Jfz4AIBa9vJnJFvKXQOhAdrg1HUHeaXwAAA/uGREEC2wVVtnpLoYOK+/wzhoE0ugP0O2Jr+ve6s75ym8vxXZ1w4EH14MqVH+Dbd6qtGKcyLLRA2US8bQ0ouh08dAP0+RiGZFo0U/F5rbgTXzb3MWvmv/zvUsceGX/a0QYCN2UWGnN4zAg6vFnt1JCze6SNLSiSneH3U6XvYZiDjeBqixGn2UGlM8SOFeHwIAAA=",
+  "id": "magritte-human-condition",
+  "source": "https://en.wikipedia.org/wiki/File:The_Human_Condition_1935.jpg"
+ },
+ "magritte-voice-space": {
+  "w": 268,
+  "h": 373,
+  "color": "#4a7a8b",
+  "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAAAQBgCdASoUABwAPt1ep0yopSOiMAgBEBuJbACdMzQ2j8gAYSGKGtLJGwX9Caxu1X7tdSBBLx4FBQAA/tiri1/xjCI6785I73Plga9X67+IBou/mWnmMPKxHeYlMsQcwOse82JODsSiRu9H5SeIB+4I6k40T27mTjBNJDRojHf0fao64dj4c4/mfu6OZUzrvjXcIkGQf0dhqbtd/G/ZgpKWCVeqsQvh1M4WhN8K5ETbtevet2S/nH+WL+rxJF2ZRp3C5KKWB0cAAA==",
+  "id": "magritte-voice-space",
+  "source": "https://en.wikipedia.org/wiki/File:The_Voice_of_Space_(Magritte).jpg"
+ },
+ "magritte-meaning-night": {
+  "w": 518,
+  "h": 700,
+  "color": "#686c6c",
+  "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAAAwBgCdASoVABwAPt1kqE2opaOiMBgIARAbiWMAuwHcAHpff51y0FRU57IXTFs/7vuLX8ltFmscHKCAAP7LZ0KE5SCBs7SUru+EDE83qWrWwROtm7127/zX5WjqjuaiO9EpD9W3qA+4Joh8w/6244yq3OfVOUsneSybN0/9vFNi0Ucx306FRSH2bmY/1ZarrXLawxZDp2nmfKHx5QcKpyrU2s/dekc9uU3XirTJuvZKoNTo00l35AfFQbJU+YdyrvMZrDzMjMrhySv4KMI7etBKKsVoeZAZlRqvft2nyp99q+o60PreAAAA",
+  "id": "magritte-meaning-night",
+  "source": "https://en.wikipedia.org/wiki/File:The_Meaning_of_Night_by_Rene_Magritte.jpg"
  }
 }
