@@ -2284,12 +2284,12 @@
   "w": 1113
  },
  "rublev-saviour": {
-  "color": "#90632e",
-  "h": 1400,
+  "color": "#64452b",
+  "h": 1012,
   "id": "rublev-saviour",
-  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAABQBQCdASoRABwAPt1iqE4opaOiMBgIARAbiWYAqSOOgMI1uavzyQy5/G8Eclnt0DXXYAAAzjtFrrAVFscgU0/W886x3N6KEUGPmvd8mIsr9Ro7H/iyHceXS3YJjbOIMOc/Xv4vJI9g13OnnR17wZWcDA1DIe5w5Vf2KHJQj5yOMIVbYRJ8I96jbdMHeZ10jAnQEWF+hHWmLxMsMpTDCapWZYCZn38CCtz0wQu1bi0FeT1JN0ut0s/oBh2n3bGUAHHAE7ghO2IhSQJzQAA=",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rublev%27s_saviour.jpg?width=1800",
-  "w": 832
+  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQBACdASoSABwAPt1cqE6opKOiMBgIARAbiWMAqPQMFop3AgHJu4CbwRzwt2AA/nDuDPT2KEpeVrlNhGeQDfCMdJMHFwyGGtlopf5x9bdsC3VfDy+efkkZVG3TjGRJCLSiESP0TFAAAA==",
+  "source": "user-provided",
+  "w": 668
  },
  "rublev-trinity": {
   "color": "#ae9562",
