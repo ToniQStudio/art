@@ -632,7 +632,7 @@
     }
     const source = img.currentSrc || img.src;
     if (!source || !rect.width || !rect.height) return;
-    const size = magnifier.offsetWidth || 340;
+    const size = magnifier.offsetWidth || 510;
     const x = event.clientX - rect.left;
     const y = event.clientY - rect.top;
     magnifier.style.backgroundImage = `url(${JSON.stringify(source)})`;
