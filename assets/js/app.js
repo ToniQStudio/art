@@ -251,10 +251,10 @@
                   ${p.adult ? '<span class="work-card__adult">18+</span>' : ''}
                 </div>
                 <div class="work-card__head">
-                  <h2 class="work-card__title">${esc(p.title)}</h2>
+                  <h2 class="work-card__title">${esc(p.title)}<span class="work-card__date"> · ${esc(p.year)}</span></h2>
                   ${p.audio ? `<span class="work-card__audio" role="img" aria-label="Есть аудиогид" title="Есть аудиогид"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.8a4.4 4.4 0 0 1 0 6.4M18.7 6.3a8.2 8.2 0 0 1 0 11.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>` : /* иконка показывается только при наличии аудиогида p.audio */ ''}
                 </div>
-                <p class="work-card__year">${esc(p.year)}</p>
+                <p class="work-card__author">${esc(artist.name)} · ${esc(artist.years)}</p>
               </a>`).join('')}
           </div>
           ${detailNavigation('artist', artist.id)}
@@ -320,10 +320,9 @@
                   ${p.adult ? '<span class="work-card__adult">18+</span>' : ''}
                 </div>
                 <div class="work-card__head">
-                  <h2 class="work-card__title">${esc(p.title)}</h2>
+                  <h2 class="work-card__title">${esc(p.title)}<span class="work-card__date"> · ${esc(p.year)}</span></h2>
                   ${p.audio ? `<span class="work-card__audio" role="img" aria-label="Есть аудиогид" title="Есть аудиогид"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.8a4.4 4.4 0 0 1 0 6.4M18.7 6.3a8.2 8.2 0 0 1 0 11.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>` : /* иконка показывается только при наличии аудиогида p.audio */ ''}
                 </div>
-                <p class="work-card__year">${esc(p.year)}</p>
                 <p class="work-card__author">${esc(artist.name)} · ${esc(artist.years)}</p>
               </a>`;
             }).join('')}
