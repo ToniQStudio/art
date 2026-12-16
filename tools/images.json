@@ -5639,5 +5639,61 @@
   "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAAAwBgCdASocABwAPt1kp1AopaMiqAqpEBuJZACw7mwHX/H/QdnXcOxjHz7Rd8JzMIJEYhWs0eSSQhwAAPrOLYK8bVOy4+JbyabLhy5iK25FoqNo2ajpIvYJ7Y9+VxgQN7uwAyMcGj9C9hlry3aKlouyMVRN4X/d8IFFPpGA5hSj0HlV3CPY2F+YS3dE0Hj43oc7KDOw29Q08dLybw4+9Fc96P8UzrKnS3sLbN+/QzkAjSSfuk1+gNWx/kzhESUU8xA7chmi6LpfgC6gVxdnIfztckvCmfqwjg/OAxd1pdv2P3JPcf6zUkZ1+y1RGGBVFBSTysAA",
   "id": "bruegel-misanthrope",
   "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84._035.jpg"
+ },
+ "van-eyck-lucca": {
+  "w": 1369,
+  "h": 1800,
+  "color": "#3b2112",
+  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADQBACdASoVABwAPt1gp04opaOiKA1REBuJQBadAiJjGK9uaLRyw6CBnHS7WDZaAAD+8NZrwpX85Z2rTJNjNhIEz3mv/9r0mVIASYWjKBfmZdbhRAO9Q8RS/oOr17M8NIQ358F2i1SOthXVp7GQUlj6/7mI/EVI0plYfSW6IqkuQTCCBlAIKNaqDiAAAA==",
+  "id": "van-eyck-lucca",
+  "source": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Lucca_Madonna_-_Google_Art_Project.jpg"
+ },
+ "van-eyck-fountain": {
+  "w": 1131,
+  "h": 1800,
+  "color": "#473c35",
+  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAAAQBgCdASoSABwAPt1aqE6opKOiMBgIARAbiWYAnTLiHYXMbckAmm726Smzvco+w4n5GPzsyIHqdwAA/nh8h4bJlyyJXBLeqoMhuQzf9PYj5iRYO7T92nl4fCk/wWesdCDhFwmo/FaeLegjVO5hE4uDh5NJ+rNHNRLyyPMqKMkgz6j+esqCwUUq7tNsmB7doZCzhitPy6Qzl4iB6d0Y5XX74z2EavGE/9IjsHp2NXA4Xa5qsO5zcDdN8MdiUBYXgAAAAA==",
+  "id": "van-eyck-fountain",
+  "source": "https://commons.wikimedia.org/wiki/File:Madonna_bij_de_fontein,_Jan_van_Eyck,_1439,_Koninklijk_Museum_voor_Schone_Kunsten_Antwerpen,_411.jpg"
+ },
+ "van-eyck-dresden": {
+  "w": 1800,
+  "h": 1327,
+  "color": "#877154",
+  "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAACwBQCdASocABUAPt1kqU+opaOiKAqpEBuJaACdBAgXQAJ5+05oZ2mMq7H+fie0j5PbRmGmL8AA8m/sbkpmifTtfe9uCyW/OGHeU81IL8B24I7uLuLNl1J39jH0/g4RLvg1gkhQfcACzU+kOWr5LWjVWLSWTTmo66VbqNjrjFFjlnXrw5PXwWajCEfclVVreAAu9yfz5G3aGd0UhwyR/+VqBbjhlRKsv71Rn/QSdW5aat379jIsFV1bvLhjKYcL1tcE4q6VzZRepjSjUocHBrs7XawnR3VYkprlFxsr0j2AAA==",
+  "id": "van-eyck-dresden",
+  "source": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Triptych_of_Mary_and_Child,_St._Michael,_and_the_Catherine_-_Google_Art_Project.jpg"
+ },
+ "van-eyck-leal": {
+  "w": 1002,
+  "h": 1800,
+  "color": "#3a261a",
+  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoQABwAPt1eqU2opSQiMAgBEBuJQBdgBDwADlrKBRHGMAAA/vKiv67dpzw8AX2P8lrZy4yuYaRv9Mu05egKFkb4T1+6MayBvbG0VvZ4/yTTGsYq19ugAA==",
+  "id": "van-eyck-leal",
+  "source": "https://commons.wikimedia.org/wiki/File:Eyck,_Jan_van_-_Portrait_of_a_Young_Man_(Tymotheos)_-_National_Gallery,_London.jpg"
+ },
+ "van-eyck-lannoy": {
+  "w": 1311,
+  "h": 1800,
+  "color": "#362b1e",
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBACdASoUABwAPt1epkyopSOiMAgBEBuJQBfJBDw1ExPAo3zojrHEI0gbQvUAAP70Kzh+/u0jd9XWDTulRuZSiCJkqhQZs9SwxU2L5AKsr084/7k2OJmYrPLmK2dhkfSpep37XpP/xnxvcmbV1qpEmI47pDj/54cfz99IczrzoXYiME5k4r9jCld1L18xLBP/XTlyU4/B5oXY0NpD2gAA",
+  "id": "van-eyck-lannoy",
+  "source": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_(um_1390-1400_-_1441)_-_Baudouin_de_Lannoy_-_525G_-_Gem%C3%A4ldegalerie.jpg"
+ },
+ "van-eyck-giovanni": {
+  "w": 1292,
+  "h": 1800,
+  "color": "#3f3119",
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBACdASoUABwAPt1gpk6opaMiKA1REBuJYgAALGlaq+leg7o/BHbjqdr47yAAAP70MtxQVnqjSnxDOPzvEKOUCfVsoEczXOQ3QiehWVyW/UXdxIJzAGb8tJ656KLY6unBsl4oUGFL5ZRzUPb4vkXOidJFJiwEBc6Qm3oqM/xAn1L+QA+ZU1fjUzqQ4sYUjUMldJvm/bsml62ObwhvAAAA",
+  "id": "van-eyck-giovanni",
+  "source": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_(um_1390-1400_-_1441)_-_Portrait_of_a_man_(from_the_Arnolfini_family%5E)_Around_1440_-_523A_-_Gem%C3%A4ldegalerie.jpg"
+ },
+ "van-eyck-leeuw": {
+  "w": 1386,
+  "h": 1800,
+  "color": "#251f16",
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACQBACdASoWABwAPt1epkyopSOiMAgBEBuJQBTihDvxNNVUiBarTMggASeYEwAA/vQdcSE92PZd66MS+cciWRL4DjUpacAG0gZsfgoD+jAcXaconB9hkAa2gQxiTToq9P3bj/HdcXsXEwugm3KNgaf6dVpQF6qxvgj00IJ5I1JGYaqAAAA=",
+  "id": "van-eyck-leeuw",
+  "source": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Portrait_of_the_Goldsmith_Jan_de_Leeuw.jpg"
  }
 }

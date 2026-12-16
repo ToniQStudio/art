@@ -7679,5 +7679,89 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "van-eyck-lucca",
+    "artist": "van-eyck",
+    "title": "Луккская Мадонна",
+    "year": "около 1437",
+    "wiki_en": "Lucca Madonna",
+    "query": "Jan van Eyck Lucca Madonna",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "van-eyck-fountain",
+    "artist": "van-eyck",
+    "title": "Мадонна у фонтана",
+    "year": "1439",
+    "wiki_en": "Madonna at the Fountain",
+    "query": "Jan van Eyck Madonna at the Fountain",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "van-eyck-dresden",
+    "artist": "van-eyck",
+    "title": "Триптих Дрезденской Мадонны",
+    "year": "1437",
+    "wiki_en": "Dresden Triptych",
+    "query": "Jan van Eyck Dresden Triptych",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "van-eyck-leal",
+    "artist": "van-eyck",
+    "title": "Тимофей (Léal Souvenir)",
+    "year": "1432",
+    "wiki_en": "Léal Souvenir",
+    "query": "Jan van Eyck Leal Souvenir",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "van-eyck-lannoy",
+    "artist": "van-eyck",
+    "title": "Портрет Бодуэна де Ланнуа",
+    "year": "около 1435",
+    "wiki_en": "Portrait of Baudouin de Lannoy",
+    "query": "Jan van Eyck Baudouin de Lannoy",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "van-eyck-giovanni",
+    "artist": "van-eyck",
+    "title": "Портрет Джованни Арнольфини",
+    "year": "около 1435",
+    "wiki_en": "Portrait of Giovanni Arnolfini (van Eyck)",
+    "query": "Jan van Eyck Giovanni Arnolfini portrait",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "van-eyck-leeuw",
+    "artist": "van-eyck",
+    "title": "Портрет ювелира (Яна де Леу)",
+    "year": "1436",
+    "wiki_en": "Portrait of Jan de Leeuw",
+    "query": "Jan van Eyck Jan de Leeuw",
+    "focus": [
+      0.5,
+      0.35
+    ]
   }
 ]
