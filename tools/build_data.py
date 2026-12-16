@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 OUT = ROOT / "assets" / "js" / "data.js"
 MEDIA_VERSION = "20261216i"
+AUDIO_VERSION = "20261216l"
 
 # Hand-tuned "living painting" regions for signature works.
 # x, y, w, h are percentages of the canvas; dx/dy are drift as a fraction of
@@ -277,7 +278,7 @@ def main() -> None:
             "color": img.get("color", "#141210"),
             "lqip": img.get("lqip", ""),
             "guide": guides.get(p["id"], ""),
-            "audio": f"assets/audio/{p['id']}.m4a" if audio_meta else None,
+            "audio": f"assets/audio/{p['id']}.m4a?v={AUDIO_VERSION}" if audio_meta else None,
             "dur": audio_meta.get("dur", 0),
             "motion": [
                 {"x": r[0], "y": r[1], "w": r[2], "h": r[3],

@@ -1,170 +1,170 @@
 {
  "bryullov-horsewoman": {
-  "bytes": 1348126,
+  "bytes": 1348156,
   "dur": 117.17
  },
- "repin-ivan": {
-  "bytes": 1660292,
-  "dur": 143.23
+ "chagall-above-city": {
+  "bytes": 1548761,
+  "dur": 134.26
+ },
+ "fedotov-matchmaking": {
+  "bytes": 1552202,
+  "dur": 134.88
+ },
+ "grigoriev-goalkeeper": {
+  "bytes": 1544411,
+  "dur": 134.66
+ },
+ "ivanov-christ": {
+  "bytes": 1663936,
+  "dur": 144.17
+ },
+ "kiprensky-pushkin": {
+  "bytes": 1348424,
+  "dur": 116.86
+ },
+ "korin-gorky": {
+  "bytes": 1563109,
+  "dur": 136.13
+ },
+ "korin-zhukov": {
+  "bytes": 1613610,
+  "dur": 140.02
+ },
+ "kramskoi-christ": {
+  "bytes": 1454744,
+  "dur": 126.05
+ },
+ "kramskoi-unknown": {
+  "bytes": 1511681,
+  "dur": 131.3
+ },
+ "levitan-autumn": {
+  "bytes": 1697734,
+  "dur": 147.94
+ },
+ "levitan-peace": {
+  "bytes": 1763143,
+  "dur": 152.62
+ },
+ "levitan-vladimirka": {
+  "bytes": 1598778,
+  "dur": 139.92
+ },
+ "malevich-black": {
+  "bytes": 1760302,
+  "dur": 153.02
+ },
+ "moller-gogol": {
+  "bytes": 1542781,
+  "dur": 133.94
+ },
+ "neprintsev-rest": {
+  "bytes": 1558846,
+  "dur": 135.74
+ },
+ "petrov-red": {
+  "bytes": 1424019,
+  "dur": 123.94
+ },
+ "pimenov-newmoscow": {
+  "bytes": 1580481,
+  "dur": 137.57
+ },
+ "plastov-haymaking": {
+  "bytes": 1634834,
+  "dur": 142.32
+ },
+ "plastov-spring": {
+  "bytes": 1501431,
+  "dur": 130.92
+ },
+ "polenov-moscow": {
+  "bytes": 1382509,
+  "dur": 120.31
+ },
+ "pukirev-unequal": {
+  "bytes": 1575798,
+  "dur": 136.92
  },
  "repin-expect": {
-  "bytes": 1570903,
-  "dur": 137.06
+  "bytes": 1573998,
+  "dur": 137.09
+ },
+ "repin-fresh-wind": {
+  "bytes": 1620335,
+  "dur": 140.64
+ },
+ "repin-ivan": {
+  "bytes": 1659590,
+  "dur": 143.45
+ },
+ "reshetnikov-deuce": {
+  "bytes": 1548235,
+  "dur": 135.5
+ },
+ "reshetnikov-peace": {
+  "bytes": 1574509,
+  "dur": 136.82
+ },
+ "savrasov-rooks": {
+  "bytes": 1662212,
+  "dur": 144.34
+ },
+ "serov-peaches": {
+  "bytes": 1725542,
+  "dur": 149.86
+ },
+ "shevandronova-street": {
+  "bytes": 1609068,
+  "dur": 139.85
  },
  "shishkin-morning": {
-  "bytes": 1657315,
+  "bytes": 1657333,
   "dur": 144.5
  },
  "shishkin-rye": {
   "bytes": 1645414,
   "dur": 142.87
  },
- "vasnetsov-bogatyrs": {
-  "bytes": 1779041,
-  "dur": 153.91
- },
- "vasnetsov-alyonushka": {
-  "bytes": 1790172,
-  "dur": 155.11
- },
- "vasnetsov-knight": {
-  "bytes": 1827485,
-  "dur": 158.86
- },
- "levitan-autumn": {
-  "bytes": 1697759,
-  "dur": 147.94
- },
- "levitan-peace": {
-  "bytes": 1763107,
-  "dur": 152.57
- },
- "serov-peaches": {
-  "bytes": 1725538,
-  "dur": 149.86
- },
- "malevich-black": {
-  "bytes": 1770764,
-  "dur": 153.89
- },
- "kiprensky-pushkin": {
-  "bytes": 1348251,
-  "dur": 116.86
- },
- "surikov-streltsy": {
-  "bytes": 1505279,
-  "dur": 130.78
- },
  "surikov-morozova": {
-  "bytes": 1528399,
+  "bytes": 1528393,
   "dur": 132.7
  },
- "kramskoi-christ": {
-  "bytes": 1452525,
-  "dur": 125.95
+ "surikov-streltsy": {
+  "bytes": 1507802,
+  "dur": 130.87
  },
- "kramskoi-unknown": {
-  "bytes": 1511693,
-  "dur": 131.3
+ "tropinin-lacemaker": {
+  "bytes": 1645688,
+  "dur": 143.18
+ },
+ "vasnetsov-alyonushka": {
+  "bytes": 1786834,
+  "dur": 154.82
+ },
+ "vasnetsov-bogatyrs": {
+  "bytes": 1779274,
+  "dur": 153.91
+ },
+ "vasnetsov-knight": {
+  "bytes": 1827484,
+  "dur": 158.86
+ },
+ "vereshchagin-apotheosis": {
+  "bytes": 1564652,
+  "dur": 135.62
  },
  "vrubel-demon": {
-  "bytes": 1503805,
+  "bytes": 1503825,
   "dur": 130.44
  },
  "vrubel-swan": {
-  "bytes": 1441151,
-  "dur": 126.22
- },
- "vereshchagin-apotheosis": {
-  "bytes": 1559040,
-  "dur": 135.5
- },
- "petrov-red": {
-  "bytes": 1425465,
-  "dur": 123.74
- },
- "polenov-moscow": {
-  "bytes": 1380986,
-  "dur": 120.22
- },
- "savrasov-rooks": {
-  "bytes": 1661985,
-  "dur": 144.34
- },
- "ivanov-christ": {
-  "bytes": 1662782,
-  "dur": 144.05
- },
- "levitan-vladimirka": {
-  "bytes": 1617677,
-  "dur": 139.92
- },
- "pukirev-unequal": {
-  "bytes": 1566618,
-  "dur": 136.82
- },
- "reshetnikov-deuce": {
-  "bytes": 1548223,
-  "dur": 135.5
- },
- "tropinin-lacemaker": {
-  "bytes": 1645065,
-  "dur": 142.99
- },
- "fedotov-matchmaking": {
-  "bytes": 1554511,
-  "dur": 135.26
- },
- "chagall-above-city": {
-  "bytes": 1544811,
-  "dur": 134.02
- },
- "shevandronova-street": {
-  "bytes": 1607424,
-  "dur": 139.87
- },
- "plastov-spring": {
-  "bytes": 1502729,
-  "dur": 130.92
- },
- "plastov-haymaking": {
-  "bytes": 1634798,
-  "dur": 142.32
- },
- "reshetnikov-peace": {
-  "bytes": 1574509,
-  "dur": 136.82
- },
- "korin-zhukov": {
-  "bytes": 1613604,
-  "dur": 140.02
- },
- "korin-gorky": {
-  "bytes": 1563108,
-  "dur": 136.13
- },
- "pimenov-newmoscow": {
-  "bytes": 1580471,
-  "dur": 137.57
- },
- "grigoriev-goalkeeper": {
-  "bytes": 1544411,
-  "dur": 134.66
- },
- "neprintsev-rest": {
-  "bytes": 1558848,
-  "dur": 135.74
+  "bytes": 1436600,
+  "dur": 125.95
  },
  "yaroshenko-everywhere": {
-  "bytes": 1635448,
-  "dur": 142.54
- },
- "moller-gogol": {
-  "bytes": 1542779,
-  "dur": 133.94
- },
- "repin-fresh-wind": {
-  "bytes": 1622562,
-  "dur": 141.06
+  "bytes": 1633087,
+  "dur": 142.61
  }
 }
