@@ -5695,5 +5695,109 @@
   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACQBACdASoWABwAPt1epkyopSOiMAgBEBuJQBTihDvxNNVUiBarTMggASeYEwAA/vQdcSE92PZd66MS+cciWRL4DjUpacAG0gZsfgoD+jAcXaconB9hkAa2gQxiTToq9P3bj/HdcXsXEwugm3KNgaf6dVpQF6qxvgj00IJ5I1JGYaqAAAA=",
   "id": "van-eyck-leeuw",
   "source": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Portrait_of_the_Goldsmith_Jan_de_Leeuw.jpg"
+ },
+ "leonardo-ginevra": {
+  "w": 1698,
+  "h": 1800,
+  "color": "#554b3c",
+  "lqip": "data:image/webp;base64,UklGRiwBAABXRUJQVlA4ICABAADQBgCdASoaABwAPt1cpUyopSOiMAgBEBuJYgCsMoM37jKVQTqgt6SxgF2l80ueiBJJw7oLOD2p5xUfjn3LugAA+NuLR5V1O9NahzzN+jKxIQJCUhCZlGEQbucZrjGNJ1I1ZBPKFsgsmYUEJWkVry7uGzIZXyf+IXvUlRrQABpE2IzfsCCficD01IoyxJu1+OtfXvg30rQ+JJfv7dhRVriNg8kPSc1yiryLrzzzOPMGtGoVhx8YqjoHJSFbl9r4hkBOl0L29WkXHbbZjj6U6boJgvkIY7nyb0KFdzd/5EQl32di9wpaRIwZPTQVNBn7dWlTCO1Kw0gCJEJWurJCNE/PF44Obp3MY9vG7n4zx9lt7rB5+92g4C1Je5sTrAZGAAA=",
+  "id": "leonardo-ginevra",
+  "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Ginevra_de%27_Benci_-_Google_Art_Project.jpg"
+ },
+ "leonardo-belle-ferronniere": {
+  "w": 1241,
+  "h": 1800,
+  "color": "#352d22",
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACwBACdASoTABwAPtFUpUyoJKOiMAwBABoJZQDKACHgC423prwQ5Wz0eZYzC+KAAP70G/ftNgXWHB73+QiYz291X5XRxpMZAtDVEIg1ad6OjulSZ83UzLj1iHXabqOCdyothhvGAm4kOsYEg+QTGLuR+ESej83AAAA=",
+  "id": "leonardo-belle-ferronniere",
+  "source": "https://commons.wikimedia.org/wiki/File:La_Belle_Ferroni%C3%A8re_-_Google_Arts.jpg"
+ },
+ "leonardo-carnation": {
+  "w": 1337,
+  "h": 1800,
+  "color": "#504231",
+  "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACwBACdASoVABwAPt1iq08opaQiKAqpEBuJQBOgTYEqyFujjMMyEKDXf9OqPhMAAP7a0taSud3E+IT08+CdsHOSEGCmXs1zq1R5b5zQ6YIs9hU+OvJdgM9S2pqOP8xiRry/ekG+V91rPjkqvB1DO8pvaMDKAQ+pzxzQfsmVJLRLDpOGLZRICPQDA+SdD4mqUMCRpW2bgsEclm8HREJD5AbFZ+CILZg1VH601a7SH7UlQ04Z3Hxnxz6JAAA=",
+  "id": "leonardo-carnation",
+  "source": "https://commons.wikimedia.org/wiki/File:LEONARDO-DA-VINCI_-_MADONNA-MIT-DER-NELKE-7779_917154_BSTGS.jpg"
+ },
+ "michelangelo-peter": {
+  "w": 1772,
+  "h": 1800,
+  "color": "#8e8476",
+  "lqip": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAACQBgCdASocABwAPs1Qo0ynpKMiN/qoAPAZiWYAsP37YDwiBN052k5yvuIy3I8PN4qTVJ9a5zlyab0d/9BAAP7J2y+t0sF2aGNqwYcLaK8U2xbbBOsomMp0Qt7cAp1hkzApa7cNUSUmj/upz+nlwA6HwRKgLj+4gpScLR6GX/ovxKoaWKpKMK0wwR+pGhbt9qN1pDOCM97hPW2iZPEGyvKcKGoDaOZUu6iIWUgqx2fFsy6w3t3fD3oKmsJH33axknmYSO5a4wc9oTFpvn+YQDhEsMLIyQFt4GiO03yj/ByIpPfWr0pQfPGbqqYFT0s3J7RVD6Nloq1aPtzP3CriAAAA",
+  "id": "michelangelo-peter",
+  "source": "https://commons.wikimedia.org/wiki/File:Michelangelo,_crocifissione_di_san_pietro,_1546-50,_02_(cropped).jpg"
+ },
+ "michelangelo-entombment": {
+  "w": 1654,
+  "h": 1800,
+  "color": "#907453",
+  "lqip": "data:image/webp;base64,UklGRgoBAABXRUJQVlA4IP4AAADQBQCdASoaABwAPt1eqE2opSOiKA1REBuJZgCdMyGvaDRwO23I6y961fKsh3/mHKEl9eZEKneAAPeLgnykXR1pdq8wRUnEyODy6h++jNxF8F9q0sZC0rQQ437cfA6znQPjF43XQ66Y/hqnLSwFcv/POny0Dz6zPTArASv3e99S+8E2yxJ39oBHwMmxoiLcwfQmAowop1ZiabQncwD7V0yiFTj0CWSumN672YxHGzljudx3bBOgi4xRBtHhDksqRLEzc+AZ0DcOa190zvnOYePtFR6Wym/CRupuqKfw2Qw7hsiJUm5B0kqpjBEZrv37UGcn3Ya7EJOk+eE3RQAAAA==",
+  "id": "michelangelo-entombment",
+  "source": "https://commons.wikimedia.org/wiki/File:Entombment_Michelangelo.jpg"
+ },
+ "michelangelo-manchester": {
+  "w": 1329,
+  "h": 1800,
+  "color": "#9a8a77",
+  "lqip": "data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAABQBgCdASoVABwAPt1kqk+opaOiKAqpEBuJZACpHLGsQUCduiIE0tF/ukqMJ1j0GKt7TGuD2bmfiHL1AADeZDFHmfb3yrWEnfu3AM8YNvuWwzTrMREDolrckd7z6dn/JTS5INW1BfkU+Rf/johgMV1fNsxtdU0WP5IoIhQsA7Fr+0lQh9vdppCtvYSzt2FMKG4d5ha1UimYxzzK5gwSGsvJCY8t+uRL9V0tXZpHAPRh6aKa6FWY3QI4k6mmGcjLLEdRsQC1oiTDVNK2HB/ae/PREm3/FTkXh9tpQq/QsnigvhC8cG3a32HxLDMQTCcrggQprQ4ksLSkxiz53ebpQQJKsU/lOFE+0zxcDjGr3tuxYS6WJccAAA==",
+  "id": "michelangelo-manchester",
+  "source": "https://commons.wikimedia.org/wiki/File:MICHELANGELO_-_Manchester_Madonna_adjusted.JPG"
+ },
+ "bryullov-narcissus": {
+  "w": 800,
+  "h": 598,
+  "color": "#241d21",
+  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABwBQCdASocABUAPt1eqE2opSQiKA1REBuJaACyzYuucLcMpu16hXKE9fAKQz90AkPvBIJAAP71blUCK1ZX5BiMeSomFCrSXb9F0kTwFp93PqNTx5Xf2cFZlzcBrq7srnM0xZ7Fb8/GGxqIx4BJ21znwSaJ8Jgv+rhuxGjVnlYHjXiY4mRv9cLPTPujrPgm+bIEAeRhRayj5SqTsIcQoxc3fTsoUbFyoqc0IGSB4ZAAAA==",
+  "id": "bryullov-narcissus",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%80%D1%8E%D0%BB%D0%BB%D0%BE%D0%B2_%D0%9D%D0%B0%D1%80%D1%86%D0%B8%D1%81%D1%81.jpg"
+ },
+ "bryullov-elenapavlovna": {
+  "w": 1257,
+  "h": 1800,
+  "color": "#684937",
+  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAQBgCdASoUABwAPt1cpkyopSOiMAgBEBuJZgCdMoSEIkgBX+nzCXnVSX8lTOjmFqn/tYIB8MoFAeAA/qhlUjhYywidcX+2XlsnTdaTb29Oz4w/URHAaqFhI3uoPPxAfVTsh9Xgm6g+elRdB9l82d7l3jEkiJHc1xg7UCKOeqV9RxIiq434BN7buGn8+7ae21xMQTbtJEMqQQvTIzebXtnVNW1UrB0c5F6UwC6We6PmpYJcvRtSod8mwQYao3QA",
+  "id": "bryullov-elenapavlovna",
+  "source": "https://commons.wikimedia.org/wiki/File:0498Fc1._Portrait_of_Grand_Duchess_Elena_Pavlovna_with_her_daughter_Maria,_1830_(artist_Bryullov_K.).jpg"
+ },
+ "bryullov-inessa": {
+  "w": 1800,
+  "h": 1297,
+  "color": "#614f47",
+  "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACwBQCdASocABQAPt1cqU6opKOiMBgIARAbiWUAvzgLdf7/NS9Otao6KPmVnNd/C4OYJ1t2b6AA3FLYRhFEuukA1e0Sxojm8en8GhZQLHdTey2Tg+tLzNqvEJJeWGBWcauUIfstmDBVQXZVlDJXlSkNQCNC9QvdQcKRUf4in1HFRtHB5zhe/3kXtilbyM2R9BqlGgzI2G2/K9SQCgORzMcnXCUPnZVhvE2n+BbhF3eS2NLiNsRDp9rTmm0dwRdFgRCBhCxiAAA=",
+  "id": "bryullov-inessa",
+  "source": "https://commons.wikimedia.org/wiki/File:0523Fc._Death_of_Inessa_de_Castro,_1834_(Karl_Bryullov).jpg"
+ },
+ "aivazovsky-sinop": {
+  "w": 1800,
+  "h": 1138,
+  "color": "#a29584",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAwBQCdASocABIAPt1irU8opaSiKAqpEBuJYwCxHsdBqSM31QudZVjYqfPV8N+0vTkkAADLJvO0Sbbr3UGKJGMJg13Qk8HOwk2AAQtBc0HKvNnvpVaQiUVafes27CKkJwPprDOp4+hczM0j5/94r8+Tw84+pf/ExY+ZZTmilKteSNkiCPaAIEjbXnpMdj2BqsBvcxKhMk/uHnHeKVrq53qmQBwIB6yyAAA=",
+  "id": "aivazovsky-sinop",
+  "source": "https://commons.wikimedia.org/wiki/File:Battle-of-sinope.jpg"
+ },
+ "aivazovsky-deluge": {
+  "w": 1800,
+  "h": 1394,
+  "color": "#615c60",
+  "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABQBQCdASocABYAPt1gp04opaOiKA1REBuJZACdM2c6ACTSc4i1Yw1Zo08vq7QQINquuUAA/uhRRRjOgnAty2AASHhWzY9WzR8R4PwVJcvIcYn3ZWtt8yak6DkGJ+sXiGZUDHawUZZkltVDlqXTICS+bdiJk0qW5w+Jq2CTBpxRNSNQqOgNeqBEgQRELrAu0+ZF5tcHWa/QdqcDW10iekGfbo8Fjc8S5KJ5JIh36jn+LH2TCWA2ub3gAAA=",
+  "id": "aivazovsky-deluge",
+  "source": "https://commons.wikimedia.org/wiki/File:Aivazovsky_-_Deluge.jpg"
+ },
+ "aivazovsky-pushkin": {
+  "w": 1800,
+  "h": 1380,
+  "color": "#8a8375",
+  "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADQBACdASocABUAPt1gqEyopaQiMAgBEBuJZACo9CP846BjtVJ88xe5YU/5AFC+kAD8eoT7A/qXWLhGagRR29JgiFRYjf6z83o2YN7Yfvp+WptcW8fa1bWSQsTgKwF97US04dPRwmHjodDJeF41hJR/N6zbmBmVtmPFKX3fjfp/aI7rweAAAA==",
+  "id": "aivazovsky-pushkin",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B2%D0%B0%D0%BD_%D0%9A._%D0%90%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_-_%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD_%D0%BD%D0%B0_%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D1%83_(1886).jpg"
+ },
+ "vermeer-art": {
+  "w": 1515,
+  "h": 1800,
+  "color": "#4e4334",
+  "lqip": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAADQBQCdASoYABwAPt1mp1AopaMiqAqpEBuJZQC2zrbLR3MuZKIeq/YGffXGFM+ykkmnBDmeF4nUAP7uoYkVAuNeCH2DjdoZbbyb7LmMbypCYUH3Yh61wX6NBIzasuE4FiBdBvkzLDAKc8uF4LVaEgP5HfpyhZWdUP8r1WGGm/3KduPw11rMr3tv12TZcz59+stmfZhw2jclAiAwfF156RY9LO+aEQgUgBzVQ3VZB/nlFLWoF+YZH1eANHAeC7aLYXk2tGWekzgePbdyNwKK1zL/hzP0AwEAAAA=",
+  "id": "vermeer-art",
+  "source": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg"
  }
 }

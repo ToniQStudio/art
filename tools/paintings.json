@@ -7763,5 +7763,161 @@
       0.5,
       0.35
     ]
+  },
+  {
+    "id": "leonardo-ginevra",
+    "artist": "leonardo",
+    "title": "Портрет Джиневры де Бенчи",
+    "year": "около 1474–1478",
+    "wiki_en": "Ginevra de' Benci",
+    "query": "Leonardo Ginevra de' Benci",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "leonardo-belle-ferronniere",
+    "artist": "leonardo",
+    "title": "Прекрасная Ферроньера",
+    "year": "около 1495–1499",
+    "wiki_en": "La Belle Ferronnière",
+    "query": "Leonardo La Belle Ferronniere",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "leonardo-carnation",
+    "artist": "leonardo",
+    "title": "Мадонна с гвоздикой",
+    "year": "около 1478–1480",
+    "wiki_en": "Madonna of the Carnation",
+    "query": "Leonardo Madonna of the Carnation",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "michelangelo-peter",
+    "artist": "michelangelo",
+    "title": "Распятие святого Петра",
+    "year": "1546–1550",
+    "wiki_en": "The Crucifixion of Saint Peter (Michelangelo)",
+    "query": "Michelangelo Crucifixion of Saint Peter",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "michelangelo-entombment",
+    "artist": "michelangelo",
+    "title": "Положение во гроб",
+    "year": "около 1500–1501",
+    "wiki_en": "The Entombment (Michelangelo)",
+    "query": "Michelangelo Entombment",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "michelangelo-manchester",
+    "artist": "michelangelo",
+    "title": "Манчестерская Мадонна",
+    "year": "около 1497",
+    "wiki_en": "Manchester Madonna",
+    "query": "Michelangelo Manchester Madonna",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bryullov-narcissus",
+    "artist": "bryullov",
+    "title": "Нарцисс, смотрящий в воду",
+    "year": "1819",
+    "wiki_en": "Narcissus (Bryullov)",
+    "query": "Bryullov Narcissus",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bryullov-elenapavlovna",
+    "artist": "bryullov",
+    "title": "Портрет великой княгини Елены Павловны с дочерью Марией",
+    "year": "1830",
+    "wiki_en": "Portrait of Grand Duchess Elena Pavlovna with her daughter Maria",
+    "query": "Bryullov Elena Pavlovna daughter Maria",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "id": "bryullov-inessa",
+    "artist": "bryullov",
+    "title": "Смерть Инессы де Кастро",
+    "year": "1834",
+    "wiki_en": "Death of Inessa de Castro",
+    "query": "Bryullov Death of Inessa de Castro",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "aivazovsky-sinop",
+    "artist": "aivazovsky",
+    "title": "Синопский бой",
+    "year": "1853",
+    "wiki_en": "Battle of Sinop (Aivazovsky)",
+    "query": "Aivazovsky Battle of Sinop",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "aivazovsky-deluge",
+    "artist": "aivazovsky",
+    "title": "Всемирный потоп",
+    "year": "1864",
+    "wiki_en": "The Deluge (Aivazovsky)",
+    "query": "Aivazovsky Deluge",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "aivazovsky-pushkin",
+    "artist": "aivazovsky",
+    "title": "Пушкин на берегу Чёрного моря",
+    "year": "1886",
+    "wiki_en": "Pushkin on the Black Sea Coast",
+    "query": "Aivazovsky Pushkin Black Sea",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vermeer-art",
+    "artist": "vermeer",
+    "title": "Искусство живописи",
+    "year": "1666–1668",
+    "wiki_en": "The Art of Painting",
+    "query": "Vermeer The Art of Painting",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]
