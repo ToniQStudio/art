@@ -166,6 +166,18 @@ def main() -> None:
         about = (p.get("about") or "").strip()
         if about.startswith(artist.get("name", "") + "."):
             about = about[len(artist.get("name", "")) + 1:].strip()
+        if about.startswith("Государственная Третьяковская галерея."):
+            about = "Картина хранится в Государственной Третьяковской галерее." + about[len("Государственная Третьяковская галерея."):]
+        if about.startswith("Государственный Эрмитаж."):
+            about = "Картина хранится в Государственном Эрмитаже." + about[len("Государственный Эрмитаж."):]
+        if about.startswith((
+            "официальное изображение музея",
+            "отождествление по названию",
+            "максимальное доступное разрешение",
+            "изображение недоступно",
+            "Репродукция высокого разрешения",
+        )):
+            about = ""
         # Remove the generated metadata opening: «Title» — работа Author, датируемая Year.
         about = re.sub(r'^«[^»]+»\s*—\s*работа\s+.*?\.\s*', '', about)
         sentences = re.split(r'(?<=[.!?])\s+', about)
@@ -203,6 +215,8 @@ def main() -> None:
                     continue
                 if any(word in lower for word in ("написал", "написала", "родился", "родилась", "датируется", "году", "веке")):
                     continue
+                if re.match(r"^(он|она|оно|они|его|её|ее|их|этот|эта|это|эти|там|тогда|так|ведь|при этом|в его|в её|в ее|в их|в этом|в этой|в этих|у него|у неё|у нее|у них)\b", lower):
+                    continue
                 if 70 <= len(sentence) <= 240:
                     guide_insight = sentence.strip()
                     break
@@ -214,7 +228,13 @@ def main() -> None:
         age = age_fact_clean(artist, p)
         if age:
             parts.append(age)
-        return " ".join(part for part in parts if part).strip()
+        cleaned_parts = []
+        for part in parts:
+            part = (part or "").strip()
+            if part and not re.search(r"[.!?…]$", part):
+                part += "."
+            cleaned_parts.append(part)
+        return " ".join(part for part in cleaned_parts if part).strip()
 
     out_paintings = []
     for p in paintings:
