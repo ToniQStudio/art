@@ -562,7 +562,7 @@
   }
 
   function showCheckSoundNotice() {
-    showWatchNotice('Проверьте что звук на устройстве включен. Сейчас начнется воспроизведение.');
+    showWatchNotice('Проверьте, что звук на устройстве включён');
   }
 
   function handleWatchAudioError() {
