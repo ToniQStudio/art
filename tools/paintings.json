@@ -1062,15 +1062,15 @@
     ]
   },
   {
-    "id": "durer-self",
-    "artist": "durer",
-    "title": "Автопортрет",
-    "year": "1500",
-    "wiki_en": "Self-Portrait (Dürer, Munich)",
-    "query": "Durer Self-Portrait 1500",
+    "id": "david-recamier",
+    "artist": "david",
+    "title": "Портрет мадам Рекамье",
+    "year": "1800",
+    "wiki_en": "Portrait of Madame Récamier",
+    "query": "David Portrait of Madame Recamier",
     "focus": [
-      0.5,
-      0.3
+      0.45,
+      0.5
     ]
   },
   {
@@ -1457,12 +1457,12 @@
     ]
   },
   {
-    "id": "poussin-germanicus",
+    "id": "poussin-sabines-louvre",
     "artist": "poussin",
-    "title": "Смерть Германика",
-    "year": "1627",
-    "wiki_en": "The Death of Germanicus",
-    "query": "Poussin Death of Germanicus",
+    "title": "Похищение сабинянок",
+    "year": "1637–1638",
+    "wiki_en": "The Abduction of the Sabine Women",
+    "query": "Poussin Abduction of the Sabine Women Louvre",
     "focus": [
       0.5,
       0.5
@@ -4309,10 +4309,10 @@
     "id": "titian-entombment",
     "artist": "titian",
     "title": "Положение во гроб",
-    "year": "1559",
+    "year": "около 1520",
     "focus": [
       0.5,
-      0.5
+      0.55
     ]
   },
   {

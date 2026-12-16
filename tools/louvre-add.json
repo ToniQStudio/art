@@ -83,8 +83,9 @@
     {"id": "watteau-gilles", "artist": "watteau", "title": "Жиль (Пьеро)", "year": "1718–1719", "focus": [0.5, 0.4]},
     {"id": "fragonard-bolt", "artist": "fragonard", "title": "Задвижка", "year": "1777", "focus": [0.5, 0.5]},
     {"id": "titian-pastoral", "artist": "titian", "title": "Сельский концерт", "year": "1508–1510", "focus": [0.5, 0.5]},
-    {"id": "titian-entombment", "artist": "titian", "title": "Положение во гроб", "year": "1559", "focus": [0.5, 0.5]},
-    {"id": "poussin-germanicus", "artist": "poussin", "title": "Смерть Германика", "year": "1627", "focus": [0.5, 0.5]},
+    {"id": "titian-entombment", "artist": "titian", "title": "Положение во гроб", "year": "около 1520", "focus": [0.5, 0.55]},
+    {"id": "poussin-sabines-louvre", "artist": "poussin", "title": "Похищение сабинянок", "year": "1637–1638", "focus": [0.5, 0.5]},
+    {"id": "david-recamier", "artist": "david", "title": "Портрет мадам Рекамье", "year": "1800", "focus": [0.45, 0.5]},
     {"id": "poussin-arcadia", "artist": "poussin", "title": "Аркадские пастухи", "year": "1638–1640", "focus": [0.5, 0.5]}
   ],
   "louvre_works": [
@@ -111,11 +112,11 @@
     "watteau-cythera",
     "watteau-gilles",
     "fragonard-bolt",
-    "durer-self",
+    "david-recamier",
     "bosch-ship",
     "titian-pastoral",
     "titian-entombment",
-    "poussin-germanicus",
+    "poussin-sabines-louvre",
     "poussin-arcadia",
     "ingres-turkish-bath"
   ]

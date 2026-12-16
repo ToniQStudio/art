@@ -772,14 +772,6 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_Melencolia_I_-_Google_Art_Project_%28_AGDdr3EHmNGyA%29.jpg?width=1800",
   "w": 1108
  },
- "durer-self": {
-  "color": "#2d1f12",
-  "h": 1400,
-  "id": "durer-self",
-  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBACdASoUABwAPtVWokyoJKMiMAwBABqJZQC/7CIAWKZ9FAcmCTkwZzgAAP70I4w6cOocKrCIXUiMMO7PfUsp995iS2h3ElprXPUuBO3AQVS0auNBMcn75yU8XFSbqShYv+ClYjOh/DWgruOOudCqUGcNL8AA",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%BCrer_Alte_Pinakothek.jpg?width=1800",
-  "w": 993
- },
  "friedrich-monk": {
   "color": "#77837d",
   "h": 891,
@@ -1945,13 +1937,6 @@
   "w": 1400,
   "h": 998,
   "color": "#5e523c",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "poussin-germanicus": {
-  "w": 1400,
-  "h": 1042,
-  "color": "#3b2715",
   "source": "Wikimedia Commons",
   "lqip": ""
  },
@@ -3323,11 +3308,12 @@
   "lqip": ""
  },
  "titian-entombment": {
-  "w": 1400,
-  "h": 866,
-  "color": "#514941",
-  "source": "Wikimedia Commons",
-  "lqip": ""
+  "w": 1800,
+  "h": 1113,
+  "color": "#4c453f",
+  "source": "https://commons.wikimedia.org/wiki/File:Tiziano,_trasporto_di_cristo,_1520_ca._01.JPG",
+  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAwBQCdASocABEAPt1irU8opaSiKAqpEBuJZQC1Gt8BbsH+3NNLElD2l4e7NFaozzJEAAD+41IqAciBm4mH9AE2tMR7QjaqS68avYTxbS6Oc7nPg71GYaWPb6DiYZpfoPXSxWRTlzZezh0Jrj/a7FsqbwehI4P4EhVXDv5cnK7H2CQil4I1PUzlsioTHhbX3E1agp0QXvqU9f5x5iCWHXLDb0X6MbIubAA=",
+  "id": "titian-entombment"
  },
  "goya-second-may": {
   "w": 1400,
@@ -5445,5 +5431,21 @@
   "color": "#403725",
   "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBQCdASocABYAPt1eqU6opKQiMBgIARAbiWMArAAQ59Xr56K84SbL8h5c5xfTcOysoUULQ20AAP7yolxx7Drr/kHjf5OCtzfCLlY17lZ7O2FdjgGgxts9I+gEgnFH+wsS3ePw2BJqbChK+ynhsqXKqtyoLkDwQsrA5KgJ9ateJQUHeRo52WCMkvFk4Vx9PBLXodi6ndCivOVsnHfVVRrL8ykxlqZcTYWyaaulK6cPt1/25gQXs+qNklQAAA==",
   "source": "Wikimedia Commons"
+ },
+ "david-recamier": {
+  "w": 1800,
+  "h": 1163,
+  "color": "#6a5547",
+  "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAADQBQCdASocABIAPt1kqU+opaOiKAqpEBuJQBOkHdQXgW/n/7L30kSm2kVxjrG/x47azuOUOMsAAP7NgVKidN0eFa/BUV+aguYtQZCepxsNzQ/MiYb98f5elcxOvYuib99RhZcn+tqyBQDQdLI7pIBn3ORAxkqRSU64Vfvvpi8JK8NP/AI3GMWPfgsNpBdhobLPfm5CRfXC2KagUIXHO5E7n+1DVVP7EsnyvCkuDVEQJB60iceNTGA1pHLr6SgiJyVzym+7UA2Jxt+5PAAAAA==",
+  "id": "david-recamier",
+  "source": "https://commons.wikimedia.org/wiki/File:Madame_R%C3%A9camier_-_Jacques-Louis_David.jpg"
+ },
+ "poussin-sabines-louvre": {
+  "w": 1800,
+  "h": 1362,
+  "color": "#82725a",
+  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAABwBQCdASocABUAPt1grE8opSSiKAqpEBuJYgCxDOZBO8AdF/venTO2mziCzUKvQmNaVN8AAP28S1agyDZUyqowBD3Mp0xLufpmGsB2iWa95o3HwG7A373ZqH+kNMCeuLVkmn/LozLhIzh5u1BS07EsvtAaWP8GQEslCXgyk82yv0wJN+C1Qc+cnUyazB4xSmLch0KQ9Fl9p1ebPve9dHnl22WsKOfaFUe8fAL9w4zNxhQtsWa/FuzRz41mqpXF0TLs4x+WUcRuAUgAAAA=",
+  "id": "poussin-sabines-louvre",
+  "source": "https://commons.wikimedia.org/wiki/File:L%27Enl%C3%A8vement_des_Sabines_%E2%80%93_Nicolas_Poussin_%E2%80%93_Mus%C3%A9e_du_Louvre%2C_INV_7290_%E2%80%93_Q3110586.jpg"
  }
 }
