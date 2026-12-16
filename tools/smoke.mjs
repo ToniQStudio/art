@@ -217,6 +217,7 @@ const watchBox = await evaluate(`(() => {
 await send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: watchBox.x, y: watchBox.y });
 await sleep(250);
 report.watchMagnifier = await evaluate(`document.querySelector('.art-magnifier')?.classList.contains('is-visible')`);
+report.magnifierCursor = await evaluate(`getComputedStyle(document.getElementById('watchImg')).cursor`);
 await shot('10-watch-hud');
 await evaluate(`document.getElementById('watchClose').click()`);
 await sleep(400);

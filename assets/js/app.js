@@ -613,6 +613,7 @@
   }
 
   function hideMagnifier() {
+    if (magnifierTarget) magnifierTarget.classList.remove('is-magnifier-active');
     magnifierTarget = null;
     magnifier.classList.remove('is-visible');
   }
@@ -638,6 +639,7 @@
     magnifier.style.backgroundSize = `${rect.width * MAGNIFIER_ZOOM}px ${rect.height * MAGNIFIER_ZOOM}px`;
     magnifier.style.backgroundPosition = `${size / 2 - x * MAGNIFIER_ZOOM}px ${size / 2 - y * MAGNIFIER_ZOOM}px`;
     magnifier.style.transform = `translate(${event.clientX - size / 2}px, ${event.clientY - size / 2}px)`;
+    img.classList.add('is-magnifier-active');
     magnifier.classList.add('is-visible');
   }
 
