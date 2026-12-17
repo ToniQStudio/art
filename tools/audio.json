@@ -1,19 +1,71 @@
 {
+ "bosch-ship": {
+  "bytes": 1330364,
+  "dur": 115.25
+ },
  "bryullov-horsewoman": {
   "bytes": 1348156,
   "dur": 117.17
+ },
+ "caravaggio-death-virgin": {
+  "bytes": 1270861,
+  "dur": 109.99
+ },
+ "caravaggio-fortune": {
+  "bytes": 1385319,
+  "dur": 119.71
  },
  "chagall-above-city": {
   "bytes": 1548761,
   "dur": 134.26
  },
+ "david-coronation": {
+  "bytes": 1257424,
+  "dur": 108.02
+ },
+ "david-horatii": {
+  "bytes": 1388017,
+  "dur": 120.24
+ },
+ "david-recamier": {
+  "bytes": 1405385,
+  "dur": 121.49
+ },
+ "delacroix-chios": {
+  "bytes": 1253618,
+  "dur": 108.34
+ },
+ "delacroix-liberty": {
+  "bytes": 1389607,
+  "dur": 120.07
+ },
+ "delacroix-sardanapalus": {
+  "bytes": 1430553,
+  "dur": 123.34
+ },
  "fedotov-matchmaking": {
   "bytes": 1552202,
   "dur": 134.88
  },
+ "fragonard-bolt": {
+  "bytes": 1337024,
+  "dur": 115.7
+ },
+ "gericault-raft": {
+  "bytes": 1318416,
+  "dur": 113.69
+ },
  "grigoriev-goalkeeper": {
   "bytes": 1544411,
   "dur": 134.66
+ },
+ "ingres-odalisque": {
+  "bytes": 1280433,
+  "dur": 110.02
+ },
+ "ingres-turkish-bath": {
+  "bytes": 1410720,
+  "dur": 122.02
  },
  "ivanov-christ": {
   "bytes": 1663936,
@@ -38,6 +90,26 @@
  "kramskoi-unknown": {
   "bytes": 1511681,
   "dur": 131.3
+ },
+ "latour-cheat": {
+  "bytes": 1377989,
+  "dur": 119.45
+ },
+ "leonardo-anne": {
+  "bytes": 1409865,
+  "dur": 121.68
+ },
+ "leonardo-john": {
+  "bytes": 1378910,
+  "dur": 119.93
+ },
+ "leonardo-mona": {
+  "bytes": 1503884,
+  "dur": 129.74
+ },
+ "leonardo-rocks": {
+  "bytes": 1323427,
+  "dur": 114.41
  },
  "levitan-autumn": {
   "bytes": 1697734,
@@ -83,9 +155,29 @@
   "bytes": 1382509,
   "dur": 120.31
  },
+ "poussin-arcadia": {
+  "bytes": 1384610,
+  "dur": 119.59
+ },
+ "poussin-sabines-louvre": {
+  "bytes": 1415243,
+  "dur": 122.57
+ },
  "pukirev-unequal": {
   "bytes": 1575798,
   "dur": 136.92
+ },
+ "raphael-castiglione": {
+  "bytes": 1396568,
+  "dur": 121.03
+ },
+ "raphael-gardener": {
+  "bytes": 1294562,
+  "dur": 112.15
+ },
+ "rembrandt-bathsheba": {
+  "bytes": 1322939,
+  "dur": 114.48
  },
  "repin-expect": {
   "bytes": 1573998,
@@ -135,6 +227,14 @@
   "bytes": 1507802,
   "dur": 130.87
  },
+ "titian-entombment": {
+  "bytes": 1329959,
+  "dur": 114.29
+ },
+ "titian-pastoral": {
+  "bytes": 1387055,
+  "dur": 120.02
+ },
  "tropinin-lacemaker": {
   "bytes": 1645688,
   "dur": 143.18
@@ -155,6 +255,18 @@
   "bytes": 1564652,
   "dur": 135.62
  },
+ "vermeer-astronomer": {
+  "bytes": 1395283,
+  "dur": 120.96
+ },
+ "vermeer-lacemaker": {
+  "bytes": 1338073,
+  "dur": 115.54
+ },
+ "veronese-cana": {
+  "bytes": 1320158,
+  "dur": 113.66
+ },
  "vrubel-demon": {
   "bytes": 1503825,
   "dur": 130.44
@@ -162,6 +274,14 @@
  "vrubel-swan": {
   "bytes": 1436600,
   "dur": 125.95
+ },
+ "watteau-cythera": {
+  "bytes": 1374269,
+  "dur": 118.44
+ },
+ "watteau-gilles": {
+  "bytes": 1309161,
+  "dur": 113.52
  },
  "yaroshenko-everywhere": {
   "bytes": 1633087,

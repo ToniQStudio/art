@@ -81,23 +81,34 @@ def synth_mp3(pid: str, voice_code: str) -> Path:
             os.pathsep + env["PYTHONPATH"] if env.get("PYTHONPATH") else ""
         )
     last = None
-    for attempt in range(1, 4):
-        proc = subprocess.run(
-            [
-                sys.executable, "-m", "edge_tts",
-                "-f", str(text_path),
-                "-v", VOICES[voice_code],
-                "--rate=-8%", "--pitch=-8Hz", "--volume=+0%",
-                "--write-media", str(mp3), "--no-progress",
-            ],
-            env=env, capture_output=True, text=True,
-        )
+    for attempt in range(1, 6):
+        try:
+            proc = subprocess.run(
+                [
+                    sys.executable, "-m", "edge_tts",
+                    "-f", str(text_path),
+                    "-v", VOICES[voice_code],
+                    "--rate=-8%", "--pitch=-8Hz", "--volume=+0%",
+                    "--write-media", str(mp3), "--no-progress",
+                ],
+                env=env, capture_output=True, text=True, timeout=240,
+            )
+        except subprocess.TimeoutExpired as exc:
+            last = exc
+            print(f"  retry {attempt}/5 for {pid}: timeout", flush=True)
+            time.sleep(5)
+            continue
         if proc.returncode == 0 and mp3.exists() and mp3.stat().st_size > 1000:
             return mp3
         last = proc
-        print(f"  retry {attempt}/3 for {pid}: {proc.stderr[-300:]}", flush=True)
-        time.sleep(3)
-    raise SystemExit(f"Edge TTS failed for {pid}: {last.stderr[-600:] if last else ''}")
+        print(f"  retry {attempt}/5 for {pid}: {proc.stderr[-300:]}", flush=True)
+        time.sleep(5)
+    detail = ""
+    if isinstance(last, subprocess.CompletedProcess):
+        detail = last.stderr[-600:]
+    elif last is not None:
+        detail = str(last)
+    raise SystemExit(f"Edge TTS failed for {pid}: {detail}")
 
 
 def convert(mp3: Path, m4a: Path) -> None:
