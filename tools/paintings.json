@@ -8616,5 +8616,89 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "magritte-blank-signature",
+    "artist": "magritte",
+    "title": "Пустая подпись",
+    "year": "1965",
+    "wiki_en": "",
+    "query": "Пустая подпись",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-bowler-hat",
+    "artist": "magritte",
+    "title": "Человек в котелке",
+    "year": "1964",
+    "wiki_en": "",
+    "query": "Человек в котелке",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-baucis",
+    "artist": "magritte",
+    "title": "Пейзаж Бавкиды",
+    "year": "1966",
+    "wiki_en": "",
+    "query": "Пейзаж Бавкиды",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-art-living",
+    "artist": "magritte",
+    "title": "Искусство жить",
+    "year": "1967",
+    "wiki_en": "",
+    "query": "Искусство жить",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-bouquet",
+    "artist": "magritte",
+    "title": "Готовый букет",
+    "year": "1957",
+    "wiki_en": "",
+    "query": "Готовый букет",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-beau-monde",
+    "artist": "magritte",
+    "title": "Прекрасный мир",
+    "year": "1962",
+    "wiki_en": "",
+    "query": "Прекрасный мир",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "magritte-elementary-cosmogony",
+    "artist": "magritte",
+    "title": "Элементарная космогония",
+    "year": "1949",
+    "wiki_en": "",
+    "query": "Элементарная космогония",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]
