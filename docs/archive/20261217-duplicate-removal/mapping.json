@@ -48,5 +48,24 @@
     "poussin-sabine": "оставлена луврская версия 1637–1638 с аудиогидом",
     "michelangelo-last-judgment": "оставлена музейная версия из Ватикана",
     "kandinsky-comp8": "оставлена музейная версия из Гуггенхайма"
-  }
+  },
+  "restored_to_artist_sections": [
+    "titian-danae",
+    "uccello-sanromano-ng",
+    "vangogh-wheatcypress",
+    "monet-poppies-hermitage",
+    "malevich-black-1923",
+    "degas-dance",
+    "cezanne-cardplayers-met",
+    "degas-blue-orsay",
+    "poussin-sabine"
+  ],
+  "permanently_removed": [
+    "botticelli-mars",
+    "kandinsky-comp8",
+    "michelangelo-adam",
+    "michelangelo-last-judgment",
+    "raphael-athens"
+  ],
+  "note": "Восстановленные версии остались в разделах авторов; в музейных разделах каждая работа представлена одной версией."
 }

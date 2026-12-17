@@ -8620,5 +8620,99 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "titian-danae",
+    "artist": "titian",
+    "title": "Даная",
+    "year": "1553",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "uccello-sanromano-ng",
+    "artist": "uccello",
+    "title": "Битва при Сан-Романо",
+    "year": "1438–1440",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vangogh-wheatcypress",
+    "artist": "van-gogh",
+    "title": "Пшеничное поле с кипарисами",
+    "year": "1889",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "monet-poppies-hermitage",
+    "artist": "monet",
+    "title": "Поле маков",
+    "year": "около 1890",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "malevich-black-1923",
+    "artist": "malevich",
+    "title": "Чёрный квадрат",
+    "year": "1923",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "degas-dance",
+    "artist": "degas",
+    "title": "Урок танцев",
+    "year": "1873–1876",
+    "wiki_en": "The Dance Class (Degas, Paris)",
+    "query": "Degas The Dance Class",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "cezanne-cardplayers-met",
+    "artist": "cezanne",
+    "title": "Игроки в карты",
+    "year": "1890–1892",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "degas-blue-orsay",
+    "artist": "degas",
+    "title": "Голубые танцовщицы",
+    "year": "около 1893–1896",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "poussin-sabine",
+    "artist": "poussin",
+    "title": "Похищение сабинянок",
+    "year": "1634–1635",
+    "wiki_en": "The Rape of the Sabine Women (Poussin)",
+    "query": "Poussin Rape of the Sabine Women",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]
