@@ -76,7 +76,6 @@
       "durer-adam-eve",
       "titian-charles-v",
       "titian-venus-adonis",
-      "titian-danae",
       "tintoretto-washing",
       "rembrandt-artemisia",
       "caravaggio-david-goliath",
@@ -195,7 +194,6 @@
       "wilton-diptych",
       "piero-baptism",
       "rembrandt-self34",
-      "uccello-sanromano-ng",
       "wright-airpump",
       "delaroche-jane",
       "turner-rain",
@@ -291,7 +289,6 @@
       "vangogh-bush",
       "vangogh-huts",
       "monet-lady-garden",
-      "monet-poppies-hermitage",
       "kandinsky-comp6",
       "poussin-polyphemus"
     ],
@@ -381,7 +378,6 @@
       "monet-lilies-blue",
       "monet-magpie",
       "degas-absinthe",
-      "degas-dance",
       "millet-gleaners",
       "millet-angelus",
       "gauguin-tahitian-beach",
@@ -389,8 +385,7 @@
       "cezanne-cardplayers",
       "cezanne-apples-oranges",
       "seurat-circus",
-      "whistler-mother",
-      "degas-blue-orsay"
+      "whistler-mother"
     ],
     "panorama": "assets/img/museums/panoramas/orsay.webp"
   },
@@ -400,7 +395,7 @@
     "city": "Нью-Йорк",
     "country": "США",
     "founded": "1959",
-    "cover": "kandinsky-comp8",
+    "cover": "gugg-01-composition-8",
     "description": "Спираль Фрэнка Ллойда Райта и коллекция абстракции. Кандинский, Мондриан и современное искусство в пространстве, которое само стало экспонатом. Музей на Пятой авеню открылся в 1959 году, и его спиральный пандус изменил представление о том, как смотреть картины. Коллекция выросла из собрания Соломона Гуггенхайма и охватывает европейский авангард и американское искусство XX века.",
     "photo": "assets/img/museums/guggenheim.webp",
     "works": [
@@ -449,7 +444,6 @@
     "works": [
       "leutze-washington",
       "vangogh-strawhat",
-      "vangogh-wheatcypress",
       "vangogh-irises",
       "sargent-madamex",
       "bruegel-harvesters",
@@ -469,7 +463,6 @@
       "caravaggio-musicians",
       "caravaggio-peter",
       "duccio-madonna",
-      "cezanne-cardplayers-met",
       "cezanne-saintevictoire",
       "cezanne-apples-primroses",
       "gauguin-iaorana",
@@ -515,8 +508,7 @@
       "kustodiev-maslenitsa",
       "surikov-razin",
       "levitsky-smolyanki",
-      "angel-golden-hair",
-      "malevich-black-1923"
+      "angel-golden-hair"
     ],
     "panorama": "assets/img/museums/panoramas/russian-museum.webp"
   },
@@ -569,7 +561,7 @@
     "city": "Ватикан",
     "country": "Ватикан",
     "founded": "1506",
-    "cover": "michelangelo-last-judgment",
+    "cover": "vatican-02-last-judgment",
     "photo": "assets/img/museums/vatican.webp",
     "description": "Папские коллекции, Рафаэлевы станцы и Сикстинская капелла. Один из старейших и самых посещаемых музейных комплексов мира. Начало собранию положил папа Юлий II в 1506 году, когда приобрёл статую «Лаокоон». Сегодня маршрут по музеям ведёт через античную скульптуру, картинные галереи и залы Рафаэля к Сикстинской капелле с фресками Микеланджело.",
     "works": [

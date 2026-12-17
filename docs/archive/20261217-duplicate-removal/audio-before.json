@@ -1,0 +1,410 @@
+{
+ "bosch-ship": {
+  "bytes": 1330364,
+  "dur": 115.25
+ },
+ "bryullov-horsewoman": {
+  "bytes": 1348156,
+  "dur": 117.17
+ },
+ "caravaggio-death-virgin": {
+  "bytes": 1270861,
+  "dur": 109.99
+ },
+ "caravaggio-fortune": {
+  "bytes": 1385319,
+  "dur": 119.71
+ },
+ "caravaggio-lute": {
+  "bytes": 1468956,
+  "dur": 127.51
+ },
+ "chagall-above-city": {
+  "bytes": 1548761,
+  "dur": 134.26
+ },
+ "david-coronation": {
+  "bytes": 1257424,
+  "dur": 108.02
+ },
+ "david-horatii": {
+  "bytes": 1388017,
+  "dur": 120.24
+ },
+ "david-recamier": {
+  "bytes": 1405385,
+  "dur": 121.49
+ },
+ "delacroix-chios": {
+  "bytes": 1253618,
+  "dur": 108.34
+ },
+ "delacroix-liberty": {
+  "bytes": 1389607,
+  "dur": 120.07
+ },
+ "delacroix-sardanapalus": {
+  "bytes": 1430553,
+  "dur": 123.34
+ },
+ "elgreco-apostles": {
+  "bytes": 1548963,
+  "dur": 134.24
+ },
+ "fedotov-matchmaking": {
+  "bytes": 1552202,
+  "dur": 134.88
+ },
+ "fragonard-bolt": {
+  "bytes": 1337024,
+  "dur": 115.7
+ },
+ "gainsborough-blue": {
+  "bytes": 1523042,
+  "dur": 132.2
+ },
+ "gericault-raft": {
+  "bytes": 1318416,
+  "dur": 113.69
+ },
+ "giorgione-judith": {
+  "bytes": 1513274,
+  "dur": 132.03
+ },
+ "grigoriev-goalkeeper": {
+  "bytes": 1544411,
+  "dur": 134.66
+ },
+ "ingres-odalisque": {
+  "bytes": 1280433,
+  "dur": 110.02
+ },
+ "ingres-turkish-bath": {
+  "bytes": 1410720,
+  "dur": 122.02
+ },
+ "ivanov-christ": {
+  "bytes": 1663936,
+  "dur": 144.17
+ },
+ "kandinsky-comp6": {
+  "bytes": 1686045,
+  "dur": 146.66
+ },
+ "kiprensky-pushkin": {
+  "bytes": 1348424,
+  "dur": 116.86
+ },
+ "korin-gorky": {
+  "bytes": 1563109,
+  "dur": 136.13
+ },
+ "korin-zhukov": {
+  "bytes": 1613610,
+  "dur": 140.02
+ },
+ "kramskoi-christ": {
+  "bytes": 1454744,
+  "dur": 126.05
+ },
+ "kramskoi-unknown": {
+  "bytes": 1511681,
+  "dur": 131.3
+ },
+ "latour-cheat": {
+  "bytes": 1377989,
+  "dur": 119.45
+ },
+ "leonardo-anne": {
+  "bytes": 1409865,
+  "dur": 121.68
+ },
+ "leonardo-benois": {
+  "bytes": 1499716,
+  "dur": 130.46
+ },
+ "leonardo-john": {
+  "bytes": 1378910,
+  "dur": 119.93
+ },
+ "leonardo-litta": {
+  "bytes": 1516733,
+  "dur": 132.77
+ },
+ "leonardo-mona": {
+  "bytes": 1503884,
+  "dur": 129.74
+ },
+ "leonardo-rocks": {
+  "bytes": 1323427,
+  "dur": 114.41
+ },
+ "levitan-autumn": {
+  "bytes": 1697734,
+  "dur": 147.94
+ },
+ "levitan-peace": {
+  "bytes": 1763143,
+  "dur": 152.62
+ },
+ "levitan-vladimirka": {
+  "bytes": 1598778,
+  "dur": 139.92
+ },
+ "malevich-black": {
+  "bytes": 1760302,
+  "dur": 153.02
+ },
+ "matisse-dance": {
+  "bytes": 1610050,
+  "dur": 140.89
+ },
+ "matisse-music": {
+  "bytes": 1580395,
+  "dur": 138.15
+ },
+ "matisse-redroom": {
+  "bytes": 1475353,
+  "dur": 129.24
+ },
+ "moller-gogol": {
+  "bytes": 1542781,
+  "dur": 133.94
+ },
+ "monet-lady-garden": {
+  "bytes": 1574454,
+  "dur": 137.06
+ },
+ "monet-poppies-hermitage": {
+  "bytes": 1590940,
+  "dur": 138.89
+ },
+ "neprintsev-rest": {
+  "bytes": 1558846,
+  "dur": 135.74
+ },
+ "petrov-red": {
+  "bytes": 1424019,
+  "dur": 123.94
+ },
+ "pimenov-newmoscow": {
+  "bytes": 1580481,
+  "dur": 137.57
+ },
+ "plastov-haymaking": {
+  "bytes": 1634834,
+  "dur": 142.32
+ },
+ "plastov-spring": {
+  "bytes": 1501431,
+  "dur": 130.92
+ },
+ "polenov-moscow": {
+  "bytes": 1382509,
+  "dur": 120.31
+ },
+ "poussin-arcadia": {
+  "bytes": 1384610,
+  "dur": 119.59
+ },
+ "poussin-polyphemus": {
+  "bytes": 1512343,
+  "dur": 130.89
+ },
+ "poussin-sabines-louvre": {
+  "bytes": 1415243,
+  "dur": 122.57
+ },
+ "pukirev-unequal": {
+  "bytes": 1575798,
+  "dur": 136.92
+ },
+ "raphael-castiglione": {
+  "bytes": 1396568,
+  "dur": 121.03
+ },
+ "raphael-conestabile": {
+  "bytes": 1514179,
+  "dur": 131.85
+ },
+ "raphael-gardener": {
+  "bytes": 1294562,
+  "dur": 112.15
+ },
+ "raphael-holy-family": {
+  "bytes": 1537941,
+  "dur": 133.61
+ },
+ "rembrandt-bathsheba": {
+  "bytes": 1322939,
+  "dur": 114.48
+ },
+ "rembrandt-danae": {
+  "bytes": 1427373,
+  "dur": 124.2
+ },
+ "rembrandt-descent": {
+  "bytes": 1506363,
+  "dur": 130.93
+ },
+ "rembrandt-flora": {
+  "bytes": 1485927,
+  "dur": 130.32
+ },
+ "rembrandt-oldman-red": {
+  "bytes": 1556585,
+  "dur": 136.26
+ },
+ "rembrandt-prodigal": {
+  "bytes": 1396791,
+  "dur": 122.26
+ },
+ "repin-expect": {
+  "bytes": 1573998,
+  "dur": 137.09
+ },
+ "repin-fresh-wind": {
+  "bytes": 1620335,
+  "dur": 140.64
+ },
+ "repin-ivan": {
+  "bytes": 1659590,
+  "dur": 143.45
+ },
+ "reshetnikov-deuce": {
+  "bytes": 1548235,
+  "dur": 135.5
+ },
+ "reshetnikov-peace": {
+  "bytes": 1574509,
+  "dur": 136.82
+ },
+ "rubens-bacchus": {
+  "bytes": 1539301,
+  "dur": 133.94
+ },
+ "rubens-perseus": {
+  "bytes": 1563441,
+  "dur": 136.63
+ },
+ "rubens-union": {
+  "bytes": 1500693,
+  "dur": 131.0
+ },
+ "savrasov-rooks": {
+  "bytes": 1662212,
+  "dur": 144.34
+ },
+ "serov-peaches": {
+  "bytes": 1725542,
+  "dur": 149.86
+ },
+ "shevandronova-street": {
+  "bytes": 1609068,
+  "dur": 139.85
+ },
+ "shishkin-morning": {
+  "bytes": 1657333,
+  "dur": 144.5
+ },
+ "shishkin-rye": {
+  "bytes": 1645414,
+  "dur": 142.87
+ },
+ "surikov-morozova": {
+  "bytes": 1528393,
+  "dur": 132.7
+ },
+ "surikov-streltsy": {
+  "bytes": 1507802,
+  "dur": 130.87
+ },
+ "titian-danae-hermitage": {
+  "bytes": 1451042,
+  "dur": 126.01
+ },
+ "titian-entombment": {
+  "bytes": 1329959,
+  "dur": 114.29
+ },
+ "titian-magdalene": {
+  "bytes": 1361033,
+  "dur": 118.57
+ },
+ "titian-pastoral": {
+  "bytes": 1387055,
+  "dur": 120.02
+ },
+ "titian-sebastian": {
+  "bytes": 1530552,
+  "dur": 132.92
+ },
+ "tropinin-lacemaker": {
+  "bytes": 1645688,
+  "dur": 143.18
+ },
+ "vangogh-bush": {
+  "bytes": 1539474,
+  "dur": 134.09
+ },
+ "vangogh-huts": {
+  "bytes": 1510682,
+  "dur": 131.28
+ },
+ "vasnetsov-alyonushka": {
+  "bytes": 1786834,
+  "dur": 154.82
+ },
+ "vasnetsov-bogatyrs": {
+  "bytes": 1779274,
+  "dur": 153.91
+ },
+ "vasnetsov-knight": {
+  "bytes": 1827484,
+  "dur": 158.86
+ },
+ "velazquez-breakfast": {
+  "bytes": 1493970,
+  "dur": 130.13
+ },
+ "velazquez-olivares": {
+  "bytes": 1613131,
+  "dur": 140.26
+ },
+ "vereshchagin-apotheosis": {
+  "bytes": 1564652,
+  "dur": 135.62
+ },
+ "vermeer-astronomer": {
+  "bytes": 1395283,
+  "dur": 120.96
+ },
+ "vermeer-lacemaker": {
+  "bytes": 1338073,
+  "dur": 115.54
+ },
+ "veronese-cana": {
+  "bytes": 1320158,
+  "dur": 113.66
+ },
+ "vrubel-demon": {
+  "bytes": 1503825,
+  "dur": 130.44
+ },
+ "vrubel-swan": {
+  "bytes": 1436600,
+  "dur": 125.95
+ },
+ "watteau-cythera": {
+  "bytes": 1374269,
+  "dur": 118.44
+ },
+ "watteau-gilles": {
+  "bytes": 1309161,
+  "dur": 113.52
+ },
+ "yaroshenko-everywhere": {
+  "bytes": 1633087,
+  "dur": 142.61
+ }
+}

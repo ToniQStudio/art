@@ -254,14 +254,6 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnificat_Madonna_-_Botticelli_%28uffici%29_b.jpg?width=1800",
   "w": 1400
  },
- "botticelli-mars": {
-  "color": "#7c6e54",
-  "h": 560,
-  "id": "botticelli-mars",
-  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQAwCdASocAAsAPt1cpkyopSOiMAgBEBuJQBOgMYxa7fYsIE5qNoAA/uZlnDWKUfzOv+8nsrKGT75kh8FcIQlz+nd5z4oUETex01OoRzvJJo9Yix1yfo6pY2a1q1j1OdUPJEesQTtvhGH2jDTvCa4r389HK2JAr2w6S4ZNaeEwM+jbBJ6S/2Md9ZpwlCWLxjFxlr/F9WPcqAUsaAA=",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Venus_and_Mars_National_Gallery.jpg/3840px-Venus_and_Mars_National_Gallery.jpg",
-  "w": 1400
- },
  "botticelli-pallas": {
   "color": "#655a45",
   "h": 1400,
@@ -603,21 +595,6 @@
   "lqip": "data:image/webp;base64,UklGRiQBAABXRUJQVlA4IBgBAACQBgCdASocABwAPt1orFEopaQiqAgBEBuJbAC1GoMxiNRLUW6dipOhJJ3TNCnhJ+5yoeSBSUeS1oMmzzY4AP0mIPaaZ3Fq+qmVB6/ObqA9O6CDoKLraabSPZDzpw7Sc+xGsV9lO5NNnR9K5UklVhVMtdRGDsA1dbc2GvD8PjlWjwC+S7xlH/jJ3ilXcjcQThxQn+TzdLmb6LS2VFhu/8oQe8gEb8ewOrQ6pZfPtP504c53TyyhdcTXeO3752lQwkQR5GPJmJA4DYBR7Gc11oKZSCkTyc380ouy4kahXtS7lYWMK6OyxpZm4rDtingCImtqJLeyiLIKf89qIWTCEwoW95YgHJ1xtIt+tZ5MNU5gTqGUEcRpZcAA",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Edgar_Degas_-_Blue_Dancers_%281898_Pushkin_Museum%29.jpg/3840px-Edgar_Degas_-_Blue_Dancers_%281898_Pushkin_Museum%29.jpg",
   "w": 1400
- },
- "degas-blue-orsay": {
-  "color": "#695e59",
-  "h": 1800,
-  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABQBQCdASoYABwAPt1orFEopaQiqAgBEBuJQBajXRAque9YO6Jlg1PQsnRJkRymxzU0IvAA+5HDQVdeSUt8QRbX2ar+PmGmju4CW+rvwNBRyW8iLmYQ9kmqj84SbU3Im/6QrUq+Zc15MDPGacNb9tmxc3PtSeZG0nz0VfbXAASMG1DqCBkmBnjLsrMpVGtXgMfwrUvOoePtkLwCjt3gWMzcFxSgRQnxfLpz8keKMjQiXBOpRcAAAA==",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Germain_Hilaire_Degas_071.jpg?width=1800",
-  "w": 1573
- },
- "degas-dance": {
-  "color": "#887877",
-  "h": 1400,
-  "id": "degas-dance",
-  "lqip": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAADQBQCdASoZABwAPt1kqE+opSOiKAqpEBuJZQC2yYy8Uw0cqOWtFD2J81ggeZX/7aim+p4HvMQAAP6JWuL9d8zOR9rmlg5nPGl7vHY1RfJ/30QKA/WqKSX5zjVaXcgCgV88bKZAW9AOzdqa2Y52Zcmf+e41OomXp/VMniJuC426PwA+rRViKOJIeGfgWT2FDhgaGHPDyInJkqypcCDHhyqZa6fpeVj3agXDLxAAwqtAxEk+iP//yZfmjX/N4Mv1Vsw17AfLEyaNJdB9VWnS2KD5M5nOLuj8H9HB8GF3j7RaTk5vhcC6QqGJfvD1l4CD/ACCDYsfcF5oqsusAszuiAAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Edgar_Germain_Hilaire_Degas_021.jpg/1920px-Edgar_Germain_Hilaire_Degas_021.jpg",
-  "w": 1255
  },
  "degas-dance-met": {
   "color": "#73684a",
@@ -1041,14 +1018,6 @@
   "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAACQBgCdASocABMAPt1cqE6opKOiMBgIARAbiWYAnTKDOh2AB2A1uXBsTfldnJhnVkvSOPfZ7QQSYVdc41nAAP1FoDK+dhfaVhG4oPaZo8yJA+VE9rv/DaOa1PJjwsRkZPqOeogX5qI3ia2O+8D0YVsRz9oel+DW4NLtNtdgWPYZpFL89X1V0FCZj2Ld3SY1+WJIy/KwyZ6v2SjmRAuJvyle9VYo8sCPV3SivwZEeoDzh6ylLKBIQUtoDLZxK5vfpQqOFZ4tkIgdnz8Ih7borIOxBaNrUf/4LOp1v1uyRH5Cnnri8k8xqYieGa6gAAAA",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg/3840px-Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg",
   "w": 1400
- },
- "kandinsky-comp8": {
-  "color": "#ad9e8a",
-  "h": 1240,
-  "id": "kandinsky-comp8",
-  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAACwBQCdASocABMAPt1irE8opaQiKAqpEBuJZQC7Ba0SAQWJa8AozyuRDRt3wxWz5ognx1vhZhAA/BIocFgC3CPML/9gJ5u+5n4DdH1q5g8Gtc21oGw6bY74kTxbyqo8urB0B61TMjDkivy6IyghRi2W7Bpwg5dfA+V3jApjRh43c23Jz3nbZxov1DvYpCteCJEJ9R4tIuRSnVZQbMa1jYD6sfZobt8na+rvTZ+BYyW1k9Th8CnVc65yzGBivmx5SeQGIsIXBDSBXD5swAA=",
-  "source": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Composition_8,_July_1923.jpg",
-  "w": 1800
  },
  "kandinsky-imp7": {
   "color": "#868583",
@@ -1525,14 +1494,6 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Henri_Matisse_-_The_Dessert%2C_Harmony_in_Red_%28The_Red_Room%29_1908.jpg/1920px-Henri_Matisse_-_The_Dessert%2C_Harmony_in_Red_%28The_Red_Room%29_1908.jpg",
   "w": 1400
  },
- "michelangelo-adam": {
-  "color": "#a39378",
-  "h": 635,
-  "id": "michelangelo-adam",
-  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABwBACdASocAA0APt1apkyopSOiMAgBEBuJQBOgZYJzsXhuWFAPfkClFmbAAAD+yJ4ewV9gIR+wI3AfJaPhqEXlDiN2/097ZSHMjecVJSFdlBMZd1I3wdnDiCGzaaZW3HySpovEcZzgR25bEVccqVNN85L+W0JkO0SIe+ucK3y5Eb2jU4SxesG24WEfTuiB9RklB5awZMjolpLAVVMSsOJbHCB17CZJDNU+84BGoKgAAA==",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg?width=1800",
-  "w": 1400
- },
  "michelangelo-cumaean": {
   "id": "michelangelo-cumaean",
   "w": 864,
@@ -1572,14 +1533,6 @@
   "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACwBQCdASoVABwAPt1ipk4opaMiMBgIARAbiWcAwOAIAKV3aF66+4+P9r99q1O7dC4TpmtH/QAA/K+2tv7pw7npjbdeRjuOqOXM5G6M1fhJuANBN1eN9Zz3AUoFPschm2/bCkGpI/5DMD6RS3n0fV6+z39NXTschezOjKfIF7yoe1DvRlmZaPK47/OboOEtDdgwFMn9MceeQ26KqEeo/Kl347WdP5p8oSjdf6xwvZOpRtQA",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/The_Prophet_Jeremiah%2C_from_the_series_of_Prophets_and_Sibyls_in_the_Sistine_Chapel_MET_DP821565.jpg/1920px-The_Prophet_Jeremiah%2C_from_the_series_of_Prophets_and_Sibyls_in_the_Sistine_Chapel_MET_DP821565.jpg",
   "w": 1066
- },
- "michelangelo-last-judgment": {
-  "color": "#7a7878",
-  "h": 1400,
-  "id": "michelangelo-last-judgment",
-  "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAADQBgCdASoZABwAPt1iqk8opaOiKAqpEBuJQBfPXnX/zwBlAw3bRAWWRdisvkcE05vgv7yKQBEdNTwf7EhxZwAA/hTBjbdw6oSnMjc4ezaTJ/HyteyJey3HgQe5agGtkAPmgPuJyUQ9gEkEDmkWLR2bQDuCMyyfOnYNxLc4ppzOoWtvQZ1dhULTW4ccvPXhSDIew5K7NNkGRV1vKiQM2kEvl9EsAh9EkpEieJP7bThJoXuT6fAZji0LHIsCL8U97LF7Y8zPpleLlshArLK8sbUIGCSsCb9ewz7wKoEmGU4FigDpM1j1qj3HMwtUXgRvkVzzSg9s5fleWFhbWqaOzb4Z+WSk4AAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Last_Judgement_%28Michelangelo%29.jpg/3840px-Last_Judgement_%28Michelangelo%29.jpg",
-  "w": 1271
  },
  "michelangelo-libyan": {
   "color": "#81735d",
@@ -1945,22 +1898,6 @@
   "color": "#5e523c",
   "source": "Wikimedia Commons",
   "lqip": ""
- },
- "poussin-sabine": {
-  "color": "#6a5030",
-  "h": 1031,
-  "id": "poussin-sabine",
-  "lqip": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAADQBQCdASocABUAPt1kqE+opaOiKAqpEBuJZgCxHtuWZgHxAIV3JZv+/sJNIrVxQ9XqB65oX5UAAP7BqvDts1/9jl4DnKOOrfJxsiGRLQoexUMbhk22bPefOQpbHR4FMPA2CW16Fnwyzcy5WQrJilhObzJlMdt2sPDavYNynreHf0iR5Cz7E4kUzPs02X4CsdfDkJHjd9G3K/67xPxqednv2x76tBeMPBgzMxmo0Us2xnyEsHeBwfQJoLgmtxjBf4WloiYuidb9IXFwzpg97ASPmTxsQr10jAAAAA==",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Nicolas_Poussin_-_L%27Enl%C3%A8vement_des_Sabines_%281634-5%29.jpg/3840px-Nicolas_Poussin_-_L%27Enl%C3%A8vement_des_Sabines_%281634-5%29.jpg",
-  "w": 1400
- },
- "raphael-athens": {
-  "color": "#928267",
-  "h": 1087,
-  "id": "raphael-athens",
-  "lqip": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAADwBQCdASocABYAPt1iq08opaQiKAqpEBuJYwCdINq/AVYI76cABlHhEP0nvsCl9bu2fOAoGW7uwAD+vUsn7ykDpebFSnM04NczRUa+Rijy8qgmxi9M0wY7iy+47CrZy/AfS4GghtNL/88+bwcrCF6PS3jDEMl+w5R6uFl05qcPARhpqayic64ACjD5qBbhfz5HDE1gIK8vW9g4POIqx1lughKTCidGfw9CKHcIPQ2AxFYgqWWTMjvLRcshyl4snk9w6tHJ3Nu9016Y8Qa27Xm7vPSakEHGbkGozl0HmVhhktxsQp2FhdvGxTpy2mZpxyNrAg/q4CHnYKJsNEUS9KupnEBoAA==",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?width=1800",
-  "w": 1400
  },
  "raphael-graces": {
   "color": "#928051",
@@ -3393,13 +3330,6 @@
   "source": "Wikimedia Commons",
   "lqip": ""
  },
- "titian-danae": {
-  "w": 1400,
-  "h": 978,
-  "color": "#695447",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
  "tintoretto-washing": {
   "w": 1400,
   "h": 544,
@@ -3761,13 +3691,6 @@
   "source": "Wikimedia Commons",
   "lqip": ""
  },
- "monet-poppies-hermitage": {
-  "w": 1400,
-  "h": 905,
-  "color": "#b3a897",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
  "vangogh-rhone": {
   "w": 1400,
   "h": 1082,
@@ -3944,13 +3867,6 @@
   "source": "Wikimedia Commons",
   "lqip": ""
  },
- "malevich-black-1923": {
-  "w": 633,
-  "h": 627,
-  "color": "#423328",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
  "malevich-girl-comb": {
   "w": 1007,
   "h": 1195,
@@ -3969,13 +3885,6 @@
   "w": 1108,
   "h": 1400,
   "color": "#a99469",
-  "source": "Wikimedia Commons",
-  "lqip": ""
- },
- "vangogh-wheatcypress": {
-  "w": 1400,
-  "h": 1097,
-  "color": "#848b75",
   "source": "Wikimedia Commons",
   "lqip": ""
  },
@@ -4111,13 +4020,6 @@
   "color": "#7f6647",
   "source": "Wikimedia Commons",
   "lqip": ""
- },
- "cezanne-cardplayers-met": {
-  "color": "#585956",
-  "h": 1433,
-  "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADwBQCdASocABYAPt1gqE4opaOiMBgIARAbiWMAvftqAF/+9FXYyYE7j0eMW+v55RoomxczD0kaAADb8/SEnmVaFoxdzbeZYsHANZToRu5ZbowWHlPhtRAReucDlWTWT3JQ5gcymU7p17eDLggo7NmnnnhRQZks6ZEaLU2IBmR+BsDVg0xPZosRNecKr9OlRNQjaUn6Kpi36Aal9zfNXolHmq1tjRm6verWJ/rSUY5uWWLY1mJnMJ0/P9QfZlx9jcb0wP0Pv+UUHgjklZipQAAA",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Les_Joueurs_de_cartes,_par_Paul_C%C3%A9zanne,_Metropolitan_Museum_of_Art.jpg?width=1800",
-  "w": 1800
  },
  "cezanne-saintevictoire": {
   "w": 1400,
@@ -4595,13 +4497,6 @@
   "w": 1081,
   "h": 1400,
   "color": "#2b1d11",
-  "source": "Wikimedia Commons / National Gallery",
-  "lqip": ""
- },
- "uccello-sanromano-ng": {
-  "w": 1400,
-  "h": 792,
-  "color": "#6c5442",
   "source": "Wikimedia Commons / National Gallery",
   "lqip": ""
  },

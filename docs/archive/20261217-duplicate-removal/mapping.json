@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-17",
+  "reason": "Remove duplicate versions; keep the most famous / best-quality card",
+  "removed": {
+    "titian-danae": "Prado",
+    "uccello-sanromano-ng": "National Gallery",
+    "vangogh-wheatcypress": "Met",
+    "monet-poppies-hermitage": "Hermitage",
+    "malevich-black-1923": "Russian Museum",
+    "degas-dance": "Orsay",
+    "cezanne-cardplayers-met": "Met",
+    "degas-blue-orsay": "Orsay",
+    "michelangelo-last-judgment": "вне музея",
+    "raphael-athens": "вне музея",
+    "michelangelo-adam": "вне музея",
+    "kandinsky-comp8": "вне музея",
+    "botticelli-mars": "вне музея",
+    "poussin-sabine": "вне музея"
+  },
+  "keepers": {
+    "titian-danae": "titian-danae-hermitage",
+    "uccello-sanromano-ng": "uccello-sanromano",
+    "vangogh-wheatcypress": "vangogh-wheatcypress-ng",
+    "monet-poppies-hermitage": "monet-poppies",
+    "malevich-black-1923": "malevich-black",
+    "degas-dance": "degas-dance-met",
+    "cezanne-cardplayers-met": "cezanne-cardplayers",
+    "degas-blue-orsay": "degas-blue",
+    "michelangelo-adam": "vatican-01-creation-of-adam",
+    "botticelli-mars": "botticelli-venus-mars",
+    "raphael-athens": "vatican-03-school-of-athens",
+    "poussin-sabine": "poussin-sabines-louvre",
+    "michelangelo-last-judgment": "vatican-02-last-judgment",
+    "kandinsky-comp8": "gugg-01-composition-8"
+  },
+  "criteria": {
+    "titian-danae": "Эрмитажная «Даная» — более известная и уже озвученная версия",
+    "uccello-sanromano-ng": "Уффици — центральная панель цикла, подписанная автором; репродукция выше по разрешению",
+    "vangogh-wheatcypress": "Национальная галерея — финальная версия 1889 года, репродукция выше по разрешению",
+    "monet-poppies-hermitage": "Орсе — самая известная версия 1873 года, репродукция выше по качеству",
+    "malevich-black-1923": "Третьяковская галерея — «Чёрный квадрат» 1915 года, оригинальная и самая известная версия",
+    "degas-dance": "Met — версия 1874 года в лучшем доступном качестве",
+    "cezanne-cardplayers-met": "Орсе — самая публикуемая версия; репродукция выше по качеству",
+    "degas-blue-orsay": "Пушкинский музей — самая известная пастельная версия 1897 года",
+    "michelangelo-adam": "оставлена музейная версия из Ватикана",
+    "botticelli-mars": "оставлена музейная версия из Национальной галереи",
+    "raphael-athens": "оставлена музейная версия из Ватикана",
+    "poussin-sabine": "оставлена луврская версия 1637–1638 с аудиогидом",
+    "michelangelo-last-judgment": "оставлена музейная версия из Ватикана",
+    "kandinsky-comp8": "оставлена музейная версия из Гуггенхайма"
+  }
+}

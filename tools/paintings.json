@@ -110,18 +110,6 @@
     ]
   },
   {
-    "id": "michelangelo-adam",
-    "artist": "michelangelo",
-    "title": "Сотворение Адама",
-    "year": "около 1511–1512",
-    "wiki_en": "The Creation of Adam",
-    "query": "Michelangelo Creation of Adam Sistine",
-    "focus": [
-      0.45,
-      0.45
-    ]
-  },
-  {
     "id": "michelangelo-libyan",
     "artist": "michelangelo",
     "title": "Ливийская сивилла",
@@ -169,18 +157,6 @@
     "focus": [
       0.5,
       0.4
-    ]
-  },
-  {
-    "id": "botticelli-mars",
-    "artist": "botticelli",
-    "title": "Венера и Марс",
-    "year": "около 1483",
-    "wiki_en": "Venus and Mars (Botticelli)",
-    "query": "Botticelli Venus and Mars",
-    "focus": [
-      0.5,
-      0.5
     ]
   },
   {
@@ -712,18 +688,6 @@
     ]
   },
   {
-    "id": "kandinsky-comp8",
-    "artist": "kandinsky",
-    "title": "Композиция VIII",
-    "year": "1923",
-    "wiki_en": "Composition VIII",
-    "query": "Kandinsky Composition VIII",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
     "id": "kandinsky-yrb",
     "artist": "kandinsky",
     "title": "Жёлтый-красный-синий",
@@ -999,18 +963,6 @@
     "focus": [
       0.5,
       0.4
-    ]
-  },
-  {
-    "id": "raphael-athens",
-    "artist": "raphael",
-    "title": "Афинская школа",
-    "year": "1509–1511",
-    "wiki_en": "The School of Athens",
-    "query": "Raphael School of Athens",
-    "focus": [
-      0.5,
-      0.45
     ]
   },
   {
@@ -1463,18 +1415,6 @@
     "year": "1637–1638",
     "wiki_en": "The Abduction of the Sabine Women",
     "query": "Poussin Abduction of the Sabine Women Louvre",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
-    "id": "poussin-sabine",
-    "artist": "poussin",
-    "title": "Похищение сабинянок",
-    "year": "1634–1635",
-    "wiki_en": "The Rape of the Sabine Women (Poussin)",
-    "query": "Poussin Rape of the Sabine Women",
     "focus": [
       0.5,
       0.5
@@ -2054,18 +1994,6 @@
     "file": "Pierre-Auguste Renoir, The Umbrellas, ca. 1881-86.jpg"
   },
   {
-    "id": "degas-dance",
-    "artist": "degas",
-    "title": "Урок танцев",
-    "year": "1873–1876",
-    "wiki_en": "The Dance Class (Degas, Paris)",
-    "query": "Degas The Dance Class",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
     "id": "degas-dance-met",
     "artist": "degas",
     "title": "Урок танцев",
@@ -2094,16 +2022,6 @@
     "year": "1897",
     "wiki_en": "Blue Dancers",
     "query": "Degas Blue Dancers",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
-    "id": "degas-blue-orsay",
-    "artist": "degas",
-    "title": "Голубые танцовщицы",
-    "year": "около 1893–1896",
     "focus": [
       0.5,
       0.5
@@ -3121,14 +3039,6 @@
     "year": "1481",
     "wiki_en": "Adoration of the Magi (Leonardo)",
     "query": "Leonardo Adoration of the Magi"
-  },
-  {
-    "id": "michelangelo-last-judgment",
-    "artist": "michelangelo",
-    "title": "Страшный суд",
-    "year": "1536–1541",
-    "wiki_en": "The Last Judgment (Michelangelo)",
-    "query": "Michelangelo Last Judgment Sistine"
   },
   {
     "id": "michelangelo-delphic",
@@ -4428,16 +4338,6 @@
     ]
   },
   {
-    "id": "titian-danae",
-    "artist": "titian",
-    "title": "Даная",
-    "year": "1553",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
     "id": "tintoretto-washing",
     "artist": "tintoretto",
     "title": "Омовение ног",
@@ -4948,16 +4848,6 @@
     ]
   },
   {
-    "id": "monet-poppies-hermitage",
-    "artist": "monet",
-    "title": "Поле маков",
-    "year": "около 1890",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
     "id": "vangogh-rhone",
     "artist": "van-gogh",
     "title": "Звёздная ночь над Роной",
@@ -5208,16 +5098,6 @@
     ]
   },
   {
-    "id": "malevich-black-1923",
-    "artist": "malevich",
-    "title": "Чёрный квадрат",
-    "year": "1923",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
     "id": "malevich-girl-comb",
     "artist": "malevich",
     "title": "Девушка с гребнем в волосах",
@@ -5245,16 +5125,6 @@
     "focus": [
       0.5,
       0.4
-    ]
-  },
-  {
-    "id": "vangogh-wheatcypress",
-    "artist": "van-gogh",
-    "title": "Пшеничное поле с кипарисами",
-    "year": "1889",
-    "focus": [
-      0.5,
-      0.5
     ]
   },
   {
@@ -5445,16 +5315,6 @@
     "focus": [
       0.5,
       0.4
-    ]
-  },
-  {
-    "id": "cezanne-cardplayers-met",
-    "artist": "cezanne",
-    "title": "Игроки в карты",
-    "year": "1890–1892",
-    "focus": [
-      0.5,
-      0.5
     ]
   },
   {
@@ -6135,16 +5995,6 @@
     "focus": [
       0.5,
       0.4
-    ]
-  },
-  {
-    "id": "uccello-sanromano-ng",
-    "artist": "uccello",
-    "title": "Битва при Сан-Романо",
-    "year": "1438–1440",
-    "focus": [
-      0.5,
-      0.5
     ]
   },
   {
