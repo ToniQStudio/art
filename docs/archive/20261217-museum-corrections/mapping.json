@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-17",
+  "reason": "Museum membership/version/image audit",
+  "removed_from_sections": {
+    "russian-museum": [
+      "aivazovsky-blacksea",
+      "kustodiev-beauty",
+      "malevich-girl-comb"
+    ],
+    "orsay": [
+      "vangogh-selfportrait",
+      "toulouse-moulin",
+      "monet-woman-parasol",
+      "degas-blue"
+    ]
+  },
+  "added_to_sections": {
+    "tretyakov": [
+      "aivazovsky-blacksea",
+      "kustodiev-beauty",
+      "malevich-girl-comb"
+    ],
+    "orsay": [
+      "degas-blue-orsay"
+    ]
+  },
+  "replaced_in_sections": {
+    "national-gallery": {
+      "old": "vangogh-wheatcypress",
+      "new": "vangogh-wheatcypress-ng"
+    },
+    "met": {
+      "old": "degas-dance",
+      "new": "degas-dance-met"
+    }
+  },
+  "new_records": [
+    "vangogh-wheatcypress-ng",
+    "degas-blue-orsay",
+    "degas-dance-met"
+  ],
+  "images_replaced": [
+    "uccello-sanromano",
+    "cezanne-cardplayers",
+    "cezanne-cardplayers-met",
+    "aivazovsky-wave"
+  ],
+  "removed_entirely": [],
+  "artist_fallback": {
+    "vangogh-selfportrait": "van-gogh",
+    "toulouse-moulin": "toulouse-lautrec",
+    "monet-woman-parasol": "monet"
+  }
+}

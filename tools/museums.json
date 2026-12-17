@@ -203,13 +203,13 @@
       "vermeer-virginal",
       "rubens-samson",
       "rubens-strawhat",
-      "vangogh-wheatcypress",
       "vangogh-chair",
       "cezanne-bathers",
       "caravaggio-emmaus",
       "turner-hannibal",
       "gainsborough-andrews",
-      "titian-actaeon"
+      "titian-actaeon",
+      "vangogh-wheatcypress-ng"
     ],
     "panorama": "assets/img/museums/panoramas/national-gallery.webp"
   },
@@ -347,7 +347,10 @@
       "neprintsev-rest",
       "yaroshenko-everywhere",
       "moller-gogol",
-      "repin-fresh-wind"
+      "repin-fresh-wind",
+      "aivazovsky-blacksea",
+      "kustodiev-beauty",
+      "malevich-girl-comb"
     ],
     "panorama": "assets/img/museums/panoramas/tretyakov.webp"
   },
@@ -362,7 +365,6 @@
     "photo": "assets/img/museums/orsay.webp",
     "works": [
       "vangogh-rhone",
-      "vangogh-selfportrait",
       "vangogh-bedroom",
       "vangogh-auvers",
       "vangogh-gachet",
@@ -377,10 +379,8 @@
       "monet-stlazare",
       "monet-rouen",
       "monet-lilies-blue",
-      "monet-woman-parasol",
       "monet-magpie",
       "degas-absinthe",
-      "degas-blue",
       "degas-dance",
       "millet-gleaners",
       "millet-angelus",
@@ -389,8 +389,8 @@
       "cezanne-cardplayers",
       "cezanne-apples-oranges",
       "seurat-circus",
-      "toulouse-moulin",
-      "whistler-mother"
+      "whistler-mother",
+      "degas-blue-orsay"
     ],
     "panorama": "assets/img/museums/panoramas/orsay.webp"
   },
@@ -464,7 +464,6 @@
       "monet-bridge",
       "monet-terrace",
       "monet-haystacks",
-      "degas-dance",
       "raphael-madonna-saints",
       "titian-venus-lute",
       "caravaggio-musicians",
@@ -476,7 +475,8 @@
       "gauguin-iaorana",
       "picasso-stein",
       "pollock-autumn",
-      "homer-gulfstream"
+      "homer-gulfstream",
+      "degas-dance-met"
     ],
     "panorama": "assets/img/museums/panoramas/met.webp"
   },
@@ -503,7 +503,6 @@
       "kuindzhi-birch",
       "vasnetsov-knight",
       "aivazovsky-wave",
-      "aivazovsky-blacksea",
       "shishkin-mast",
       "repin-council",
       "repin-sadko",
@@ -514,12 +513,10 @@
       "vrubel-bogatyr",
       "kustodiev-tea",
       "kustodiev-maslenitsa",
-      "kustodiev-beauty",
       "surikov-razin",
       "levitsky-smolyanki",
       "angel-golden-hair",
-      "malevich-black-1923",
-      "malevich-girl-comb"
+      "malevich-black-1923"
     ],
     "panorama": "assets/img/museums/panoramas/russian-museum.webp"
   },

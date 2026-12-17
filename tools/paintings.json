@@ -2066,6 +2066,16 @@
     ]
   },
   {
+    "id": "degas-dance-met",
+    "artist": "degas",
+    "title": "Урок танцев",
+    "year": "1874",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
     "id": "degas-absinthe",
     "artist": "degas",
     "title": "Абсент",
@@ -2084,6 +2094,16 @@
     "year": "1897",
     "wiki_en": "Blue Dancers",
     "query": "Degas Blue Dancers",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "degas-blue-orsay",
+    "artist": "degas",
+    "title": "Голубые танцовщицы",
+    "year": "около 1893–1896",
     "focus": [
       0.5,
       0.5
@@ -2411,7 +2431,7 @@
     "id": "toulouse-moulin",
     "artist": "toulouse-lautrec",
     "title": "Мулен Руж",
-    "year": "1890",
+    "year": "1892–1895",
     "wiki_en": "At the Moulin Rouge",
     "query": "Toulouse-Lautrec At the Moulin Rouge",
     "focus": [
@@ -5238,6 +5258,16 @@
     ]
   },
   {
+    "id": "vangogh-wheatcypress-ng",
+    "artist": "van-gogh",
+    "title": "Пшеничное поле с кипарисами",
+    "year": "1889",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
     "id": "sargent-madamex",
     "artist": "sargent",
     "title": "Мадам X",
@@ -5421,7 +5451,7 @@
     "id": "cezanne-cardplayers-met",
     "artist": "cezanne",
     "title": "Игроки в карты",
-    "year": "1890–1895",
+    "year": "1890–1892",
     "focus": [
       0.5,
       0.5
