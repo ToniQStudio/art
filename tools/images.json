@@ -2560,12 +2560,12 @@
   "w": 1400
  },
  "surikov-olga": {
-  "color": "#4e5c49",
-  "h": 450,
+  "color": "#6d645d",
+  "h": 968,
   "id": "surikov-olga",
-  "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAADQBACdASocABAAPt1apkyopSOiMAgBEBuJQBUgv/xbGK6CRkGqdioiVhSXolXyUAD+6Vi8Y9oNJDTWk+hRi4CNSH3C7iXjEB8UgFu6+V9miXi/ituY1xxMebnH8oo2mpUwNNPVFV6VGcx5IVOTvDH+RxmmxtHbByvMdYEC8vlO0yDKcrovimtxnvzUhsYT9E5daFU/dtpBVlQeoDG7pCJ9e0SSixUv2zqq2h3iw+PKPD5sy/zd83zpneFob1D9bIcs7iHbjm8WJz2Cdpgg5SLBBxAAAA==",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Surikov%20Pir%20Valtasara.jpg?width=1800",
-  "w": 800
+  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwAwCdASocAA8APt1apkyopSOiMAgBEBuJYwCdABgPUlAo9QAA/r5OY95akhVc4VOqsflJKKXW3AZhEOw7BOVSAq0Hseg37LFIceQM5G3JuCInE3qDSTRvmtSdUnnsICqPP8LeIwZEGN5HTBFaHtYH3XgzSGjoqGiJF5aDZarLvPsneAmydQZad/njTTTCkvnt4GgA",
+  "source": "https://commons.wikimedia.org/wiki/File:Belshazzar%27s_Feast_by_V.Surikov_(1874,_GRM)_FRAME.jpg",
+  "w": 1800
  },
  "surikov-razin": {
   "color": "#ab9d8e",
@@ -6005,12 +6005,12 @@
   "source": "https://commons.wikimedia.org/wiki/File:A_Rich_Kirghiz_Huntsman_with_a_Falcon_(Vereshchagin).jpg"
  },
  "vereshchagin-india": {
-  "w": 600,
-  "h": 420,
-  "color": "#87776e",
-  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABQBQCdASocABQAPt1iqU4opaOiMBgIARAbiWUAvzncAFAstRA+VIACnAajfnw5PwcjbwAA/Qo7zQ5tGAOFrHiYCJ/YexhWEITTcMLQCldmOXxddo/hESiIsYlkP2dRp54pj4N2CccgXIERu5ZbVVfx0ianDQhhdGG4GO4SHhXfYHO7sZyq/FWwpNLoFjdVUv+1YydEab+hgHECafzmlAVEXOYjVWPVp2Bm1z4HA0Cc1UAMUAAAAA==",
+  "w": 1800,
+  "h": 1300,
+  "color": "#afafaf",
+  "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADwBACdASocABQAPt1kq08opaQiKAqpEBuJaQAALnV8ZCn7zkm9oPwSpuvohkmAqAAA/upj7Mhe3QIrunYQrUsj8wVYOgVEea+d0RpR+GBY7OcA9vYMoVagn91/lEpPnC0x1fENooZoDM+eYTj425SmIdnvv8SfQrySXL8HebntxcGw2tSj2facLuaMBl4vw+XzXet0+jNN/oP63J11edgHlSgAAA==",
   "id": "vereshchagin-india",
-  "source": "https://commons.wikimedia.org/wiki/File:Vereshchagin-Blowing_from_Guns_in_British_India.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:%22Blowing_from_Guns_in_British_India%22,_1884_(black_and_white).jpg"
  },
  "vereshchagin-turkish-morgue": {
   "w": 1400,
