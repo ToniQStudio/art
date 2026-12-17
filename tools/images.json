@@ -344,11 +344,12 @@
   "w": 1400
  },
  "bryullov-samoilova": {
-  "w": 969,
-  "h": 1400,
-  "color": "#8f593b",
-  "source": "Wikimedia Commons",
-  "lqip": ""
+  "w": 1290,
+  "h": 1800,
+  "color": "#734d33",
+  "source": "user-provided",
+  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAAAwBQCdASoUABwAPt1kqE+opaOiKAqpEBuJaACdMy/BeYKQz8rQ0w4z8i83nUH5BpRCCAD6lGetOQZgtNoR8tl1+OlDp3jCgGpRt5hEOqJItS0V9+0YEK5SaV6NXGCqTPDdfLgNJX7NorXMkczFTYCcdfRemBd42dSCVNwQke8vu70XJ3/tufg5vuFsTNsMXvSgx6PJfkI/JHX7UudTn+5zkcD4jc5UAB6QcWw40K0tZEbWf/5djFwyQb1WJB2q0iqAAA==",
+  "id": "bryullov-samoilova"
  },
  "bryullov-sisters": {
   "color": "#433018",
@@ -2108,12 +2109,12 @@
   "w": 1400
  },
  "repin-mussorgsky": {
-  "color": "#7f7f84",
-  "h": 1400,
+  "color": "#867b70",
+  "h": 1024,
   "id": "repin-mussorgsky",
-  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABQBgCdASoWABwAPt1YpkyopKOiMBgMARAbiWIAnTMYAax+hg3/ttMeF5jdetFI2Vme4iiMEQ9GWgywAAD+WvrCTD7Pr1eNiJoIG3Y45KlKEQp4W7M9qUYGSZ7+Ni/0BIQ654x91u1kTW5+8CUnfn3GDHZXHtndCz0L1Td8+CHM3Lc9URQQAMWPSq7sUDiGYZEm4cecQ3IA4zVKTuPaKpEBMYRS6HJ46tgbv4VdCOH9E68EY4gcUnEADR6gpWUVaeyicqAA",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscou%2C_galerie_Tretiakov_Mussorgsky_by_Ilya_Repin.jpg?width=1800",
-  "w": 1117
+  "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADQBQCdASoXABwAPt1gpk4opaMiKA1REBuJYgDGQBEyA+7KvNfFeZtfgH4o7gb8gzBe3HBO9PQAAP7DPi/cTgrQNqSWrPPS4wSIE1PTfSnOmQPBYmP6LNyfcVEbAbJR0HS2/8NVLGoWLG/JI0RBk9MbEYHk6GYAJKbnJ2goRUs5/mK67yTuJYmGBswiS02YjO+5ymWYjziBDgkcMbuzAoVWttSe4nj/e7I3fa4A",
+  "source": "user-provided",
+  "w": 834
  },
  "repin-sadko": {
   "color": "#554824",
@@ -5754,12 +5755,12 @@
   "source": "https://commons.wikimedia.org/wiki/File:0498Fc1._Portrait_of_Grand_Duchess_Elena_Pavlovna_with_her_daughter_Maria,_1830_(artist_Bryullov_K.).jpg"
  },
  "bryullov-inessa": {
-  "w": 1800,
-  "h": 1297,
-  "color": "#614f47",
-  "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACwBQCdASocABQAPt1cqU6opKOiMBgIARAbiWUAvzgLdf7/NS9Otao6KPmVnNd/C4OYJ1t2b6AA3FLYRhFEuukA1e0Sxojm8en8GhZQLHdTey2Tg+tLzNqvEJJeWGBWcauUIfstmDBVQXZVlDJXlSkNQCNC9QvdQcKRUf4in1HFRtHB5zhe/3kXtilbyM2R9BqlGgzI2G2/K9SQCgORzMcnXCUPnZVhvE2n+BbhF3eS2NLiNsRDp9rTmm0dwRdFgRCBhCxiAAA=",
+  "w": 1200,
+  "h": 882,
+  "color": "#5d4532",
+  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAAAQBgCdASocABUAPt1ip04opaOiMBgIARAbiUATplCQynhdmoEWLepuD7TCDiVx2d99TKnGDQWr7zAA/ujxYtVvi22E/M7KjS3I2tMcj8LU5t/fcd5HwlVjlrmnyaleriOJAt92Y9o9btRgIOfcYLVQWtEx6oyBJnWccLksY9fr8FdWUhg9k/w+xbl3NnXN5BGEmZV7RH0l/fz+uHRBAXzmtf/r4dHhkl/w31fsXOWtST91G2He75xLo7kXJCe372gAAA==",
   "id": "bryullov-inessa",
-  "source": "https://commons.wikimedia.org/wiki/File:0523Fc._Death_of_Inessa_de_Castro,_1834_(Karl_Bryullov).jpg"
+  "source": "user-provided"
  },
  "aivazovsky-sinop": {
   "w": 1800,
@@ -5986,12 +5987,12 @@
   "source": "https://commons.wikimedia.org/wiki/File:Чаепитие_в_Мытищах,_близ_Москвы.jpg"
  },
  "perov-funeral": {
-  "w": 460,
-  "h": 355,
-  "color": "#878464",
-  "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAACwBQCdASocABYAPt1iq08opaQiKAqpEBuJZAB4gDKSjMw4zCWHd3yiaIw0wa+B+N6hfUJlBoAA/iHXlaWRN64Q4lqhTr5q2l0cTOE0kFG1KAzby9OTSdqKKnDQCKS9rR3EXhMmGNN6dMZRIUvB/SVSwChjOsnNFkM+zDeqR8jNC8oyZHOBom3VK6J8baiEiVVfqdwH87U7zqWHzfS88vADOMvY2QNda6BQdTtGRmbfDfrouVD4C5myCyd1HtAdjA+8NqY7pPCUKvbCZDOrL2tpqvsbtQUhHZqTp5KrDngAAA==",
+  "w": 1024,
+  "h": 807,
+  "color": "#736d5a",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAADQBQCdASocABYAPt1irU6opaSiKAqpEBuJQBlmNk4wALtl918EAnWFf3IfRTiTWV4olFO553gAAP53AsEvJnaXeDEufaeGy2Lopvum9AVtUPppXBfAKem/CPt99wVSrVJSmNpyWLYJQShzvlM/NJkS1qDUZaLcRvbbPsS5knZeAMQm5KCJvXkHnVK3LieR7OfpWiCVIPax3Aa4hnl5Kr8udTmxZNXbQHOrYxhK1mLSjAAAAAA=",
   "id": "perov-funeral",
-  "source": "https://commons.wikimedia.org/wiki/File:Vasilij_Perov._Rural_funeral.jpg"
+  "source": "user-provided"
  },
  "perov-governess": {
   "w": 1200,
@@ -6023,7 +6024,7 @@
   "color": "#1b272e",
   "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASocAA0APt1cpkyopSOiMAgBEBuJZQCw7CB77hbyZPEYQAD+5ugCFwgtratVqJt0wGiZOqltHeLeD9pz4YV2dEVbzi+AhOqT0PSgAA==",
   "id": "vereshchagin-turkish-morgue",
-  "source": "https://commons.wikimedia.org/wiki/File:В_турецкой_покойницкой_.jpg"
+  "source": "user-provided"
  },
  "vereshchagin-surprise": {
   "w": 1800,
@@ -6117,9 +6118,9 @@
   "w": 961,
   "h": 1800,
   "color": "#43392e",
-  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABwBACdASoPABwAPt1cp0yopSOiMAgBEBuJZQC2yCINzpN/3ehxZVEEMiwAAAD+7pkFmT/GvMwsTrTGrmn57wsp6EC/k7hDjM8KHnLte6yEeILulmsQw8T1WUmScwRtekZ84U8aD46DJnEDec+fG4gVz60c0NlUPK2+Her172FMKsMdhaat9NbwcAA=",
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBACdASoPABwAPt1apkyopSOiMAgBEBuJZQC2yYye4KdqZJAkUzfLzYBBsMAA/u6ZBZk/WZD50jmK11x+K0u05lC0bVKSdr2/qhv+n6jXg4ohQBFGsHDQMp9mwHezumU/0C+Lw7uQ+7+o9/KJQzGdP4lVxopFki0XZfj8Q2zcNoqenyTMO8cAAAA=",
   "id": "vasnetsov-ivan-terrible",
-  "source": "https://commons.wikimedia.org/wiki/File:Vasnetsov_Ioann_4.jpg"
+  "source": "user-provided"
  },
  "vasnetsov-moving": {
   "w": 894,
