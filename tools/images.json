@@ -6332,5 +6332,21 @@
   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQBACdASocAAsAPt1cp0yopSOiMAgBEBuJQBOmUI4ABFrYAwKfHY0iABaAAP7D+B6leTy5ODkpnUkeRrao9lXAtLRFhUhCA47VEBZXSwNcBe+MrAXKGB8x6qHNfKjNWcEx56n2QWaVKlrY7LcciXVHwiwwRZS4AAA=",
   "id": "vasnetsov-one-in-field",
   "source": "user-provided"
+ },
+ "bryullov-pskov": {
+  "w": 1800,
+  "h": 1340,
+  "color": "#5c482e",
+  "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAwBQCdASocABUAPt1ep02opSOiKA1REBuJQBOmWYAown8pkPbOzd/PSSHfAUrYZp8fwAD+znD4A4LaQ6UJJz6ro3GQdgxksBTxJxEx7dViSc7ItrIZOTADHVm30sTYzWhx2t67Ln7+7za+E9NFd+1z1soDwkQ1t70U7sXtiNkODCTJyNlyZAj1KtNpC47kiRsLjAMntCUgYXxCTc9qy7jh3qwnvMtpyqvwWUQj9N+eX3Slzjz4/15YAAA=",
+  "id": "bryullov-pskov",
+  "source": "user-provided"
+ },
+ "bryullov-bogoroditsky-oak": {
+  "w": 1675,
+  "h": 1399,
+  "color": "#584527",
+  "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAADwBQCdASocABcAPt1mq1EopSOiqAgBEBuJQBbZAig/onyOGjMr0RGTMgGzvSX5IXv5A07Br4Pt4AD+rU5f++sUdKKrK+d022a+3NoXOZpX2kDsbs3nNhSN474skYuxsQdJ21JCEtsV0UHQ42axb+icpndbpPSd/Om83HBc6D8Dmj2TWaerta2JrTBxzAzwEqURbBfn6M7UV9vUi46S+LpZ/npwaTLxyXFcYRoD/onn2Ot+wJxGA8nO0BwzcPXWMrYUyWlc4YQiYAAA",
+  "id": "bryullov-bogoroditsky-oak",
+  "source": "user-provided"
  }
 }

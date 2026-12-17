@@ -8716,5 +8716,29 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "bryullov-pskov",
+    "artist": "bryullov",
+    "title": "Осада Пскова польским королём Стефаном Баторием в 1581 году",
+    "year": "1839–1843",
+    "wiki_en": "The Siege of Pskov by Stephen Báthory in 1581",
+    "query": "Bryullov Siege of Pskov",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bryullov-bogoroditsky-oak",
+    "artist": "bryullov",
+    "title": "У Богородицкого дуба",
+    "year": "1835",
+    "wiki_en": "At the Oak of the Mother of God",
+    "query": "Bryullov At the Oak of the Mother of God",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]
