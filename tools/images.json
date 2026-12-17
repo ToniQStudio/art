@@ -1338,52 +1338,52 @@
   "w": 470
  },
  "magritte-empire": {
-  "color": "#647276",
-  "h": 357,
+  "color": "#727479",
+  "h": 1785,
   "id": "magritte-empire",
-  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAAAQBQCdASoWABwAPt1mqlEopSOyKAgCQBuJQBieaVW3+AYN10Rvjfh8HfQuJEAxXUGgAP7gj2mObp0Zkgi2m52z1MeVDWKpfPJ+FnYwtQDjfBmZls3M4/OlSnWKL2rsb2eJK2fuhgKSev4iWosyHol4lKZlO/P2f9kP9HgMSLV1dti6xjNBErI7cWRGaR9To15cM/h6671HxlPRd9WHhdRFjvm5LzdZAaUhLdvebevqj6H6EoPHeSJ7BLBWN0v56n5iAAAA",
-  "source": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Empire_of_Light_Belgium.jpg",
-  "w": 279
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABQBQCdASoUABwAPt1cpkyopSOiMBgMARAbiWcAzcAQvPmM7jyNcDxbokvfGiJa6Ht0mAAA/u/7ygwBh1tKJGU2D0sT1W3I8W0eFmY16KCZpUvBVOKHIcFkeXCGPfRwCgDuhQRImMBqjDDFIw6Rv4lbcMlKfsx7QJsmc/628Pq/mRKA2y/TjFjTva3diJKG/LPZsGnqJJ7MjMR+1xJjZyKB9DGhtvoxRTeRPU3FAAA=",
+  "source": "https://www.wikiart.org/en/rene-magritte/the-empire-of-lights-1954",
+  "w": 1245
  },
  "magritte-golconda": {
-  "color": "#939a9e",
-  "h": 287,
+  "color": "#b0b7c2",
+  "h": 1467,
   "id": "magritte-golconda",
-  "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAADQBQCdASocABYAPt1kqU+opSOiKAqpEBuJQBdggQOwIMAEcasqhPGkIVAhJ09o6r/UmJrphdJAAP3PXOGZgTIEfJ7lsonR6ANm7gaHkyCtaMDhsol1Cji+AXuwXxgUDyG1rBKtgQEdWtZfpntCsgi3DeV0Lk2PMGC8fO0ckf2viUVG2IN7v5Azd1/XjyjrmsmoIfqqNwxCRM7TQ5uinh3iVyX38iaMm0DIStmf1IqRJs2TeOIcFoPylXQrSSyNOuCMCFDDIaX3JbMz5FY3O21QYtnL6g1RNzYic4sVokFcuVRBQ7g4p7tWUQcSdna0lbTJB4AA",
-  "source": "https://upload.wikimedia.org/wikipedia/en/7/71/Golconde.jpg",
-  "w": 358
+  "lqip": "data:image/webp;base64,UklGRhQBAABXRUJQVlA4IAgBAAAQBgCdASocABcAPt1iqU+opSOiKAqpEBuJQAHOC3BvgVTQPi7K+TLvQIoTtt9ykupw3j9hgEGGyQAA/uc/ZpKPDt28Zu7JzzG2nnk+WmB9g/RE4dwh+JQd43zv4Onrqz5F9bvr8g04WI0PI3anKX1eGoFuZDt87BBJc0hNqNwtgH5QKfxNxd5uz6fvtzj7I3tdvUdwFb0sdFPwX9wZ1YDVxaazCCJuCPAVTjyZBnc97immFISermGQT0m9/sUgj9ZT99EnRpOy1dSUomUyHxDlIk4qnX3km7Jyge0vA9wedxHs0F8tffr96avTPdeBqhff4HhECmMxeRxSSP9Oa2fYYbpemIgAAAA=",
+  "source": "https://www.wikiart.org/en/rene-magritte/gonconda-1953",
+  "w": 1800
  },
  "magritte-jockey": {
-  "color": "#9aa7b8",
-  "h": 400,
+  "color": "#a1b2b4",
+  "h": 1800,
   "id": "magritte-jockey",
-  "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAAAwBgCdASoSABwAPt1kqU+opaOiKAqpEBuJQBOmWSQZ8/+N4AO+sW664dSxjtJEUrMOuR0ZQVZI8XuQAP7U/Ce7glhrh/I5xFLVpbzXZ9CX6iRspmrLYzVUy0KWw5yonKr0kMkaUYSSJ/vptGizVShZ1voeqKXArFBtwk28wUlD/FTMHCmf7mz2c8uaxyRxldUNtEPD1sRrioJMcqHg14mdXKBWX0dxy6QINnUlY5Avpzb9eXv41MLjFAaaZJRMWcG3vJthP3YyrzhRkAAAAA==",
-  "source": "https://upload.wikimedia.org/wikipedia/en/b/b0/Rene_Magritte_-_The_Castle_of_the_Pyrenees.jpg",
-  "w": 258
+  "lqip": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAAAwBgCdASoTABwAPt1ap08opKMiMBgIARAbiWIArDNkZwK2ALRd6lZcf4ob6T+a/aEHwEHbNGWSSa9AAP7oQxUeTv1T3PeMdzJKnPvztcifuUdqd1PlSmFILs6KMz6Cj52vekkqm33GLxTOn9GN9uVenFQHGgMglMC5qTL2FPlc5ToRAG+OWwXzZKNKsuVWkP9rV3c1dKUfG7xLAr4ooc+qYkrVubNMSAu0dHuPFfKPiu0HECOLwwcopl1AIM6CjcRPbQYlhmmAOAHSmbhubxADL5kXAAAA",
+  "source": "https://www.wikiart.org/en/rene-magritte/the-castle-of-the-pyrenees-1959",
+  "w": 1190
  },
  "magritte-redmodel": {
-  "color": "#645c36",
-  "h": 200,
+  "color": "#787540",
+  "h": 1400,
   "id": "magritte-redmodel",
-  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAADwBQCdASocABYAPtVaokyoJSMiMAwBABqJbACdMt686B64KnX1g19lN2GhnHc7uTpmAVp+ZYPCAAD333RBqbFfuDRcu9HFVX2JZncfkt3dm3IdgS+DJ0j6cwJaiF2aCqrMZ079o1v5IyU4zjxOLqHfcD9io+vv4u5IzPgeOllnQwvu5BwShww/QMZf1vcJJHDL/B3nE+bUvTLuggeIPI+11f8beI7+QUD2w8cTTTCtsrHMrIINoGWc37oXuAAA",
-  "source": "https://upload.wikimedia.org/wikipedia/en/1/10/The_Listening_Room.gif",
-  "w": 258
+  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACQBgCdASocABcAPt1kqU+opaOiKAqpEBuJbACdM2h9D9AB3UN1IczqQ9iChlp3I4uwU6ARbtt8hv0VE8fAAP5meUX/SzkgvvcdepbyT2G8qspuV9KGvasgIt47KVeHCwj0cyl9w3DUoKKNaD4LYVjQifJVDQ+RI0u+CiVYylZ/YJTU9+vZx5GmGim/faZsRCut4+L1xRsaUe2Cdaz3hPvmRd7yv0P7h3/GXQ7ksMhImK9zSJsdzTn6FGkLiFwrPAAAAA==",
+  "source": "https://www.wikiart.org/en/rene-magritte/the-listening-room-1952",
+  "w": 1690
  },
  "magritte-son": {
-  "color": "#82868c",
-  "h": 362,
+  "color": "#a3aaa1",
+  "h": 1624,
   "id": "magritte-son",
-  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBQCdASoVABwAPt1mq1EopSOiqAgBEBuJZQBWZgOMqMkI5M7fQIRKEofrcM9s//sLXgAA/o2hmrAGjpdtt/WSn6kl1Sh4FYZCHmNjpoSVMpQBpEcf+qt1YblzIeX8T9VGAK+/IlXb6kECFgDxkdvxvwcm21pSu9aX26W++h5i+S/HxI8Kkv0AYzvXRgsqGPsGb0xfB4AAAA==",
-  "source": "https://upload.wikimedia.org/wikipedia/en/e/e5/Magritte_TheSonOfMan.jpg",
-  "w": 276
+  "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAADQBQCdASoWABwAPt1irU6opaSiKAqpEBuJQBajacQAAGbZnkW/4/5F/vB7LfEQEVEmC0zVIvYAAP7rc1hsdvRRJ/x2fsvqve3eaMU25CZfmeMfPgsQ24G1ZlB6tCk8FlOXddPsJXJUXgtm0MJP/rS4OJ+A10XEl1RLUBMbLaf0HOZXtxhadq/BSgcv9PzVhv1X6RYr+eWzk+y+d8EdcweQQ/vGrRw1e4jFLPt6Nir6LCsKBAh0qis/rRr4cngeuB3y4vSF3BgiCsgA",
+  "source": "https://www.wikiart.org/en/rene-magritte/son-of-man-1964",
+  "w": 1252
  },
  "magritte-treachery": {
-  "color": "#d2c3a3",
-  "h": 264,
+  "color": "#c9bd9c",
+  "h": 1005,
   "id": "magritte-treachery",
-  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAAAwBQCdASocABQAPt1kqE+opaOiKAqpEBuJYwC4MYxicYb0Dvohzxp/74u1DEtfZDELgAD+7eF4haYbziVfP8/a0E/ehwEitewmKuPljRkzhcIw/XfiuFKTcmupGuoQzeBd3wL1Es+rv2Pzq/jr/EKOB3sMJmTvMBiSTpGGtBX1erPUgIW+sqx0TB0Q2mghSKqycjuCR9Ysqssp/hM7zUqwXeUP+ir0O2m/RkQpemTdheAb1DpDgbAsTjl7qbjr3pQpO8AA",
-  "source": "https://upload.wikimedia.org/wikipedia/en/b/b9/MagrittePipe.jpg",
-  "w": 378
+  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAwBQCdASocABQAPt1kqk+opaOiKAqpEBuJYwC06dwLgiOFwvf+eiM1WbMWBi0E3Y+0sAD+6ydQ2Fd23j1t7CuukwkZjexa6c0y9Z/JV85nOyPXyeDzDgsxJPW75QI9sKsBNbHfC22ZfbhxGPUmiE1uMJmHidSSAifH8IdpHz7MRthinz+D/gR2z1Vxu5KoR0n5ZdrIpZj3XmySr6skDb/Ks0i2w7xzGRVCBwRzlkXeTqAN3D7qd04kvlAwnAAA",
+  "source": "https://www.wikiart.org/en/rene-magritte/the-treachery-of-images-this-is-not-a-pipe-1948",
+  "w": 1442
  },
  "malevich-black": {
   "color": "#7a7a83",
@@ -4751,11 +4751,12 @@
   "lqip": ""
  },
  "magritte-lovers": {
-  "w": 1400,
-  "h": 1030,
-  "color": "#504a47",
-  "source": "MoMA / Wikimedia Commons",
-  "lqip": ""
+  "w": 1800,
+  "h": 1353,
+  "color": "#565a5c",
+  "source": "https://www.wikiart.org/en/rene-magritte/the-lovers-1928",
+  "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAACwBQCdASocABUAPt1YpE2opKMiMBgMARAbiWIAnQAQ71wJ5zUQT3n+iP88ybKh/JSZDKMkGYAA/idjLdj4tfx1RI9qYhAN5pqm4aN4zSFQ0kNdcrbazrWbX+psymn4ytEUKMc+JvHQk8Id4aR0I1GZXFXOXcphUZsK+M8Beg8UsG7p4O9rUo+j814GrYYag06GKZ1GxivsF+MDQFm6A0dDaklzn8ZAtgfXRS5xug8klEGqdLcmB450Yj+VWpYD9A8Lx9t5kpEoAA==",
+  "id": "magritte-lovers"
  },
  "chagall-village": {
   "w": 1100,
@@ -5156,11 +5157,12 @@
   "lqip": ""
  },
  "gugg-16-empire-of-light": {
-  "w": 852,
-  "h": 1280,
-  "color": "#4f5f69",
-  "source": "© Solomon R. Guggenheim Museum / ADAGP",
-  "lqip": ""
+  "w": 1252,
+  "h": 1581,
+  "color": "#898886",
+  "source": "https://www.wikiart.org/en/rene-magritte/the-empire-of-lights-1954-1",
+  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABwBQCdASoWABwAPt1eqE2opSOiKA1REBuJZwDGBYxYcLaiWb3Z3df57H58BKBmRM8ufRIAAP7rpVgj/1CdJByr7B71Bt5u+9fmUgl7JtMuGdsY7OEpV1p85XVlqumvFTXqsAFAFITQUbK8r63PmRajQhl4Txu2qiwouBwJ0CPxhfwQWX5dHMhSbaPVWsI/j1LjIPhDCs3RldZoBBscsuadVxux3JYLsLEKJWBaKxMGMqExVAQblLdfv87KQX26cAAAAA==",
+  "id": "gugg-16-empire-of-light"
  },
  "gugg-17-red-balloon": {
   "w": 1343,
@@ -6195,131 +6197,131 @@
   "source": "https://en.wikipedia.org/wiki/File:Metamorphosis_of_Narcissus.jpg"
  },
  "magritte-portrait": {
-  "w": 259,
-  "h": 384,
-  "color": "#867e64",
-  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoTABwAPt1apU0opSOiMAgBEBuJQBhmhDqI38S2ZMAqSi+bQAD+yx5nS6PoDmU86P5T5hpaNvr8F1PF3RutaC+7cTBBS97k1bJ0SgjnWiuZT72oC26X7BKDG05YvXR6apRHovRzv4fQMKJ9WxPyoh0AAAA=",
+  "w": 1105,
+  "h": 1634,
+  "color": "#979076",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwBACdASoTABwAPt1cqU6opKOiMBgIARAbiWIAvkg0a+rcoGB/UThFX3l4pyapYAAA/tjROsuZbjk3k3TCgaZO6NRGMFGZWnqmsTEWo1n7SiyTs/Zo8HuF+8I+3tbZpy6MrYLVhD4awAPZWebNU87vfqjhkUcXlAobn9f0FJ0GoPQzer88dU6tbo1/rGBW6oPgAA==",
   "id": "magritte-portrait",
-  "source": "https://en.wikipedia.org/wiki/File:The_Portrait_by_Ren%C3%A9_Magritte.jpg"
+  "source": "https://www.wikiart.org/en/rene-magritte/portrait-1935"
  },
  "magritte-menaced-assassin": {
   "w": 1800,
-  "h": 1371,
-  "color": "#73706e",
-  "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAABwBQCdASocABUAPt1epkyopSOiMAgBEBuJZQDM0Yyopna2WTLz2VBLXI91VcMtFlpoqAgAAP3ieX10FQHk+XkhBhB+n8+6Cvl7JqoQVy9h612l7qeMKeNHdSNiHZAVOdNDZihRPRB9QPI9KGtOLohQf70lPt5jYyVxte+IfNqWmfGwd6mjjvvZPAzU4swr29qxwKecwmKDw5A4bObIFCNo9ZRvSx8cPWbCZ4j8v6kxPhI31M9PV0ikU8hvEN0zxZhpq37PCylPZUfG59KtI26/RKQAAA==",
+  "h": 1368,
+  "color": "#82766b",
+  "lqip": "data:image/webp;base64,UklGRgoBAABXRUJQVlA4IP4AAAAQBgCdASocABUAPt1eqE4opSOiMBgIARAbiUAW9zukb+pajNLimi6l7K08S0CmHwugGFpQ93ZwFwAA/PGvI7lgzUWxDIyUUI+CuSFxOGQPTuRdcpqHE+BukEokjLOIrJBbXuNlM30uVNa2sEGJiiq7r3JkX6VDttT26tljrzIBCa2tBSs1H0QMXKrutljMvcuOHZVez+Py9m+73YWgcVWOtp5Q/VQn+1ZTZz9x4yX27YpbkOmBeGfGCX/sEM5iS5TQkynvxaQUNtv0PLpTFtbk8/w6W1tvQMniX0YbT9UucJIfbm7vkI5UJ0wUdd/5tpTGPeEdkmMUkswwEkAAAA==",
   "id": "magritte-menaced-assassin",
-  "source": "https://en.wikipedia.org/wiki/File:The_Menaced_Assassin.jpg"
+  "source": "https://www.wikiart.org/en/rene-magritte/the-menaced-assassin-1927"
  },
  "magritte-elective-affinities": {
-  "w": 279,
-  "h": 356,
-  "color": "#bca95a",
-  "lqip": "data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAAAwBgCdASoWABwAPt1cpkyopSOiMAgBEBuJbACdM5M//SARRIgg+7KyQ+EsLX0QyoMyXfyGpw7w934IAPpg1C0quf0uHeqaUldWs44yezDzE7XC19869IcP+w0j0eKwlYcRL5Gw2FWxUHuX0Kxy0aDMJf7wzE2+qX4Ex707EM63w6LLnQ1brCvlrZpqu4LyVzSI0nasUzRFINSyTRRVi8irrCf07MPSZyW23/49RgF/fyuWeiyqaWjo1TvK9rNz1spf4c7qLqxsBhg933TVI3Z0A+ieFwXeGtzkL5HHpv6FqhThcsfmHqKJCmcwKm6reMPsGzvxdGNQuqEHm7OBUdgCV7dNxMvQos+CuejC7/yb7+dAAAA=",
+  "w": 636,
+  "h": 800,
+  "color": "#837367",
+  "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAABQBgCdASoWABwAPt1eqU6opSOiMBgIARAbiWMAqPaaTPkhUwcsZf+cUmbt6K6Slyp+5MGtFVA6Oa+3AAD+40056zPs2dsSpa9Kn1x7m60EJuJNR3PYtO2RrhSlwf84fEjhUuTC5KHBaqlO42agVC1uCnxph3ufiKUwn6WZvBRzu+XJ7ZPNODinbORQjGcG0rU6vHVcRaEr/VFIEvKICh8APWurjHveyDwIZLDuLMTR4e+LJoPYvbYNObj2+c8N5og7sBBeOsetIUOy1xb43pNyBQTsvW5NB0dqVUQH3tT6WmFgsNrv6yWYUnKAAA==",
   "id": "magritte-elective-affinities",
-  "source": "https://en.wikipedia.org/wiki/File:Magritte36.jpg"
+  "source": "https://www.wikiart.org/en/rene-magritte/elective-affinities-1933"
  },
  "magritte-time-transfixed": {
-  "w": 256,
-  "h": 390,
-  "color": "#6c6052",
-  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQBACdASoSABwAPt1gp0yopaOiMAgBEBuJZQCnFCG7Z9r5ndimuinSQEu6w2EvAAD+qiqx1Co967q6ApzqiBhMD4u+nREuqV6ejywYW6/HeIA5jBXMm4UIYROry5NajDHOMWo6QVh1H+MPhjj6+4AA",
+  "w": 1185,
+  "h": 1800,
+  "color": "#8f7f6e",
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAADwBACdASoSABwAPt1kqE2opiOiMBgIARAbiUAVw4Io8dvB2ymyR6rDB65eBxgrKLwA/sJlQc+AEPcVEZlT+tPzLoShoodb5DGtNcyltvRvV+xBBo+fbNu3aRwa/hRF2YPEJmMukYX7KBRzux8D+bZXk76XyLsbY4XrXSt1gveqA2FiSJMyK0Sxfq89SLMhe0SzRwhcFOVDYw+cq8nTQkrfFWqDqaBCv4XGiaLVAAA=",
   "id": "magritte-time-transfixed",
-  "source": "https://en.wikipedia.org/wiki/File:Time_transfixed.jpg"
+  "source": "https://www.wikiart.org/en/rene-magritte/time-transfixed-1938"
  },
  "magritte-telescope": {
-  "w": 254,
-  "h": 393,
-  "color": "#695b4f",
-  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBQCdASoSABwAPt1cqU6opKOiMBgIARAbiWQAnTMcfiflAc3K3u0hVQPlrxojRkwiAAD+0fSQ19A6hKmWFPacW6zuoSW/Hund78ZUJ0nWlz3nJ5RlqBFvWchpwAuocYz+KLZf+CREej1qERSxlc5WGPxvJ8T0WbUMXeb+P02tAd0ilZIsdxQquyZeAfxt+z3rDhwD3UYySPAAAAA=",
+  "w": 741,
+  "h": 1148,
+  "color": "#695b4e",
+  "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABQBQCdASoSABwAPt1gqE4opaOiMBgIARAbiWQAnTMcfgAUxNXgBY0wJopbSAs1EcUk5wAA/tH0kNfQOoSplhT2nFus7qEnjiKQtPhRD7CoBXB/olJBL6dFlfoA3BgCAHOI0YMYZmDI8vhxfR61CIpYyuhUBPB/XhGDHHY77JjD7HOqeXIc0XjTTloIuiOzlVirHBjAYgpi8eeHuz9OKvP8AAA=",
   "id": "magritte-telescope",
-  "source": "https://en.wikipedia.org/wiki/File:Magritte_The_Telescope.jpg"
+  "source": "https://www.artchive.com/artwork/la-lunette-dapproche-rene-magritte-1963/"
  },
  "magritte-secret-player": {
   "w": 1800,
-  "h": 1380,
-  "color": "#6b696a",
-  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAwBQCdASocABUAPt1kqU+opaOiKAqpEBuJZwDN/ywA4Acrpt0YJqgdH/1CCxCnOFrDgADOAnNYPDmsy6a6u/1gur8JJjePePnzvYfZztpXlZKBkwxYqzhaBKv3GdF+OL9GAhFIel15cMvuuhnpnS4d0UNr8YU2T6DntXPZQ/ViOzVokNo0AYqxbH3S1XQj14qACgRRcCYU27mgMbpMln5HnVQU/fiMkqffEmOQAAA=",
+  "h": 1432,
+  "color": "#6b7275",
+  "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAADwBQCdASocABYAPt1iqE+opSOiKAqpEBuJZQC7AywYYJogKrXVPiOJpJnED6pFFY87gk2LcMjSsAD7vWIjNUqK+IWD8gjQSbMMmS2GW1RgZKFliW3mG1LC7I2jQESytYQGs5bXZpFGZoEgvAgrHoTrQ/0vDrf79USPAxLK2pi3zP3fUTkV8TO9uCk8+SN7RQBHz6pMJVYVHWciM+02RnYIz8YelwhXhiC3Yl//Q/l1sbmeULn3VlnRWsVJrxJ4fIK5B1e9QUoKjVzzF0X7XHiBhd9M4JHOPfX1FP0NvMPLVh3nY0gtQiHAAAA=",
   "id": "magritte-secret-player",
-  "source": "https://en.wikipedia.org/wiki/File:Magritte_-_The_Secret_Player_(Le_Joueur_secret)_1927.jpg"
+  "source": "https://www.wikiart.org/en/rene-magritte/the-secret-player-1927"
  },
  "magritte-human-condition": {
-  "w": 271,
-  "h": 367,
-  "color": "#b8a88b",
-  "lqip": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAAAQBgCdASoVABwAPt1ep02opSOiKA1REBuJbACdMzLw4Jfz4AIBa9vJnJFvKXQOhAdrg1HUHeaXwAAA/uGREEC2wVVtnpLoYOK+/wzhoE0ugP0O2Jr+ve6s75ym8vxXZ1w4EH14MqVH+Dbd6qtGKcyLLRA2US8bQ0ouh08dAP0+RiGZFo0U/F5rbgTXzb3MWvmv/zvUsceGX/a0QYCN2UWGnN4zAg6vFnt1JCze6SNLSiSneH3U6XvYZiDjeBqixGn2UGlM8SOFeHwIAAA=",
+  "w": 1330,
+  "h": 1800,
+  "color": "#b7a88b",
+  "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAAAwBgCdASoVABwAPt1WpU0opCOiMBgMARAbiWwAnTMy6sSd8+ACfcwBnHzYbAj9BFjn3iwV+XWsCtgAAP7hkRBAtobDa+512yZiASOsoJsgaozfYcvK5xdQyViHyVyQ+wqz/qQOC9lfVh/WZhSh8pG6X0fR3fyK5RllfT9jt9xXvqAWs9soSEivVqyRW4RkkF3VDdiWUeGiih4d6E2e1Jh+fjl2bLFLQ+O5V6LF7dTErtDoYY8j/STZEdmvjjJLUX63PyDvSSQAAA==",
   "id": "magritte-human-condition",
-  "source": "https://en.wikipedia.org/wiki/File:The_Human_Condition_1935.jpg"
+  "source": "https://www.wikiart.org/en/rene-magritte/the-human-condition-1935"
  },
  "magritte-voice-space": {
-  "w": 268,
-  "h": 373,
-  "color": "#4a7a8b",
-  "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAAAQBgCdASoUABwAPt1ep0yopSOiMAgBEBuJbACdMzQ2j8gAYSGKGtLJGwX9Caxu1X7tdSBBLx4FBQAA/tiri1/xjCI6785I73Plga9X67+IBou/mWnmMPKxHeYlMsQcwOse82JODsSiRu9H5SeIB+4I6k40T27mTjBNJDRojHf0fao64dj4c4/mfu6OZUzrvjXcIkGQf0dhqbtd/G/ZgpKWCVeqsQvh1M4WhN8K5ETbtevet2S/nH+WL+rxJF2ZRp3C5KKWB0cAAA==",
+  "w": 972,
+  "h": 1335,
+  "color": "#6e8a9e",
+  "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACQBQCdASoUABwAPt1cqU6opKOiMBgIARAbiWwAnTLLt3AVHzyEUHv1ljPkWwTHTPI1BHnnQAD9GqeP6MUjh2WDnN/87/6oiWpueYu62URS41AC2IR3XDitmz20KgLyONCzNw3Hhz2T+OtgiA/VoESN/Qnrh1dF1eOpJWb9//fArBvQwyGyMhuddOMkvglWTxG/COV4RGngPb1nvnFbSfXyHP5q8cMRGgmvq4KR2B5Fn1wWI7b1vgAhi+s6oiDCNvyBjjQAAAA=",
   "id": "magritte-voice-space",
-  "source": "https://en.wikipedia.org/wiki/File:The_Voice_of_Space_(Magritte).jpg"
+  "source": "https://www.wikiart.org/en/rene-magritte/the-voice-of-space-1928"
  },
  "magritte-meaning-night": {
-  "w": 518,
-  "h": 700,
+  "w": 1305,
+  "h": 1762,
   "color": "#686c6c",
-  "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAAAwBgCdASoVABwAPt1kqE2opaOiMBgIARAbiWMAuwHcAHpff51y0FRU57IXTFs/7vuLX8ltFmscHKCAAP7LZ0KE5SCBs7SUru+EDE83qWrWwROtm7127/zX5WjqjuaiO9EpD9W3qA+4Joh8w/6244yq3OfVOUsneSybN0/9vFNi0Ucx306FRSH2bmY/1ZarrXLawxZDp2nmfKHx5QcKpyrU2s/dekc9uU3XirTJuvZKoNTo00l35AfFQbJU+YdyrvMZrDzMjMrhySv4KMI7etBKKsVoeZAZlRqvft2nyp99q+o60PreAAAA",
+  "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAACwBQCdASoVABwAPt1ep0yopSOiMAgBEBuJYwDImCHw3r3ULBOYOWYsNfm//vT+7yK25Z/x4wAA/stnQoTk2tFft6DKdZOcG0Pzzy85ad184twd7yKbI8d+wyC3XqW0PAKGjz2E+5pnCVgBnyCVE0rt7Fx5xahbs2b0VaHi6mv9hX1rQpflbGRx/xtXubbl/ymU9YB4pyxbyXEnMOri56OJEChMcIVotTQN7WDKcx5X0q2Zvj+RPU5HtqDvhpALl4KqHqAZyX51ZW8MHaZ4GNLwykkGYwVabx815REbitcAAA==",
   "id": "magritte-meaning-night",
-  "source": "https://en.wikipedia.org/wiki/File:The_Meaning_of_Night_by_Rene_Magritte.jpg"
+  "source": "https://www.wikiart.org/en/rene-magritte/the-meaning-of-night-1927"
  },
  "magritte-blank-signature": {
-  "w": 495,
-  "h": 637,
-  "color": "#46432f",
-  "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADwBACdASoWABwAPt1ep0yopSOiMAgBEBuJYwDLLCHgBqbNZeN6WbRXQeNHMLe6QFgA/oor3xnjZRO09mFgORQwK2UI2+xNxGpDwAORPbap2VTHFOZQYkjSiiNUUW/XKKTvY1ECu5s2uonT2iZD4nYLrEQGEbvoeGfmE42OB/+QuLegd6zvGxnVxWuemCdDG4WnANja/xkpDsWqp80PVFtzfzVynYBCVdta77OeLdkWrJhmIYbSU8q9e6QgAA==",
+  "w": 1416,
+  "h": 1800,
+  "color": "#8b814c",
+  "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAAAwBQCdASoWABwAPt1kqU+opSOiKAqpEBuJZACsMy/BNWLaoH58lgA9dUJvKxv/t0i5QAD+z1Zh2/PN4T8icZWtI6Sf2IQ9J8lVBJVZVyIptSDGAUFxrOn/jBvSbhxgiuhNBZN6L/izh/rympUWver4i292K3cDEgSgaLIaL1AMxcFfW5sFq//susoTqQM1F1Ihakf1a1DVYcpp8lMslNq7+/kiI2NjIdkCfciXHFERvKRcAXn2sJyJHeIAqm14znyhv9G0hIk8Gau19S3GgAAA",
   "id": "magritte-blank-signature",
-  "source": "IMG_7934.HEIC (фото пользователя)"
+  "source": "https://www.wikiart.org/en/rene-magritte/the-blank-signature-1965"
  },
  "magritte-bowler-hat": {
-  "w": 495,
-  "h": 632,
-  "color": "#2f323f",
-  "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABwBQCdASoWABwAPt1aqU6opKOiMBgIARAbiWMAqPQQ8AgMgv/0mS9IQuBUz2g2s7Y20wAAAP4nvQrdzz+F8pDGEXOnkzfJRopeMRElVeMnW7LPeq2bqTySgtL+3ExfiYlymMIqYIfXt52/xVLr4TlAhPPqHUxKzWq0brqMk38weJX+hrV4/XP9MlLMALMrs1hvb4res/u3vfXNPuJTSiGobxrAAA==",
+  "w": 1252,
+  "h": 1627,
+  "color": "#676563",
+  "lqip": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACwBQCdASoWABwAPt1eqU6opKOiMBgIARAbiWMAzB2M7mS4nkvzuVCvlP9EGG61ZmWNRX04MwAAzgkCuEIIToXEuYdaaQEowkolWH6oysATIaH5alMpXcFlzWiLDqCvaCsHwsNm+GAfeRqAQa+W80wienw+CBW2J6YzXDjkp017wpjt/gZ99PY/jm4cWw+OaJJoQCoNW+/e915pJj5MjcqjctdVAyaos3++Sps8u6L6VxNtrHZLwtp9zhUXo33+eBuyLW6wAAA=",
   "id": "magritte-bowler-hat",
-  "source": "IMG_7934.HEIC (фото пользователя)"
+  "source": "https://www.wikiart.org/en/rene-magritte/man-in-a-bowler-hat-1964"
  },
  "magritte-baucis": {
-  "w": 545,
-  "h": 693,
-  "color": "#58696d",
-  "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAwBQCdASoWABwAPt1apUyopSOiMAgBEBuJYgCdMuN1sBoISOTKRyWDfgI7AXpmpwPXgAD+HwYia1ODPsmmx7gDekqOWbVEep9hLblgU2jhVl8XPXRknJIMMH+FzX3i10vE49tq3BUjYJmEtLjGyLyWzA609WQM6JfTEaGpcwZzxDpNhY1/z4MxpUb01NPXtxhfUZkn8Gtw03mSzSQ5H6D7p28zj7+RCcAAAA==",
+  "w": 833,
+  "h": 1024,
+  "color": "#626a72",
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABQBACdASoXABwAPtVYoUyoJSMiMAwBABqJYgCdMtpC/D6/HnzvS2emLb50AP0fdHvF7WUuGGNRqMDm8UnZ/M12nHa9pSBrE61TMZHrlWs2+uw27/zVZZj7704NisaDqDOVo8HuN94/bMTJqV4zu2fx6AAAAA==",
   "id": "magritte-baucis",
-  "source": "IMG_7934.HEIC (фото пользователя)"
+  "source": "https://www.menil.org/collection/objects/6027-baucis-s-landscape-le-paysage-de-baucis"
  },
  "magritte-art-living": {
-  "w": 575,
-  "h": 707,
-  "color": "#31282a",
-  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACwBQCdASoXABwAPt1eqE2opSQiKA1REBuJagCdM0LBrVlFsY7zOUBMU2TqypyREusLWfo75sAA/vFB1V6+f1N5y9vQTqM3jqskFe/Ijr7nqnM27MWta0CB1+fG8jTwg2ed4waj7g4EOpe/vIGnQl8hdb9TqQ7DPCH6aYdfdLnEPIi2JrtCpN+wt7SwiR8CUGjx4g2B9tbHiAtGN9cF/ksOKsFZp6St2UFAIW5tVtktB2+AAAA=",
+  "w": 790,
+  "h": 955,
+  "color": "#534e5d",
+  "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAADwBQCdASoXABwAPt1iqE+opSOiKAqpEBuJbACdMoR5aBHvFS8G3uhB3AiXt2EM3ecmDkagTZMoAAD+6UN5CVhXmPfrfWsn5dBA2VRnCKYJAhJBHxjwnD38cgR3WN0f2hn/umoFWOx96A9HtBRBsYgZXIR7c9VuIDXvYnvBZcQRN7mKUgkjW279Fxvx65KMILRjFUPZv+th1FFOZct9P5a8/Y8fckxQB4Rhoip/TCS2gZmmRMLq7ELltqqTHMzeRESr66KdoX0xuxFD0eOVi0tAKQO38fU+2ScA9aZL/6VQXlkJgw0qLirz2CAAAA==",
   "id": "magritte-art-living",
-  "source": "IMG_7934.HEIC (фото пользователя)"
+  "source": "https://artchive.ru/renemagritte/works/307938~Lart_de_vivre"
  },
  "magritte-bouquet": {
-  "w": 505,
-  "h": 615,
-  "color": "#333025",
-  "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAABwBQCdASoXABwAPt1kqU+opaOiKAqpEBuJZQC/7BEdnUFH8UvTd65KsB/ufEDbqyg64n2AAP7r81twt9CoUTuFArN2OKRYf9iZZDwa4sP9U1ukf6BvEviRVozd9OdPC8dx5jP57fHeBIoHwXAZ30pMLMnOQaTcNy5rISBu5CGSlAKN9Io5M4Fx5O18gtMVFO1nJzujx+TUVQgoDHtO+L3mYR14nUYtapGrTC6bFnCIqE5vCWUXCEnf/LtbfoXweAV06sBq98kAAA==",
+  "w": 1397,
+  "h": 1772,
+  "color": "#4f4f48",
+  "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAAAwBQCdASoWABwAPt1cpUyopSOiMAgBEBuJQBf9hDnyFFvq8nOC1Q3rNuutAFvHvP71AAD+y1FyGcMCzUVYr2NxdL7UdPr/qsgeeNRzFtBlNyBteRf0l5hsDmsKfgubn8xjXuGP86pmMdb6t+kIZr3/vL8ZcMWY/5fmIhG/JgD0SJ7APAOz5ZV85n7WBJ6QDAgqrCJmAJr5FAcOvj0C2TQCmG3vhHmVnL1Oi57AAQ66xBeMJRvMh4kgy6lP5RpgwXU97jFcmpEAAA==",
   "id": "magritte-bouquet",
-  "source": "IMG_7934.HEIC (фото пользователя)"
+  "source": "https://www.wikiart.org/en/rene-magritte/the-prepared-bouquet-1957"
  },
  "magritte-beau-monde": {
-  "w": 690,
-  "h": 385,
-  "color": "#625857",
-  "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAAAwBQCdASocABAAPt1cpkyopSOiMAgBEBuJbACdMoMul0i1GZXiyEVwXP1MJaT10cYngAD8195V/UPW5Pyf8eUP/2jN5sGDcvhJFPFSXw5Uxb3hiAzrS+qie4GT48jplL1XR/Mor7+w448TM1+ehScdMwcS/0Rl2dJY6wyTUrQF/lv8LuIYUkbsjwrqrMGIorZuqHappOIPI8JcpEH8qNOoAwaJVV0qlbdzKpH5INlNa7OaWa2Wr+q9GktE61ConX7qiWu3oin/bQ9nwkmyc5KqiAAAAA==",
+  "w": 1265,
+  "h": 1611,
+  "color": "#53526e",
+  "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACwBACdASoWABwAPtlYoEyoJSMiMAwBABsJagCdM47DTtO9cxoBKd1SeW/CeGWAAP7w9l2efBkj+KsGSRaphXakYwXh8ZIqr/9J+0syTpbCsglER2gPnfAIL6i5NG+NjwrmxAxSVpotSP/ZsgyfmVKAMkHAb99Jps6MVOpIUX8z+/1rVyV5BWMLwyh2sjU1KPpWDSUm5J0aSqKLl6h6DkTAR27jwAAA",
   "id": "magritte-beau-monde",
-  "source": "IMG_7934.HEIC (фото пользователя)"
+  "source": "https://www.wikiart.org/en/rene-magritte/high-society-1962"
  },
- "magritte-elementary-cosmogony": {
-  "w": 480,
-  "h": 615,
-  "color": "#5e6970",
-  "lqip": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAADQBQCdASoWABwAPt1kqk+opaOiKAqpEBuJZwCw7Yzua75Q2m0xSBNmq1m1sWM3nP3tWiumEkjAAP7XhdYIaqmoFCVCcI+d19Om7kQ6ip8bYSiy6MkQiqYVGfoaFwz8ueOhBoIFklMNidJuU6+woljmYfmgGaoDkoYI3nW+APczqeJdGoZtcYqcqzrMyaGmMh4MY33TlFUi9NHNktFYIr3rjZdxK/aw/zxW9nCsNe748yem7I82a8N0dR8p1QQdrTtvM/wPE7su4KiMgJFbEz3+Tj5qCuQDrQ+GPLOWcgWqiF1cAy9npwD67kRJdc5+dkOduMxzdB02PHnCGbgYujwWPAAAAA==",
-  "id": "magritte-elementary-cosmogony",
-  "source": "IMG_7934.HEIC (фото пользователя)"
+ "magritte-art-conversation": {
+  "id": "magritte-art-conversation",
+  "source": "https://www.wikiart.org/en/rene-magritte/the-art-of-conversation-1950-1",
+  "w": 1388,
+  "h": 1800,
+  "color": "#7d8b9d",
+  "lqip": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAABwBQCdASoWABwAPt1kqU+opaOiKAqpEBuJYwCdABEQLCGH+Gf4NvlH3sWjFZhIi2wouPDAAP7nqH94ilSDI0sKf1yQeaBnAZcxTvCNL+G6tlqRigfE4n3H52Kyhi0Tw/Rrp6KFgImgR4g7elwzK/9uvVCL3CAPyPvsvqEgMTPqjkGbku/ccs+5tw5bOUR85RXCzBFThij50s5duVk75cucJDtqm4XAsrUqfaM2fO7HvcyqYPkpHzluSHgYakyP68NDE9Cxkmsp50vFRod3nuBNuDH6MZzpk98L6c8WF/iS1T4YNI7AAA=="
  }
 }
