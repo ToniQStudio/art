@@ -1,11 +1,35 @@
 {
+ "aivazovsky-ninth": {
+  "bytes": 1511381,
+  "dur": 131.28
+ },
+ "aivazovsky-wave": {
+  "bytes": 1476661,
+  "dur": 128.42
+ },
+ "angel-golden-hair": {
+  "bytes": 1486585,
+  "dur": 129.84
+ },
  "bosch-ship": {
   "bytes": 1330364,
   "dur": 115.25
  },
+ "bruni-serpent": {
+  "bytes": 1541134,
+  "dur": 133.22
+ },
  "bryullov-horsewoman": {
   "bytes": 1348156,
   "dur": 117.17
+ },
+ "bryullov-noon": {
+  "bytes": 1496637,
+  "dur": 129.24
+ },
+ "bryullov-pompeii": {
+  "bytes": 1593794,
+  "dur": 139.03
  },
  "caravaggio-death-virgin": {
   "bytes": 1270861,
@@ -103,6 +127,10 @@
   "bytes": 1613610,
   "dur": 140.02
  },
+ "korovin-chaliapin": {
+  "bytes": 1497341,
+  "dur": 129.67
+ },
  "kramskoi-christ": {
   "bytes": 1454744,
   "dur": 126.05
@@ -110,6 +138,22 @@
  "kramskoi-unknown": {
   "bytes": 1511681,
   "dur": 131.3
+ },
+ "kuindzhi-birch": {
+  "bytes": 1573458,
+  "dur": 136.61
+ },
+ "kuindzhi-moon": {
+  "bytes": 1397615,
+  "dur": 121.42
+ },
+ "kustodiev-maslenitsa": {
+  "bytes": 1492718,
+  "dur": 129.05
+ },
+ "kustodiev-tea": {
+  "bytes": 1567212,
+  "dur": 134.78
  },
  "latour-cheat": {
   "bytes": 1377989,
@@ -151,6 +195,10 @@
   "bytes": 1598778,
   "dur": 139.92
  },
+ "levitsky-smolyanki": {
+  "bytes": 1604101,
+  "dur": 139.08
+ },
  "malevich-black": {
   "bytes": 1760302,
   "dur": 153.02
@@ -183,6 +231,10 @@
   "bytes": 1558846,
   "dur": 135.74
  },
+ "petrov-commissar": {
+  "bytes": 1428491,
+  "dur": 124.34
+ },
  "petrov-red": {
   "bytes": 1424019,
   "dur": 123.94
@@ -198,6 +250,10 @@
  "plastov-spring": {
   "bytes": 1501431,
   "dur": 130.92
+ },
+ "polenov-christ": {
+  "bytes": 1586542,
+  "dur": 137.52
  },
  "polenov-moscow": {
   "bytes": 1382509,
@@ -259,6 +315,14 @@
   "bytes": 1396791,
   "dur": 122.26
  },
+ "repin-barge": {
+  "bytes": 1440915,
+  "dur": 125.28
+ },
+ "repin-council": {
+  "bytes": 1618241,
+  "dur": 140.04
+ },
  "repin-expect": {
   "bytes": 1573998,
   "dur": 137.09
@@ -270,6 +334,14 @@
  "repin-ivan": {
   "bytes": 1659590,
   "dur": 143.45
+ },
+ "repin-sadko": {
+  "bytes": 1593793,
+  "dur": 138.24
+ },
+ "repin-zaporozhye": {
+  "bytes": 1521249,
+  "dur": 132.38
  },
  "reshetnikov-deuce": {
   "bytes": 1548235,
@@ -299,13 +371,33 @@
   "bytes": 1662212,
   "dur": 144.34
  },
+ "serov-europa": {
+  "bytes": 1418073,
+  "dur": 123.24
+ },
+ "serov-ida": {
+  "bytes": 1561837,
+  "dur": 135.43
+ },
+ "serov-orlova": {
+  "bytes": 1417933,
+  "dur": 122.9
+ },
  "serov-peaches": {
   "bytes": 1725542,
   "dur": 149.86
  },
+ "serov-yusupova": {
+  "bytes": 1477163,
+  "dur": 127.3
+ },
  "shevandronova-street": {
   "bytes": 1609068,
   "dur": 139.85
+ },
+ "shishkin-mast": {
+  "bytes": 1483952,
+  "dur": 128.3
  },
  "shishkin-morning": {
   "bytes": 1657333,
@@ -319,9 +411,25 @@
   "bytes": 1528393,
   "dur": 132.7
  },
+ "surikov-razin": {
+  "bytes": 1448276,
+  "dur": 125.88
+ },
+ "surikov-snowtown": {
+  "bytes": 1484180,
+  "dur": 128.14
+ },
  "surikov-streltsy": {
   "bytes": 1507802,
   "dur": 130.87
+ },
+ "surikov-suvorov": {
+  "bytes": 1547354,
+  "dur": 134.47
+ },
+ "surikov-yermak": {
+  "bytes": 1525734,
+  "dur": 133.3
  },
  "titian-danae-hermitage": {
   "bytes": 1451042,
@@ -391,9 +499,17 @@
   "bytes": 1320158,
   "dur": 113.66
  },
+ "vrubel-bogatyr": {
+  "bytes": 1513895,
+  "dur": 131.21
+ },
  "vrubel-demon": {
   "bytes": 1503825,
   "dur": 130.44
+ },
+ "vrubel-seraph": {
+  "bytes": 1553431,
+  "dur": 134.26
  },
  "vrubel-swan": {
   "bytes": 1436600,
