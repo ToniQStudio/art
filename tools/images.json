@@ -2868,11 +2868,12 @@
   "w": 1109
  },
  "vasnetsov-after-battle": {
-  "color": "#6b6b6c",
-  "h": 751,
-  "lqip": "",
-  "source": "Wikimedia Commons",
-  "w": 1400
+  "color": "#686d6e",
+  "h": 949,
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASocAA8APt1cp0yopSOiMAgBEBuJYwCdINiC/vqlqRleeG2p+mPiAP7f7RZQE+QM+lbYVGyTn5cyjlr681xMP7FS34E5Hcgz7pExDHEItqZsXBCAdB4oUPIQa1AccfySwMOjo1j40QK9ZV0zoCYN3VzspuAD7+fJQpAAAA==",
+  "source": "user-provided",
+  "w": 1800,
+  "id": "vasnetsov-after-battle"
  },
  "vasnetsov-alyonushka": {
   "color": "#635d55",
@@ -2883,12 +2884,12 @@
   "w": 985
  },
  "vasnetsov-bogatyrs": {
-  "color": "#767856",
-  "h": 928,
+  "color": "#746b54",
+  "h": 1189,
   "id": "vasnetsov-bogatyrs",
-  "lqip": "data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAACwBQCdASocABMAPt1cqE6opKOiMBgIARAbiUAX52YvFKqyxbjNHuPIwpp88iLbCCcyRdoDhgAA/ptyKog2+ykbSZpdsVwnosXsbz67T2A39C/nG2Jt/KhrFGZ9ael/gF84s7alnd8Aj+ZBWLqzITuVcFIKYxWIs6HJ1GgTjRKG9NB0pvbKxTO4vBSoYbEsfkF9g/GrqDq9tum3lhiaOY1jSiIzcs7MlHKVq4JaBtws+A48oi78J+9Wm/8RBMgoBUqjjlSbDPcKYMhor5pznbeahJ6RVlFb4H+PnsAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Die_drei_Bogatyr.jpg/1920px-Die_drei_Bogatyr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1400
+  "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAwBQCdASocABMAPt1aqU6opKOiMBgIARAbiWMArAAPy2MXaaxI7RE2btnN/hvoW9UnPAD+tvOXuMGTvwak0tk4TbsYKtzJbH/bzovTK3sU46UfnaO5ekjdF1zjV1OxPnRMuc0kz9fsU+zf5uS74UapJ/kT5WVDk+Hbl7pADilK3JgKqWOE+fxnYF26jKdsIQeKFHZgSr6M3ZTjDw9ViuNp3ERsUuWecZzMA+FksSI/zabNLGFUqo12ueaigAAA",
+  "source": "user-provided",
+  "w": 1800
  },
  "vasnetsov-carpet": {
   "color": "#a19a8e",
@@ -6315,5 +6316,21 @@
   "h": 1788,
   "color": "#7d8a9c",
   "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAACQBQCdASoWABwAPt1kqU+opaOiKAqpEBuJYwCdAzAQ2WYSnlKt38b8aSIwWZBfnegcT2DwAAD+56h/x3zWgdrgkowOipTn75Mx5/Avd5cuCsGEBE6Ezc3nNExPG3x9J7BU8eJUvF0tUCR2oDivdjOLkazDZfOf8sVMqH1u3kslRFb0HC+wwpNY0pRDmVow8Ymf5Db/0Xd0lryVw6Yk7VTrg63dKtmVpnmehrJDO+1OEwoTK4PvzHp+S1saUVV2mVpQPdoG+DQIPs+VwkiY4mIxbAmOiPd32tmbvasW9botEZM2D8CMAAAA"
+ },
+ "vasnetsov-bayan": {
+  "w": 1675,
+  "h": 1179,
+  "color": "#7a776a",
+  "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADwBACdASocABQAPt1iqk8opSOiKAqpEBuJQBgbgX5fkZtfgswyEzsbFlI5GKVrpoAA+TGMtrc6H7bu8C6eAb4PcpPsQtXYGGQaGdFIEAxaRLsO5vC1dT8WAB0FxPJM4kN3J/FyOPh1EKog3OMGN2IjquCtMnEM3jD887sqCNn+QPwljc78mpxsCNkvQftqIC6EVxHF0vWhtMmLkzxpXTfcmNB/4t6QyowvyNnePUvMa1IbILSaVUAmFEgAAA==",
+  "id": "vasnetsov-bayan",
+  "source": "user-provided"
+ },
+ "vasnetsov-one-in-field": {
+  "w": 1800,
+  "h": 705,
+  "color": "#8a755e",
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQBACdASocAAsAPt1cp0yopSOiMAgBEBuJQBOmUI4ABFrYAwKfHY0iABaAAP7D+B6leTy5ODkpnUkeRrao9lXAtLRFhUhCA47VEBZXSwNcBe+MrAXKGB8x6qHNfKjNWcEx56n2QWaVKlrY7LcciXVHwiwwRZS4AAA=",
+  "id": "vasnetsov-one-in-field",
+  "source": "user-provided"
  }
 }

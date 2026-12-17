@@ -8692,5 +8692,29 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "vasnetsov-bayan",
+    "artist": "vasnetsov",
+    "title": "Баян",
+    "year": "1910",
+    "wiki_en": "Bayan (painting)",
+    "query": "Vasnetsov Bayan",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "vasnetsov-one-in-field",
+    "artist": "vasnetsov",
+    "title": "Один в поле воин",
+    "year": "1914",
+    "wiki_en": "One in the Field is a Warrior",
+    "query": "Vasnetsov One in the Field",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]
