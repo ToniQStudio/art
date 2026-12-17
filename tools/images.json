@@ -1124,12 +1124,11 @@
   "w": 480
  },
  "korovin-chaliapin": {
-  "color": "#f0f0ef",
-  "h": 1400,
-  "id": "korovin-chaliapin",
-  "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQAwCdASoTABwAPt1cpkyopSOiMAgBEBuJaQAAW+pgD+wzPlGV6fAA/vTLmkhxWtHbGr9x0UGuS8l/5xHD7ripwMRkVYBkIbIiISLNQg5ar43o29YZ3heDvO0MQd2D0MZNyhHTCThDe887MAAAAA==",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%D0%9Aonstantin_Korovin_by_Feodor_Chaliapin_1932.jpg/1920px-%D0%9Aonstantin_Korovin_by_Feodor_Chaliapin_1932.jpg",
-  "w": 969
+  "w": 1200,
+  "h": 981,
+  "color": "#836b62",
+  "lqip": "data:image/webp;base64,UklGRv4AAABXRUJQVlA4IPIAAACQBQCdASocABcAPt1cqU6opKOiMBgIARAbiWQAnSjIALHti7330qv4thXC/ky82rssQ4JY0AD+2VOtSKha2TIhrV6OMpvmz3OY6UM9FUzlWNWcEhmc8lG+c6WYlv+Ut9U2Oy+TiXTWzSbRcxvWBXgLavDY7r1vu/3tFdMIoxdvPANdVkyFhWND3UB3xtc/cp893QDAcmivqU3Ovz3hb8pT8sjgIAulCgog3dQ+HShWmCfp0KKIGUm4dVbyaMXS9G1j/xl7SxJ8mGWM1pO7tL6Fq42voKgICtZQXvsI25tZBdDTn/tA9PYIJpz5rXDvYRPAAA==",
+  "source": "https://rusmuseumvrm.ru/data/collections/painting/19_20/korovin_k._a._portret_artista_f._i._shalyapina._1911._zh-4332/index.php"
  },
  "korovin-paris": {
   "color": "#5e5243",
@@ -6328,5 +6327,68 @@
   "lqip": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAADQBQCdASocABUAPt1kqE+opaOiKAqpEBuJZgCxHtuWZgHxAIV3JZv+/sJNIrVxQ9XqB65oX5UAAP7BqvDts1/9jl4DnKOOrfJxsiGRLQoexUMbhk22bPefOQpbHR4FMPA2CW16Fnwyzcy5WQrJilhObzJlMdt2sPDavYNynreHf0iR5Cz7E4kUzPs02X4CsdfDkJHjd9G3K/67xPxqednv2x76tBeMPBgzMxmo0Us2xnyEsHeBwfQJoLgmtxjBf4WloiYuidb9IXFwzpg97ASPmTxsQr10jAAAAA==",
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Nicolas_Poussin_-_L%27Enl%C3%A8vement_des_Sabines_%281634-5%29.jpg/3840px-Nicolas_Poussin_-_L%27Enl%C3%A8vement_des_Sabines_%281634-5%29.jpg",
   "w": 1400
+ },
+ "titian-andrians": {
+  "w": 1800,
+  "h": 1628,
+  "color": "#5e5843",
+  "lqip": "data:image/webp;base64,UklGRhQBAABXRUJQVlA4IAgBAAAQBgCdASocABkAPt1cqE6opKOiMBgIARAbiUAW2TFzTf306V3Gz8qN336LndPJT7mFtHQGJ9uUVDAA/ujkS2qVyBXj42HP57KQvR1aQy0XEknJxlGQQy8pZbtzz2IUki6Nou74dE0htpZZpCtx0OCUMV5BSTu6LcsL4BUVnFEQ/5e3n7eBGXw+HL7RgsRBw3Yy7UQFe7+fLCehAx1HfbFqdA+lgGMFhEOtZ+/BuBOEpHYv0GM6JIzBFM3gz9gaDXaHtfOv1c3ACYeQkXr5iPeh11ZLLd3I561/kfK7uo7DYUeRItBIA3InBK4WKF7c3OSuulHCofLYnoVM4xfYYy11zC2mvkuNAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bacanal_de_los_andrios.jpg?width=1800"
+ },
+ "dechirico-song-of-love": {
+  "w": 1249,
+  "h": 1535,
+  "color": "#585951",
+  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABwBQCdASoXABwAPt1kqU+opSOiKAqpEBuJaACdIL0BBIMNsqG62nmht4UbG6DGqffj7LYAAP6Da5tfxqS5YsbJmGgwLZWFKIg7lBpUDlHdMt0aw8XFI/kT2gZqZJqXg7G/ohswhiap2N3RK1FunqI2As2pgStm+AfpL22Ws3pMVkUQ4h2DXpy7d1ppx8s9jarNbwQFyYE9QAOcGyZcNyDOION7XbjTIpsXk6W3I5J7tsN6fXqTRSuha+q/1dRqBBV7uAAA",
+  "source": "https://en.wikipedia.org/wiki/Special:FilePath/De_Chirico%27s_Love_Song.jpg?width=1800"
+ },
+ "matisse-blue-window": {
+  "w": 1216,
+  "h": 1800,
+  "color": "#64798b",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACwBQCdASoTABwAPt1eokyopSMiMBgMARAbiWQAnS+AjGgCPGKIJe+wZgUExC7l3V7eUJnPpwAA71W4XwMy3oAXiMyltaG1PEAGsKoIzHd37v4tzPa1ad3Ri1IPTanEFCoJI2Uh4x5VjfQRglHTcWbkn0WRjYw9rlPFsGaF2eVaOpm1BAaj9g+UfRux6ncNAH1Fn6pfp3cQcYCgf1MAz4HXuqTrsjPFiRSLpzrIUz1RRmr4AAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri_Matisse%2C_1913%2C_La_glace_sans_tain_%28The_Blue_Window%29%2C_oil_on_canvas%2C_130.8_x_90.5_cm%2C_Museum_of_Modern_Art.jpg?width=1800"
+ },
+ "manet-balcony": {
+  "w": 1295,
+  "h": 1800,
+  "color": "#4e5551",
+  "lqip": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAADwBQCdASoUABwAPt1apUyopSOiMAgBEBuJZQDI1Yyo32yIIOpkFk8K5d0eUQLmLyy5LJLOtLhAAAD+6YnAfPnJ6uOxnRk6x8d3WmQj6RjnsyX1ECHspYSj41jtl30hBp0KFj9nFP7ztJP58KAiMZfxzO+nXP4nmQj5Ult7Yx8yfPMbwFP/eoQ0EzhJs/PKIxMWuz6rlCQb1s8M+fALHF60DUSCAL0CuAkfLcXsJMh08wtIaH7IFHYgW5TvSyqwAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard_Manet_-_The_Balcony_-_Google_Art_Project.jpg?width=1800"
+ },
+ "monet-rue-montorgueil": {
+  "w": 1081,
+  "h": 1800,
+  "color": "#757160",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAADQBACdASoRABwAPt1gp04opaOiMBgIARAbiUAYG+YHChk6f/b2JvYyKlC/qCGcAADv/uoQZTJfbrooda3DqzDRr0lSZUzQxlue4TQSGR9E07nTcQn7MIi5yZAiJFV8UuOvuelY8gVfpskc1RCwPULlDhLU+PveDet6JAVTwf2a3kA1jlN61OCx7b3GgbQM82k1iAERthaI1DCPIeCtFVueBqh2tp8xnAPwOIzVlW/8VYAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_The_Rue_Montorgueil_in_Paris._Celebration_of_June_30%2C_1878_-_Google_Art_Project.jpg?width=1800"
+ },
+ "degas-star": {
+  "w": 1237,
+  "h": 1800,
+  "color": "#70716a",
+  "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBQCdASoTABwAPt1mq1EopSOiqAgBEBuJQBibAaFAMhf+fQ57bZiXN7dT2/cuCuURLg0gAP59yzn1JhgM3Sq0hDagVy6yAkJt7jAar0KQcYeqtBkqZcIsNSuL2vZODgqlFdTAGZvXNa2in2OUFDa/pWNltGkdarumUExPqh9Snn4fyO+r+cYsBEw2W0/Xaxrw0ajqgAgMzEfxf5GcpQ/PLGnKAAAA",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Degas_-_Ballet_%28L%27%C3%89toile%29.jpg?width=1800"
+ },
+ "renoir-swing": {
+  "w": 1377,
+  "h": 1800,
+  "color": "#73706b",
+  "lqip": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAAAQBgCdASoVABwAPt1aqU6opKOiMBgIARAbiUAWI8FMD/FtNEQ0Q6ZwfE5T9+rFPVZntLEnvlzoPQAA/oSIhYDw1tMHfjphwRBSvU+tKx5zhWx+pH/28A/wWYRAXlyLWz89oFaBgnF3BbRCMiMD893Jop+9PH+uxUBhiCftaI/0MujsfIJfLDSKcJUFWBEUOxo9P+xoM40SokmJ3q8JzbfAWidKouUXb/yYjBgN504KZxSOAvNGnfUerJgj/22f6Xl+TZRRqf8OX3PWyN9uw8lTID9yTYVWX49aq0w0H582VtjkuX3x+QX5E2ayCVTjBAwJWECIAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Swing-Renoir.jpeg?width=1800"
+ },
+ "renoir-charpentier": {
+  "w": 1800,
+  "h": 1451,
+  "color": "#6d5747",
+  "lqip": "data:image/webp;base64,UklGRiYBAABXRUJQVlA4IBoBAABwBgCdASocABcAPt1mq1EopSOiqAgBEBuJZgCdMt13qinlgOVEP+bWs7bGK2PMNPWbqazoVuFlCuNRzfYA/itGiFi9z9so4v2qypcQfFrBwPRByGKU3isbd6QzqhGKo38lQzgWYG9URrvcaa75GGszNLviv60UO1G/eiYAm7Awbj8jr6gewp9FaWE9o9wxqBgNg0e211ZpiXPcIvVNJkxpS5N262GV3q5L7CWbYZuNao1mOL7997SSOKAi9hk8Wg2/a8k7Hh3KcF8S/VT6cokUBMew87cL4nntMWHG2Q5qvzrchDXrXqf6L5oQFe+gwmbCUlzzxrPtGqmlAxw/A00sYZXVUhdH8LS6uhqPNynojnQECX6neIgAAAA=",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Renoir_-_Madame_Georges_Charpentier_et_ses_enfants.jpg?width=1800"
+ },
+ "thomas-cole-oxbow": {
+  "w": 1800,
+  "h": 1232,
+  "color": "#8f8d75",
+  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABwBQCdASocABMAPt1iqU+opSOiKAqpEBuJQBkZXkArUotXqU5iUIrx/fBTKk+Q8vU7INsAAP7Z7bCmJzKUb+MVlY4QBSjb8Yt3hn6Ta80iPaXNu77+L04QHE+T8A86XVj8T4/P+z5OqbiPCUL10iKmuW2gDssAhvqQ745avRP4P2BvghGFwwDB+Z2aDV8hoNQ6ff8lk3dIYlIPAJ4qf3wkhbb0Isvn86mHbm44hMAAAA==",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Cole%2C_The_Oxbow.jpg?width=1800"
  }
 }

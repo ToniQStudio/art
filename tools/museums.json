@@ -79,7 +79,9 @@
       "tintoretto-washing",
       "rembrandt-artemisia",
       "caravaggio-david-goliath",
-      "fra-angelico-annunciation"
+      "fra-angelico-annunciation",
+      "rubens-leucippus",
+      "titian-andrians"
     ],
     "panorama": "assets/img/museums/panoramas/prado.webp"
   },
@@ -207,7 +209,8 @@
       "turner-hannibal",
       "gainsborough-andrews",
       "titian-actaeon",
-      "vangogh-wheatcypress-ng"
+      "vangogh-wheatcypress-ng",
+      "michelangelo-entombment"
     ],
     "panorama": "assets/img/museums/panoramas/national-gallery.webp"
   },
@@ -248,7 +251,9 @@
       "vangogh-olive",
       "klimt-hope2",
       "kirchner-berlin",
-      "pollock-one31"
+      "pollock-one31",
+      "dechirico-song-of-love",
+      "matisse-blue-window"
     ],
     "panorama": "assets/img/museums/panoramas/moma.webp"
   },
@@ -290,7 +295,8 @@
       "vangogh-huts",
       "monet-lady-garden",
       "kandinsky-comp6",
-      "poussin-polyphemus"
+      "poussin-polyphemus",
+      "rubens-descent"
     ],
     "panorama": "assets/img/museums/panoramas/hermitage.webp"
   },
@@ -347,7 +353,8 @@
       "repin-fresh-wind",
       "aivazovsky-blacksea",
       "kustodiev-beauty",
-      "malevich-girl-comb"
+      "malevich-girl-comb",
+      "serov-chaliapin"
     ],
     "panorama": "assets/img/museums/panoramas/tretyakov.webp"
   },
@@ -385,7 +392,12 @@
       "cezanne-cardplayers",
       "cezanne-apples-oranges",
       "seurat-circus",
-      "whistler-mother"
+      "whistler-mother",
+      "pissarro-red-roofs",
+      "manet-balcony",
+      "monet-rue-montorgueil",
+      "degas-star",
+      "renoir-swing"
     ],
     "panorama": "assets/img/museums/panoramas/orsay.webp"
   },
@@ -469,7 +481,9 @@
       "picasso-stein",
       "pollock-autumn",
       "homer-gulfstream",
-      "degas-dance-met"
+      "degas-dance-met",
+      "renoir-charpentier",
+      "thomas-cole-oxbow"
     ],
     "panorama": "assets/img/museums/panoramas/met.webp"
   },
@@ -508,7 +522,11 @@
       "kustodiev-maslenitsa",
       "surikov-razin",
       "levitsky-smolyanki",
-      "angel-golden-hair"
+      "angel-golden-hair",
+      "serov-orlova",
+      "petrov-commissar",
+      "bryullov-noon",
+      "korovin-chaliapin"
     ],
     "panorama": "assets/img/museums/panoramas/russian-museum.webp"
   },

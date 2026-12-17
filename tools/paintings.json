@@ -1209,7 +1209,7 @@
     "id": "rubens-descent",
     "artist": "rubens",
     "title": "Снятие с креста",
-    "year": "1612–1614",
+    "year": "около 1617–1618",
     "focus": [
       0.5,
       0.45
@@ -2137,7 +2137,7 @@
   {
     "id": "korovin-chaliapin",
     "artist": "korovin",
-    "title": "Портрет Шаляпина",
+    "title": "Портрет артиста Ф. И. Шаляпина",
     "year": "1911",
     "wiki_en": "Portrait of Feodor Chaliapin",
     "query": "Korovin Portrait of Chaliapin",
@@ -3371,7 +3371,7 @@
   {
     "id": "bryullov-noon",
     "artist": "bryullov",
-    "title": "Итальянский полдень",
+    "title": "Итальянский полдень (Итальянка, снимающая виноград)",
     "year": "1827",
     "wiki_en": "Italian Midday",
     "query": "Bryullov Italian Midday"
@@ -8708,6 +8708,96 @@
     "year": "1634–1635",
     "wiki_en": "The Rape of the Sabine Women (Poussin)",
     "query": "Poussin Rape of the Sabine Women",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "titian-andrians",
+    "artist": "titian",
+    "title": "Вакханалия андриан",
+    "year": "1523–1526",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "dechirico-song-of-love",
+    "artist": "de-chirico",
+    "title": "Песнь любви",
+    "year": "1914",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "matisse-blue-window",
+    "artist": "matisse",
+    "title": "Синее окно",
+    "year": "1913",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "manet-balcony",
+    "artist": "manet",
+    "title": "Балкон",
+    "year": "1868–1869",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "monet-rue-montorgueil",
+    "artist": "monet",
+    "title": "Улица Монторгёй в Париже. Праздник 30 июня 1878 года",
+    "year": "1878",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "degas-star",
+    "artist": "degas",
+    "title": "Звезда",
+    "year": "1876–1877",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "renoir-swing",
+    "artist": "renoir",
+    "title": "Качели",
+    "year": "1876",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "renoir-charpentier",
+    "artist": "renoir",
+    "title": "Мадам Жорж Шарпантье с детьми",
+    "year": "1878",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "thomas-cole-oxbow",
+    "artist": "thomas-cole",
+    "title": "Излучина реки Коннектикут (Оксбоу)",
+    "year": "1836",
     "focus": [
       0.5,
       0.5
