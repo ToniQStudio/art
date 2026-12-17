@@ -92,7 +92,7 @@ tools/                    контент и сборка
 
 Edge TTS — неофициальный бесплатный доступ; для публичного сайта нужен лицензированный Azure Speech с тем же голосом. Chatterbox и Qwen3-TTS с клонированием отклонены.
 
-Технический запуск: `python3 tools/make_audio_edge.py --status` и далее `python3 tools/make_audio_edge.py --voice f <id>` (или `m`). Старый `tools/make_audio.py` с голосом Milena не использовать. Агентский скилл полного цикла: `skills/artseum-audioguides/SKILL.md`.
+Технический запуск: `python3 tools/make_audio_edge.py --status` и далее `python3 tools/make_audio_edge.py --voice f <id>` (или `m`). Старый `tools/make_audio.py` с голосом Milena не использовать. Агентский скилл полного цикла: `docs/skills/artseum-audioguides.md`.
 
 ## Данные и медиа
 
