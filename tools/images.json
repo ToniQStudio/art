@@ -519,51 +519,51 @@
  },
  "dali-dream": {
   "color": "#abb6af",
-  "h": 1800,
+  "h": 1792,
   "id": "dali-dream",
-  "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAACwBQCdASoWABwAPt1grE6opSSiKAqpEBuJbACdMoMsmn/AvK/s0h6n6axoCEDmd9VFisoXMAAA/pe3zhbw4E0adutzBL2c2QP2YxIDEvHTBrFvkYZMyETa00ftW5JFqVKrfRQHcQYLZu4vF+xShUcAKfmi+Dhj2NmGOwzD5J/tyI3D2H+8QB7qWkHEtlofD2JqhgWZck8weQ5HHTzQA3hTL9AVvBoMBub5tFTu9he48ZU9pnzrn3Mu5fdPmNsaY9cYxCcA7ZBq1UeqILpVNm1SKFq4mklII4r6Q2xcq7Uz0EKAlAYFMvlz8AAAAA==",
+  "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAAAQBgCdASoWABwAPt1aqU8opKOiMBgIARAbiWoAnTKDKSZ/1MKcomBX9mksjykpz68cAaauJG3OwkAA/peh8aea5z3Xfv6p9JgU6nWVeM/KOdVsifBCG8p4XqUD3Y6Mc+kpFocXPjb2SkINPrl4v2IQEmU4gpsN/GQVBCUIQJz9AJoR0e8LR1VvrZOhlwsXHH+URWhJ4C4YhDp8tBQ/FnhQiSQHpr5LH13YAgINJyP0est+2E7y/Rd+dRYv3e9WrTm+GHM7UZ/CQdsVtrrnGq09y9AqkVU5cDGR+Jl4Xs2k5p9tlcL+SARFm3WueSuy7s699QAA",
   "source": "Локальный файл: Dream_Caused_by_the_Flight_of_a_Bumblebee_around_a_Pomegranate_a_Second_Before_Awakening.jpg",
-  "w": 1429
+  "w": 1421
  },
  "dali-elephants": {
-  "color": "#58452c",
-  "h": 949,
+  "color": "#de6955",
+  "h": 1495,
   "id": "dali-elephants",
-  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBQCdASocABMAPt1eqE2opSOiKA1REBuJYgCsMoABqgIzQjJYb4aTdYqbwCPa5/rhSaAA/uK0RTYKcwrKndiRPTzduNQ1vi7oYoQfmmwlR0mhQhHGzU4H/hB946eZ3n4X5BeBdI4yqmyJBdfqAJTVE6HYLimySStvL8v3XaVqr3qLsxA9/tnIj6KhB1qBj3BOhAjvfhBSAA==",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Adolphe_Monticelli_-_As_You_Like_It_-_Google_Art_Project.jpg/1920px-Adolphe_Monticelli_-_As_You_Like_It_-_Google_Art_Project.jpg",
-  "w": 1400
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBQCdASocABcAPt1kqE+opaOiKAqpEBuJZgCdMsu7KDIe55LNfxXKzTeOtJaBV6rAAM1QqFTHcE6OzxcOt8UAhn/xKmv5pCqI7Le8rqIhfGADZrnd4c6jpYr11ySbuThCDw0IA6vOR7+0Yy0LNQPUCW5QV7UGoGC/ibegIvcCKhpQc+jO8AAA",
+  "source": "https://www.wikiart.org/en/salvador-dali/the-elephants-large",
+  "w": 1792
  },
  "dali-galatea": {
-  "color": "#6f7b71",
-  "h": 361,
+  "color": "#989aab",
+  "h": 1592,
   "id": "dali-galatea",
-  "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAADQBgCdASoVABwAPt1gp04opaMiMBgIARAbiWwAnTKEdzDP4JHW4DVnFs3/Mn3FP6n/voCUosI1zbXDhZtT1AAA+fRqV+kMB7FMSSOktS5iKl11tFYnAx1f5+tqgfPeBCKyeyPghQCX1gxG61iB1wgRaeJhX+XsY2ez9m0fgjmVLlgPPDsCy31oV7qWEQ0nmD7m4QwFdtrWGpN+gu2wYhuBy4v2+45a/p/6YgU2knxaTny3bJLBBUM2TnLhlD5lIXCFoJEk7NEcTonPBMw0ljtKse6hiigZa051zBUUXOSnySPJLE3FRDt8aWbW2QyQnAnHMAAA",
-  "source": "https://upload.wikimedia.org/wikipedia/en/0/08/Galaofspheres.JPG",
-  "w": 276
+  "lqip": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAABwBgCdASoUABwAPt1eqE4opSOiMBgIARAbiWIArk80Qp0gFgB7wBxC9wFVWheqKhbxle/K7CMyg548KAAAyQtYR12UPSHSvUUo7Ya6hB8vPZmosrKPFA4Lu9+CzEam7i97byC9AaovCh5oNxIzsInwts+B4UpHj6H0vmnUQSvW4iMHaOCZSpje/Ds0eiuRwB/7nekwti/sY+KhDSKH7y+/OpPiyL0Hz8BYAKRUqWUJ+LtPefQ9Ic7+Cpilzodi7drOpKt93JAp6xoyz3cxzoGaGj5X/O2dtAdTmOX969n+h0agAAA=",
+  "source": "https://www.wikiart.org/en/salvador-dali/galatea-of-the-spheres",
+  "w": 1161
  },
  "dali-leda": {
-  "color": "#786d5b",
-  "h": 247,
+  "color": "#736258",
+  "h": 1184,
   "id": "dali-leda",
-  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAwBQCdASocABEAPt1iqE4opaOiMBgIARAbiUATpnQ4MUg0nuwv0458kMFiI38kb+8sAAD+70u9TAKmcDTwW6EAv3ZHvNXlGxY0/pOYLwVw0HZGNDObmHdZNf/QjQvLETGuiCQQvZ16U7v4+tMZpDudEFzMAy2PBHABCDsF6o45epS34EYjKUvmzJ2Bbb6nrEFFlIxdyqK2Het6ElpfCGhhIpMEH7BnScUAmimAAAA=",
-  "source": "https://upload.wikimedia.org/wikipedia/en/f/f1/Dali_-_The_Sacrament_of_the_Last_Supper_-_lowres.jpg",
-  "w": 403
+  "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACwBACdASocABMAPt1cpkyopSOiMAgBEBuJQBXDg0TdK//NFDfUIgGKI/RE3l9gAP7r8Fzsgktj6uvPoTMGhO0At4MP6JeiWSxJIaeWn2f62ArCUrhY1YH6Y/lpwbO2CTOuDkhvbCGYtgWB0fLX+lWWZYSoGEr4D8ltK/ep6bKOwpzzcmwrI0QiXi1jUpMKgmFISv27wB52AAAA",
+  "source": "https://www.wikiart.org/en/salvador-dali/the-sacrament-of-the-last-supper-1955",
+  "w": 1792
  },
  "dali-persistence": {
-  "color": "#4d5044",
-  "h": 1301,
+  "color": "#4d5043",
+  "h": 1293,
   "id": "dali-persistence",
-  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBQCdASocABQAPs1QokynpKMiN/qoAPAZiUAYVmsfRM/4DYBVtHwJbthrLA3Kdzjisjsf6AAA9HBYFAUxFoNTPoGxrroCeWCbSdW3sH9CXllcwZIX7ShieRwwBjR9/jUGsp05hR93FoSImNraUAa1Ar9h1UM+fSHZtUMDOFU7nmDPrt1Px6pU8Ee+k3sT6jAYneXGz0rYqiA8f/bqYAAA",
-  "source": "https://upload.wikimedia.org/wikipedia/ru/d/dd/The_Persistence_of_Memory.jpg",
-  "w": 1800
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBQCdASocABQAPs1SokynpKMiN/qoAPAZiUAWI+iN/8Br1ByvYA2nA2I4X+YK5I5mPAAA9HBKzsHrxKRa/L+mM8xuI255gcDwqSW0/EbBZy7uEoUH14diyvfedNruDH4GPTUTv/RhNqL9T1ZjTsYKAZ5vNd791NT4MPiBHurYYX6GV9OqZ1I1Q3sacJ33jFIEBlXcP66/E9AZKgAAAA==",
+  "source": "https://www.wikiart.org/en/salvador-dali/the-persistence-of-memory-1931",
+  "w": 1792
  },
  "dali-soft": {
-  "color": "#7b8474",
-  "h": 315,
+  "color": "#696c53",
+  "h": 1461,
   "id": "dali-soft",
-  "lqip": "data:image/webp;base64,UklGRkoBAABXRUJQVlA4ID4BAAAwBwCdASocABwAPt1mrFCopSQiqAgBEBuJYgCw8a+lF8h2tAFzSRWpJZdMcbdHstFrHYUpIhbYT0KqTJbUpwhaJcAA/oQXqH1OSWRaASjKng5vMQ8/unGXMCXZkNxIfghCr6giu8yDgeifTs+39M1IQUZsnA+uDRJDFX8UiW/331FOZJuW1N1jg6Etj3B7WuT+6Sqin2DOD62MOHOm7k1NEZs0WAER/xllOxmPtE0risnrDCNI/PxMo65wfyprsh8nWMKK0iMHZXozR934suEVluQ+BoXwGTmMrwa78kJ14y9l9XG9+VqSeMpt/tf5iQyaV/XEAahHA55pQ+yL7nkw0YOc8YOspRKbR2wNNzkqx87B6MQJT5oku/Vh4/CixuSUzQlc5Fmx+JejLw8Z15e/3FsUSxB4QBBlA/5QAAA=",
-  "source": "https://upload.wikimedia.org/wikipedia/en/8/89/SalvadorDali-SoftConstructionWithBeans.jpg",
-  "w": 317
+  "lqip": "data:image/webp;base64,UklGRkYBAABXRUJQVlA4IDoBAADQBgCdASocABwAPt1mq1EopSOiqAgBEBuJZACpLUAb7csKHcaHCDO3KOKzJ1zNhkWz3N73C5ZKgVQktLhrpWgA/tz9Cytx236OiNEYR/ala0Cb0C5ciTibXQwY6qMd3bKv3IlCc13sW5eHCxliOoWXtQQxpnG2wSBQeiMiyynVFpyxt4nVk+kMQsm8oYvuGrcnqcT88kCjVD0XsL0y+ilxn2siyaYfqfghpFexu/XDdTWV5ZfJPnolsPkRXtqfXGUyOGKvTdGufI6k58B4ZwjCSvnshOrltbo0eI3P9L0a3xxr4BEbkGKRhVlDQW0OmxpkzDQ4tY89evnf8IiGdwxN3GAhfWNDDRIxejECU76YZ+d85m186On5jQiYr5Z71l6HMYkoLvj7oMxu8uvBTMG9MwfeX1VlP+AAAA==",
+  "source": "https://www.wikiart.org/en/salvador-dali/soft-construction-with-boiled-beans-premonition-of-civil-war",
+  "w": 1462
  },
  "daumier-carriage": {
   "color": "#342013",
@@ -6141,52 +6141,52 @@
   "source": "https://commons.wikimedia.org/wiki/File:Gamaun.jpg"
  },
  "dali-face-war": {
-  "w": 367,
-  "h": 271,
-  "color": "#6b4b34",
-  "lqip": "data:image/webp;base64,UklGRv4AAABXRUJQVlA4IPIAAAAwBgCdASocABUAPt1ip04opaOiMBgIARAbiWwAnTLjem+N8QANxBLpLN7bsXDJd/mJj3oYRk8C3rIAAP1HFx8c/7irWYw+jQ3MUQX8WQcd8rXZpX8I0Bk6mXssVYXdSLIvgoMPdO5cCEkxye9/P42sqqK8Pc7BJrPAzqH/nUFiQFYVKJnR44l925lSjRgkDX8Uc3gUcYnIL6VLmheIMyRbjSkXM9ckG/Wzs6IzeeJXWzmD8U/0p3az1l+C9jiWY1VEkKMsyWFkqWXL9YWV7P6lQPvSnFY/N4s6U5fNIWiyUU5+fxfcOIrNuWgjqumLHAAAAA==",
+  "w": 1792,
+  "h": 1529,
+  "color": "#7f6352",
+  "lqip": "data:image/webp;base64,UklGRhgBAABXRUJQVlA4IAwBAABQBgCdASocABgAPt1kqU+opaOiKAqpEBuJZgCdMuI6DBAtvYr48Pt2Ku6lS9jxUINpbP0XWfTJ0TDawAD9mdo5CxlD7NPCEK8Y4Qkxe+OfwyH2tzDSJ6vz6Blc1OQ1VTspikxCvgweCOkr1aKLaRYNYFSMSefycaDFtxWlMRCEgwAh9Kvk8gR400S6SCNgt4ZTWO+23knPVje/RG1UnU7l8LO6EQs/sZXAIuyNHifmN7h7JUdreqk9+QAJ0s8gsIJKugi+ScnP9PbCdxGoUkL4Qr99fRAvTh6E42PMQi4E43+4uGAHFdAE94PjjFJYtCyhk9QT04cqQN6fIeNHfd5w6vqGwPwD7BysAAAA",
   "id": "dali-face-war",
-  "source": "https://en.wikipedia.org/wiki/File:The_Face_of_War.jpg"
+  "source": "https://www.wikiart.org/en/salvador-dali/the-face-of-war-1941"
  },
  "dali-burning-giraffe": {
-  "w": 270,
-  "h": 368,
-  "color": "#3e6f6c",
-  "lqip": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAAAQBgCdASoVABwAPt1cqU6opKOiMBgIARAbiWwAnTLjgsj9/gAZ4hTuEuB0H0cuHMCEBHpGZkh8r/gA/qoV4ZWY7GClp0hcTsARYooGdJoF6fp1x3ZICMFBPnX/3tppneoUMmdwCvgm5tBVDklqGOPMw2Z17hSbVQWcpZrivpxzVGJFcgXjLFu++ThQViVPFWq2bqU53manfORrfsYp1/Q9mXyiFNb1kZfU9Wq7Z8XhSYFR1WyOWSNOJpnjlQhfrQUwUaPW8TkmK+RcE7LyBCSZ2ncwIzkVbbbi8zeYux2DVvDbmYD/UEAHm6hKQAAA",
+  "w": 1220,
+  "h": 1392,
+  "color": "#4c8488",
+  "lqip": "data:image/webp;base64,UklGRkwBAABXRUJQVlA4IEABAAAQBwCdASoZABwAPt1iq08opaQiKAqpEBuJbACdMoRwJoK8BtwJptK9n34C8O6scmUlO5g5EtWP5C2jnkyZdjaTwAD+CM//5uUSwl3Ljim3vPENtDSGm7OLdTA0rjtLZq5gsKbuywNEbYSS2wxqJJx58pjJQGNCt+PkjSPebhHXoXEj+llT6z+NnQALYrZEYhh5mfjK4qqoILJmPsgFxrgXtwo4l8XmfsK2Sk2rmKlW5pr9yHpz8HAwkrP0pqYDPvpZhIpSfVQtiDSKJsZbii+VADBKdRp4HbYl6cX9JiPAsER5IsecXD/tgg+Q8OgbemMurKuhN8cv1LTn+1E2uB7fyI1PC0epd2bURrCsBq/XwaxyAFhq8+ssw2T68hZv3pFEp7fyRZfyXFDE6lk7qYov/Anjj4WgpPckg1IdsgAAAA==",
   "id": "dali-burning-giraffe",
-  "source": "https://en.wikipedia.org/wiki/File:The_Burning_Giraffe.jpg"
+  "source": "https://i.pinimg.com/originals/78/6c/cc/786ccc5996b0b2c81943ed15db8a8ece.jpg"
  },
  "dali-christ-john-cross": {
-  "w": 237,
-  "h": 421,
-  "color": "#2a251f",
-  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABwAPt1cp0yopSOiMAgBEBuJYwCdAB6sNe5g1b4CLoCnsAAA/u9n5pEKnMC/mno9hHfFHuC+qO3xs5bJjHQFss1WIX1c8TefS01ls5VXxRbcz1RD5p/NmTL8eKtdfousm5/KPRFlhGdDxReiL5IOEyjBmUxfU+wYAA==",
+  "w": 1006,
+  "h": 1792,
+  "color": "#29261f",
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoQABwAPt1apkyopSOiMAgBEBuJYwCdAB8+fafBEILIOLAAAP7vZ+aRCpzAv5RGtZDrNgPIxIymA08CtmHhvzh+uP6uewNjEu0clcFnKuvvPDGOJgTvcTc/FZaOEEQel5S+pYb1SZ+LDuRxnS3yJIJudk6iSGeYwiJAZsDTQAA=",
   "id": "dali-christ-john-cross",
-  "source": "https://en.wikipedia.org/wiki/File:Christ_of_Saint_John_of_the_Cross.jpg"
+  "source": "https://www.wikiart.org/en/salvador-dali/christ-of-st-john-of-the-cross-1951"
  },
  "dali-temptation-anthony": {
-  "w": 300,
-  "h": 225,
-  "color": "#7e8b66",
-  "lqip": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABwBQCdASocABUAPt1kqU+opSOiKAqpEBuJZgC+aMh4gg5WMNMUTaglmAAqZeqZWtUNrXwAAP7c/wL0Df1oORPyaxPgensGIAG5yD4JpqNG7shPiU5dt9oiuu10zwrLYv9x5Xa0xIZMKEg8kZSO2SFNYNURcnee48SnPpJyDltOVNfmR8OjAFukbCUqeCZNCUAnP5Lo9PbFYuLI5nxOyN90prWRUO1I2JE269krUwm3KwN7ZSY8MUl9kjNhPNX6AAA=",
+  "w": 1003,
+  "h": 752,
+  "color": "#a1a296",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAABwBQCdASocABUAPt1irE8opSSiKAqpEBuJYwCdM4CBuHr8leSXZKPVlhIRN0vd/wfe+7yQAP5BNxk9vT9dgl/rOox78kHwWR7SGPcJc9pQqHo1pG9qrtus0BjhzxETbHly7I3L1lPpEmCZo8KZWRMw5KYiaN985zujqnNxxhr2+G+I9p7q3OCe0UfjRg3yOXSKizRfzQPACX2foZzWnoWvEX8tRA9FSIr2NRHe2X2XZUMRAAA=",
   "id": "dali-temptation-anthony",
-  "source": "https://en.wikipedia.org/wiki/File:The_Temptation_of_St._Anthony.jpg"
+  "source": "https://www.wikiart.org/en/salvador-dali/the-temptation-of-st-anthony"
  },
  "dali-swans": {
-  "w": 395,
-  "h": 252,
-  "color": "#756861",
-  "lqip": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAAAQBgCdASocABIAPt1kqk+opaOiKAqpEBuJYgCdMs81O0oYrwg5PPRaFgvi9R1xpNA6CfT4m1fV3wAA+OQ3r3GW7BDSJQyR5rj/6n9F22/PUiiQn2Rr6WivgHxHr7i9awluKNCmFx2A1eQT6GzaT57WC79C6J4hlMUW8ycAI9JbxRoXEI9OnmNh5bYIxgDsJqXu1hcOBzI+QC0Ip8pnG/zCWDbCwMhEJ7zrYt1p8I+s/umyNQMT05B8VxNcvCSqHHXIT5AwJmNBXdK8U0rT5IopmtPE3rzw72FG0mK/VJrYhsyHtZZDah8br1KCgkFYFB3OaNMvp2oAAA==",
+  "w": 1792,
+  "h": 1191,
+  "color": "#968988",
+  "lqip": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAAAwBgCdASocABMAPt1mrFEopSQiqAgBEBuJQBajXXfJg+SAAZelUANhNZL61Tk7YEVUX8xoXZkw+ZOAAPzyeomknjLcSjOP419ysgBR83zuaQWEX52rH70KMp9L50yYfrYsKZskqr3uLuHJrn1sD0765XN9gEDnXrIYLN5QUxN7hRShWzQ0RL4HoIouaaQOtK3VHxRqsj7ywMwiCp1CHvxzr26YVCbolYpzPDxlr8VTclwIoD2FbOm7YJOrLqy5J8NXp/zim5cFFa98EzOiLf2vO1idU0MVc5wT2bZWNusiNdCbK9yXbvmfZp6l49XlAGRQxG/T8KW+npqeAAA=",
   "id": "dali-swans",
-  "source": "https://en.wikipedia.org/wiki/File:Swans_reflecting_elephants.jpg"
+  "source": "https://www.wikiart.org/en/salvador-dali/cygnes-refletant-des-elephants"
  },
  "dali-narcissus": {
-  "w": 391,
-  "h": 255,
-  "color": "#6d572d",
-  "lqip": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAADQBgCdASocABIAPt1epk4opSMiMBgIARAbiWgAnTMOOZiA+QA38BxEYCsr8vF7uMON8UGeUL3Q7uD2S1/JZgAA/kLCHM6QtN5GJMuHXU1Xsrq+u6W1Zw6Lww+1l69tQ4J68OCZtQ5bx23T79IUzBC8EwjlVWX4a5vdMVKN2sIW33zR96qeDEc7tciTjBGpoVrtwQfW3CktEapid4VaJ3lXChCggD9nqilVhvcYGnuhQphn8yKTcVvpvWR0qLY+W60atWu9pDA6QgZ79h9jYi+gw+MR/rC7YjTyBxJ2Ya4LP7wHoWIJuh1BvjEbVX5NuPt0/dMAAAA=",
+  "w": 1792,
+  "h": 1176,
+  "color": "#634b29",
+  "lqip": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAADQBQCdASocABIAPt1gpk4opaMiMBgIARAbiWYAnTKEfJ8yq3hNXSl2d02raGIKD7wgSCLK0D+AAP6qhExSrltwa1JdVc2hPjWf262vNuaHskN9jKA+xbIt+He/5ZtKaBZS6iCimCPJ1UjkOVuFyAKzB/tk7h5IuYSo4zqk/kCH/ehZ7fQC3nmvxGRiy5xQv2VO/7heNkWQGsc5J5OvPUS4JyhUbfKMtOfhE6/s+MXeoxY9a7s6fEP7ienJTqFz0GUo5uGUhXRbGa+tWp3+rKVukN37R6vl7rrBuUqJOFbk9DYgEbcRw0HQayVqLA3RtSPDmffkAAA=",
   "id": "dali-narcissus",
-  "source": "https://en.wikipedia.org/wiki/File:Metamorphosis_of_Narcissus.jpg"
+  "source": "https://www.wikiart.org/en/salvador-dali/the-metamorphosis-of-narcissus"
  },
  "magritte-portrait": {
   "w": 1093,
