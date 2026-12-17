@@ -21,6 +21,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import wave
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -111,6 +112,99 @@ def synth_mp3(pid: str, voice_code: str) -> Path:
     raise SystemExit(f"Edge TTS failed for {pid}: {detail}")
 
 
+def edge_env() -> dict:
+    env = os.environ.copy()
+    vendor = WORKSPACE / ".tmp" / "tts-deps"
+    if vendor.exists():
+        env["PYTHONPATH"] = str(vendor) + (
+            os.pathsep + env["PYTHONPATH"] if env.get("PYTHONPATH") else ""
+        )
+    return env
+
+
+def split_text(text: str, limit: int = 420) -> list[str]:
+    sentences = re.split(r"(?<=[.!?…])\s+", text.strip())
+    chunks: list[str] = []
+    current = ""
+    for sentence in sentences:
+        candidate = f"{current} {sentence}".strip()
+        if current and len(candidate) > limit:
+            chunks.append(current)
+            current = sentence
+        else:
+            current = candidate
+    if current:
+        chunks.append(current)
+    return chunks
+
+
+def synth_chunk(text_path: Path, voice_code: str, mp3: Path, label: str) -> bool:
+    env = edge_env()
+    for attempt in range(1, 7):
+        try:
+            proc = subprocess.run(
+                [
+                    sys.executable, "-m", "edge_tts",
+                    "-f", str(text_path),
+                    "-v", VOICES[voice_code],
+                    "--rate=-8%", "--pitch=-8Hz", "--volume=+0%",
+                    "--write-media", str(mp3), "--no-progress",
+                ],
+                env=env, capture_output=True, text=True, timeout=180,
+            )
+        except subprocess.TimeoutExpired:
+            print(f"  retry {attempt}/6 for {label}: timeout", flush=True)
+            time.sleep(8)
+            continue
+        if proc.returncode == 0 and mp3.exists() and mp3.stat().st_size > 500:
+            return True
+        print(f"  retry {attempt}/6 for {label}: {proc.stderr[-200:]}", flush=True)
+        time.sleep(8)
+    return False
+
+
+def mp3_to_wav(mp3: Path, wav: Path) -> None:
+    subprocess.run(
+        ["afconvert", "-f", "WAVE", "-d", "LEI16@44100", "-c", "1", str(mp3), str(wav)],
+        check=True, capture_output=True,
+    )
+
+
+def synth_chunked(pid: str, voice_code: str) -> Path:
+    source = TEXT_DIR / f"{pid}.txt"
+    chunks = split_text(source.read_text(encoding="utf-8"))
+    VOICE_SAMPLES.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmpdir:
+        tmp = Path(tmpdir)
+        wavs: list[Path] = []
+        for i, chunk in enumerate(chunks, 1):
+            txt = tmp / f"{pid}-{i}.txt"
+            mp3 = tmp / f"{pid}-{i}.mp3"
+            wav = tmp / f"{pid}-{i}.wav"
+            txt.write_text(chunk, encoding="utf-8")
+            if not synth_chunk(txt, voice_code, mp3, f"{pid} part {i}/{len(chunks)}"):
+                raise SystemExit(f"Edge TTS chunked synthesis failed for {pid}")
+            mp3_to_wav(mp3, wav)
+            wavs.append(wav)
+        full_wav = tmp / f"{pid}.wav"
+        with wave.open(str(wavs[0]), "rb") as first:
+            params = first.getparams()
+        with wave.open(str(full_wav), "wb") as out:
+            out.setparams(params)
+            for idx, wav in enumerate(wavs):
+                with wave.open(str(wav), "rb") as current:
+                    out.writeframes(current.readframes(current.getnframes()))
+                if idx < len(wavs) - 1:
+                    silence = b"\x00\x00" * int(params.framerate * 0.35) * params.nchannels
+                    out.writeframes(silence)
+        m4a = AUDIO_DIR / f"{pid}.m4a"
+        subprocess.run(
+            ["afconvert", "-f", "m4af", "-d", "aac", "-b", "96000", str(full_wav), str(m4a)],
+            check=True, capture_output=True,
+        )
+        return m4a
+
+
 def convert(mp3: Path, m4a: Path) -> None:
     m4a.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
@@ -125,7 +219,7 @@ def convert(mp3: Path, m4a: Path) -> None:
         )
 
 
-def generate(ids: list[str], voice_code: str, force: bool) -> None:
+def generate(ids: list[str], voice_code: str, force: bool, chunked: bool = False) -> None:
     guides = load_json(TOOLS / "guides.json", {})
     manifest = load_json(MANIFEST, {})
     unknown = [pid for pid in ids if pid not in guides]
@@ -143,8 +237,11 @@ def generate(ids: list[str], voice_code: str, force: bool) -> None:
         if m4a.exists() and force:
             backup_dir.mkdir(parents=True, exist_ok=True)
             shutil.copy2(m4a, backup_dir / f"{pid}.m4a")
-        mp3 = synth_mp3(pid, voice_code)
-        convert(mp3, m4a)
+        if chunked:
+            m4a = synth_chunked(pid, voice_code)
+        else:
+            mp3 = synth_mp3(pid, voice_code)
+            convert(mp3, m4a)
         dur = duration(m4a)
         manifest[pid] = {"dur": dur, "bytes": m4a.stat().st_size}
         print(f"ok {pid:34} {dur:6.2f}s {m4a.stat().st_size // 1024:5} KB")
@@ -158,6 +255,7 @@ def main() -> None:
     parser.add_argument("--status", action="store_true", help="show text/audio coverage")
     parser.add_argument("--voice", choices=sorted(VOICES), help="f or m")
     parser.add_argument("--force", action="store_true", help="regenerate existing audio")
+    parser.add_argument("--chunked", action="store_true", help="synthesise long texts in chunks")
     parser.add_argument("ids", nargs="*", help="painting ids")
     args = parser.parse_args()
     if args.status:
@@ -167,7 +265,7 @@ def main() -> None:
         parser.error("specify painting ids, or use --status")
     if not args.voice:
         parser.error("specify --voice f or --voice m")
-    generate(args.ids, args.voice, args.force)
+    generate(args.ids, args.voice, args.force, args.chunked)
 
 
 if __name__ == "__main__":
