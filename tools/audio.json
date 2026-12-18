@@ -15,6 +15,18 @@
   "bytes": 1330364,
   "dur": 115.25
  },
+ "botticelli-annunciation-pushkin": {
+  "bytes": 1510690,
+  "dur": 130.78
+ },
+ "botticelli-pomegranate-pushkin": {
+  "bytes": 1465688,
+  "dur": 127.32
+ },
+ "bronzino-stroganova": {
+  "bytes": 1474973,
+  "dur": 127.87
+ },
  "bruni-serpent": {
   "bytes": 1568108,
   "dur": 135.41
@@ -43,6 +55,14 @@
   "bytes": 1468956,
   "dur": 127.51
  },
+ "cezanne-pierrot": {
+  "bytes": 1555412,
+  "dur": 134.11
+ },
+ "cezanne-saintevictoire-pushkin": {
+  "bytes": 1423124,
+  "dur": 123.41
+ },
  "chagall-above-city": {
   "bytes": 1548761,
   "dur": 134.26
@@ -58,6 +78,10 @@
  "david-recamier": {
   "bytes": 1405385,
   "dur": 121.49
+ },
+ "degas-blue": {
+  "bytes": 1522164,
+  "dur": 130.49
  },
  "delacroix-chios": {
   "bytes": 1253618,
@@ -86,6 +110,14 @@
  "gainsborough-blue": {
   "bytes": 1523042,
   "dur": 132.2
+ },
+ "gauguin-ahaoe": {
+  "bytes": 1585701,
+  "dur": 136.85
+ },
+ "gauguin-cafe-arles": {
+  "bytes": 1478270,
+  "dur": 127.18
  },
  "gericault-raft": {
   "bytes": 1318416,
@@ -211,13 +243,29 @@
   "bytes": 1580395,
   "dur": 138.15
  },
+ "matisse-redfish": {
+  "bytes": 1407586,
+  "dur": 122.26
+ },
  "matisse-redroom": {
   "bytes": 1475353,
   "dur": 129.24
  },
+ "matisse-studio": {
+  "bytes": 1533517,
+  "dur": 132.67
+ },
  "moller-gogol": {
   "bytes": 1542781,
   "dur": 133.94
+ },
+ "monet-boulevard": {
+  "bytes": 1561934,
+  "dur": 134.86
+ },
+ "monet-breakfast-pushkin": {
+  "bytes": 1377858,
+  "dur": 119.23
  },
  "monet-lady-garden": {
   "bytes": 1574454,
@@ -227,9 +275,21 @@
   "bytes": 1590940,
   "dur": 138.89
  },
+ "monet-rouen-evening": {
+  "bytes": 1483446,
+  "dur": 128.74
+ },
+ "monet-white-lilies": {
+  "bytes": 1410845,
+  "dur": 122.33
+ },
  "neprintsev-rest": {
   "bytes": 1558846,
   "dur": 135.74
+ },
+ "perugino-madonna": {
+  "bytes": 1628083,
+  "dur": 141.26
  },
  "petrov-commissar": {
   "bytes": 1443476,
@@ -242,6 +302,14 @@
  "picasso-absinthe": {
   "bytes": 1477402,
   "dur": 128.45
+ },
+ "picasso-girl-ball": {
+  "bytes": 1498268,
+  "dur": 129.65
+ },
+ "picasso-oldjew": {
+  "bytes": 1451222,
+  "dur": 125.76
  },
  "pimenov-newmoscow": {
   "bytes": 1580481,
@@ -271,6 +339,10 @@
   "bytes": 1512343,
   "dur": 130.89
  },
+ "poussin-rinaldo": {
+  "bytes": 1591193,
+  "dur": 137.66
+ },
  "poussin-sabines-louvre": {
   "bytes": 1415243,
   "dur": 122.57
@@ -295,6 +367,10 @@
   "bytes": 1537941,
   "dur": 133.61
  },
+ "rembrandt-artaxerxes": {
+  "bytes": 1617009,
+  "dur": 139.9
+ },
  "rembrandt-bathsheba": {
   "bytes": 1322939,
   "dur": 114.48
@@ -315,9 +391,25 @@
   "bytes": 1556585,
   "dur": 136.26
  },
+ "rembrandt-oldwoman": {
+  "bytes": 1555789,
+  "dur": 135.72
+ },
  "rembrandt-prodigal": {
   "bytes": 1396791,
   "dur": 122.26
+ },
+ "rembrandt-thomas": {
+  "bytes": 1413875,
+  "dur": 122.83
+ },
+ "renoir-nude": {
+  "bytes": 1493994,
+  "dur": 128.74
+ },
+ "renoir-samary": {
+  "bytes": 1497793,
+  "dur": 129.46
  },
  "repin-barge": {
   "bytes": 1470764,
@@ -354,6 +446,18 @@
  "reshetnikov-peace": {
   "bytes": 1574509,
   "dur": 136.82
+ },
+ "rousseau-jaguar": {
+  "bytes": 1473239,
+  "dur": 127.13
+ },
+ "rousseau-poet": {
+  "bytes": 1470597,
+  "dur": 127.94
+ },
+ "rubens-bacchanal": {
+  "bytes": 1543360,
+  "dur": 133.73
  },
  "rubens-bacchus": {
   "bytes": 1539301,
@@ -439,6 +543,10 @@
   "bytes": 1451042,
   "dur": 126.01
  },
+ "titian-ecce": {
+  "bytes": 1635472,
+  "dur": 142.27
+ },
  "titian-entombment": {
   "bytes": 1329959,
   "dur": 114.29
@@ -466,6 +574,18 @@
  "vangogh-huts": {
   "bytes": 1510682,
   "dur": 131.28
+ },
+ "vangogh-prisoners": {
+  "bytes": 1463621,
+  "dur": 126.91
+ },
+ "vangogh-redvineyards": {
+  "bytes": 1344480,
+  "dur": 116.62
+ },
+ "vangogh-rey": {
+  "bytes": 1516020,
+  "dur": 130.9
  },
  "vasnetsov-alyonushka": {
   "bytes": 1786834,

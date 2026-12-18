@@ -76,7 +76,7 @@ assets/img/full/          холсты до 1400 px WebP (лёгкий WebP, q85
 assets/img/thumb/         работы для карточек, 480 px
 assets/img/portraits/     портреты художников, 600×750
 assets/img/intro/         фрагменты для мозаики
-assets/audio/             134 аудиогида (AAC)
+assets/audio/             164 аудиогида (AAC)
 tools/                    контент и сборка
 ```
 
