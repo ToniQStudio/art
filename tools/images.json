@@ -2133,12 +2133,11 @@
   "w": 1018
  },
  "rubens-isabella": {
-  "color": "#5d4542",
-  "h": 1400,
-  "id": "rubens-isabella",
-  "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABwBQCdASoVABwAPt1kqU+opaOiKAqpEBuJYgCsMxglwAjfoylUffocPR7HAV99XK5+8xoAAP7A9Z5YvspHKCP6N3ClpxJiChjXaOLd04QgEh9frCHWd/DvnrLlq3dW29hW692Q8eTk57giG4O/0SPm/7CPKLm8pUvOZQvfaAdMMENNNWRgIXdQ0JgrDpAtoDtgZmvrlas9TBaBlVImu08QYP87kHKPO2BdCRmExbh7oWAAn0GHfZbXQ2bS7n7ifDPucfAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Peter_Paul_Rubens_Peter_Paul_Rubens_-_The_Artist_and_His_First_Wife%2C_Isabella_Brant%2C_in_the_Honeysuckle_Bower.jpg/1920px-Peter_Paul_Rubens_Peter_Paul_Rubens_-_The_Artist_and_His_First_Wife%2C_Isabella_Brant%2C_in_the_Honeysuckle_Bower.jpg",
-  "w": 1060
+  "w": 862,
+  "h": 1194,
+  "color": "#3b2e23",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADQBACdASoUABwAPt1cpkyopSOiMAgBEBuJQBdgBDvw6E1GAAtyRprURE6/ZiuwAAD+7wWAAUTarl3N7ljhV4GFuBEmS6j37FiHEgcnWCVQc4LTMlF4kSTGLXzFVpZs5OyM+unxlOaHGXNz0/S5fNBteMpSUb/iofd5nO4ErBib4v5QptFne2qwT48PkXLoAAA=",
+  "source": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Portrait_of_Isabella_Brant_(Uffizi).jpg"
  },
  "rubens-leucippus": {
   "color": "#745a40",
@@ -3472,12 +3471,11 @@
   "lqip": ""
  },
  "rembrandt-rabbi": {
-  "w": 1341,
-  "h": 1600,
-  "color": "#201819",
-  "source": "https://hermitagemuseum.org/digital-collection/43372?lng=en",
-  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwBACdASoXABwAPt1ep0yopSOiMAgBEBuJYwDG9CHfjQPpgYEaCLEsFgh6no0T7WAA/vKjupRHcUL/R1LtqJivwwYmsBGTuL/5l3HiZo5gvGyh0G9wF/I800IKpYLwMIkfp52QbvAJYCik7wqj4jjBahEW2Eq3sYh5QAAA",
-  "id": "rembrandt-rabbi"
+  "w": 1200,
+  "h": 1425,
+  "color": "#322720",
+  "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACQBACdASoYABwAPsVQoEynpSMiN+gA8BiJQBb3BkoUTL6tGUoQuCgvcV3PziAA/vKX31z6Y9Cj0jSeVqKjYCDmNji0wHZKVNa5wkYynTTppfmNpawf7+zz7RNHGl8Z4M1if2FK9M3Xq3AA",
+  "source": "https://www.uffizi.it/en/artworks/portrait-of-an-old-man-the-old-rabbi"
  },
  "ivanov-christ": {
   "w": 1400,
