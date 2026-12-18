@@ -213,7 +213,7 @@
     "id": "vermeer-milkmaid",
     "artist": "vermeer",
     "title": "Молочница",
-    "year": "около 1657–1658",
+    "year": "около 1660",
     "wiki_en": "The Milkmaid (Vermeer)",
     "query": "Vermeer The Milkmaid",
     "focus": [
@@ -5661,7 +5661,7 @@
     "id": "vermeer-little-street",
     "artist": "vermeer",
     "title": "Маленькая улочка",
-    "year": "1657–1661",
+    "year": "около 1658",
     "focus": [
       0.5,
       0.5
@@ -5681,7 +5681,7 @@
     "id": "vermeer-woman-blue-letter",
     "artist": "vermeer",
     "title": "Женщина в голубом, читающая письмо",
-    "year": "1662–1665",
+    "year": "около 1663",
     "focus": [
       0.5,
       0.45
@@ -5741,7 +5741,7 @@
     "id": "ruisdael-mill",
     "artist": "ruisdael",
     "title": "Ветряная мельница в Вейк-бей-Дюрстеде",
-    "year": "1670",
+    "year": "1668–1670",
     "focus": [
       0.5,
       0.5
@@ -5751,7 +5751,7 @@
     "id": "geertgen-holy-family",
     "artist": "geertgen",
     "title": "Святая родня",
-    "year": "1490–1495",
+    "year": "около 1495",
     "focus": [
       0.5,
       0.5
@@ -5821,7 +5821,7 @@
     "id": "ruysch-flowers",
     "artist": "rachel-ruysch",
     "title": "Натюрморт с цветами в стеклянной вазе",
-    "year": "1710",
+    "year": "около 1690–1720",
     "focus": [
       0.5,
       0.5
@@ -5861,7 +5861,7 @@
     "id": "dehooch-mother",
     "artist": "de-hooch",
     "title": "Материнская забота",
-    "year": "1658–1660",
+    "year": "около 1660",
     "focus": [
       0.5,
       0.5
@@ -5871,7 +5871,7 @@
     "id": "sanredam-church",
     "artist": "sanredam",
     "title": "Интерьер церкви Святого Одульфа в Ассенделфте",
-    "year": "1630s",
+    "year": "1649",
     "focus": [
       0.5,
       0.5
@@ -5891,7 +5891,7 @@
     "id": "rembrandt-stone-bridge",
     "artist": "rembrandt",
     "title": "Каменный мост",
-    "year": "1637",
+    "year": "около 1638",
     "focus": [
       0.5,
       0.5
@@ -5901,7 +5901,7 @@
     "id": "geertgen-adoration",
     "artist": "geertgen",
     "title": "Поклонение волхвов",
-    "year": "1490",
+    "year": "1480–1485",
     "focus": [
       0.5,
       0.5

@@ -4259,11 +4259,11 @@
   "lqip": ""
  },
  "vangogh-selfportrait-rijks": {
-  "w": 1111,
-  "h": 1400,
-  "color": "#5c6559",
-  "source": "Wikimedia Commons / Rijksmuseum",
-  "lqip": ""
+  "w": 2420,
+  "h": 3000,
+  "color": "#555a56",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACQBACdASoXABwAPt1epkyopSOiMAgBEBuJZACw7CEwWy3Y3A31MUjUC4CoaIAA/tC7oSLFPfIRz0QyIoE5NLYEqjcHKtzIde+3G4MCt6zDZRjxu6JInn82BypkTl9euVDFc7kJ8uadWLxnapmAxuAcOJ4skoQCNJpUT1ihWisiKLF6Z4QwvgeF+NKeDJLUs/x0ghGtwKmyOwYBQsAAAA==",
+  "source": "https://www.rijksmuseum.nl/en/collection/SK-A-3262"
  },
  "vermeer-woman-blue-letter": {
   "w": 1168,
@@ -4294,11 +4294,11 @@
   "lqip": ""
  },
  "avercamp-winter": {
-  "w": 1400,
-  "h": 1385,
-  "color": "#998f83",
-  "source": "Wikimedia Commons / Rijksmuseum",
-  "lqip": ""
+  "w": 3000,
+  "h": 1739,
+  "color": "#a1977a",
+  "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABwBACdASocABAAPt1apkyopSOiMAgBEBuJYwC7ACHwrMiaC2Stvc4IEvmwAAD+ZMxlwnc96+/o+Sqx+yVZFB/hAAOdpdmCHHuv1+coDStJYXizutdd2IxQ5ZphDnVH2JoZMo8hdfLoU/wPMEFBTqNEjeSmIEXnu/ytZxpRriryEISFNxSeYqiLHt+bmz2XPrAlR62MAAA=",
+  "source": "https://www.rijksmuseum.nl/en/collection/SK-A-1718"
  },
  "asselijn-swan": {
   "w": 1400,
