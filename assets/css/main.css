@@ -1027,7 +1027,7 @@ a { color: inherit; text-decoration: none; }
 .painting-page__about {
   margin-top: clamp(16px, 2.2vh, 26px);
   max-width: 88ch;
-  font-size: clamp(17px, 1.45vw, 21px);
+  font-size: 16px;
   line-height: 1.5;
   color: var(--paper-2);
 }
