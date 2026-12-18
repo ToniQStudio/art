@@ -190,12 +190,11 @@
   "w": 1400
  },
  "bosch-garden": {
-  "color": "#6a6643",
-  "h": 797,
-  "id": "bosch-garden",
-  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACwBACdASocABAAPt1apkyopSOiMAgBEBuJaACsAdwLhUZJ9tgNJaqz/gKbBUDgAOGc84RRB4k4SvYmwT5Blhsghl9DdvSScUNrVvgGKiZaEJV1yaaLjzHr54KwV9uNA7QqTuw/VeOR1uISPcv3zzqOF36214RPoDoonQ+MGvCzdYQbEBoRM/nmNjDEkDN4ow+i34BE3UV/eVNFcq33Stf5RM+eQR7wLa7/YdJkDmaize4HH/whEkfmtVDSvAQKe4n4AA==",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/The_Garden_of_earthly_delights.jpg/3840px-The_Garden_of_earthly_delights.jpg",
-  "w": 1400
+  "w": 3000,
+  "h": 1699,
+  "color": "#676343",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAABwBACdASocABAAPt1cpkyopSOiMAgBEBuJZAC06ywTpAq4U5kFLZy7L38b6ADeIZc7OH5vZXD2LA8JF+Qp8F0VniP83k4Ejo5z1meoUc87ihRKgHgk72oLBMb1yQxqg/s6v8btCreR19mvTUwp5oHe0NKD5zWxp/bjFHdm+wiazsaRi+pwQvuvufMHld9ztRzWho6OCs+OJw/W/dTenjwgUFvSJAbuoyco8adlFsFzIAAA",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg"
  },
  "bosch-haywain": {
   "color": "#705739",
