@@ -10,6 +10,21 @@
   const WORKS = new Map(D.artists.map((a) => [a.id, D.paintings.filter((p) => p.artist === a.id && p.artistWorks !== false)]));
   const MUSEUM = new Map((D.museums || []).map((m) => [m.id, m]));
   const ARTIST_FEED = D.eras.flatMap((era) => D.artists.filter((a) => a.era === era.id && !a.hidden));
+  const GUIDE_CACHE = new Map();
+  function loadGuide(id) {
+    if (GUIDE_CACHE.has(id)) return GUIDE_CACHE.get(id);
+    const version = (D.meta && D.meta.guideVersion) ? `?v=${encodeURIComponent(D.meta.guideVersion)}` : '';
+    const url = `assets/guides/${encodeURIComponent(id)}.json${version}`;
+    const promise = fetch(url)
+      .then((res) => {
+        if (!res.ok) throw new Error(String(res.status));
+        return res.json();
+      })
+      .then((data) => (data && typeof data.text === 'string' ? data.text : ''))
+      .catch(() => '');
+    GUIDE_CACHE.set(id, promise);
+    return promise;
+  }
   let paintingRO = null;
   let watchRO = null;
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -452,9 +467,9 @@
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
           </button>
           <div class="painting-drawer__body" id="drawerBody">
-            <p class="painting-drawer__label">${p.audio ? 'Текст аудиогида' : (p.guide ? 'Текст о картине' : 'О картине')}</p>
+            <p class="painting-drawer__label">${p.audio ? 'Текст аудиогида' : (p.hasGuide ? 'Текст о картине' : 'О картине')}</p>
             <h2 class="painting-drawer__title">${esc(p.title)}</h2>
-            <p class="painting-drawer__text">${esc(p.guide || p.caption || [p.about, p.fact].filter(Boolean).join(' ') || 'Текст пока готовится.')}</p>
+            <p class="painting-drawer__text">${esc(p.caption || [p.about, p.fact].filter(Boolean).join(' ') || 'Текст пока готовится.')}</p>
           </div>
         </aside>
       </section>`;
@@ -479,6 +494,12 @@
     requestAnimationFrame(fitPainting);
 
     const drawer = document.getElementById('paintingDrawer');
+    const drawerText = drawer ? drawer.querySelector('.painting-drawer__text') : null;
+    if (p.hasGuide && drawerText) {
+      loadGuide(p.id).then((text) => {
+        if (text && drawerText.isConnected) drawerText.textContent = text;
+      });
+    }
     const textBtn = document.getElementById('textBtn');
     const drawerClose = document.getElementById('drawerClose');
     const setDrawer = (open) => {

@@ -11,6 +11,7 @@ TOOLS = ROOT / "tools"
 OUT = ROOT / "assets" / "js" / "data.js"
 MEDIA_VERSION = "20261217l"
 AUDIO_VERSION = "20261217l"
+GUIDE_VERSION = "20261218v"
 
 # Hand-tuned "living painting" regions for signature works.
 # x, y, w, h are percentages of the canvas; dx/dy are drift as a fraction of
@@ -277,7 +278,7 @@ def main() -> None:
             "h": img["h"],
             "color": img.get("color", "#141210"),
             "lqip": img.get("lqip", ""),
-            "guide": guides.get(p["id"], ""),
+            "hasGuide": bool(guides.get(p["id"], "")),
             "audio": f"assets/audio/{p['id']}.m4a?v={AUDIO_VERSION}" if audio_meta else None,
             "dur": audio_meta.get("dur", 0),
             "motion": [
@@ -287,6 +288,23 @@ def main() -> None:
             ],
             "credit": img.get("source", ""),
         })
+
+    # guide texts are loaded lazily by the painting page
+    guide_dir = ROOT / "assets" / "guides"
+    guide_dir.mkdir(parents=True, exist_ok=True)
+    guide_ids = set()
+    for item in out_paintings:
+        text = guides.get(item["id"], "")
+        if not text:
+            continue
+        guide_ids.add(item["id"])
+        (guide_dir / f"{item['id']}.json").write_text(
+            json.dumps({"text": text}, ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8",
+        )
+    for old in guide_dir.glob("*.json"):
+        if old.stem not in guide_ids:
+            old.unlink()
 
     # counts per era and country
     for era in eras:
@@ -353,11 +371,12 @@ def main() -> None:
             "paintings": len(out_paintings),
             "eras": len(eras),
             "audio": sum(1 for p in out_paintings if p["audio"]),
+            "guideVersion": GUIDE_VERSION,
         },
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("window.ART=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
-    print(f"data.js: {OUT.stat().st_size // 1024} KB, {len(out_paintings)} paintings, {len(out_artists)} artists")
+    print(f"data.js: {OUT.stat().st_size // 1024} KB, {len(out_paintings)} paintings, {len(out_artists)} artists, {len(guide_ids)} lazy guides")
 
 
 if __name__ == "__main__":
