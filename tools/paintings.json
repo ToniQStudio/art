@@ -8812,5 +8812,25 @@
       0.5,
       0.5
     ]
+  },
+  {
+    "id": "botticelli-pomegranate-pushkin",
+    "artist": "botticelli",
+    "title": "Мадонна с Младенцем, держащим гранат",
+    "year": "конец XV века",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bronzino-stroganova",
+    "artist": "bronzino",
+    "title": "Святое семейство с маленьким Иоанном Крестителем (Мадонна Строганова)",
+    "year": "начало 1540-х",
+    "focus": [
+      0.5,
+      0.5
+    ]
   }
 ]

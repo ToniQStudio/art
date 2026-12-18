@@ -169,3 +169,14 @@
 - https://www.pushkinmuseum.art/data/fonds/europe_and_america/j/2001_3000/zh_2762/index.php
 - https://collection.pushkinmuseum.art/entity/OBJECT/77800
 - https://www.hermitagemuseum.org/uploads/files/file_book_serebriannaia_french_painting_15_17_1c1415d489e5e808416bf90c487fc22f.pdf
+
+## botticelli-pomegranate-pushkin
+
+- https://www.pushkinmuseum.art/news/archive/2026/11_/botticelli/index.php?lang=ru
+- https://www.theartnewspaper.ru/posts/20261125-dlou/
+- https://rg.ru/2026/11/24/madonna-s-mladencem-bottichelli-vozvrashchaetsia-v-pushkinskij-muzej.html
+
+## bronzino-stroganova
+
+- https://www.pushkinmuseum.art/data/fonds/europe_and_america/j/1001_2000/zh_2699/index.php
+- https://www.italian-art.pushkinmuseum.art/canvas/15-16_century/b/bronzino_agnolo/madonna_stroganova.php
