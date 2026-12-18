@@ -1,4 +1,8 @@
 {
+ "aivazovsky-blacksea": {
+  "bytes": 1522623,
+  "dur": 131.59
+ },
  "aivazovsky-ninth": {
   "bytes": 1544851,
   "dur": 133.87
@@ -339,6 +343,10 @@
   "bytes": 1397615,
   "dur": 121.42
  },
+ "kustodiev-beauty": {
+  "bytes": 1483570,
+  "dur": 128.83
+ },
  "kustodiev-maslenitsa": {
   "bytes": 1492718,
   "dur": 129.05
@@ -406,6 +414,14 @@
  "malevich-black": {
   "bytes": 1760302,
   "dur": 153.02
+ },
+ "malevich-black-1923": {
+  "bytes": 1437974,
+  "dur": 124.7
+ },
+ "malevich-girl-comb": {
+  "bytes": 1480752,
+  "dur": 128.33
  },
  "matisse-dance": {
   "bytes": 1610050,
@@ -750,6 +766,10 @@
  "savrasov-rooks": {
   "bytes": 1662212,
   "dur": 144.34
+ },
+ "serov-chaliapin": {
+  "bytes": 1520726,
+  "dur": 131.71
  },
  "serov-europa": {
   "bytes": 1418073,
