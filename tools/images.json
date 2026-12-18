@@ -6409,5 +6409,19 @@
   "color": "#4c3f2f",
   "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAQBQCdASocABIAPt1irE8opSSiKAqpEBuJYwCdMoABqJPGgqGEeXCY7wuUDxDLc7nYAP5wt5gfZQyDnC0Ob0syJmBCUFbCZnYBlhYu2C+JnZMAi+3XDveXODKgpZDLRIZrKvTQ4HJugzDQyeeblTBQBvULSwBrNWzX7BE/hG86m0A+nUxC+OHW76MMX4VSKAA=",
   "source": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Rape_of_Proserpina,_1636-1638.jpg"
+ },
+ "rembrandt-maria-trip": {
+  "w": 1377,
+  "h": 1800,
+  "color": "#2a251e",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBQCdASoVABwAPt1cpE0opSMiMBgMARAbiWUAzNA0b+85YRScvL1nw0wN0nCfHeXqAAD+9qAs/nxJmHomsCoapga/wmu1OITaC8gH2V7XDiDIafOHMTnEOl5Z/XFZ+cRnp9s2TsF7qFngvVk5yYFe/OhxzF4aKh8gVDc+ovxvAAcj6jHGtIlXmUv/3VFtcYAAAA==",
+  "source": "https://www.rijksmuseum.nl/en/collection/object/Portrait-of-a-Woman-Probably-Maria-Trip-1619-1683--6f7272f48fb3fbb02ceecf7aa897f1a7"
+ },
+ "terborch-paternal-admonition": {
+  "w": 1800,
+  "h": 1747,
+  "color": "#453629",
+  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADQBACdASocABsAPt1UqUyopCQiMBgMARAbiWMArAA0b8oFMjNqIDSf1wuOO6OgQAD+9CCj3dzYT31p3Ty9EtKfPBDwZOKl62zFwPwS8dT09kRA7Kfs79jXMyttxTQbmSYSpbK+2Qtn8TTOLf1VqPjCaqziBh7SRJdkrEXP0bBek4ZGdDiMB3MjFuvDgAAA",
+  "source": "https://www.rijksmuseum.nl/en/collection/SK-A-404"
  }
 }

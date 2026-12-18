@@ -177,3 +177,13 @@
 - https://www.rijksmuseum.nl/en/collection/object/The-Adoration-of-the-Magi--8fa4df643e7cf7542a4e1603df185efa
 - https://www.rijksmuseum.nl/en/collection/SK-A-2150/catalogue-entry?pdfView=False
 - https://www.clevelandart.org/art/1951.353
+
+## rembrandt-maria-trip
+
+- https://www.rijksmuseum.nl/en/collection/object/Portrait-of-a-Woman-Probably-Maria-Trip-1619-1683--6f7272f48fb3fbb02ceecf7aa897f1a7
+- https://www.rijksmuseum.nl/en/story/portrait-woman-maria-trip
+
+## terborch-paternal-admonition
+
+- https://www.rijksmuseum.nl/en/collection/SK-A-404
+- https://www.rijksmuseum.nl/en/stories/one-hundred-masterpieces/story/gallant-conversation

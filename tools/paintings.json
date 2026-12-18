@@ -3599,7 +3599,7 @@
     "id": "shishkin-mushrooms",
     "artist": "shishkin",
     "title": "Лесная река",
-    "year": "1870s",
+    "year": "1870-е",
     "file": "Forest river (Shishkin) 01.jpg"
   },
   {
@@ -4811,7 +4811,7 @@
     "id": "gainsborough-blue",
     "artist": "gainsborough",
     "title": "Дама в голубом",
-    "year": "1770s",
+    "year": "1770-е",
     "focus": [
       0.5,
       0.4
@@ -5981,7 +5981,7 @@
     "id": "piero-baptism",
     "artist": "piero-della-francesca",
     "title": "Крещение Христа",
-    "year": "1450s",
+    "year": "1450-е",
     "focus": [
       0.5,
       0.5
@@ -8838,6 +8838,26 @@
     "artist": "rubens",
     "title": "Похищение Прозерпины",
     "year": "1636–1637",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rembrandt-maria-trip",
+    "artist": "rembrandt",
+    "title": "Портрет женщины, вероятно Марии Трип",
+    "year": "1639",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "terborch-paternal-admonition",
+    "artist": "ter-borch",
+    "title": "Галантная беседа, известная как «Отцовское наставление»",
+    "year": "около 1654",
     "focus": [
       0.5,
       0.5
