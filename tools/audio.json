@@ -11,6 +11,18 @@
   "bytes": 1486585,
   "dur": 129.84
  },
+ "bosch-anthony": {
+  "bytes": 1500495,
+  "dur": 129.94
+ },
+ "bosch-garden": {
+  "bytes": 1493135,
+  "dur": 129.43
+ },
+ "bosch-haywain": {
+  "bytes": 1430865,
+  "dur": 124.44
+ },
  "bosch-ship": {
   "bytes": 1330364,
   "dur": 115.25
@@ -27,6 +39,10 @@
   "bytes": 1474973,
   "dur": 127.87
  },
+ "bruegel-triumph-death": {
+  "bytes": 1431396,
+  "dur": 124.54
+ },
  "bruni-serpent": {
   "bytes": 1568108,
   "dur": 135.41
@@ -42,6 +58,10 @@
  "bryullov-pompeii": {
   "bytes": 1617182,
   "dur": 140.83
+ },
+ "caravaggio-david-goliath": {
+  "bytes": 1482866,
+  "dur": 128.26
  },
  "caravaggio-death-virgin": {
   "bytes": 1270861,
@@ -95,13 +115,33 @@
   "bytes": 1430553,
   "dur": 123.34
  },
+ "durer-adam-eve": {
+  "bytes": 1506419,
+  "dur": 130.42
+ },
  "elgreco-apostles": {
   "bytes": 1548963,
   "dur": 134.24
  },
+ "elgreco-knight": {
+  "bytes": 1464097,
+  "dur": 127.39
+ },
+ "elgreco-shepherds": {
+  "bytes": 1515995,
+  "dur": 131.14
+ },
+ "elgreco-trinity": {
+  "bytes": 1540592,
+  "dur": 132.43
+ },
  "fedotov-matchmaking": {
   "bytes": 1552202,
   "dur": 134.88
+ },
+ "fra-angelico-annunciation": {
+  "bytes": 1477772,
+  "dur": 127.63
  },
  "fragonard-bolt": {
   "bytes": 1337024,
@@ -126,6 +166,30 @@
  "giorgione-judith": {
   "bytes": 1513274,
   "dur": 132.03
+ },
+ "goya-family": {
+  "bytes": 1491033,
+  "dur": 129.38
+ },
+ "goya-maja": {
+  "bytes": 1512092,
+  "dur": 130.97
+ },
+ "goya-maja-vestida": {
+  "bytes": 1485829,
+  "dur": 128.83
+ },
+ "goya-saturn": {
+  "bytes": 1647482,
+  "dur": 142.49
+ },
+ "goya-second-may": {
+  "bytes": 1519778,
+  "dur": 131.69
+ },
+ "goya-third-may": {
+  "bytes": 1441042,
+  "dur": 124.9
  },
  "grigoriev-goalkeeper": {
   "bytes": 1544411,
@@ -371,6 +435,10 @@
   "bytes": 1617009,
   "dur": 139.9
  },
+ "rembrandt-artemisia": {
+  "bytes": 1543860,
+  "dur": 132.82
+ },
  "rembrandt-bathsheba": {
   "bytes": 1322939,
   "dur": 114.48
@@ -455,6 +523,10 @@
   "bytes": 1470597,
   "dur": 127.94
  },
+ "rubens-adoration-prado": {
+  "bytes": 1430435,
+  "dur": 124.2
+ },
  "rubens-bacchanal": {
   "bytes": 1543360,
   "dur": 133.73
@@ -467,9 +539,21 @@
   "bytes": 1593991,
   "dur": 138.34
  },
+ "rubens-graces": {
+  "bytes": 1533281,
+  "dur": 133.34
+ },
+ "rubens-paris": {
+  "bytes": 1393203,
+  "dur": 122.18
+ },
  "rubens-perseus": {
   "bytes": 1563441,
   "dur": 136.63
+ },
+ "rubens-proserpina": {
+  "bytes": 1546643,
+  "dur": 134.26
  },
  "rubens-union": {
   "bytes": 1500693,
@@ -539,6 +623,18 @@
   "bytes": 1559764,
   "dur": 135.67
  },
+ "tintoretto-washing": {
+  "bytes": 1515914,
+  "dur": 131.38
+ },
+ "titian-andrians": {
+  "bytes": 1375398,
+  "dur": 119.42
+ },
+ "titian-charles-v": {
+  "bytes": 1411749,
+  "dur": 121.9
+ },
  "titian-danae-hermitage": {
   "bytes": 1451042,
   "dur": 126.01
@@ -562,6 +658,10 @@
  "titian-sebastian": {
   "bytes": 1530552,
   "dur": 132.92
+ },
+ "titian-venus-adonis": {
+  "bytes": 1413160,
+  "dur": 122.06
  },
  "tropinin-lacemaker": {
   "bytes": 1645688,
@@ -603,9 +703,25 @@
   "bytes": 1493970,
   "dur": 130.13
  },
+ "velazquez-breda": {
+  "bytes": 1561409,
+  "dur": 135.26
+ },
+ "velazquez-meninas": {
+  "bytes": 1468342,
+  "dur": 126.91
+ },
  "velazquez-olivares": {
   "bytes": 1613131,
   "dur": 140.26
+ },
+ "velazquez-spinners": {
+  "bytes": 1446913,
+  "dur": 125.76
+ },
+ "velazquez-vulcan": {
+  "bytes": 1531405,
+  "dur": 132.34
  },
  "vereshchagin-apotheosis": {
   "bytes": 1564652,
@@ -650,6 +766,10 @@
  "watteau-gilles": {
   "bytes": 1309161,
   "dur": 113.52
+ },
+ "weyden-descent": {
+  "bytes": 1443985,
+  "dur": 125.38
  },
  "yaroshenko-everywhere": {
   "bytes": 1633087,
