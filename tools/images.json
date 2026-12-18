@@ -1225,12 +1225,11 @@
   "w": 1081
  },
  "leonardo-last-supper": {
-  "color": "#6b5a4c",
-  "h": 700,
-  "id": "leonardo-last-supper",
-  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBACdASocAA4APt1iqUyopiQiMAgBEBuJYwCdMoACqv7r66STsqRfFRCgAP7qK2kK5EL4mjT1ykzCpZbG3XUMFyOwxkd2MErsaWwyjbV5Pr+m3CIUptMvhR68zsjuO9Nr6mdbdQ8k1rEkz0kbZqjDJKBoeoxc8hNGqsLejfozM0JLj0h9ZRXGHBYCtZ4j8p5PB0YTYqYSuojLUAAAAA==",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg/3840px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
-  "w": 1400
+  "w": 1800,
+  "h": 938,
+  "color": "#786852",
+  "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAQBACdASocAA8APt1cpkyopSOiMAgBEBuJQBOmUAB5LVzRsNx0NTrbEAD+5ndrjtHDYVcPThtOoToohtZhkzDjPM6do0rXuLVCc7UrQmRKmE46y+pLz6/5KZSlUy1bq0AtRfs95xOOmu0QJSKKAfTPv2sbwE+W838uqeL+UZsMsbORj6bvQQiqqsIEVpeJyFCvFqUJwAhWEYyLi3kgY6wjlgCngAAA",
+  "source": "user-provided"
  },
  "leonardo-mona": {
   "color": "#564936",
@@ -2018,12 +2017,11 @@
   "w": 819
  },
  "repin-barge": {
-  "color": "#b19e7d",
-  "h": 647,
-  "id": "repin-barge",
-  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASocAA0APt1cpkyopSOiMAgBEBuJZgCdMoADTsq2j9EEYGkhM5IAAP7noOvOfK5o9IH6l2N9jzh4ya3o19nRHaAem/iJRqVNXYb4fK/qSPSPxg2IeAUzg+iNS4AqAezw7SO/MY9z7pS02eYqlu3OQfTW2ymkQ8qvvj0Pcy9NWd9S+tFVQe9YsAAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ilia_Efimovich_Repin_%281844-1930%29_-_Volga_Boatmen_%281870-1873%29.jpg/3840px-Ilia_Efimovich_Repin_%281844-1930%29_-_Volga_Boatmen_%281870-1873%29.jpg",
-  "w": 1400
+  "w": 1800,
+  "h": 883,
+  "color": "#bbac8c",
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBACdASocAA4APt1apkyopSOiMAgBEBuJagCdMoMpADu+AT/q0V3SAjc4acAA/vIJDJmU+2IaynybM59JdhcwzbBDT72tXJniiunh9sYmmhhUTj3Ay7cHX65cV/SCWg7BsV6iC1z8As1HRg6MAcX/lbH4SPU1czwZOW2Qu1ySCgYqAlSBo837EgmeBBBoLUacSa6bEw+jinAAAAA=",
+  "source": "user-provided"
  },
  "repin-expect": {
   "color": "#7f725f",
@@ -3824,12 +3822,11 @@
   "lqip": ""
  },
  "serov-yusupova": {
-  "w": 1350,
+  "w": 1373,
   "h": 1800,
-  "color": "#9a8973",
-  "source": "https://ic.pics.livejournal.com/chypuratati/62351634/788705/788705_original.jpg",
-  "lqip": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAADQBQCdASoVABwAPt1kqU+opaOiKAqpEBuJYwAIFdjFsPh0e7lMh/vNEhXQ1RiNj4YAlkTV33tgAM36CKdBRD2sFVy11EnMDPAKKuY7z88LWepYs56rdEseH+NpZrTdM2BoVe4P7Vm1H+Pt4hnPDf4/cn6Xvtk7XzdqBfaXjVPrduW6MSlNy/7LVcShHYMxPHoTgTCjP1ndbf5LX6N3q4PsMOrO5lWunf0KMWQU6rxDiUAklJM8N2lAclhWlQ08u0TKpu5hiHyynOQJlfnCKZKBYgzR78bfhgUay2IFSUqBs8v1gAA=",
-  "id": "serov-yusupova"
+  "color": "#908575",
+  "lqip": "data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAACwBQCdASoVABwAPt1irU8opaSiKAqpEBuJZQCdM48OAbXAWBkFcWPojFw9Zytvx/d854jfAAAA/aUCGi/paya1qF55b95EKbHhC4a4Sg2g/8zr/hnD5B8pzxMkotIvNH1yKrwyWXGKw/Zzk/kc44R3Qh9bnQxhscJuyxp6qy7WwtQXdn2ZVq+ZYUTjHWwkBz2IELXxi+9MwU0UVJyMkqObK/mZbdUWH0x1RDQHxJ1wmwITAHCHzH/deK4nBRnryG7lqCEPz4yFFOViYwOXQJErv1IjBq1A9Bk6QoAA",
+  "source": "user-provided"
  },
  "kustodiev-tea": {
   "w": 1395,
@@ -6390,5 +6387,12 @@
   "color": "#8f8d75",
   "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABwBQCdASocABMAPt1iqU+opSOiKAqpEBuJQBkZXkArUotXqU5iUIrx/fBTKk+Q8vU7INsAAP7Z7bCmJzKUb+MVlY4QBSjb8Yt3hn6Ta80iPaXNu77+L04QHE+T8A86XVj8T4/P+z5OqbiPCUL10iKmuW2gDssAhvqQ745avRP4P2BvghGFwwDB+Z2aDV8hoNQ6ff8lk3dIYlIPAJ4qf3wkhbb0Isvn86mHbm44hMAAAA==",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Cole%2C_The_Oxbow.jpg?width=1800"
+ },
+ "vladimir-serov-nevsky": {
+  "w": 1200,
+  "h": 693,
+  "color": "#7d6e6d",
+  "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAABwBACdASocABAAPt1apkyopSOiMAgBEBuJZQC06d0jgORNsIXOFxomnw0cgAD95w8CarH6TakdMHbPxQHv1ma0HpklwQBuT40SiSs1FPKxF8Ur/Lz6LIfVKYqpgYmY0RlVHu14ygVQHRbW1WOV/h4nx8o/rIWJO1Bgj33F5T7eAbs1/lyhHoYdTh9OklHncW5/C0Tsz+jlfv8EbvEX3Tf7metb87efKE582wbq1G/0mX/+Z1stNnAA",
+  "source": "https://rusmuseumvrm.ru/data/collections/painting/19_20/serov_v._a._vezd_aleksandra_nevskogo_vo_pskov_posle_ledovogo_poboischa._1945._zh-5618/index.php"
  }
 }
