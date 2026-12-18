@@ -2019,7 +2019,7 @@
     "id": "degas-blue",
     "artist": "degas",
     "title": "Голубые танцовщицы",
-    "year": "1897",
+    "year": "около 1898",
     "wiki_en": "Blue Dancers",
     "query": "Degas Blue Dancers",
     "focus": [
@@ -5480,8 +5480,8 @@
   {
     "id": "cezanne-pierrot",
     "artist": "cezanne",
-    "title": "Пьеро и Арлекин",
-    "year": "1888",
+    "title": "Пьеро и Арлекин (Масленица или Марди-Гра)",
+    "year": "около 1888",
     "focus": [
       0.5,
       0.5
@@ -5490,8 +5490,8 @@
   {
     "id": "cezanne-saintevictoire-pushkin",
     "artist": "cezanne",
-    "title": "Гора Святой Виктории",
-    "year": "1904–1906",
+    "title": "Пейзаж в Эксе (Гора Святой Виктории)",
+    "year": "около 1906",
     "focus": [
       0.5,
       0.5
@@ -5530,7 +5530,7 @@
   {
     "id": "matisse-redfish",
     "artist": "matisse",
-    "title": "Красные рыбки",
+    "title": "Красные рыбы (Золотые рыбки)",
     "year": "1912",
     "focus": [
       0.5,
@@ -5540,7 +5540,7 @@
   {
     "id": "matisse-studio",
     "artist": "matisse",
-    "title": "Мастерская художника",
+    "title": "Мастерская художника (Розовая мастерская)",
     "year": "1911",
     "focus": [
       0.5,
@@ -5590,7 +5590,7 @@
   {
     "id": "rembrandt-thomas",
     "artist": "rembrandt",
-    "title": "Неверие святого Фомы",
+    "title": "Неверие апостола Фомы",
     "year": "1634",
     "focus": [
       0.5,
@@ -5601,7 +5601,7 @@
     "id": "rubens-bacchanal",
     "artist": "rubens",
     "title": "Вакханалия",
-    "year": "1615",
+    "year": "около 1615",
     "focus": [
       0.5,
       0.5
@@ -5611,7 +5611,7 @@
     "id": "botticelli-annunciation-pushkin",
     "artist": "botticelli",
     "title": "Благовещение",
-    "year": "1489–1490",
+    "year": "1495–1498",
     "focus": [
       0.5,
       0.5
@@ -5621,7 +5621,7 @@
     "id": "perugino-madonna",
     "artist": "perugino",
     "title": "Мадонна с младенцем",
-    "year": "1490s",
+    "year": "1500-е",
     "focus": [
       0.5,
       0.45
@@ -5631,7 +5631,7 @@
     "id": "titian-ecce",
     "artist": "titian",
     "title": "Се, человек",
-    "year": "1543",
+    "year": "1565–1570",
     "focus": [
       0.5,
       0.45

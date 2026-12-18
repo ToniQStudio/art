@@ -296,7 +296,8 @@
       "monet-lady-garden",
       "kandinsky-comp6",
       "poussin-polyphemus",
-      "rubens-descent"
+      "rubens-descent",
+      "picasso-absinthe"
     ],
     "panorama": "assets/img/museums/panoramas/hermitage.webp"
   },
@@ -542,7 +543,6 @@
     "description": "Музей европейского искусства в Москве: импрессионисты, старые мастера и одна из главных коллекций Пикассо в России. Здание специально построено для музея. ГМИИ открылся в 1912 году как Музей изящных искусств; его создатель Иван Цветаев собирал слепки античной скульптуры и постепенно превратил музей в собрание подлинников. Сегодня здесь соседствуют Рембрандт, Моне, Матисс и Пикассо.",
     "works": [
       "picasso-girl-ball",
-      "picasso-absinthe",
       "picasso-oldjew",
       "vangogh-redvineyards",
       "vangogh-prisoners",
@@ -557,7 +557,6 @@
       "cezanne-pierrot",
       "cezanne-saintevictoire-pushkin",
       "gauguin-ahaoe",
-      "gauguin-mango",
       "gauguin-cafe-arles",
       "matisse-redfish",
       "matisse-studio",
