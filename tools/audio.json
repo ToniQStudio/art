@@ -19,6 +19,14 @@
   "bytes": 1423636,
   "dur": 124.1
  },
+ "asselijn-swan": {
+  "bytes": 1435584,
+  "dur": 125.18
+ },
+ "avercamp-winter": {
+  "bytes": 1481279,
+  "dur": 128.64
+ },
  "bosch-anthony": {
   "bytes": 1500495,
   "dur": 129.94
@@ -151,6 +159,10 @@
   "bytes": 1522164,
   "dur": 130.49
  },
+ "dehooch-mother": {
+  "bytes": 1421473,
+  "dur": 122.95
+ },
  "delacroix-chios": {
   "bytes": 1253618,
   "dur": 108.34
@@ -191,6 +203,10 @@
   "bytes": 1552202,
   "dur": 134.88
  },
+ "floris-still-cheese": {
+  "bytes": 1383467,
+  "dur": 120.36
+ },
  "fra-angelico-annunciation": {
   "bytes": 1477772,
   "dur": 127.63
@@ -210,6 +226,14 @@
  "gauguin-cafe-arles": {
   "bytes": 1478270,
   "dur": 127.18
+ },
+ "geertgen-adoration": {
+  "bytes": 1455518,
+  "dur": 126.29
+ },
+ "geertgen-holy-family": {
+  "bytes": 1440025,
+  "dur": 124.37
  },
  "gentile-adoration": {
   "bytes": 1382483,
@@ -254,6 +278,18 @@
  "grigoriev-goalkeeper": {
   "bytes": 1544411,
   "dur": 134.66
+ },
+ "hals-codde-meagre": {
+  "bytes": 1465473,
+  "dur": 127.27
+ },
+ "hals-married-couple": {
+  "bytes": 1449210,
+  "dur": 126.05
+ },
+ "hals-merry-drinker": {
+  "bytes": 1473814,
+  "dur": 127.44
  },
  "ingres-odalisque": {
   "bytes": 1280433,
@@ -459,6 +495,10 @@
   "bytes": 1421515,
   "dur": 123.22
  },
+ "pijneman-waterloo": {
+  "bytes": 1385293,
+  "dur": 120.55
+ },
  "pimenov-newmoscow": {
   "bytes": 1580481,
   "dur": 137.57
@@ -535,6 +575,10 @@
   "bytes": 1322939,
   "dur": 114.48
  },
+ "rembrandt-copit": {
+  "bytes": 1368188,
+  "dur": 119.62
+ },
  "rembrandt-danae": {
   "bytes": 1427373,
   "dur": 124.2
@@ -547,6 +591,22 @@
   "bytes": 1485927,
   "dur": 130.32
  },
+ "rembrandt-jeremiah": {
+  "bytes": 1555909,
+  "dur": 134.83
+ },
+ "rembrandt-jewish-bride": {
+  "bytes": 1427018,
+  "dur": 123.19
+ },
+ "rembrandt-maria-trip": {
+  "bytes": 1431026,
+  "dur": 124.25
+ },
+ "rembrandt-nightwatch": {
+  "bytes": 1414588,
+  "dur": 122.3
+ },
  "rembrandt-oldman-red": {
   "bytes": 1556585,
   "dur": 136.26
@@ -555,6 +615,10 @@
   "bytes": 1555789,
   "dur": 135.72
  },
+ "rembrandt-paul": {
+  "bytes": 1424903,
+  "dur": 123.22
+ },
  "rembrandt-prodigal": {
   "bytes": 1396791,
   "dur": 122.26
@@ -562,6 +626,18 @@
  "rembrandt-rabbi": {
   "bytes": 1529145,
   "dur": 132.34
+ },
+ "rembrandt-solmans": {
+  "bytes": 1449992,
+  "dur": 126.17
+ },
+ "rembrandt-stone-bridge": {
+  "bytes": 1427244,
+  "dur": 123.7
+ },
+ "rembrandt-syndics": {
+  "bytes": 1459568,
+  "dur": 126.41
  },
  "rembrandt-thomas": {
   "bytes": 1413875,
@@ -659,6 +735,18 @@
   "bytes": 1500693,
   "dur": 131.0
  },
+ "ruisdael-mill": {
+  "bytes": 1536868,
+  "dur": 133.13
+ },
+ "ruysch-flowers": {
+  "bytes": 1498899,
+  "dur": 130.01
+ },
+ "sanredam-church": {
+  "bytes": 1444097,
+  "dur": 125.4
+ },
  "savrasov-rooks": {
   "bytes": 1662212,
   "dur": 144.34
@@ -703,6 +791,14 @@
   "bytes": 1388363,
   "dur": 120.34
  },
+ "steen-happy-family": {
+  "bytes": 1303597,
+  "dur": 113.4
+ },
+ "steen-st-nicholas": {
+  "bytes": 1392549,
+  "dur": 121.34
+ },
  "surikov-morozova": {
   "bytes": 1528393,
   "dur": 132.7
@@ -726,6 +822,10 @@
  "surikov-yermak": {
   "bytes": 1559764,
   "dur": 135.67
+ },
+ "terborch-paternal-admonition": {
+  "bytes": 1429962,
+  "dur": 124.2
  },
  "tintoretto-leda": {
   "bytes": 1374301,
@@ -807,6 +907,10 @@
   "bytes": 1516020,
   "dur": 130.9
  },
+ "vangogh-selfportrait-rijks": {
+  "bytes": 1461131,
+  "dur": 126.5
+ },
  "vasnetsov-alyonushka": {
   "bytes": 1786834,
   "dur": 154.82
@@ -854,6 +958,22 @@
  "vermeer-lacemaker": {
   "bytes": 1338073,
   "dur": 115.54
+ },
+ "vermeer-little-street": {
+  "bytes": 1577297,
+  "dur": 136.9
+ },
+ "vermeer-love-letter": {
+  "bytes": 1394742,
+  "dur": 121.58
+ },
+ "vermeer-milkmaid": {
+  "bytes": 1400068,
+  "dur": 121.9
+ },
+ "vermeer-woman-blue-letter": {
+  "bytes": 1373605,
+  "dur": 118.3
  },
  "veronese-cana": {
   "bytes": 1320158,
