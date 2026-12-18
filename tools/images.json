@@ -167,12 +167,11 @@
   "w": 1400
  },
  "bosch-anthony": {
-  "color": "#786336",
-  "h": 828,
-  "id": "bosch-anthony",
-  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABQBQCdASocABEAPt1irE8opaSiKAqpEBuJYgAIEAFfTGwyVx3l74OAgmxZa00cD2ByOYAA/hiuc0oJ8N0wtGhnlXPuPoHL1vWIZIFlawM1UOnTSKXhbTCtJtgG1vshEsJWOBv/VR2puhTtk70ek6VPFrgiaAhk5oELa80gd1tPxInTx4Te0enM9IlPahh0wUTEHJhOCnzyoqfS1/ExRqcG6WpxMFJgAAA=",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeroen_Bosch_%28ca._1450-1516%29_-_De_verzoeking_van_de_heilige_Antonius_%28ca.1500%29_-_Lissabon_Museu_Nacional_de_Arte_Antiga_19-10-2010_16-21-31.jpg?width=1800",
-  "w": 1400
+  "w": 1288,
+  "h": 1800,
+  "color": "#5b5639",
+  "lqip": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAABwBQCdASoUABwAPt1irE8opaQiKAqpEBuJQBYj3kA2T1u8a9cVAFCMW6aEfzelsdhngTWAAPwN+B2n2cGyBNsLeoPqNJ3R0eE9Nh5OZLoPNErpLE73GSZ56XnP6tbj96go9dLESn+8Qmp98CRn+l86x9xR3leUxmhtuciZybpxRlFYVr3JidP26HofzVuh1N7vZyOb/DhS2O23wzqmWg4QNd8/n6BRa18LE/msFGCXo8/tFvRESj5rxdEslPjqTM9VevDQTyOabgKxixt6ceY0pm7ab4AA",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Temptation_of_St_Anthony_(Bosch).jpg"
  },
  "bosch-conjurer": {
   "color": "#43311c",
@@ -700,12 +699,11 @@
   "w": 1400
  },
  "durer-adam-eve": {
-  "color": "#7f7877",
-  "h": 1400,
-  "id": "durer-adam-eve",
-  "lqip": "data:image/webp;base64,UklGRhwBAABXRUJQVlA4IBABAABwBgCdASoWABwAPt1iqk+opaOiKAqpEBuJZwDOAXuKQF0BKge6IhYFRC3wEC5uNeUJoON/e1lfPYwiOwAA+VFJgQCw5qwWeUhZG9hhX6/JobsV12zodNtqU6d5QQlEyHYTb3e48z37JtUaFMa+gBCf8kHPe1RVf89VzMbt8z7OLBApY8wz38Wyp4ReXkqqabITrg+LDBDUzE9vtYb/G+AZ1WBi00pTthi5paQwssx/z9Syzpp/ctLMTG0B6BfayZXOTqjqjSlCu1PniVBxDqWRATXOTb565aOvPeeh5RIN7AObFzAxJjT8K2XVCjmqWd/tIo9yq0QIe7ETCaX6Gh9ZOrmV+LRVeB6mfh/FLYAAAA==",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg?width=1800",
-  "w": 1102
+  "w": 1396,
+  "h": 1800,
+  "color": "#524e3c",
+  "lqip": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAADwBQCdASoWABwAPt1ipk6opaMiKA1REBuJYgCdBAnzsyKTxlQreY6eJftVN7Pw3ea7SLVzEvlEAAD+6/9F3P2jsiB9iZy+CXsqx9goFffLud7TrFo/URyfKWFFxpCYCZyYfWQMP5QYfew+hQsb/iu8LwGkOhSHkJwki/OT2P3A3fXfrMfkq8tL8d6ACBDHPWFLXIg3CXMJlQr9/SZewXSnnDG5PqUP20Tz99RBf1GkRnfH5uuIDCm+7boxR6byy7GABCqq7u3FTXywJaDyS01Lqe6h8v5bz/4ZNwQteEy77Za79OsTdcStAycJADtWAAA=",
+  "source": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Adam_and_Eve_(Prado).jpg"
  },
  "durer-adoration": {
   "color": "#5b4a27",
@@ -2160,12 +2158,11 @@
   "w": 1400
  },
  "rubens-paris": {
-  "color": "#614f2f",
-  "h": 1037,
-  "id": "rubens-paris",
-  "lqip": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAABwBQCdASocABUAPt1cok0opSMiMBgMARAbiWIArAAQtcEbUEs2yB8gOD5X5Cde31MDxCQAAP7O4yq1vz5wF1ffYk9EcDdxzAUZU6kjk7nxnhbhmoT5yQl3f7GNnenWKFoOYvtihF2OKvWdq2xWMrvAqszZ2zYywUSIf/UqdsX6piP5zyuIRBh/s9FJHsfynWs/rbVg9yaqLik3AA1MOShMMIGfyL8gGFp1ouI5nNEkSwn1kBHes6wHCb+ObSq9HtyyzS5d9sjDaqYoSGG6ABjlMpcoqb7h4AA=",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Rubens_-_Judgement_of_Paris.jpg/1920px-Rubens_-_Judgement_of_Paris.jpg",
-  "w": 1400
+  "w": 1800,
+  "h": 1437,
+  "color": "#504530",
+  "lqip": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAADwBQCdASocABYAPt1iqU+opSOiKAqpEBuJZAC7L68gQHXMF7uvnJiPT3LzMeER/YL12ZVtUhXyAAD+70qLm/pkHtZ1TzmPT+beKAF9G7BG6bbt+fzEG928OH3HuU/ap9TmBNQQtyFIcVw7D6uxXPpaPWBDU3WEcmEnU4CkobiGKAtWule+vFOgoCmbhzEuiUn74UUvSPI/+seo72i7u3TSGTyhhe3iIHN8JyOrRIp+ZzeEW5uVXhOwy2UCiNfGGD+uzboCUWEmsIe2nRMjjV9diDQFiwQqvH8N4M6BuwuAbWPaAL2ukTQfkjYi9bm/LgmYz00AAAA=",
+  "source": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Judgement_of_Paris,_c.1606_(Museo_del_Prado).jpg"
  },
  "rubens-venus": {
   "color": "#5a4940",
@@ -3314,11 +3311,11 @@
   "lqip": ""
  },
  "titian-charles-v": {
-  "w": 772,
+  "w": 1178,
   "h": 1400,
-  "color": "#463a2a",
-  "source": "Wikimedia Commons",
-  "lqip": ""
+  "color": "#42312d",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAABQBQCdASoYABwAPt1eqE2opSOiKA1REBuJQBfnAhsIXEwsBiUp/QammDD8A6IJEiEZAvAA/u6dhTgiDENMoV3VLj2A9wv76UbU6vlT1mXgLq/m9xP17RZ2pRHl5bnMJTByd1VhuSPNE6H7E3NOjw+jnF7oSZo+ytQY02hMIyi0t0QjUWl9DweNCCBvqXHnmJlOYibLzrj0K3bb/SJz0r2Yf4fwGYBNhse7/VArfQF9bgAA",
+  "source": "https://commons.wikimedia.org/wiki/File:Titian_-_Emperor_Charles_V_at_M%C3%BChlberg_-_WGA22965.jpg"
  },
  "titian-venus-adonis": {
   "w": 1400,
@@ -6408,5 +6405,12 @@
   "color": "#5d5941",
   "lqip": "data:image/webp;base64,UklGRhQBAABXRUJQVlA4IAgBAADQBgCdASoXABwAPt1iq08opaQiKAqpEBuJaACdMt6+J2CZFOUnSyQyDTlR2B5kKgRm5yqJFMPm38a4s/3l6OAA/rrpaJsli4LjA64aEnmUYtP4ZularHLFHnRQYlSrrxZJQXy+lq9pnY7Irui5zwcBdXGJPLfAWPdXDPEKT0ab0qDsfZcEBrsWPlYRm9I10hVlTqEwVGauZqI3KCkx4d/9S8StSPrlPhVVLA2bIKDVdkGRhwE6scJsAG0HaCyLpDGG9m8HIMl5NSY33DNPU9G5CTs2p48l9gSRi2jTN8bF+aFyJ0E9xhgtmbkeRWMQ2kzHp84aa/4mvuo2CWZP2MZ7rk1aKgWgAAA=",
   "source": "https://www.pushkinmuseum.art/data/fonds/europe_and_america/j/1001_2000/zh_2699/index.php"
+ },
+ "rubens-proserpina": {
+  "w": 1800,
+  "h": 1188,
+  "color": "#4c3f2f",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAQBQCdASocABIAPt1irE8opSSiKAqpEBuJYwCdMoABqJPGgqGEeXCY7wuUDxDLc7nYAP5wt5gfZQyDnC0Ob0syJmBCUFbCZnYBlhYu2C+JnZMAi+3XDveXODKgpZDLRIZrKvTQ4HJugzDQyeeblTBQBvULSwBrNWzX7BE/hG86m0A+nUxC+OHW76MMX4VSKAA=",
+  "source": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Rape_of_Proserpina,_1636-1638.jpg"
  }
 }

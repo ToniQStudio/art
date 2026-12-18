@@ -1053,7 +1053,7 @@
     "id": "bosch-garden",
     "artist": "bosch",
     "title": "Сад земных наслаждений",
-    "year": "1490–1510",
+    "year": "1490–1500",
     "wiki_en": "The Garden of Earthly Delights",
     "query": "Bosch Garden of Earthly Delights",
     "focus": [
@@ -1077,7 +1077,7 @@
     "id": "bosch-anthony",
     "artist": "bosch",
     "title": "Искушение святого Антония",
-    "year": "1500–1505",
+    "year": "1510–1515",
     "wiki_en": "Triptych of the Temptation of St. Anthony",
     "query": "Bosch Temptation of St Anthony triptych",
     "focus": [
@@ -1592,7 +1592,7 @@
     "id": "goya-maja",
     "artist": "goya",
     "title": "Маха обнажённая",
-    "year": "1797–1800",
+    "year": "1795–1800",
     "wiki_en": "La maja desnuda",
     "query": "Goya La maja desnuda",
     "focus": [
@@ -1604,7 +1604,7 @@
     "id": "goya-saturn",
     "artist": "goya",
     "title": "Сатурн, пожирающий сына",
-    "year": "1819–1823",
+    "year": "1820–1823",
     "wiki_en": "Saturn Devouring His Son",
     "query": "Goya Saturn Devouring His Son",
     "focus": [
@@ -3356,7 +3356,7 @@
     "id": "rubens-paris",
     "artist": "rubens",
     "title": "Суд Париса",
-    "year": "1636",
+    "year": "1606–1608",
     "wiki_en": "Judgement of Paris (Rubens)",
     "query": "Rubens Judgement of Paris"
   },
@@ -4271,7 +4271,7 @@
     "id": "weyden-descent",
     "artist": "weyden",
     "title": "Снятие с креста",
-    "year": "1435",
+    "year": "около 1435",
     "focus": [
       0.5,
       0.5
@@ -4281,7 +4281,7 @@
     "id": "bruegel-triumph-death",
     "artist": "bruegel",
     "title": "Триумф смерти",
-    "year": "1562",
+    "year": "1562–1563",
     "focus": [
       0.5,
       0.5
@@ -4291,7 +4291,7 @@
     "id": "elgreco-knight",
     "artist": "el-greco",
     "title": "Рыцарь с рукой на груди",
-    "year": "1580",
+    "year": "около 1580",
     "focus": [
       0.5,
       0.45
@@ -4350,7 +4350,7 @@
   {
     "id": "rembrandt-artemisia",
     "artist": "rembrandt",
-    "title": "Артемисия",
+    "title": "Юдифь на пиру у Олоферна",
     "year": "1634",
     "focus": [
       0.5,
@@ -4361,7 +4361,7 @@
     "id": "caravaggio-david-goliath",
     "artist": "caravaggio",
     "title": "Давид и Голиаф",
-    "year": "1600",
+    "year": "около 1600",
     "focus": [
       0.5,
       0.45
@@ -4371,7 +4371,7 @@
     "id": "fra-angelico-annunciation",
     "artist": "fra-angelico",
     "title": "Благовещение",
-    "year": "1425–1428",
+    "year": "около 1426",
     "focus": [
       0.5,
       0.5
@@ -4381,7 +4381,7 @@
     "id": "rubens-adoration-prado",
     "artist": "rubens",
     "title": "Поклонение волхвов",
-    "year": "1609–1628",
+    "year": "1609",
     "focus": [
       0.5,
       0.5
@@ -8828,6 +8828,16 @@
     "artist": "bronzino",
     "title": "Святое семейство с маленьким Иоанном Крестителем (Мадонна Строганова)",
     "year": "начало 1540-х",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "rubens-proserpina",
+    "artist": "rubens",
+    "title": "Похищение Прозерпины",
+    "year": "1636–1637",
     "focus": [
       0.5,
       0.5
