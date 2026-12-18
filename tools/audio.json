@@ -7,9 +7,17 @@
   "bytes": 1476661,
   "dur": 128.42
  },
+ "andrea-sarto-harpies": {
+  "bytes": 1338835,
+  "dur": 115.97
+ },
  "angel-golden-hair": {
   "bytes": 1486585,
   "dur": 129.84
+ },
+ "artemisia-judith": {
+  "bytes": 1423636,
+  "dur": 124.1
  },
  "bosch-anthony": {
   "bytes": 1500495,
@@ -27,13 +35,37 @@
   "bytes": 1330364,
   "dur": 115.25
  },
+ "botticelli-adoration": {
+  "bytes": 1572769,
+  "dur": 135.94
+ },
  "botticelli-annunciation-pushkin": {
   "bytes": 1510690,
   "dur": 130.78
  },
+ "botticelli-calumny": {
+  "bytes": 1623536,
+  "dur": 141.48
+ },
+ "botticelli-pallas": {
+  "bytes": 1568148,
+  "dur": 136.58
+ },
  "botticelli-pomegranate-pushkin": {
   "bytes": 1465688,
   "dur": 127.32
+ },
+ "botticelli-primavera": {
+  "bytes": 1631344,
+  "dur": 142.03
+ },
+ "botticelli-venus": {
+  "bytes": 1618605,
+  "dur": 140.83
+ },
+ "bronzino-eleonora": {
+  "bytes": 1454359,
+  "dur": 126.12
  },
  "bronzino-stroganova": {
   "bytes": 1474973,
@@ -59,6 +91,10 @@
   "bytes": 1617182,
   "dur": 140.83
  },
+ "caravaggio-bacchus": {
+  "bytes": 1487877,
+  "dur": 128.71
+ },
  "caravaggio-david-goliath": {
   "bytes": 1482866,
   "dur": 128.26
@@ -71,9 +107,17 @@
   "bytes": 1385319,
   "dur": 119.71
  },
+ "caravaggio-isaac": {
+  "bytes": 1433017,
+  "dur": 124.44
+ },
  "caravaggio-lute": {
   "bytes": 1468956,
   "dur": 127.51
+ },
+ "caravaggio-medusa": {
+  "bytes": 1415214,
+  "dur": 122.71
  },
  "cezanne-pierrot": {
   "bytes": 1555412,
@@ -86,6 +130,10 @@
  "chagall-above-city": {
   "bytes": 1548761,
   "dur": 134.26
+ },
+ "cimabue-trinita": {
+  "bytes": 1471023,
+  "dur": 127.87
  },
  "david-coronation": {
   "bytes": 1257424,
@@ -118,6 +166,10 @@
  "durer-adam-eve": {
   "bytes": 1506419,
   "dur": 130.42
+ },
+ "durer-adoration": {
+  "bytes": 1320474,
+  "dur": 114.24
  },
  "elgreco-apostles": {
   "bytes": 1548963,
@@ -159,6 +211,10 @@
   "bytes": 1478270,
   "dur": 127.18
  },
+ "gentile-adoration": {
+  "bytes": 1382483,
+  "dur": 119.59
+ },
  "gericault-raft": {
   "bytes": 1318416,
   "dur": 113.69
@@ -166,6 +222,10 @@
  "giorgione-judith": {
   "bytes": 1513274,
   "dur": 132.03
+ },
+ "giotto-ognissanti": {
+  "bytes": 1422609,
+  "dur": 123.74
  },
  "goya-family": {
   "bytes": 1491033,
@@ -255,9 +315,17 @@
   "bytes": 1377989,
   "dur": 119.45
  },
+ "leonardo-adoration": {
+  "bytes": 1763190,
+  "dur": 153.72
+ },
  "leonardo-anne": {
   "bytes": 1409865,
   "dur": 121.68
+ },
+ "leonardo-annunciation": {
+  "bytes": 1538915,
+  "dur": 134.57
  },
  "leonardo-benois": {
   "bytes": 1499716,
@@ -295,6 +363,10 @@
   "bytes": 1604101,
   "dur": 139.08
  },
+ "lippi-madonna": {
+  "bytes": 1540986,
+  "dur": 133.82
+ },
  "malevich-black": {
   "bytes": 1760302,
   "dur": 153.02
@@ -318,6 +390,10 @@
  "matisse-studio": {
   "bytes": 1533517,
   "dur": 132.67
+ },
+ "michelangelo-doni": {
+  "bytes": 1679419,
+  "dur": 146.18
  },
  "moller-gogol": {
   "bytes": 1542781,
@@ -351,6 +427,10 @@
   "bytes": 1558846,
   "dur": 135.74
  },
+ "parmigianino-madonna": {
+  "bytes": 1421619,
+  "dur": 123.67
+ },
  "perugino-madonna": {
   "bytes": 1628083,
   "dur": 141.26
@@ -374,6 +454,10 @@
  "picasso-oldjew": {
   "bytes": 1451222,
   "dur": 125.76
+ },
+ "piero-urbino": {
+  "bytes": 1421515,
+  "dur": 123.22
  },
  "pimenov-newmoscow": {
   "bytes": 1580481,
@@ -427,9 +511,17 @@
   "bytes": 1294562,
   "dur": 112.15
  },
+ "raphael-goldfinch": {
+  "bytes": 1534660,
+  "dur": 133.1
+ },
  "raphael-holy-family": {
   "bytes": 1537941,
   "dur": 133.61
+ },
+ "raphael-leo": {
+  "bytes": 1414227,
+  "dur": 122.18
  },
  "rembrandt-artaxerxes": {
   "bytes": 1617009,
@@ -466,6 +558,10 @@
  "rembrandt-prodigal": {
   "bytes": 1396791,
   "dur": 122.26
+ },
+ "rembrandt-rabbi": {
+  "bytes": 1529145,
+  "dur": 132.34
  },
  "rembrandt-thomas": {
   "bytes": 1413875,
@@ -543,6 +639,10 @@
   "bytes": 1533281,
   "dur": 133.34
  },
+ "rubens-isabella": {
+  "bytes": 1445466,
+  "dur": 126.05
+ },
  "rubens-paris": {
   "bytes": 1393203,
   "dur": 122.18
@@ -599,6 +699,10 @@
   "bytes": 1645414,
   "dur": 142.87
  },
+ "simone-annunciation": {
+  "bytes": 1388363,
+  "dur": 120.34
+ },
  "surikov-morozova": {
   "bytes": 1528393,
   "dur": 132.7
@@ -622,6 +726,10 @@
  "surikov-yermak": {
   "bytes": 1559764,
   "dur": 135.67
+ },
+ "tintoretto-leda": {
+  "bytes": 1374301,
+  "dur": 118.94
  },
  "tintoretto-washing": {
   "bytes": 1515914,
@@ -647,6 +755,10 @@
   "bytes": 1329959,
   "dur": 114.29
  },
+ "titian-flora": {
+  "bytes": 1642230,
+  "dur": 142.75
+ },
  "titian-magdalene": {
   "bytes": 1361033,
   "dur": 118.57
@@ -659,6 +771,10 @@
   "bytes": 1530552,
   "dur": 132.92
  },
+ "titian-venus": {
+  "bytes": 1599026,
+  "dur": 138.36
+ },
  "titian-venus-adonis": {
   "bytes": 1413160,
   "dur": 122.06
@@ -666,6 +782,10 @@
  "tropinin-lacemaker": {
   "bytes": 1645688,
   "dur": 143.18
+ },
+ "uccello-sanromano": {
+  "bytes": 1397509,
+  "dur": 121.66
  },
  "vangogh-bush": {
   "bytes": 1539474,
