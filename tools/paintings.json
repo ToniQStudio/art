@@ -5508,16 +5508,6 @@
     ]
   },
   {
-    "id": "gauguin-mango",
-    "artist": "gauguin",
-    "title": "Женщина с манго",
-    "year": "1892",
-    "focus": [
-      0.5,
-      0.45
-    ]
-  },
-  {
     "id": "gauguin-cafe-arles",
     "artist": "gauguin",
     "title": "Кафе в Арле",
@@ -5822,16 +5812,6 @@
     "artist": "rachel-ruysch",
     "title": "Натюрморт с цветами в стеклянной вазе",
     "year": "около 1690–1720",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
-    "id": "oudry-rhino",
-    "artist": "oudry",
-    "title": "Носорог Клара",
-    "year": "1749",
     "focus": [
       0.5,
       0.5
@@ -8630,16 +8610,6 @@
     ]
   },
   {
-    "id": "uccello-sanromano-ng",
-    "artist": "uccello",
-    "title": "Битва при Сан-Романо",
-    "year": "1438–1440",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
     "id": "vangogh-wheatcypress",
     "artist": "van-gogh",
     "title": "Пшеничное поле с кипарисами",
@@ -8676,16 +8646,6 @@
     "year": "1873–1876",
     "wiki_en": "The Dance Class (Degas, Paris)",
     "query": "Degas The Dance Class",
-    "focus": [
-      0.5,
-      0.5
-    ]
-  },
-  {
-    "id": "cezanne-cardplayers-met",
-    "artist": "cezanne",
-    "title": "Игроки в карты",
-    "year": "1890–1892",
     "focus": [
       0.5,
       0.5
