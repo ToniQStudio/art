@@ -104,7 +104,7 @@ afconvert -f m4af -d aac -b 96000 \
 - При ошибке соединения — повторить до 3 раз с паузой.
 - Для каждого текста использовать свой выходной файл.
 - Не перезаписывать существующие аудиогиды без резервной копии.
-- После генерации обновить `tools/paintings.json` (поле `audio`) / `audio.json`; для текста боковой шторки брать столбец G в `tools/guides.json` и пересобирать `assets/js/data.js` скриптом `tools/build_data.py`.
+- После генерации обновить `tools/audio.json`; поле `audio` в `assets/js/data.js` появляется после сборки. Для текста боковой шторки брать столбец G в `tools/guides.json`, F — в `tools/guides-text/<id>.txt`; затем поднять `GUIDE_VERSION`/`AUDIO_VERSION` и пересобрать `assets/js/data.js` и `assets/guides/` скриптом `tools/build_data.py`.
 
 ## Важно про лицензию
 
