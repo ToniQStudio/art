@@ -6423,5 +6423,12 @@
   "color": "#453629",
   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADQBACdASocABsAPt1UqUyopCQiMBgMARAbiWMArAA0b8oFMjNqIDSf1wuOO6OgQAD+9CCj3dzYT31p3Ty9EtKfPBDwZOKl62zFwPwS8dT09kRA7Kfs79jXMyttxTQbmSYSpbK+2Qtn8TTOLf1VqPjCaqziBh7SRJdkrEXP0bBek4ZGdDiMB3MjFuvDgAAA",
   "source": "https://www.rijksmuseum.nl/en/collection/SK-A-404"
+ },
+ "leonardo-rocks-ng": {
+  "w": 1198,
+  "h": 1800,
+  "color": "#2d2721",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBQCdASoTABwAPt1YpkyopKOiMBgMARAbiWUAw6wQ8NIG1ZZ6W+WCnhuicbmGw4qYAAD+40IuvDbMDzrF6mK+pZt3St43AIQZwNg81S1+eGeRSPQLfijE/JrkKyzNHdFyyRdcL2AiEk2SN/onI1nxumpDUtbte1BcpLtdSOMjwAAA",
+  "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Virgin_of_the_Rocks_(National_Gallery_London)_02.jpg"
  }
 }
