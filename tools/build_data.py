@@ -11,7 +11,7 @@ TOOLS = ROOT / "tools"
 OUT = ROOT / "assets" / "js" / "data.js"
 MEDIA_VERSION = "20261217l"
 AUDIO_VERSION = "20261217l"
-GUIDE_VERSION = "20261218v"
+GUIDE_VERSION = "20261219a"
 
 # Hand-tuned "living painting" regions for signature works.
 # x, y, w, h are percentages of the canvas; dx/dy are drift as a fraction of
