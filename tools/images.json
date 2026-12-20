@@ -79,12 +79,12 @@
   "w": 1286
  },
  "ambrogio-good-government": {
-  "color": "#484046",
-  "h": 838,
+  "color": "#655a4e",
+  "h": 1505,
   "id": "ambrogio-good-government",
-  "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAACwBQCdASocABYAPt1grE8opSSiKAqpEBuJQBadZcsU8/E+EeGQcOFSHYZch/kI3t7aVCy3HgAA/trB6Xz+KyyWxd7MUSLU5TyMsXPemNYkE8Sbs/DifyQd6DigTnY+ukohvJHVMRuEHezrnsNqV7aXQH8078vkP0lcdG/XZZFwGDM/VFUAQnLR5hsjNVeqC07GAUmdoB4PDd/yI0exhgoGYvuSt64s8u5scj19LTH5Z/f0++BB6bPQdwSbuU7A+XHTSHZsvBSZQ1rbDu3ObFiHuZjOodXGFqVfdI7NU2PcWQcJh5fU7Kr+IAAAAA==",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambrogio_Lorenzetti_-_Allegory_of_the_Good_Government_%28detail%29_-_WGA13487.jpg?width=1800",
-  "w": 1074
+  "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAABwBQCdASocABYAPt1aqU6opKOiMBgIARAbiUAVyWkTUVB089nQjlFkraZWi8I0SBb1kfAAAP55H2UWfARD5ymJCev6RsawqqPE5pZc88bL+8amEzODg8LMoRISuPt/cEuBTeVkELHAWmAQzTbFizHvRnbbXu/ERPB5AxEHA6/3sgthjHnlsKIIbw0mMGFAr8LIvPCxh1eMWEJtG62r2rH0nDpsE/UxSBHP158EadE5W1h46GVo4CKGguRs/ll6CRXcEm7afpyekPEpNRJURkkCkWwRCBUqmyKRbNqloM4HyvbrFFTlXi3eE5mYnc0lidjIAAAA",
+  "source": "https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_-_Allegory_of_Good_Government_-_Google_Art_Project.jpg",
+  "w": 1928
  },
  "ambrogio-presentation": {
   "color": "#8a6f59",
@@ -2398,20 +2398,20 @@
   "w": 1400
  },
  "simone-annunciation": {
-  "color": "#c1a485",
-  "h": 1170,
+  "color": "#b6a38a",
+  "h": 2605,
   "id": "simone-annunciation",
-  "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAABQBQCdASocABcAPt1grU6opaSiKAqpEBuJaACdL8CVkMcIvCWNMf/aEkoM2LGOu97nRSAA/uctCB/4HYkuUMJqWFGP+VNKoZq9pkpUYiyfzyjlcS60pgsuzxMtdxJ0Vdp6vjXutl01vnsCVJuiFrB2osOl9iWSv4UdZ96Hni1g+Or79+7WzLREmb0pA6Qh2cf/vAiUGlgQIy5Oy2X5/41FgUDsZK1MALM6JxL5PMbJtH3Hvgq+vRTEpv958DfjhbraeGF+dx0K+m+FEes1TYRtXj49PSLVT0yDlLcehcAAAA==",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Galer%C3%ADa_Uffizi%2C_Florencia%2C_Italia%2C_2022-09-18%2C_DD_26.jpg/1920px-Galer%C3%ADa_Uffizi%2C_Florencia%2C_Italia%2C_2022-09-18%2C_DD_26.jpg",
-  "w": 1400
+  "lqip": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAADQBQCdASocABgAPt1iq0+opSOiKAqpEBuJbACdIEGcAWCMWyjR6xA04e1co3ZHORTWhl8V3sQAAP7nKK+perZ3bfiWEQhJh349IzkrLM/fGqgVmoCYw0yr2HYjO6zhySonkj6ZfYv3Uk8tp/8Fr7Fo4bjIPWHkAA+FxDFMFAVjGzhKLaG55sBdRDtWpvLHYvx13vsvO61RDrzcbY4S9H1S2JpMcPMioXDD9rTNK19UdDN4NeigyjJTG+tiszZNxE26fVIg1wje55dtjvqL5PfHRve5ngwXqffPG3wPq/eBf8igpsNq8dHBE3P7/YDdI/FaLJJWBXQQiJXdAAA=",
+  "source": "https://commons.wikimedia.org/wiki/File:Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg",
+  "w": 3000
  },
  "simone-guidoriccio": {
-  "color": "#929277",
-  "h": 282,
+  "color": "#7a5f51",
+  "h": 1012,
   "id": "simone-guidoriccio",
-  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASocAAoAPt1apkyopSOiMAgBEBuJaACsACbVfxwF++6YZ4yJm+AgAP6lf6hcBhSCNC/qw0k9lYBPIv9Jemb3qhpM05MnmjGTKrYV5lYI6+AmNIw6V5bHC/AjtybrpBtpvQyh7h2HjHNIg0pNVaAyT/L8otTuFO94BPHFhfG7WyV/uiqRoVJTIAAA",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/GuidoriccioDaFogliano.jpg?width=1800",
-  "w": 800
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASocAAkAPt1ep00opSOiMAgBEBuJQBOkBLhOIDug3tb6rQAA/swD4RMoqNM3aPauXoOgaVBJBCQX0N9bhz112BXK2gyvycjZ+723OyYEozc4m44zbqpLLrsFH9bFEh1uWi+kalMWYnXcTVax571AAA==",
+  "source": "https://commons.wikimedia.org/wiki/File:Simone_Martini_015.jpg",
+  "w": 3000
  },
  "simone-maesta": {
   "color": "#847163",

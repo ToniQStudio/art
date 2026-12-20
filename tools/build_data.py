@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 OUT = ROOT / "assets" / "js" / "data.js"
-MEDIA_VERSION = "20261217l"
+MEDIA_VERSION = "20261220a"
 AUDIO_VERSION = "20261220a"
 GUIDE_VERSION = "20261219e"
 

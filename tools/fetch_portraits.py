@@ -163,7 +163,6 @@ LOCAL_CROPS = {
     "duccio": (0.0, 0.0, 1.0, 0.86),
     "cimabue": (0.0, 0.0, 1.0, 0.78),
     "simone-martini": (0.0, 0.0, 1.0, 0.87),
-    "bruegel": (0.0, 0.0, 1.0, 0.82),
     "toulouse-lautrec": (0.0, 0.0, 1.0, 0.62),
 }
 FALLBACKS = {}
