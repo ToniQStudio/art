@@ -1,5 +1,5 @@
-/* ambient.js — тихая генеративная музыка галереи.
-   Никаких файлов и лицензий: три аккорда, редкие колокольчики и длинный реверб. */
+/* ambient.js — генеративная музыка галереи.
+   gallery — общий фон сайта; остальные восемь сцен — характерные темы картин. */
 
 window.Ambient = (function () {
   const SCENES = {
@@ -10,65 +10,65 @@ window.Ambient = (function () {
     },
     romantic: {
       chords: [[146.83, 185.0, 220.0, 293.66], [123.47, 146.83, 185.0, 246.94], [98.0, 123.47, 146.83, 196.0], [110.0, 138.59, 164.81, 220.0]],
-      bells: [293.66, 369.99, 440.0, 493.88, 587.33, 739.99],
-      chordLen: 12, level: 0.18, bell: [1800, 4200],
+      bells: [1174.66, 1318.51, 1479.98],
+      chordLen: 8, chordDur: 2.9, level: 0.18, bell: [1900, 4300], bellGain: 0.022,
     },
     military: {
-      chords: [[110.0, 130.81, 164.81, 220.0], [98.0, 116.54, 146.83, 196.0], [87.31, 110.0, 130.81, 174.61], [103.83, 130.81, 155.56, 207.65]],
-      bells: [110.0, 130.81, 146.83, 164.81, 220.0],
-      chordLen: 9, level: 0.17, bell: [900, 2100],
+      chords: [[146.83, 174.61, 220.0, 293.66], [98.0, 116.54, 146.83, 196.0], [116.54, 146.83, 174.61, 233.08], [110.0, 138.59, 164.81, 220.0]],
+      bells: [146.83, 174.61, 220.0],
+      chordLen: 3.4, chordDur: 0.6, level: 0.17, bell: [3500, 6500], bellGain: 0.015,
     },
     tragic: {
-      chords: [[110.0, 130.81, 164.81, 196.0], [98.0, 116.54, 146.83, 185.0], [87.31, 103.83, 130.81, 164.81], [82.41, 98.0, 123.47, 155.56]],
-      bells: [146.83, 164.81, 196.0, 220.0, 246.94],
-      chordLen: 16, level: 0.15, bell: [4200, 7800],
+      chords: [[110.0, 116.54, 164.81, 174.61], [98.0, 103.83, 146.83, 155.56], [87.31, 92.5, 130.81, 138.59], [73.42, 77.78, 110.0, 116.54]],
+      bells: [440.0, 466.16, 587.33],
+      chordLen: 18, chordDur: 17, level: 0.15, bell: [4200, 7800], bellGain: 0.018,
     },
     sacred: {
-      chords: [[130.81, 164.81, 196.0, 261.63], [174.61, 220.0, 261.63, 349.23], [110.0, 130.81, 164.81, 220.0], [196.0, 246.94, 293.66, 392.0]],
-      bells: [261.63, 329.63, 392.0, 523.25, 659.25],
-      chordLen: 15, level: 0.17, bell: [2200, 4800],
+      chords: [[130.81, 196.0, 261.63, 392.0], [146.83, 220.0, 293.66, 440.0], [174.61, 261.63, 349.23, 523.25], [196.0, 293.66, 392.0, 587.33]],
+      bells: [261.63, 392.0, 523.25, 659.25],
+      chordLen: 13, chordDur: 12.5, level: 0.17, bell: [900, 2100], bellGain: 0.045,
     },
     landscape: {
-      chords: [[146.83, 185.0, 220.0, 293.66], [164.81, 196.0, 246.94, 329.63], [130.81, 164.81, 196.0, 261.63], [196.0, 246.94, 293.66, 392.0]],
-      bells: [293.66, 349.23, 440.0, 523.25, 587.33, 783.99],
-      chordLen: 14, level: 0.16, bell: [3000, 6500],
+      chords: [[146.83, 220.0, 293.66, 440.0], [164.81, 246.94, 329.63, 493.88], [130.81, 196.0, 261.63, 392.0], [174.61, 261.63, 349.23, 523.25]],
+      bells: [523.25, 659.25, 783.99, 880.0, 1174.66],
+      chordLen: 9, chordDur: 5.2, level: 0.16, bell: [3000, 6500], bellGain: 0.015,
     },
     still: {
-      chords: [[174.61, 220.0, 261.63, 329.63], [196.0, 246.94, 293.66, 349.23], [146.83, 185.0, 220.0, 277.18], [130.81, 164.81, 196.0, 246.94]],
-      bells: [349.23, 392.0, 440.0, 523.25],
-      chordLen: 15, level: 0.13, bell: [4800, 9000],
+      chords: [[196.0, 246.94, 293.66, 392.0], [174.61, 220.0, 261.63, 349.23], [220.0, 277.18, 329.63, 440.0], [164.81, 220.0, 277.18, 329.63]],
+      bells: [1046.5, 1174.66, 1318.51, 1567.98],
+      chordLen: 26, chordDur: 10, level: 0.13, bell: [5000, 9000], bellGain: 0.03,
     },
     modern: {
-      chords: [[130.81, 155.56, 196.0, 233.08], [146.83, 174.61, 220.0, 261.63], [110.0, 138.59, 164.81, 207.65], [123.47, 155.56, 185.0, 246.94]],
-      bells: [196.0, 233.08, 311.13, 392.0, 466.16],
-      chordLen: 9, level: 0.16, bell: [1200, 3000],
+      chords: [[130.81, 138.59, 185.0, 196.0], [155.56, 164.81, 233.08, 246.94], [110.0, 116.54, 155.56, 164.81], [146.83, 155.56, 207.65, 220.0]],
+      bells: [880.0, 932.33, 1244.5],
+      chordLen: 3, chordDur: 0.3, level: 0.16, bell: [1700, 4500], bellGain: 0.012,
     },
     portrait: {
-      chords: [[146.83, 174.61, 220.0, 261.63], [130.81, 164.81, 196.0, 246.94], [110.0, 138.59, 164.81, 220.0], [123.47, 155.56, 185.0, 233.08]],
-      bells: [293.66, 349.23, 440.0, 523.25],
-      chordLen: 12, level: 0.16, bell: [2800, 5200],
+      chords: [[174.61, 220.0, 261.63, 349.23], [130.81, 164.81, 196.0, 261.63], [146.83, 174.61, 220.0, 293.66], [116.54, 146.83, 174.61, 233.08]],
+      bells: [1046.5, 1318.51, 1567.98],
+      chordLen: 12, chordDur: 4.6, level: 0.16, bell: [1200, 2600], bellGain: 0.02,
     },
   };
 
   const CHARACTER = {
     gallery: { wave: 'sine', over: 'triangle', filter: 900, attack: 3.2, release: 3.6, lead: null, leadEvery: 0, leadGain: 0, pulse: 0 },
-    romantic: { wave: 'triangle', over: 'sine', filter: 1500, attack: 2.1, release: 2.2, lead: [293.66, 349.23, 440.0, 523.25, 440.0, 349.23], leadEvery: 4.0, leadGain: 0.03, pulse: 0 },
-    military: { wave: 'sawtooth', over: 'square', filter: 380, attack: 0.12, release: 0.35, lead: [146.83, 164.81, 220.0, 196.0], leadEvery: 7.5, leadGain: 0.012, pulse: 1.55 },
-    tragic: { wave: 'sawtooth', over: 'sine', filter: 300, attack: 4.8, release: 4.2, lead: [146.83, 155.56, 146.83, 130.81], leadEvery: 7.0, leadGain: 0.018, pulse: 0 },
-    sacred: { wave: 'sine', over: 'triangle', filter: 1200, attack: 3.8, release: 3.4, lead: [261.63, 329.63, 392.0, 523.25], leadEvery: 5.2, leadGain: 0.02, pulse: 0 },
-    landscape: { wave: 'sine', over: 'triangle', filter: 1700, attack: 2.5, release: 2.6, lead: [440.0, 523.25, 587.33, 783.99, 659.25], leadEvery: 3.6, leadGain: 0.018, pulse: 0 },
-    still: { wave: 'triangle', over: 'sine', filter: 1300, attack: 0.7, release: 1.2, lead: [349.23, 440.0, 523.25], leadEvery: 5.5, leadGain: 0.022, pulse: 0 },
-    modern: { wave: 'square', over: 'sawtooth', filter: 1100, attack: 0.08, release: 0.3, lead: [233.08, 311.13, 392.0, 466.16], leadEvery: 2.4, leadGain: 0.014, pulse: 1.15 },
-    portrait: { wave: 'triangle', over: 'sine', filter: 1400, attack: 2.2, release: 2.4, lead: [293.66, 349.23, 440.0, 392.0], leadEvery: 4.6, leadGain: 0.02, pulse: 0 },
+    romantic: { wave: 'triangle', over: 'sine', filter: 2000, attack: 0.45, release: 0.7, lead: [587.33, 739.99, 880.0, 739.99, 659.25, 587.33, 493.88, 587.33, 739.99, 880.0, 987.77, 880.0], leadEvery: 0.43, leadGain: 0.03, leadDur: 1.15, leadJitter: 0, leadWave: 'triangle', pulse: 0 },
+    military: { wave: 'sawtooth', over: 'square', filter: 560, attack: 0.02, release: 0.11, lead: [440.0, 440.0, 587.33, 523.25, 440.0, 392.0, 440.0, 523.25, 587.33, 440.0], leadEvery: 0.38, leadGain: 0.032, leadDur: 0.22, leadJitter: 0, leadWave: 'sawtooth', pulse: 0.64, snare: 0.32, snareGain: 0.03, snareTone: 1800, snareDecay: 0.11 },
+    tragic: { wave: 'sawtooth', over: 'sine', filter: 260, attack: 2.8, release: 3.5, lead: [196.0, 185.0, 174.61, 164.81, 155.56, 146.83], leadEvery: 4.8, leadGain: 0.025, leadDur: 5.0, leadJitter: 0, leadWave: 'sine', pulse: 2.8 },
+    sacred: { wave: 'sine', over: 'triangle', filter: 1600, attack: 1.5, release: 2.4, lead: [523.25, 587.33, 659.25, 783.99, 659.25, 587.33, 523.25, 392.0], leadEvery: 1.9, leadGain: 0.022, leadDur: 2.6, leadJitter: 0, leadWave: 'sine', pulse: 0 },
+    landscape: { wave: 'sine', over: 'triangle', filter: 2200, attack: 1.4, release: 2.2, lead: [523.25, 659.25, 783.99, 880.0, 987.77, 880.0, 783.99, 659.25], leadEvery: 0.55, leadGain: 0.027, leadDur: 1.8, leadJitter: 0, leadWave: 'sine', pulse: 0 },
+    still: { wave: 'triangle', over: 'sine', filter: 1600, attack: 0.3, release: 4.0, lead: [1046.5, 1318.51, 1174.66, 880.0, 783.99], leadEvery: 4.5, leadGain: 0.015, leadDur: 5.0, leadJitter: 0, leadWave: 'sine', pulse: 0 },
+    modern: { wave: 'square', over: 'sawtooth', filter: 1350, attack: 0.012, release: 0.09, lead: [233.08, 311.13, 415.3, 392.0, 466.16, 523.25, 392.0, 311.13], leadEvery: 0.22, leadGain: 0.02, leadDur: 0.12, leadJitter: 0, leadWave: 'square', pulse: 0.43, snare: 0.28, snareGain: 0.022, snareTone: 2400, snareDecay: 0.06 },
+    portrait: { wave: 'triangle', over: 'sine', filter: 1250, attack: 0.5, release: 1.4, lead: [349.23, 440.0, 523.25, 440.0, 392.0, 349.23, 293.66, 329.63], leadEvery: 0.58, leadGain: 0.026, leadDur: 1.0, leadJitter: 0, leadWave: 'triangle', pulse: 0 },
   };
 
   let scene = SCENES.gallery;
   let sceneName = 'gallery';
-  // Calibrated base. Normal site background is 20% quieter; the guide's ducked
-  // level stays at its already configured value.
+  // Calibrated base: NORMAL_FACTOR scales the general site background,
+  // DUCK_FACTOR scales music while an audioguide is playing.
   const SCENE_GAIN = {
-    gallery: 5.5, romantic: 5.85, military: 5.2, tragic: 7.0, sacred: 5.0,
-    landscape: 5.6, still: 5.5, modern: 3.9, portrait: 5.5,
+    gallery: 5.5, romantic: 8.5, military: 7.65, tragic: 7.5, sacred: 5.0,
+    landscape: 4.95, still: 6.5, modern: 4.9, portrait: 5.3,
   };
   const NORMAL_FACTOR = 0.421362;
   const DUCK_FACTOR = (1 / 3) * 0.8 * 0.5;
@@ -87,6 +87,7 @@ window.Ambient = (function () {
   let bellTimer = 0;
   let leadTimer = 0;
   let pulseTimer = 0;
+  let snareTimer = 0;
   let leadIndex = 0;
   const activeVoices = [];
 
@@ -219,11 +220,12 @@ window.Ambient = (function () {
     const at = ctx.currentTime + 0.05;
     const notes = scene.chords[chordIndex % scene.chords.length];
     chordIndex += 1;
+    const dur = scene.chordDur ?? scene.chordLen;
     notes.forEach((freq, i) => {
-      voice(freq, at, scene.chordLen, i === 0 ? 0.032 : 0.022, (i % 2 ? 0.35 : -0.35), traits().wave);
-      voice(freq * 2, at, scene.chordLen, 0.008, (i % 2 ? -0.3 : 0.3), traits().over);
+      voice(freq, at, dur, i === 0 ? 0.032 : 0.022, (i % 2 ? 0.35 : -0.35), traits().wave);
+      voice(freq * 2, at, dur, 0.008, (i % 2 ? -0.3 : 0.3), traits().over);
     });
-    if (notes[0]) voice(notes[0] / 2, at, scene.chordLen, 0.022, 0, traits().wave);
+    if (notes[0]) voice(notes[0] / 2, at, dur, 0.022, 0, traits().wave);
   }
 
   function bell() {
@@ -244,7 +246,7 @@ window.Ambient = (function () {
     osc2.connect(g2);
 
     gain.gain.setValueAtTime(0.0001, at);
-    gain.gain.linearRampToValueAtTime(0.05, at + 0.02);
+    gain.gain.linearRampToValueAtTime(scene.bellGain ?? 0.05, at + 0.02);
     gain.gain.exponentialRampToValueAtTime(0.0001, at + 5.5);
 
     osc.connect(gain);
@@ -303,7 +305,7 @@ window.Ambient = (function () {
     const at = ctx.currentTime + 0.04;
     const freq = t.lead[leadIndex % t.lead.length];
     leadIndex += 1;
-    pluck(freq, at, 2.4, t.leadGain, (leadIndex % 2 ? 0.3 : -0.3), t.wave);
+    pluck(freq, at, t.leadDur ?? 2.4, t.leadGain, (leadIndex % 2 ? 0.3 : -0.3), t.leadWave || t.wave);
     scheduleLead();
   }
 
@@ -312,7 +314,7 @@ window.Ambient = (function () {
     if (!enabled) return;
     const t = traits();
     if (!t.leadEvery) return;
-    leadTimer = window.setTimeout(lead, t.leadEvery * 1000 + Math.random() * 700);
+    leadTimer = window.setTimeout(lead, t.leadEvery * 1000 + Math.random() * (t.leadJitter ?? 700));
   }
 
   function pulse() {
@@ -341,6 +343,44 @@ window.Ambient = (function () {
     if (!enabled) return;
     if (!traits().pulse) return;
     pulseTimer = window.setTimeout(pulse, 300);
+  }
+
+  let snareNoise = null;
+
+  function snare() {
+    if (!ctx || !enabled) return;
+    const t = traits();
+    if (!t.snare) return;
+    const at = ctx.currentTime + 0.02;
+    if (!snareNoise) {
+      snareNoise = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 0.25), ctx.sampleRate);
+      const data = snareNoise.getChannelData(0);
+      for (let i = 0; i < data.length; i += 1) data[i] = Math.random() * 2 - 1;
+    }
+    const src = ctx.createBufferSource();
+    src.buffer = snareNoise;
+    const filter = ctx.createBiquadFilter();
+    filter.type = 'bandpass';
+    filter.frequency.value = t.snareTone ?? 1800;
+    filter.Q.value = 0.9;
+    const gain = ctx.createGain();
+    const decay = t.snareDecay ?? 0.16;
+    gain.gain.setValueAtTime(0.0001, at);
+    gain.gain.linearRampToValueAtTime(t.snareGain ?? 0.025, at + 0.004);
+    gain.gain.exponentialRampToValueAtTime(0.0001, at + decay);
+    src.connect(filter);
+    filter.connect(gain);
+    gain.connect(dry);
+    trackVoice(src, gain);
+    src.start(at);
+    src.stop(at + decay + 0.03);
+    snareTimer = window.setTimeout(snare, t.snare * 1000);
+  }
+
+  function scheduleSnare() {
+    clearTimeout(snareTimer);
+    if (!enabled || !traits().snare) return;
+    snareTimer = window.setTimeout(snare, 320);
   }
 
   function scheduleBell() {
@@ -376,6 +416,7 @@ window.Ambient = (function () {
       scheduleBell();
       scheduleLead();
       schedulePulse();
+      scheduleSnare();
     }
     applyGain(4.5);
     notify();
@@ -391,6 +432,7 @@ window.Ambient = (function () {
     clearTimeout(bellTimer);
     clearTimeout(leadTimer);
     clearTimeout(pulseTimer);
+    clearTimeout(snareTimer);
     stopVoices(1.0);
     chordIndex = 0;
     leadIndex = 0;
@@ -399,6 +441,7 @@ window.Ambient = (function () {
     scheduleBell();
     scheduleLead();
     schedulePulse();
+    scheduleSnare();
     applyGain(1.4);
   }
 
@@ -413,6 +456,7 @@ window.Ambient = (function () {
       clearTimeout(bellTimer);
       clearTimeout(leadTimer);
       clearTimeout(pulseTimer);
+      clearTimeout(snareTimer);
       stopVoices();
       chordTimer = 0;
       started = false;
