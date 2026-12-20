@@ -1129,8 +1129,8 @@ a { color: inherit; text-decoration: none; }
   right: 0;
   bottom: 0;
   z-index: 35;
-  width: min(420px, 92vw);
-  padding: 24px;
+  width: min(460px, 94vw);
+  padding: 28px;
   border-left: 1px solid rgba(200, 164, 92, 0.24);
   background: #12100d;
   box-shadow: -24px 0 60px rgba(0, 0, 0, 0.4);
@@ -1146,8 +1146,9 @@ a { color: inherit; text-decoration: none; }
 }
 .painting-drawer__close {
   position: absolute;
-  top: 16px;
-  right: 16px;
+  top: 18px;
+  right: 18px;
+  z-index: 2;
   width: 38px;
   height: 38px;
   display: grid;
@@ -1158,10 +1159,20 @@ a { color: inherit; text-decoration: none; }
 }
 .painting-drawer__close:hover { color: var(--paper); border-color: var(--gold); }
 .painting-drawer__body {
-  height: 100%;
+  height: calc(100% - 64px);
+  margin-top: 64px;
   overflow-y: auto;
-  padding: 56px 4px 28px 0;
+  padding: 0 22px 40px 0;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(200, 164, 92, 0.42) transparent;
   overscroll-behavior: contain;
+}
+.painting-drawer__body::-webkit-scrollbar { width: 10px; }
+.painting-drawer__body::-webkit-scrollbar-thumb {
+  border: 3px solid #12100d;
+  border-radius: 999px;
+  background: rgba(200, 164, 92, 0.42);
 }
 .painting-drawer__label {
   margin: 0;
@@ -1171,7 +1182,7 @@ a { color: inherit; text-decoration: none; }
   color: var(--gold);
 }
 .painting-drawer__title {
-  margin: 12px 0 0;
+  margin: 14px 0 0;
   font-family: var(--display);
   font-size: clamp(26px, 2.2vw, 34px);
   font-weight: 400;
@@ -1179,9 +1190,9 @@ a { color: inherit; text-decoration: none; }
   letter-spacing: -0.02em;
 }
 .painting-drawer__text {
-  margin: 20px 0 0;
+  margin: 24px 0 0;
   font-size: 16px;
-  line-height: 1.65;
+  line-height: 1.72;
   color: var(--paper-2);
   white-space: pre-line;
 }
