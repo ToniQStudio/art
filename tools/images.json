@@ -221,12 +221,12 @@
   "w": 1400
  },
  "bosch-ship": {
-  "color": "#6c6349",
-  "h": 1400,
+  "color": "#7d7569",
+  "h": 3000,
   "id": "bosch-ship",
-  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQAwCdASoPABwAPt1eqU2opSQiMAgBEBuJQBWAAdVjsUcTJdP0zyAA/NOyH4s1AvWRSpmo88rzQ3o+kQFQHw7oF5Z3ZIcud7NXGG6+4z8vXCv/uT9IZls/oXmq0JmoNbOAkFPX5bebldm7f/ZHWDZclIf7YzqPYLCw+hGuNT/QYEnXtpUAOQgbBfddm9TTgmM44J8lgzejY1RQgAA=",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jheronimus_Bosch_011.jpg?width=1800",
-  "w": 751
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACwBACdASoPABwAPt1cp0yopSOiMAgBEBuJYwAFEB7wNC2j3rbkvmucYWSPyHAAAP7reZmXZGrzePl9VXXz4a6gwygcs/S9CVk1d3JzMiTzg+wmRjToEVJwO7PbV3BOSCnoqOYWzhwJX0hRHnYuSZxSRdEIS7eKoG2eqvyjWB5OFa4g+kO0O2+CEQCRielnZ9LDhdUVCbqduPiPRkBL0aklEr7IgstB+zSA841vIAA=",
+  "source": "https://commons.wikimedia.org/wiki/File:La_Nef_des_fous_-_J%C3%A9r%C3%B4me_Bosch_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2218.jpg",
+  "w": 1616
  },
  "bosch-stone": {
   "color": "#464436",
@@ -2693,11 +2693,11 @@
  },
  "van-dyck-charles": {
   "color": "#4e473c",
-  "h": 1400,
+  "h": 3000,
   "id": "van-dyck-charles",
-  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBQCdASoWABwAPtFYpUyoJSOiMAwBABoJZQDImB49foiDycFv2+QFhkSXQNP9854yJYAA/qp3d2uOYPsVDXSmDmHG/LBrAIn91tL4yQ7Cfgm9san32oLS2nJlQ5wFnRH0cbE/o/YbY/cn3+QcELIQl0HI9Kk2q1sKg0eqpLqeZL04tzzVEGuQHH2mwAAA",
-  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthonis_van_Dyck_-_Equestrian_Portrait_of_Charles_I_-_National_Gallery%2C_London.jpg?width=1800",
-  "w": 1109
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACwBQCdASoWABwAPtFYpEyoJSOiMAwBABoJZQDDNB49foiDymRtmnnhMbLSsk3yRKD55wdntAAA/qp3d2uOYPsVDXSmDmHG/LBrAIn91tL4yQ7CfW6ESpuGXTysvd5CTYukvF+6Wk93GtEsA6nbO95yrcbwEFIX/oPN04PNwiVGXiDEECGRzTn7sEKH2FX2Nz0AAA==",
+  "source": "https://commons.wikimedia.org/wiki/File:Anthonis_van_Dyck_-_Equestrian_Portrait_of_Charles_I_-_National_Gallery,_London.jpg",
+  "w": 2377
  },
  "van-dyck-self": {
   "w": 1171,
@@ -3576,11 +3576,11 @@
   "lqip": ""
  },
  "titian-sebastian": {
-  "w": 759,
-  "h": 1400,
-  "color": "#64584b",
-  "source": "Wikimedia Commons",
-  "lqip": ""
+  "w": 1627,
+  "h": 3000,
+  "color": "#5c5044",
+  "source": "https://commons.wikimedia.org/wiki/File:Titian._Saint_Sebastian.jpg",
+  "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAAAQBACdASoPABwAPt1apkyopSOiMAgBEBuJYwC06YyAQE4UsomeTWh3IAD+6P0OLsiUvrar0zZIv45xKqSx6RNiRh5SD1tgmmnoyGJqWopsbcVn5ElqIbZps81jsG9ZmdEGlHjq/uA8eH3Nz+EYZlTiuqq/n5WNPwYv9S8xjz/J2PDROdEKhbJvdk80eaZ3HfRA1DBZbMFKSRv8PTNOBxTcpo3K1ubq6EiqoVDBkjsuMIn4kgNqAAAA"
  },
  "rubens-union": {
   "id": "rubens-union",
@@ -4783,11 +4783,11 @@
   "lqip": ""
  },
  "vatican-11-coronation-of-the-virgin": {
-  "w": 903,
-  "h": 1400,
-  "color": "#816c4f",
-  "source": "CC BY-SA 4.0",
-  "lqip": ""
+  "w": 1935,
+  "h": 3000,
+  "color": "#7c684b",
+  "source": "https://commons.wikimedia.org/wiki/File:Pala_degli_Oddi_(Raphael)_September_2015-1a.jpg",
+  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADwBACdASoSABwAPt1eqU6opKOiMBgIARAbiUAWI+MAH8HC6/C0cwyzqmNNa3hsBHAAzWQbu2hlAMJIhliGdB3mMN2h+tMBG5KFHDB3/9WXTJ27wqxSFmUWdMUT1sRrmtBQMXb1K4jqRQyWc/6KosNtC01tMLIW0W9QAexb9dEAAfIYGBZcN9bXGpSffV0OuxWZGlYf9SyA4ar+/T8jyCR8JI8TGgSq4SIJp0peGcQIPuPeH6C6FGRAi7DDkVjxIgAAAA=="
  },
  "vatican-12-st-jerome": {
   "w": 993,
@@ -5161,18 +5161,18 @@
   "lqip": ""
  },
  "van-eyck-annunciation": {
-  "w": 531,
-  "h": 1400,
-  "color": "#4d3e34",
-  "source": "Wikimedia Commons",
-  "lqip": ""
+  "w": 1137,
+  "h": 3000,
+  "color": "#4e3e33",
+  "source": "https://commons.wikimedia.org/wiki/File:Annunciation_-_Jan_van_Eyck_-_1434_-_NG_Wash_DC.jpg",
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBACdASoLABwAPt0+s1SooiWjmAEQG4loAJ0ygAL4jesvzPSTVOHE/RgYAAD+qVj+VzDS3g6FU1ClINnV0Ls7KQ+GoVTfPD7IKUJ6zvsYdiZBomTSjGrJD2Mv4ReZ+q1x+/aX2NqEmsPRxXbYpQsI5QxjZIYHwbmNNEL1qudx4jA28AA="
  },
  "van-eyck-church": {
-  "w": 674,
-  "h": 1400,
-  "color": "#4b3826",
-  "source": "Wikimedia Commons",
-  "lqip": ""
+  "w": 1444,
+  "h": 3000,
+  "color": "#4a3725",
+  "source": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_The_Madonna_in_the_Church_-_Google_Art_Project.jpg",
+  "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBACdASoNABwAPt1cpkyopSOiMAgBEBuJQBOmUAnAA7S2BCPrAOVnMqllgAD+7SA9OBWGLMNd8oc+3AbtTMGqcUCWYrJjRxoczbbKSmt2TMKjsLXi1nSC/D9KypM1zb5VGOVeteIgcY9zWDoHVpHPH7rVgH4mOf8hLclyFMMmem3CupUlYMLiSWraMBDGLWZCNWv6NN2DiuylIDTyvv6n6IcxAAAA"
  },
  "van-eyck-albergati": {
   "w": 1089,
