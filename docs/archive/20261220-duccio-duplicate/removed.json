@@ -1,0 +1,40 @@
+{
+  "removed": "duccio-stoclet",
+  "kept": "duccio-madonna",
+  "reason": "Точный дубль «Мадонны Стокле» из Метрополитен-музея (Met 438754), но с чужим изображением: файл duccio-stoclet.webp — «Мадонна с Младенцем и ангелами» Джованни Баттисты Сальви да Сассоферрато (1609–1685). У duccio-madonna правильное изображение той же панели Дуччо.",
+  "painting": {
+    "id": "duccio-stoclet",
+    "artist": "duccio",
+    "title": "Мадонна Стокле",
+    "year": "около 1300",
+    "wiki_en": "Stoclet Madonna",
+    "query": "Duccio Stoclet Madonna",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  "image": {
+    "color": "#926a3f",
+    "h": 1129,
+    "id": "duccio-stoclet",
+    "lqip": "data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAABwBgCdASocABcAPt1iqU+opSOiKAqpEBuJbACdL8JGXWAIbAasEbzk7uMV8Ac+/q/xzfJSUWvrFtuT0VAA/uQWelOz9f1zCKPCCBJLnRX3FgMoGMo1SCbep1DxuavkMtA71qG2wDqw5d865Uj/smuHQcX+aGYl9c4CsdHv9D41T7HWjlbyjQIZs8LUlaj6BTrUbDm0+7RP6hSAB0v/VgHldu63ZagkQxwhKqBuzKI/GWrKxZQN4iapieCSmLkAS7mvP0qMl01fo+LvTIbyv0BLqN842vm6mmfY/T79I+nzvH63NQreZ52dIiNd+t20Wo2hY3IW6Lfu7yOaMhMYpkroQrcNujDnmNGx5AVSMQTIYj32SBZAAA==",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Madonna_with_child_and_angels.jpg/1920px-Madonna_with_child_and_angels.jpg",
+    "w": 1400
+  },
+  "audio": {
+    "bytes": 1384812,
+    "dur": 120.07
+  },
+  "guide": "Мадонна Стокле. Дуччо ди Буонинсенья написал эту маленькую панель около 1300 года; она хранится в Метрополитен-музее в Нью-Йорке и известна также как «Мадонна Строганова». Темпера и золото на дереве; основа — тополевая доска, размер вместе с оригинальной рамой — 27,9 × 21 сантиметр, живописная поверхность — 23,8 × 16,5 сантиметра. На золотом фоне Богоматерь в тёмно-синем мафории с золотой каймой и звездой на плече держит на левой руке Младенца в красно-оранжевых одеждах. Он тянется правой рукой к её покрывалу и поднимает лицо, а она мягко склоняет голову и опускает глаза; этот жест делает сцену похожей на тихий разговор. Вокруг нимбов золото процарапано узкими кругами; на нижнем крае рамы сохранились следы от восковых свечей. Панель была рассчитана на близкое рассматривание: её можно было держать в руках, и она предназначалась для частной молитвы. Лица и руки написаны с тонкостью, а тёплый красный цвет одежды Младенца выделяется на золоте фона. Композиция предельно проста: две фигуры на золотом фоне, без архитектуры и пейзажа; Богоматерь и Младенец смотрят друг на друга, и этот обмен взглядами составляет центр образа. Трещины красочного слоя видны по всей поверхности. Небольшая панель прошла через собрание графа Строганова в Риме и коллекцию Адольфа Стокле в Брюсселе, а в 2004 году её приобрёл Метрополитен-музей; по сообщениям, сумма превысила сорок пять миллионов долларов и стала рекордной для музея. Это была первая работа Дуччо в собрании музея. Исследователи видят в ней соединение византийской иконописи с традициями французской резной кости. По словам куратора музея, панель меньше листа тетради.",
+  "source": {
+    "id": "duccio-stoclet",
+    "source": "https://www.metmuseum.org/art/collection/search/438754"
+  },
+  "files": [
+    "assets/img/full/duccio-stoclet.webp",
+    "assets/img/thumb/duccio-stoclet.webp",
+    "assets/audio/duccio-stoclet.m4a",
+    "assets/guides/duccio-stoclet.json"
+  ]
+}

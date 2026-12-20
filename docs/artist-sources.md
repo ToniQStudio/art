@@ -943,12 +943,6 @@
 - https://www.uffizi.it/opere/madonna-col-bambino-in-trono-e-angeli-detta-madonna-rucellai
 - https://catalogo.fondazionezeri.unibo.it/scheda/opera/6719/Duccio%20di%20Buoninsegna,%20Madonna%20con%20Bambino%20in%20trono%20e%20angeli
 
-## duccio-stoclet
-
-- https://www.metmuseum.org/art/collection/search/438754
-- https://www.caareviews.org/reviews/1632
-- https://www.nytimes.com/2004/11/10/arts/design/the-met-makes-its-biggest-purchase-ever.html
-
 ## millet-sower
 
 - https://collections.mfa.org/objects/31601/the-sower

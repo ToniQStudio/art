@@ -760,18 +760,6 @@
     ]
   },
   {
-    "id": "duccio-stoclet",
-    "artist": "duccio",
-    "title": "Мадонна Стокле",
-    "year": "около 1300",
-    "wiki_en": "Stoclet Madonna",
-    "query": "Duccio Stoclet Madonna",
-    "focus": [
-      0.5,
-      0.35
-    ]
-  },
-  {
     "id": "cimabue-crucifix",
     "artist": "cimabue",
     "title": "Распятие",
