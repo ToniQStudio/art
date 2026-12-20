@@ -828,7 +828,7 @@
     hideMagnifier();
     if (!imageOnly && window.Ambient) {
       window.Ambient.setMood(moodFor(p));
-      if (sound) window.Ambient.start();
+      window.Ambient.start();
     }
     const currentDrawer = document.getElementById('paintingDrawer');
     currentDrawer?.classList.remove('is-open');
@@ -899,8 +899,13 @@
     watchPainting = null;
     setPlaying(false);
     if (window.Ambient) {
-      window.Ambient.setMood('gallery');
-      if (sound) window.Ambient.resume();
+      if (sound) {
+        window.Ambient.setMood('gallery');
+        window.Ambient.resume();
+      } else {
+        window.Ambient.setEnabled(false);
+        window.Ambient.setMood('gallery');
+      }
     }
     const full = document.fullscreenElement || document.webkitFullscreenElement;
     const exit = document.exitFullscreen || document.webkitExitFullscreen;
@@ -923,7 +928,8 @@
   function setSound(value) {
     sound = Boolean(value);
     try { localStorage.setItem('art.sound', sound ? '1' : '0'); } catch (e) { /* ignore */ }
-    window.Ambient.setEnabled(sound);
+    const inPlayback = watch && !watch.hidden && !watch.classList.contains('watch--image-only');
+    if (!inPlayback) window.Ambient.setEnabled(sound);
     updateSound();
   }
 
