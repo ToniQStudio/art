@@ -104,15 +104,15 @@ window.Ambient = (function () {
     }, { once: true });
   }
 
-  function stopVoices() {
+  function stopVoices(fade = 0.14) {
     if (!ctx) return;
     const now = ctx.currentTime;
     activeVoices.splice(0).forEach(({ osc, gain }) => {
       try {
         gain.gain.cancelScheduledValues(now);
         gain.gain.setValueAtTime(gain.gain.value, now);
-        gain.gain.linearRampToValueAtTime(0.0001, now + 0.14);
-        osc.stop(now + 0.16);
+        gain.gain.linearRampToValueAtTime(0.0001, now + fade);
+        osc.stop(now + fade + 0.02);
       } catch (e) { /* already stopped */ }
     });
   }
@@ -389,7 +389,7 @@ window.Ambient = (function () {
     clearTimeout(bellTimer);
     clearTimeout(leadTimer);
     clearTimeout(pulseTimer);
-    stopVoices();
+    stopVoices(1.0);
     chordIndex = 0;
     leadIndex = 0;
     chord();
@@ -437,7 +437,7 @@ window.Ambient = (function () {
 
   function duck(value) {
     ducked = Boolean(value);
-    applyGain(0.5);
+    applyGain(1.0);
   }
 
   return {

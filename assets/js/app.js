@@ -850,6 +850,7 @@
     watch.hidden = false;
     document.body.classList.add('is-watch');
     if (!imageOnly) {
+      setPlaying(true);
       showCheckSoundNotice();
     } else {
       hideWatchNotice();
