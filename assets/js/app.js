@@ -99,6 +99,11 @@
   }[c]));
   const norm = (value) => String(value == null ? '' : value).toLowerCase().replace(/ё/g, 'е').trim();
 
+  function workMeta(p) {
+    const rows = [['Размер', p.size], ['Материал', p.material], ['Техника', p.technique]];
+    return `<div class="work-card__meta">${rows.map(([label, value]) => `<p>${label} – ${esc(value || '—')}</p>`).join('')}</div>`;
+  }
+
   function yearStart(value) {
     const text = String(value || '').toLowerCase();
     const match = text.match(/(1[0-9]{3}|20[0-9]{2}|[0-9]{3})/);
@@ -315,6 +320,7 @@
                   <h2 class="work-card__title">${esc(p.title)}<span class="work-card__date"> · ${esc(p.year)}</span></h2>
                 </div>
                 <p class="work-card__author">${esc(artist.name)} · ${esc(artist.years)}</p>
+                ${workMeta(p)}
               </a>`).join('')}
           </div>
           ${detailNavigation('artist', artist.id)}
@@ -388,6 +394,7 @@
                   <h2 class="work-card__title">${esc(p.title)}<span class="work-card__date"> · ${esc(p.year)}</span></h2>
                 </div>
                 <p class="work-card__author">${esc(artist.name)} · ${esc(artist.years)}</p>
+                ${workMeta(p)}
               </a>`;
             }).join('')}
           </div>` : `<p class="museum-page__empty">Лента картин этого музея готовится.</p>`}

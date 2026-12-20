@@ -111,6 +111,7 @@ def main() -> None:
     guides = json.loads((TOOLS / "guides.json").read_text())
     images = json.loads((TOOLS / "images.json").read_text())
     audio = json.loads((TOOLS / "audio.json").read_text())
+    art_metadata = json.loads((TOOLS / "art-metadata.json").read_text())
     intro = json.loads((TOOLS / "intro.json").read_text())
     museums = json.loads((TOOLS / "museums.json").read_text())
 
@@ -260,6 +261,9 @@ def main() -> None:
             "artist": p["artist"],
             "title": p["title"],
             "year": p["year"],
+            "size": art_metadata.get(p["id"], {}).get("size") or "—",
+            "material": art_metadata.get(p["id"], {}).get("material") or "—",
+            "technique": art_metadata.get(p["id"], {}).get("technique") or "—",
             "fact": age_fact(artist, p),
             "caption": caption_for(p, artist),
             "about": p.get("about") or (
