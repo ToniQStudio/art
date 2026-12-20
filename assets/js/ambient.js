@@ -70,7 +70,7 @@ window.Ambient = (function () {
     gallery: 5.5, romantic: 8.5, military: 7.65, tragic: 7.5, sacred: 5.0,
     landscape: 4.95, still: 6.5, modern: 4.9, portrait: 5.3,
   };
-  const NORMAL_FACTOR = 0.421362;
+  const NORMAL_FACTOR = 0.3370896;
   const DUCK_FACTOR = (1 / 3) * 0.8 * 0.5;
 
   let ctx = null;
