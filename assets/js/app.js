@@ -104,6 +104,11 @@
     return `<div class="work-card__meta">${rows.map(([label, value]) => `<p>${label} – ${esc(value || '—')}</p>`).join('')}</div>`;
   }
 
+  function paintingMeta(p) {
+    const rows = [['Размер', p.size], ['Материал', p.material], ['Техника', p.technique]];
+    return `<dl class="painting-page__meta">${rows.map(([label, value]) => `<div><dt>${label}</dt><dd>${esc(value || '—')}</dd></div>`).join('')}</dl>`;
+  }
+
   function yearStart(value) {
     const text = String(value || '').toLowerCase();
     const match = text.match(/(1[0-9]{3}|20[0-9]{2}|[0-9]{3})/);
@@ -537,7 +542,10 @@
             </div>
           </div>
           <p class="painting-page__details">${esc(artist.name)} <span class="painting-page__sep">•</span> ${esc(String(artist.years || '').replace(/\s*[–-]\s*/g, ' – '))}</p>
-          ${(p.caption || p.about || p.fact) ? `<p class="painting-page__about">${esc(p.caption || [p.about, p.fact].filter(Boolean).join(' '))}</p>` : ''}
+          <div class="painting-page__body">
+            ${paintingMeta(p)}
+            ${(p.caption || p.about || p.fact) ? `<p class="painting-page__about">${esc(p.caption || [p.about, p.fact].filter(Boolean).join(' '))}</p>` : ''}
+          </div>
         </div>
         <aside class="painting-drawer" id="paintingDrawer" aria-hidden="true">
           <button class="painting-drawer__close" id="drawerClose" type="button" aria-label="Закрыть текст">
