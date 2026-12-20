@@ -1083,7 +1083,7 @@ a { color: inherit; text-decoration: none; }
 .painting-page__body {
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
-  gap: clamp(24px, 2.6vw, 40px);
+  gap: clamp(48px, 5.2vw, 80px);
   align-items: start;
 }
 .painting-page__meta { margin: 0; font-size: 16px; line-height: 1.5; color: var(--paper-2); }
@@ -1524,7 +1524,7 @@ body.is-watch .main { visibility: hidden; }
   .painting-page__copy { max-width: none; }
   .painting-page__title { font-size: clamp(30px, 7vw, 44px); }
   .painting-page__details { font-size: 16px; }
-  .painting-page__body { grid-template-columns: 1fr; gap: 14px; }
+  .painting-page__body { grid-template-columns: 1fr; gap: 28px; }
   .painting-page__about { max-width: none; margin-top: 0; font-size: 16px; line-height: 1.5; }
   .painting-page__actions { width: 100%; align-items: center; }
   .painting-page__nav { padding: 0 6px; }
