@@ -186,11 +186,17 @@
     }).join('');
 
     main.innerHTML = `
-      <div class="gallery">
-        <h1 class="visually-hidden">Галерея art!</h1>
-        ${sections}
+      <div class="artists">
+        <header class="wrap artists__head">
+          <p class="eyebrow">мастера и эпохи</p>
+          <h1 class="artists__title">Художники</h1>
+          <p class="artists__intro">От Средневековья до XX века: художники, без которых трудно представить историю искусства. Выберите имя — внутри откроется галерея мастера.</p>
+        </header>
+        <div class="gallery">
+          ${sections}
+        </div>
       </div>`;
-    document.title = 'art! — галерея';
+    document.title = 'Художники — art!';
   }
 
   /* ---------- поиск по сайту ---------- */
