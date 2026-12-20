@@ -9,7 +9,22 @@
   const PAINTING = new Map(D.paintings.map((p) => [p.id, p]));
   const WORKS = new Map(D.artists.map((a) => [a.id, D.paintings.filter((p) => p.artist === a.id && p.artistWorks !== false)]));
   const MUSEUM = new Map((D.museums || []).map((m) => [m.id, m]));
-  const ARTIST_FEED = D.eras.flatMap((era) => D.artists.filter((a) => a.era === era.id && !a.hidden));
+  const ARTIST_FEED = D.eras.flatMap((era) =>
+    D.artists
+      .filter((a) => a.era === era.id && !a.hidden)
+      .sort((a, b) => yearStart(a.years) - yearStart(b.years) || a.name.localeCompare(b.name, 'ru'))
+  );
+  const MUSEUM_ORDER = [
+    'louvre', 'vatican', 'met', 'uffizi', 'russian-museum', 'tretyakov',
+    'national-gallery', 'hermitage', 'orsay', 'prado', 'moma', 'rijksmuseum',
+    'pushkin', 'guggenheim',
+  ];
+  const MUSEUM_RANK = new Map(MUSEUM_ORDER.map((id, index) => [id, index]));
+  const MUSEUM_FEED = (D.museums || []).slice().sort((a, b) =>
+    (MUSEUM_RANK.get(a.id) ?? MUSEUM_ORDER.length) - (MUSEUM_RANK.get(b.id) ?? MUSEUM_ORDER.length)
+    || (b.works?.length || 0) - (a.works?.length || 0)
+    || a.name.localeCompare(b.name, 'ru')
+  );
   const GUIDE_CACHE = new Map();
   function loadGuide(id) {
     if (GUIDE_CACHE.has(id)) return GUIDE_CACHE.get(id);
@@ -104,7 +119,7 @@
   const byYear = (a, b) => yearStart(a.year) - yearStart(b.year);
 
   function detailNavigation(type, id) {
-    const list = type === 'artist' ? ARTIST_FEED : (D.museums || []);
+    const list = type === 'artist' ? ARTIST_FEED : MUSEUM_FEED;
     const index = list.findIndex((item) => item.id === id);
     if (index < 0) return '';
     const prev = list[index - 1];
@@ -136,7 +151,7 @@
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     if (window.Ambient) window.Ambient.setMood('gallery');
     const sections = D.eras.map((era) => {
-      const artists = D.artists.filter((a) => a.era === era.id && !a.hidden);
+      const artists = ARTIST_FEED.filter((a) => a.era === era.id);
       if (!artists.length) return '';
       return `
         <section class="era" aria-labelledby="era-${era.id}">
@@ -306,6 +321,11 @@
         </div>
       </section>`;
     document.title = `${artist.name} — art!`;
+    bindFullscreenImage(main.querySelector('.artist-page__portrait img'), {
+      title: artist.name,
+      image: artist.portrait,
+      alt: `Портрет: ${artist.name}`,
+    });
   }
 
   /* ---------- музеи ---------- */
@@ -314,7 +334,7 @@
     setHeadNav('museums');
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     if (window.Ambient) window.Ambient.setMood('gallery');
-    const museums = D.museums || [];
+    const museums = MUSEUM_FEED;
     main.innerHTML = `
       <section class="museums">
         <div class="wrap museums__head">
@@ -375,6 +395,11 @@
         </div>
       </section>`;
     document.title = `${museum.name} — art!`;
+    bindFullscreenImage(main.querySelector('.museum-page__figure img'), {
+      title: museum.name,
+      image: museum.panorama || museum.photo,
+      alt: museum.photoAlt || museum.name,
+    });
   }
 
   /* ---------- картина ---------- */
@@ -784,6 +809,24 @@
     window.Ambient.duck(playing);
   }
 
+  function bindFullscreenImage(img, view) {
+    if (!img) return;
+    img.setAttribute('role', 'button');
+    img.setAttribute('tabindex', '0');
+    img.setAttribute('aria-label', `${view.title}: открыть на весь экран`);
+    const open = () => {
+      lastTrigger = img;
+      openWatch(view, true);
+    };
+    img.addEventListener('click', open);
+    img.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        open();
+      }
+    });
+  }
+
   function openWatch(p, imageOnly = false) {
     if (!p) return;
     hideMagnifier();
@@ -800,7 +843,8 @@
     watchEnded = false;
     watchAudioStarted = false;
     updateWatchPause();
-    watchImg.alt = `«${p.title}», ${ARTIST.get(p.artist).name}, ${p.year}`;
+    const artist = p.artist ? ARTIST.get(p.artist) : null;
+    watchImg.alt = p.alt || (artist ? `«${p.title}», ${artist.name}, ${p.year}` : p.title);
     watchImg.src = p.image;
     watchImg.setAttribute('aria-label', `«${p.title}», закрыть просмотр`);
     watch.classList.toggle('watch--image-only', imageOnly);
