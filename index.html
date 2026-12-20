@@ -18,7 +18,7 @@
   <link rel="preload" href="assets/fonts/cormorant-1.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/golos-6.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/fonts.css">
-  <link rel="stylesheet" href="assets/css/main.css?v=20261220a">
+  <link rel="stylesheet" href="assets/css/main.css?v=20261220b">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebSite","name":"art!","url":"https://artseum.ru/","inLanguage":"ru-RU","description":"Галерея с аудиогидом: 80 художников, 8 эпох, 839 картин и 839 аудиогидов."}
   </script>
@@ -69,17 +69,27 @@
   <header class="head" id="head">
     <a class="brand" href="#/" aria-label="art! — на главную"><img class="brand__logo" src="assets/img/logo.svg" width="1240" height="660" alt=""></a>
     <nav class="head-nav" id="headNav" aria-label="Разделы"></nav>
-    <button class="sound" type="button" id="soundToggle" aria-pressed="true" aria-label="Фоновая музыка">
-      <svg class="sound__on" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
-        <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
-        <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
-      <svg class="sound__off" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
-        <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
-        <path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
-      <span class="sound__label">Звук</span>
-    </button>
+    <div class="head-tools">
+      <div class="head-search" role="search">
+        <label class="visually-hidden" for="globalSearchInput">Поиск по сайту</label>
+        <div class="head-search__field">
+          <svg class="head-search__icon" viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input class="head-search__input" id="globalSearchInput" type="search" placeholder="Поиск" autocomplete="off" spellcheck="false" aria-controls="globalSearchResults" aria-expanded="false">
+        </div>
+        <div class="head-search__results artist-search__results" id="globalSearchResults" aria-live="polite" hidden></div>
+      </div>
+      <button class="sound" type="button" id="soundToggle" aria-pressed="true" aria-label="Фоновая музыка">
+        <svg class="sound__on" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+          <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
+          <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <svg class="sound__off" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+          <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
+          <path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="sound__label">Звук</span>
+      </button>
+    </div>
   </header>
   <div class="head-shade" aria-hidden="true"></div>
 
@@ -109,6 +119,6 @@
   <script src="assets/js/data.js?v=20261220a"></script>
   <script src="assets/js/ambient.js?v=20261216j"></script>
   <script src="assets/js/intro.js?v=20261216j"></script>
-  <script src="assets/js/app.js?v=20261220b"></script>
+  <script src="assets/js/app.js?v=20261220c"></script>
 </body>
 </html>

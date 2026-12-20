@@ -160,56 +160,66 @@
         </section>`;
     }).join('');
 
-    const savedQuery = history.state && history.state.gallerySearch ? history.state.gallerySearch : '';
     main.innerHTML = `
       <div class="gallery">
         <h1 class="visually-hidden">Галерея art!</h1>
-        <div class="wrap">
-          <div class="artist-search" role="search">
-            <label class="artist-search__label" for="artistSearch">Поиск по художникам и картинам</label>
-            <div class="artist-search__field">
-              <svg class="artist-search__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-              <input class="artist-search__input" id="artistSearch" type="search" placeholder="Например, Рембрандт или «Ночной дозор»" autocomplete="off" spellcheck="false" value="${esc(savedQuery)}">
-            </div>
-            <div class="artist-search__results" id="artistSearchResults" aria-live="polite" hidden></div>
-          </div>
-        </div>
         ${sections}
       </div>`;
     document.title = 'art! — галерея';
-    bindArtistSearch(savedQuery);
   }
 
-  function bindArtistSearch(initialQuery) {
-    const input = document.getElementById('artistSearch');
-    const results = document.getElementById('artistSearchResults');
+  /* ---------- поиск по сайту ---------- */
+
+  function bindGlobalSearch() {
+    const input = document.getElementById('globalSearchInput');
+    const results = document.getElementById('globalSearchResults');
     if (!input || !results) return;
-    const visibleArtists = D.artists.filter((a) => !a.hidden);
+    const searchRoot = input.closest('.head-search');
+    const museumByWork = new Map();
+    for (const museum of D.museums || []) {
+      for (const workId of museum.works || []) museumByWork.set(workId, museum);
+    }
+    const setOpen = (open) => {
+      results.hidden = !open;
+      input.setAttribute('aria-expanded', String(open));
+    };
     const render = () => {
       const query = norm(input.value);
-      if (!query) { results.hidden = true; results.innerHTML = ''; return; }
-      const artists = visibleArtists
+      if (!query) { setOpen(false); results.innerHTML = ''; return; }
+      const artists = D.artists
+        .filter((a) => !a.hidden)
         .map((a) => ({ a, hay: norm([a.name, a.original, a.years].filter(Boolean).join(' ')) }))
         .filter((item) => item.hay.includes(query))
         .sort((x, y) => Number(norm(y.a.name).startsWith(query)) - Number(norm(x.a.name).startsWith(query)))
         .slice(0, 6);
+      const museums = (D.museums || [])
+        .map((m) => ({ m, hay: norm([m.name, m.city, m.country].filter(Boolean).join(' ')) }))
+        .filter((item) => item.hay.includes(query))
+        .sort((x, y) => Number(norm(y.m.name).startsWith(query)) - Number(norm(x.m.name).startsWith(query)))
+        .slice(0, 5);
       const paintings = D.paintings
         .map((p) => {
           const artist = ARTIST.get(p.artist);
-          return { p, artist, hay: norm([p.title, artist?.name, artist?.original].filter(Boolean).join(' ')) };
+          const museum = museumByWork.get(p.id);
+          return {
+            p,
+            artist,
+            museum,
+            hay: norm([p.title, artist?.name, artist?.original, museum?.name, museum?.city, museum?.country].filter(Boolean).join(' ')),
+          };
         })
         .filter((item) => item.hay.includes(query))
         .sort((x, y) => Number(norm(y.p.title).startsWith(query)) - Number(norm(x.p.title).startsWith(query)))
         .slice(0, 10);
-      if (!artists.length && !paintings.length) {
-        results.hidden = false;
-        results.innerHTML = `<p class="artist-search__empty">Ничего не найдено. Попробуйте фамилию художника или название картины.</p>`;
+      if (!artists.length && !museums.length && !paintings.length) {
+        setOpen(true);
+        results.innerHTML = `<p class="artist-search__empty">Ничего не найдено. Попробуйте художника, музей или картину.</p>`;
         return;
       }
-      results.hidden = false;
+      setOpen(true);
       results.innerHTML = `
-        ${artists.length ? `<section class="artist-search__group" aria-labelledby="search-artists-label">
-          <h2 class="artist-search__heading" id="search-artists-label">Художники <span>${artists.length}</span></h2>
+        ${artists.length ? `<section class="artist-search__group" aria-labelledby="global-search-artists-label">
+          <h2 class="artist-search__heading" id="global-search-artists-label">Художники <span>${artists.length}</span></h2>
           <div class="artist-search__list">
             ${artists.map(({ a }) => `<a class="artist-search__item" href="#/artist/${a.id}">
               <img class="artist-search__thumb artist-search__thumb--artist" src="${a.portrait}" alt="" loading="lazy" decoding="async">
@@ -217,25 +227,46 @@
             </a>`).join('')}
           </div>
         </section>` : ''}
-        ${paintings.length ? `<section class="artist-search__group" aria-labelledby="search-paintings-label">
-          <h2 class="artist-search__heading" id="search-paintings-label">Картины <span>${paintings.length}</span></h2>
+        ${museums.length ? `<section class="artist-search__group" aria-labelledby="global-search-museums-label">
+          <h2 class="artist-search__heading" id="global-search-museums-label">Музеи <span>${museums.length}</span></h2>
           <div class="artist-search__list">
-            ${paintings.map(({ p, artist }) => `<a class="artist-search__item" href="#/painting/${p.id}">
-              <img class="artist-search__thumb" src="${p.thumb}" alt="" loading="lazy" decoding="async">
-              <span class="artist-search__copy"><span class="artist-search__name">${esc(p.title)}</span><span class="artist-search__meta">${esc(artist?.name || '')}${artist?.years ? ` · ${esc(artist.years)}` : ''}</span></span>
+            ${museums.map(({ m }) => `<a class="artist-search__item" href="#/museum/${m.id}">
+              <img class="artist-search__thumb" src="${esc(m.photo)}" alt="" loading="lazy" decoding="async">
+              <span class="artist-search__copy"><span class="artist-search__name">${esc(m.name)}</span><span class="artist-search__meta">${esc(m.city)} · ${esc(m.country)}</span></span>
+            </a>`).join('')}
+          </div>
+        </section>` : ''}
+        ${paintings.length ? `<section class="artist-search__group" aria-labelledby="global-search-paintings-label">
+          <h2 class="artist-search__heading" id="global-search-paintings-label">Картины <span>${paintings.length}</span></h2>
+          <div class="artist-search__list">
+            ${paintings.map(({ p, artist, museum }) => `<a class="artist-search__item" href="#/painting/${p.id}">
+              <img class="artist-search__thumb" src="${esc(p.thumb)}" alt="" loading="lazy" decoding="async">
+              <span class="artist-search__copy"><span class="artist-search__name">${esc(p.title)}</span><span class="artist-search__meta">${esc(artist?.name || '')}${museum ? ` · ${esc(museum.name)}` : ''}</span></span>
             </a>`).join('')}
           </div>
         </section>` : ''}`;
     };
     input.addEventListener('input', render);
+    input.addEventListener('focus', () => { if (norm(input.value)) render(); });
     input.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape') { input.value = ''; render(); input.blur(); }
+      if (event.key === 'Escape') {
+        input.value = '';
+        results.innerHTML = '';
+        setOpen(false);
+        input.blur();
+      }
+      if (event.key === 'Enter') {
+        const first = results.querySelector('.artist-search__item');
+        if (first) { event.preventDefault(); first.click(); }
+      }
     });
     results.addEventListener('click', (event) => {
-      if (!event.target.closest('.artist-search__item')) return;
-      try { history.replaceState({ ...(history.state || {}), gallerySearch: input.value }, ''); } catch (e) { /* ignore */ }
+      if (event.target.closest('.artist-search__item')) setOpen(false);
     });
-    if (initialQuery) render();
+    document.addEventListener('pointerdown', (event) => {
+      if (searchRoot && !searchRoot.contains(event.target)) setOpen(false);
+    });
+    window.addEventListener('hashchange', () => setOpen(false));
   }
 
   /* ---------- художник ---------- */
@@ -284,23 +315,12 @@
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     if (window.Ambient) window.Ambient.setMood('gallery');
     const museums = D.museums || [];
-    const savedQuery = history.state && history.state.museumsSearch ? history.state.museumsSearch : '';
     main.innerHTML = `
       <section class="museums">
         <div class="wrap museums__head">
           <p class="eyebrow">собрания мира</p>
           <h1 class="museums__title">Музеи</h1>
           <p class="museums__intro">От древности до XX века: собрания, без которых трудно представить историю искусства. Выберите музей — внутри вас ждёт коллекция.</p>
-        </div>
-        <div class="wrap">
-          <div class="artist-search" role="search">
-            <label class="artist-search__label" for="museumSearch">Поиск по музеям и картинам</label>
-            <div class="artist-search__field">
-              <svg class="artist-search__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-              <input class="artist-search__input" id="museumSearch" type="search" placeholder="Например, Лувр или «Мона Лиза»" autocomplete="off" spellcheck="false" value="${esc(savedQuery)}">
-            </div>
-            <div class="artist-search__results" id="museumSearchResults" aria-live="polite" hidden></div>
-          </div>
         </div>
         <div class="wrap museum-grid">
           ${museums.map((m, index) => `
@@ -316,73 +336,6 @@
         </div>
       </section>`;
     document.title = 'Музеи — art!';
-    bindMuseumSearch(savedQuery);
-  }
-
-  function bindMuseumSearch(initialQuery) {
-    const input = document.getElementById('museumSearch');
-    const results = document.getElementById('museumSearchResults');
-    if (!input || !results) return;
-    const museumByWork = new Map();
-    for (const museum of D.museums || []) {
-      for (const workId of museum.works || []) museumByWork.set(workId, museum);
-    }
-    const render = () => {
-      const query = norm(input.value);
-      if (!query) { results.hidden = true; results.innerHTML = ''; return; }
-      const museums = (D.museums || [])
-        .map((m) => ({ m, hay: norm([m.name, m.city, m.country].filter(Boolean).join(' ')) }))
-        .filter((item) => item.hay.includes(query))
-        .sort((x, y) => Number(norm(y.m.name).startsWith(query)) - Number(norm(x.m.name).startsWith(query)))
-        .slice(0, 6);
-      const paintings = D.paintings
-        .map((p) => {
-          const artist = ARTIST.get(p.artist);
-          const museum = museumByWork.get(p.id);
-          return {
-            p,
-            artist,
-            museum,
-            hay: norm([p.title, artist?.name, artist?.original, museum?.name, museum?.city, museum?.country].filter(Boolean).join(' ')),
-          };
-        })
-        .filter((item) => item.hay.includes(query))
-        .sort((x, y) => Number(norm(y.p.title).startsWith(query)) - Number(norm(x.p.title).startsWith(query)))
-        .slice(0, 10);
-      if (!museums.length && !paintings.length) {
-        results.hidden = false;
-        results.innerHTML = `<p class="artist-search__empty">Ничего не найдено. Попробуйте название музея, город или картину.</p>`;
-        return;
-      }
-      results.hidden = false;
-      results.innerHTML = `
-        ${museums.length ? `<section class="artist-search__group" aria-labelledby="search-museums-label">
-          <h2 class="artist-search__heading" id="search-museums-label">Музеи <span>${museums.length}</span></h2>
-          <div class="artist-search__list">
-            ${museums.map(({ m }) => `<a class="artist-search__item" href="#/museum/${m.id}">
-              <img class="artist-search__thumb" src="${esc(m.photo)}" alt="" loading="lazy" decoding="async">
-              <span class="artist-search__copy"><span class="artist-search__name">${esc(m.name)}</span><span class="artist-search__meta">${esc(m.city)} · ${esc(m.country)}</span></span>
-            </a>`).join('')}
-          </div>
-        </section>` : ''}
-        ${paintings.length ? `<section class="artist-search__group" aria-labelledby="search-museum-paintings-label">
-          <h2 class="artist-search__heading" id="search-museum-paintings-label">Картины <span>${paintings.length}</span></h2>
-          <div class="artist-search__list">
-            ${paintings.map(({ p, artist, museum }) => `<a class="artist-search__item" href="#/painting/${p.id}">
-              <img class="artist-search__thumb" src="${esc(p.thumb)}" alt="" loading="lazy" decoding="async">
-              <span class="artist-search__copy"><span class="artist-search__name">${esc(p.title)}</span><span class="artist-search__meta">${esc(artist?.name || '')}${museum ? ` · ${esc(museum.name)}` : ''}</span></span>
-            </a>`).join('')}
-          </div>
-        </section>` : ''}`;
-    };
-    const persist = () => {
-      try { history.replaceState({ ...(history.state || {}), museumsSearch: input.value }, ''); } catch (e) { /* ignore */ }
-    };
-    input.addEventListener('input', () => { persist(); render(); });
-    input.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape') { input.value = ''; persist(); render(); input.blur(); }
-    });
-    if (initialQuery) render();
   }
 
   function museumPage(id) {
@@ -1176,6 +1129,7 @@
     if (location.hash === routeHash) route();
   });
 
+  bindGlobalSearch();
   updateSound();
   route();
   if (sound && window.Ambient) window.Ambient.start();
