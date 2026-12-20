@@ -641,6 +641,7 @@
   }
 
   function handleWatchAudioError() {
+    setPlaying(false);
     watchPaused = true;
     watchAudioStarted = false;
     updateWatchPause();
@@ -802,6 +803,10 @@
     watchImg.style.height = `${Math.max(1, Math.floor(nh * scale))}px`;
   }
 
+  function setPlaying(playing) {
+    if (window.Ambient && window.Ambient.duck) window.Ambient.duck(playing);
+  }
+
   function bindFullscreenImage(img, view) {
     if (!img) return;
     img.setAttribute('role', 'button');
@@ -835,6 +840,7 @@
     watchPaused = false;
     watchEnded = false;
     watchAudioStarted = false;
+    setPlaying(false);
     updateWatchPause();
     const artist = p.artist ? ARTIST.get(p.artist) : null;
     watchImg.alt = p.alt || (artist ? `«${p.title}», ${artist.name}, ${p.year}` : p.title);
@@ -892,6 +898,7 @@
     if (watchRO) { watchRO.disconnect(); watchRO = null; }
     watchImg.removeAttribute('style');
     watchPainting = null;
+    setPlaying(false);
     if (window.Ambient) {
       window.Ambient.setMood('gallery');
       if (sound) window.Ambient.resume();
@@ -1100,13 +1107,17 @@
   audio.addEventListener('timeupdate', updateWatchHud);
   audio.addEventListener('loadedmetadata', updateWatchHud);
   audio.addEventListener('durationchange', updateWatchHud);
-  audio.addEventListener('pause', updateWatchHud);
+  audio.addEventListener('pause', () => {
+    setPlaying(false);
+    updateWatchHud();
+  });
   audio.addEventListener('play', () => {
     if (watchEnded) {
       audio.pause();
       audio.currentTime = 0;
       return;
     }
+    setPlaying(true);
     updateWatchHud();
   });
   audio.addEventListener('ended', () => {
@@ -1115,6 +1126,7 @@
     watchPaused = false;
     watchAudioStarted = false;
     audio.pause();
+    setPlaying(false);
     updateWatchPause();
     showWatchControls();
   });

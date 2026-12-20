@@ -78,6 +78,7 @@ window.Ambient = (function () {
   let enabled = (() => {
     try { return localStorage.getItem('art.sound') !== '0'; } catch (e) { return true; }
   })();
+  let ducked = false;
   let chordIndex = 0;
   let chordTimer = 0;
   let bellTimer = 0;
@@ -348,7 +349,10 @@ window.Ambient = (function () {
 
   function applyGain(smooth) {
     if (!ctx) return;
-    const target = enabled ? (SCENE_GAIN[sceneName] ?? scene.level * 1.8) : 0;
+    // While the guide speaks, keep the music at one third of its normal level.
+    const target = enabled
+      ? (SCENE_GAIN[sceneName] ?? scene.level * 1.8) * (ducked ? 1 / 3 : 1)
+      : 0;
     const now = ctx.currentTime;
     master.gain.cancelScheduledValues(now);
     master.gain.setValueAtTime(master.gain.value, now);
@@ -430,12 +434,18 @@ window.Ambient = (function () {
     }
   }
 
+  function duck(value) {
+    ducked = Boolean(value);
+    applyGain(0.5);
+  }
+
   return {
     start,
     setEnabled,
     setMood,
     pause,
     resume,
+    duck,
     get enabled() { return enabled; },
     get ready() { return Boolean(ctx); },
     get state() { return ctx ? ctx.state : 'none'; },
