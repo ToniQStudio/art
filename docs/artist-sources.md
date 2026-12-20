@@ -1770,11 +1770,6 @@
 - https://rusmuseumvrm.ru/data/collections/drawings/r-13473/
 - https://tg-m.ru/catalog/picture/30946
 
-## poussin-sabine
-
-- https://www.metmuseum.org/art/collection/search/437329
-- https://www.metmuseum.org/essays/nicolas-poussin-1594-1665
-
 ## daumier-crispin
 
 - https://www.musee-orsay.fr/en/artworks/crispin-et-scapin-10867
