@@ -69,7 +69,7 @@ window.Ambient = (function () {
     gallery: 5.5, romantic: 5.85, military: 5.2, tragic: 7.0, sacred: 5.0,
     landscape: 5.6, still: 5.5, modern: 3.9, portrait: 5.5,
   };
-  const DUCK_FACTOR = (1 / 3) * 0.8;
+  const DUCK_FACTOR = (1 / 3) * 0.8 * 0.5;
 
   let ctx = null;
   let master = null;
@@ -350,7 +350,7 @@ window.Ambient = (function () {
 
   function applyGain(smooth) {
     if (!ctx) return;
-    // While the guide speaks, keep the music at one third, then 20% lower.
+    // While the guide speaks, keep the music at one third, then 20% lower, then half.
     const target = enabled
       ? (SCENE_GAIN[sceneName] ?? scene.level * 1.8) * (ducked ? DUCK_FACTOR : 1)
       : 0;
