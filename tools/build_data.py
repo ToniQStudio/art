@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 OUT = ROOT / "assets" / "js" / "data.js"
 MEDIA_VERSION = "20261217l"
-AUDIO_VERSION = "20261219a"
+AUDIO_VERSION = "20261220a"
 GUIDE_VERSION = "20261219e"
 
 # Hand-tuned "living painting" regions for signature works.
