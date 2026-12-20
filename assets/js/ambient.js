@@ -64,6 +64,11 @@ window.Ambient = (function () {
 
   let scene = SCENES.gallery;
   let sceneName = 'gallery';
+  // Calibrated to the same ≈0.12 RMS as the spoken guide at 23% site volume.
+  const SCENE_GAIN = {
+    gallery: 5.5, romantic: 5.85, military: 5.2, tragic: 7.0, sacred: 5.0,
+    landscape: 5.6, still: 5.5, modern: 3.9, portrait: 5.5,
+  };
 
   let ctx = null;
   let master = null;
@@ -73,7 +78,6 @@ window.Ambient = (function () {
   let enabled = (() => {
     try { return localStorage.getItem('art.sound') !== '0'; } catch (e) { return true; }
   })();
-  let ducked = false;
   let chordIndex = 0;
   let chordTimer = 0;
   let bellTimer = 0;
@@ -344,7 +348,7 @@ window.Ambient = (function () {
 
   function applyGain(smooth) {
     if (!ctx) return;
-    const target = enabled ? scene.level * (ducked ? 0.5 : 1.8) : 0;
+    const target = enabled ? (SCENE_GAIN[sceneName] ?? scene.level * 1.8) : 0;
     const now = ctx.currentTime;
     master.gain.cancelScheduledValues(now);
     master.gain.setValueAtTime(master.gain.value, now);
@@ -426,18 +430,12 @@ window.Ambient = (function () {
     }
   }
 
-  function duck(value) {
-    ducked = Boolean(value);
-    applyGain(0.5);
-  }
-
   return {
     start,
     setEnabled,
     setMood,
     pause,
     resume,
-    duck,
     get enabled() { return enabled; },
     get ready() { return Boolean(ctx); },
     get state() { return ctx ? ctx.state : 'none'; },

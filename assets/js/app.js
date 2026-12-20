@@ -56,7 +56,7 @@
   const watchTimes = document.getElementById('watchTimes');
   const audio = new Audio();
   audio.preload = 'auto';
-  audio.volume = 0.7;
+  audio.volume = 0.23;
   audio.loop = false;
   audio.autoplay = false;
 
@@ -641,7 +641,6 @@
   }
 
   function handleWatchAudioError() {
-    setPlaying(false);
     watchPaused = true;
     watchAudioStarted = false;
     updateWatchPause();
@@ -737,7 +736,6 @@
       if (!watchPainting || watchPaused) return;
       audio.play().then(() => {
         watchAudioStarted = true;
-        setPlaying(true);
         updateWatchPause();
       }).catch(() => {
         handleWatchAudioError();
@@ -753,7 +751,6 @@
       audio.currentTime = 0;
       audio.play().then(() => {
         watchAudioStarted = true;
-        setPlaying(true);
         updateWatchPause();
         showWatchControls();
       }).catch(() => {
@@ -805,10 +802,6 @@
     watchImg.style.height = `${Math.max(1, Math.floor(nh * scale))}px`;
   }
 
-  function setPlaying(playing) {
-    window.Ambient.duck(playing);
-  }
-
   function bindFullscreenImage(img, view) {
     if (!img) return;
     img.setAttribute('role', 'button');
@@ -851,7 +844,6 @@
     watch.hidden = false;
     document.body.classList.add('is-watch');
     if (!imageOnly) {
-      setPlaying(true);
       showCheckSoundNotice();
     } else {
       hideWatchNotice();
@@ -900,7 +892,6 @@
     if (watchRO) { watchRO.disconnect(); watchRO = null; }
     watchImg.removeAttribute('style');
     watchPainting = null;
-    setPlaying(false);
     if (window.Ambient) {
       window.Ambient.setMood('gallery');
       if (sound) window.Ambient.resume();
@@ -1124,7 +1115,6 @@
     watchPaused = false;
     watchAudioStarted = false;
     audio.pause();
-    setPlaying(false);
     updateWatchPause();
     showWatchControls();
   });
