@@ -64,7 +64,7 @@ window.Ambient = (function () {
 
   let scene = SCENES.gallery;
   let sceneName = 'gallery';
-  // Calibrated to the same ≈0.12 RMS as the spoken guide at 23% site volume.
+  // Calibrated ambient level; while a guide speaks it is reduced to one third.
   const SCENE_GAIN = {
     gallery: 5.5, romantic: 5.85, military: 5.2, tragic: 7.0, sacred: 5.0,
     landscape: 5.6, still: 5.5, modern: 3.9, portrait: 5.5,

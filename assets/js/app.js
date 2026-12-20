@@ -56,7 +56,7 @@
   const watchTimes = document.getElementById('watchTimes');
   const audio = new Audio();
   audio.preload = 'auto';
-  audio.volume = 0.23;
+  audio.volume = 0.7;
   audio.loop = false;
   audio.autoplay = false;
 
