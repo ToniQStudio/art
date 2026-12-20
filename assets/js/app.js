@@ -9,7 +9,11 @@
   const PAINTING = new Map(D.paintings.map((p) => [p.id, p]));
   const WORKS = new Map(D.artists.map((a) => [a.id, D.paintings.filter((p) => p.artist === a.id && p.artistWorks !== false)]));
   const MUSEUM = new Map((D.museums || []).map((m) => [m.id, m]));
-  const ARTIST_FEED = D.eras.flatMap((era) => D.artists.filter((a) => a.era === era.id && !a.hidden));
+  const ARTIST_FEED = D.eras.flatMap((era) =>
+    D.artists
+      .filter((a) => a.era === era.id && !a.hidden)
+      .sort((a, b) => yearStart(a.years) - yearStart(b.years) || a.name.localeCompare(b.name, 'ru'))
+  );
   const GUIDE_CACHE = new Map();
   function loadGuide(id) {
     if (GUIDE_CACHE.has(id)) return GUIDE_CACHE.get(id);
@@ -136,7 +140,7 @@
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     if (window.Ambient) window.Ambient.setMood('gallery');
     const sections = D.eras.map((era) => {
-      const artists = D.artists.filter((a) => a.era === era.id && !a.hidden);
+      const artists = ARTIST_FEED.filter((a) => a.era === era.id);
       if (!artists.length) return '';
       return `
         <section class="era" aria-labelledby="era-${era.id}">
@@ -1003,6 +1007,20 @@
   /* ---------- события ---------- */
 
   main.addEventListener('click', (event) => {
+    const imageWrap = event.target.closest('.artist-page .work-card__img, .museum-page .work-card__img');
+    if (imageWrap) {
+      const card = imageWrap.closest('.work-card');
+      if (card && !card.classList.contains('is-adult')) {
+        const match = (card.getAttribute('href') || '').match(/^#\/painting\/([^?]+)/);
+        const painting = match ? PAINTING.get(match[1]) : null;
+        if (painting) {
+          event.preventDefault();
+          lastTrigger = card;
+          openWatch(painting, true);
+          return;
+        }
+      }
+    }
     const paintingLink = event.target.closest('a[href*="#/painting/"]');
     if (paintingLink) {
       try {

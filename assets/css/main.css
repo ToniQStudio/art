@@ -889,6 +889,8 @@ a { color: inherit; text-decoration: none; }
 }
 .work-card:hover .work-card__img { border-color: rgba(243, 238, 228, 0.3); }
 .work-card:hover .work-card__img img { filter: brightness(1.04); }
+.artist-page .work-card:not(.is-adult) .work-card__img,
+.museum-page .work-card:not(.is-adult) .work-card__img { cursor: zoom-in; }
 .work-card__head {
   display: flex;
   align-items: flex-start;
