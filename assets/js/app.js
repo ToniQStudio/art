@@ -641,7 +641,6 @@
   }
 
   function handleWatchAudioError() {
-    setPlaying(false);
     watchPaused = true;
     watchAudioStarted = false;
     updateWatchPause();
@@ -768,7 +767,6 @@
       watchAudioStarted = false;
       clearTimeout(watchAudioTimer);
       hideWatchNotice();
-      if (window.Ambient) window.Ambient.pause();
     } else {
       if (audio.src) {
         if (audio.currentTime > 0) {
@@ -1109,7 +1107,6 @@
   audio.addEventListener('loadedmetadata', updateWatchHud);
   audio.addEventListener('durationchange', updateWatchHud);
   audio.addEventListener('pause', () => {
-    setPlaying(false);
     updateWatchHud();
   });
   audio.addEventListener('play', () => {
@@ -1118,7 +1115,6 @@
       audio.currentTime = 0;
       return;
     }
-    setPlaying(true);
     updateWatchHud();
   });
   audio.addEventListener('ended', () => {
@@ -1127,7 +1123,6 @@
     watchPaused = false;
     watchAudioStarted = false;
     audio.pause();
-    setPlaying(false);
     updateWatchPause();
     showWatchControls();
   });
