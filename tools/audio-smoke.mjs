@@ -62,31 +62,48 @@ async function visit(hash, wait = 1600) {
   await sleep(wait);
 }
 const checks = [];
-for (const key of ['baroque-silence', 'twentieth-abstract', 'medieval-action', 'renaissance-lyric']) {
+for (const key of ['baroque-silence', 'twentieth-abstract', 'renaissance-lyric']) {
   const p = await evaluate(`(() => { const p = window.ART.paintings.find(p => p.music === ${JSON.stringify(key)}); return p ? p.id : null; })()`);
   if (!p) { checks.push({ key, painting: null, skipped: true }); continue; }
   await visit(`#/painting/${p}`, 1500);
-  checks.push(await evaluate(`({ key: ${JSON.stringify(key)}, painting: ${JSON.stringify(p)}, track: Ambient.track?.id || null, mood: Ambient.mood, state: Ambient.state, t: Ambient.volume > 0 ? 1 : 0 })`));
+  const before = await evaluate(`({ mood: Ambient.mood, track: Ambient.track?.id || null, state: Ambient.state })`);
+  await evaluate(`document.getElementById('playBtn').click()`);
+  await sleep(1800);
+  const during = await evaluate(`({ open: !document.getElementById('watch').hidden, mood: Ambient.mood, track: Ambient.track?.id || null, state: Ambient.state })`);
+  await evaluate(`document.getElementById('watchClose').click()`);
+  await sleep(1700);
+  const after = await evaluate(`({ open: !document.getElementById('watch').hidden, mood: Ambient.mood, track: Ambient.track?.id || null, state: Ambient.state })`);
+  checks.push({ key, painting: p, before, during, after });
 }
 report.mappings = checks;
 
 await visit('#/painting/giotto-kiss', 1600);
-report.paintingBefore = await evaluate(`({ hash: location.hash, track: Ambient.track?.id || null, state: Ambient.state, volume: +Ambient.volume.toFixed(2) })`);
+report.paintingBefore = await evaluate(`({ hash: location.hash, mood: Ambient.mood, track: Ambient.track?.id || null, state: Ambient.state, volume: +Ambient.volume.toFixed(2) })`);
 const hasPlay = await evaluate(`!!document.getElementById('playBtn') && !document.getElementById('playBtn').disabled`);
 if (hasPlay) {
   await evaluate(`document.getElementById('playBtn').click()`);
   await sleep(1800);
-  report.watchDucked = await evaluate(`({ open: !document.getElementById('watch').hidden, state: Ambient.state, track: Ambient.track?.id || null, volume: +Ambient.volume.toFixed(2), ducked: Ambient.volume < 0.6 })`);
+  report.watchDucked = await evaluate(`({ open: !document.getElementById('watch').hidden, mood: Ambient.mood, state: Ambient.state, track: Ambient.track?.id || null, volume: +Ambient.volume.toFixed(2), ducked: Ambient.volume < 0.6 })`);
   await evaluate(`document.getElementById('watchClose').click()`);
-  await sleep(1600);
-  report.afterClose = await evaluate(`({ open: !document.getElementById('watch').hidden, state: Ambient.state, track: Ambient.track?.id || null, volume: +Ambient.volume.toFixed(2) })`);
+  await sleep(1700);
+  report.afterClose = await evaluate(`({ open: !document.getElementById('watch').hidden, mood: Ambient.mood, state: Ambient.state, track: Ambient.track?.id || null, volume: +Ambient.volume.toFixed(2) })`);
 }
+report.creditsLinkOnSite = await evaluate(`!!document.querySelector('a[href="music.html"]')`);
 await evaluate(`document.getElementById('soundToggle').click()`);
 await sleep(1200);
 report.soundOff = await evaluate(`({ enabled: Ambient.enabled, state: Ambient.state, stored: localStorage.getItem('art.sound'), pressed: document.getElementById('soundToggle').getAttribute('aria-pressed') })`);
 await evaluate(`document.getElementById('soundToggle').click()`);
 await sleep(1600);
-report.soundOn = await evaluate(`({ enabled: Ambient.enabled, state: Ambient.state, stored: localStorage.getItem('art.sound'), pressed: document.getElementById('soundToggle').getAttribute('aria-pressed'), track: Ambient.track?.id || null })`);
+report.soundOn = await evaluate(`({ enabled: Ambient.enabled, state: Ambient.state, stored: localStorage.getItem('art.sound'), pressed: document.getElementById('soundToggle').getAttribute('aria-pressed'), mood: Ambient.mood, track: Ambient.track?.id || null })`);
+report.checks = {
+  neutralHome: report.initial.mood === 'gallery' && report.initial.track === null && report.initial.state === 'running',
+  creditsLinkRemoved: report.creditsLinkOnSite === false,
+  mappingsOnlyInView: checks.every((c) => c.skipped || (c.before.mood === 'gallery' && c.before.track === null && c.during.mood === c.key && c.during.track === c.key && c.after.mood === 'gallery' && c.after.track === null)),
+  paintingNeutralBeforePlay: report.paintingBefore.mood === 'gallery' && report.paintingBefore.track === null,
+  duckedInView: report.watchDucked && report.watchDucked.track === 'medieval-lyric' && report.watchDucked.ducked === true,
+  neutralAfterClose: report.afterClose && report.afterClose.mood === 'gallery' && report.afterClose.track === null && report.afterClose.state === 'running',
+  soundToggle: report.soundOff.enabled === false && report.soundOn.enabled === true && report.soundOn.mood === 'gallery' && report.soundOn.track === null && report.soundOn.state === 'running',
+};
 await send('Page.navigate', { url: `${BASE}/music.html` });
 await sleep(900);
 report.credits = await evaluate(`({ h1: document.querySelector('h1')?.textContent, rows: document.querySelectorAll('.credit-row').length, over: document.documentElement.scrollWidth - innerWidth })`);
@@ -94,4 +111,4 @@ report.errors = errors;
 await fs.writeFile(new URL('audio-report.json', OUT), JSON.stringify(report, null, 2));
 console.log(JSON.stringify(report, null, 2));
 ws.close(); chrome.kill();
-if (errors.length) process.exitCode = 1;
+if (errors.length || Object.values(report.checks).some((v) => !v)) process.exitCode = 1;

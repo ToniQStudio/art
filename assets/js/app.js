@@ -445,23 +445,11 @@
     return p && typeof p.music === 'string' && p.music ? p.music : 'gallery';
   }
 
-  function pageMusic() {
-    const raw = location.hash.replace(/^#\/?/, '');
-    const [kind, rawId] = raw.split('/');
-    const [id] = String(rawId || '').split('?');
-    if (kind === 'painting') {
-      const p = PAINTING.get(id);
-      if (p) return musicFor(p);
-    }
-    return 'gallery';
-  }
-
   function paintingPage(id) {
     setHeadNav('');
     const p = PAINTING.get(id);
     if (!p) { gallery(); return; }
     const artist = ARTIST.get(p.artist);
-    if (window.Ambient) window.Ambient.setMood(musicFor(p));
     const rawHash = location.hash.replace(/^#\/?/, '');
     const query = rawHash.includes('?') ? rawHash.slice(rawHash.indexOf('?') + 1) : '';
     const from = new URLSearchParams(query).get('from') || '';
@@ -894,11 +882,11 @@
     setPlaying(false);
     if (window.Ambient) {
       if (sound) {
-        window.Ambient.setMood(pageMusic());
+        window.Ambient.setMood('gallery');
         window.Ambient.resume();
       } else {
         window.Ambient.setEnabled(false);
-        window.Ambient.setMood(pageMusic());
+        window.Ambient.setMood('gallery');
       }
     }
     const full = document.fullscreenElement || document.webkitFullscreenElement;
@@ -995,9 +983,7 @@
     const raw = location.hash.replace(/^#\/?/, '');
     const [kind, rawId] = raw.split('/');
     const [id] = String(rawId || '').split('?');
-    if (kind !== 'painting') {
-    }
-    if (kind !== 'painting' && window.Ambient) window.Ambient.setMood('gallery');
+    if (window.Ambient) window.Ambient.setMood('gallery');
     if (['artist', 'painting', 'museums', 'museum'].includes(kind) && !document.getElementById('intro').classList.contains('is-done')) {
       if (window.Intro && window.Intro.skip) window.Intro.skip();
     }
