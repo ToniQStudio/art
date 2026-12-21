@@ -12,6 +12,7 @@ OUT = ROOT / "assets" / "js" / "data.js"
 MEDIA_VERSION = "20261221b"
 AUDIO_VERSION = "20261220a"
 GUIDE_VERSION = "20261219e"
+MUSIC_VERSION = "20261221a"
 
 # Hand-tuned "living painting" regions for signature works.
 # x, y, w, h are percentages of the canvas; dx/dy are drift as a fraction of
@@ -114,12 +115,17 @@ def main() -> None:
     art_metadata = json.loads((TOOLS / "art-metadata.json").read_text())
     intro = json.loads((TOOLS / "intro.json").read_text())
     museums = json.loads((TOOLS / "museums.json").read_text())
+    music = json.loads((TOOLS / "music.json").read_text())
+    painting_music = json.loads((TOOLS / "painting-music.json").read_text())
 
     artist_by_id = {a["id"]: a for a in artists}
     painting_by_id = {p["id"]: p for p in paintings}
     missing = [p["id"] for p in paintings if p["id"] not in images]
     if missing:
         raise SystemExit(f"missing media for: {missing}")
+    missing_music = [p["id"] for p in paintings if p["id"] not in painting_music]
+    if missing_music:
+        raise SystemExit(f"missing ambient music mapping for: {missing_music}")
 
     era_name = {e["id"]: e["name"] for e in eras}
     era_focus = {
@@ -272,6 +278,7 @@ def main() -> None:
                 f"где важны {era_focus.get(artist['era'], 'цвет, форма и взгляд художника')}."
             ),
             "era": artist["era"],
+            "music": painting_music[p["id"]],
             "country": artist["country"],
             "focus": p.get("focus", [0.5, 0.5]),
             "adult": bool(p.get("adult", False)),
@@ -370,6 +377,13 @@ def main() -> None:
         "paintings": out_paintings,
         "museums": out_museums,
         "intro": [{"src": f"assets/img/intro/{i['id']}.webp", "title": i["title"]} for i in intro],
+        "music": {
+            **music,
+            "tracks": [
+                {**track, "file": f"{track['file']}?v={MUSIC_VERSION}"}
+                for track in music["tracks"]
+            ],
+        },
         "meta": {
             "artists": len(visible_artists),
             "paintings": len(out_paintings),
@@ -380,7 +394,10 @@ def main() -> None:
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("window.ART=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
-    print(f"data.js: {OUT.stat().st_size // 1024} KB, {len(out_paintings)} paintings, {len(out_artists)} artists, {len(guide_ids)} lazy guides")
+    print(
+        f"data.js: {OUT.stat().st_size // 1024} KB, {len(out_paintings)} paintings, "
+        f"{len(out_artists)} artists, {len(guide_ids)} lazy guides, {len(music['tracks'])} ambient tracks"
+    )
 
 
 if __name__ == "__main__":

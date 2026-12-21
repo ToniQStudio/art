@@ -441,60 +441,17 @@
     return list.slice().sort(byYear);
   }
 
-  const MOOD_OVERRIDES = {
-    'leonardo-mona': 'portrait',
-    'delacroix-liberty': 'military',
-    'gericault-raft': 'tragic',
-    'goya-third-may': 'military',
-    'goya-second-may': 'military',
-    'goya-saturn': 'tragic',
-    'picasso-demoiselles': 'modern',
-    'matisse-dance': 'romantic',
-    'klimt-kiss': 'romantic',
-    'warhol-marilyn': 'modern',
-    'vangogh-starry': 'landscape',
-    'munch-scream': 'tragic',
-    'rembrandt-prodigal': 'sacred',
-    'rembrandt-nightwatch': 'military',
-    'david-coronation': 'military',
-    'poussin-arcadia': 'landscape',
-    'vermeer-milkmaid': 'portrait',
-    'dali-persistence': 'modern',
-    'warhol-soup': 'modern',
-    'gauguin-ahaoe': 'romantic',
-    'rousseau-dream': 'modern',
-    'bruegel-hunters': 'landscape',
-  };
-
-  function moodFor(p) {
-    if (MOOD_OVERRIDES[p.id]) return MOOD_OVERRIDES[p.id];
-    const artist = ARTIST.get(p.artist);
-    const era = artist?.era || '';
-    const title = String(p.title || '').toLowerCase();
-    if (/(битв|сраж|батал|бой|атак|побежд|переправ|войн|воен|солдат|арми|полк|переход|ватерлоо|бородин|полтав|ганнибал|сдача|бред|революц|бунт|восстани|казн|расстрел|суворов|ермак|свобод|дозор|офицер|кавалер|стрельц|запорож|рыцар|герника|коронац)/.test(title)) return 'military';
-    if (/(смерт|убий|оплак|распят|мучен|страдан|пьета|погреб|гроб|утоп|отруб|трагед|ад |страшн|апокалипс|избиен|гнев|самоубий|юдифь|олеферн|плот|медуз|помпеи|снятие с креста|несение креста|голгоф|крестн|меланхол|дуэл|панихид|резн|слеп|безум|дракон|изгнан|потоп|отчаян|горе|грозн)/.test(title)) return 'tragic';
-    if (/(мадонн|христ|бог|свят|апостол|троиц|благовещ|поклонен|икон|ангел|ра[йя]|грехопад|сотворен|воскрес|крещен|тайная вечеря|молен|блудн|спас|иоанн|предтеч|пророк|сивилл|алтар|диспут|причаст|преображ|храм|церк|маэста|вселенск|древний днями|адам|ева|сусанн|магдалин|кающ|покров)/.test(title)) return 'sacred';
-    if (/(любов|венер|флор|поцел|свадьб|невест|возлюбл|купидон|адонис|даная|леда|нимф|галант|паломничество|танц|ревнуешь|концерт|граци|вакх|похищ|одалиск|баня|мулен|бал в|психе|встреч)/.test(title)) return 'romantic';
-    if (/(пейзаж|поле|лес|море|горы|сад|река|озер|зим|лето|осень|весн|кувшинк|стог|облак|небо|улиц|город|мельниц|пруд|берег|волна|долин|роща|луг|снег|охотник|пастух|вал|грачи|покой|вид |вид$|скал|дожд|закан|рассвет|закат|радуг|лунн|луна|солн|восход|зар[яю]|туман|бур[яи]|кораб|рейс|регат|бульвар|вокзал|кафе|террас|мост|улочк|крыш|колос|рожь|сено|сенокос|траве|дорог|просёл|окрестност|башн|собор|двор|дом|ночь|утро|март|апрел|май|июн|июл|август|сентябр|октябр|ноябр|декабр|лошад|озеро|волг)/.test(title)) return 'landscape';
-    if (/(натюрморт|цвет|фрукт|яблок|груш|ваза|сыр|виноград|рыб|стол|букет|персик|лимон|апельсин|яйц|устриц|дич|снедь|завтрак)/.test(title)) return 'still';
-    if (/(композиц|импровизац|абстракт|квадрат|круг|номер|супремат|кубизм|констру|белое на белом|цветовые|постоянств|суп|банк)/.test(title)) return 'modern';
-    if (/(портрет|автопортрет|дама|женщин|мужчин|девушк|юнош|ребен|семья|мать|отец|мона лиза|джоконда|молочниц|менин|регент|цыган|маха|неизвестн|кружевниц|астроном|флейтист|прях|мастерск|анатом|олимпия|лизация|бобов|едок|криспен|прачк|сеятель|веяльщиц|собирательниц|морозов|тройк|не ждали|витрувиан|ферроньер|урбинск|портретн|бюст|голов[аыу]|король|королев|император|княз|графин|царевн|боярын)/.test(title)) return 'portrait';
-    if (era === 'modern' || era === 'contemporary') return 'modern';
-    if (era === 'impressionism') return 'landscape';
-    if (era === 'romanticism') return 'romantic';
-    if (era === 'realism') return 'portrait';
-    if (era === 'medieval' || era === 'renaissance') return 'sacred';
-    if (era === 'baroque') return 'portrait';
-    return 'portrait';
+  function musicFor(p) {
+    return p && typeof p.music === 'string' && p.music ? p.music : 'gallery';
   }
 
-  function pageMood() {
+  function pageMusic() {
     const raw = location.hash.replace(/^#\/?/, '');
     const [kind, rawId] = raw.split('/');
     const [id] = String(rawId || '').split('?');
     if (kind === 'painting') {
       const p = PAINTING.get(id);
-      if (p) return moodFor(p);
+      if (p) return musicFor(p);
     }
     return 'gallery';
   }
@@ -504,7 +461,7 @@
     const p = PAINTING.get(id);
     if (!p) { gallery(); return; }
     const artist = ARTIST.get(p.artist);
-    if (window.Ambient) window.Ambient.setMood(moodFor(p));
+    if (window.Ambient) window.Ambient.setMood(musicFor(p));
     const rawHash = location.hash.replace(/^#\/?/, '');
     const query = rawHash.includes('?') ? rawHash.slice(rawHash.indexOf('?') + 1) : '';
     const from = new URLSearchParams(query).get('from') || '';
@@ -864,7 +821,7 @@
     if (!p) return;
     hideMagnifier();
     if (!imageOnly && window.Ambient) {
-      window.Ambient.setMood(moodFor(p));
+      window.Ambient.setMood(musicFor(p));
       window.Ambient.start();
     }
     const currentDrawer = document.getElementById('paintingDrawer');
@@ -937,11 +894,11 @@
     setPlaying(false);
     if (window.Ambient) {
       if (sound) {
-        window.Ambient.setMood(pageMood());
+        window.Ambient.setMood(pageMusic());
         window.Ambient.resume();
       } else {
         window.Ambient.setEnabled(false);
-        window.Ambient.setMood(pageMood());
+        window.Ambient.setMood(pageMusic());
       }
     }
     const full = document.fullscreenElement || document.webkitFullscreenElement;
