@@ -195,14 +195,14 @@
       "id": "nineteenth-silence",
       "era": "nineteenth",
       "tone": "silence",
-      "title": "Ференц Лист — Funérailles",
+      "title": "Эдвард Григ — Смерть Осе (Åse's Death)",
       "file": "assets/music/nineteenth-silence.m4a",
-      "duration": 641.71,
-      "license": "Public domain",
-      "source": "https://commons.wikimedia.org/wiki/File:Liszt-_Funerailles.ogg",
-      "artist": "Jorge Bolet",
-      "credit": "Everest Records, 1960",
-      "commonsTitle": "File:Liszt- Funerailles.ogg"
+      "duration": 272.8,
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Peer_Gynt_Suite_No._1,_Op._46_-_II._Aase%27s_Death.ogg",
+      "artist": "Musopen Symphony Orchestra",
+      "credit": "Musopen",
+      "commonsTitle": "File:Peer Gynt Suite No. 1, Op. 46 - II. Aase's Death.ogg"
     },
     {
       "id": "nineteenth-sacred",
