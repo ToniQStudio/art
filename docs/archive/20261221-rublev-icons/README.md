@@ -25,3 +25,7 @@
 ## Повышение качества «Иоанна Предтечи»
 
 Первоначальная замена использовала присланный файл 510×1500; в карточке его ширина оказывалась меньше ширины колонки. Найден тот же образ в Wikimedia Commons (public domain) в разрешении 1000×3036: `John the Baptist from Vasilyevskiy chin (15th c., GTG).jpg`. Новые производные: full 593×1800 WebP q88, thumb 960×2915 WebP q86 (для этой высокой иконы карточка получает ширину 960 px, а не обычные 480 по длинной стороне). `MEDIA_VERSION=20261221d`, `data.js?v=20261221e`.
+
+## Повышение качества «Архангела Гавриила»
+
+Тот же образ из Wikimedia Commons (файл `Gabriel from Vladimirskiy chin (15th c., GTG).jpg`, public domain) взят в исходном разрешении 1000×2482 вместо прежних 564×1400. Новые full 725×1800 WebP q88 и thumb 960×2383 WebP q86 (ширина 960 px вместо 177×440). Исходник сохранён в `sources/gabriel-hires.jpg`; прежние файлы — `before-rublev-gabriel-full.webp` и `before-rublev-gabriel-thumb.webp`. `MEDIA_VERSION=20261221e`, `data.js?v=20261221f`.
