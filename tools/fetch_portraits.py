@@ -148,7 +148,7 @@ LOCAL = {
     "magritte": "tools/portraits-src/magritte.jpg",
     "picasso": "tools/portraits-src/picasso.webp",
     "pollock": "tools/portraits-src/pollock.webp",
-    "rothko": "tools/portraits-src/rothko.png",
+    "rothko": "tools/portraits-src/rothko.jpg",
     "toorop": "tools/portraits-src/toorop.jpg",
     "warhol": "tools/portraits-src/warhol.webp",
     "kahlo": "tools/portraits-src/kahlo.jpg",

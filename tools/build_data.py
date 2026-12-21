@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 OUT = ROOT / "assets" / "js" / "data.js"
-MEDIA_VERSION = "20261220b"
+MEDIA_VERSION = "20261221a"
 AUDIO_VERSION = "20261220a"
 GUIDE_VERSION = "20261219e"
 
@@ -338,9 +338,9 @@ def main() -> None:
             "note": a.get("note", ""),
             "bio": a.get("bio", a.get("note", "")),
             "portrait": (
-                f"assets/img/portraits/{a['id']}.webp"
+                f"assets/img/portraits/{a['id']}.webp?v={MEDIA_VERSION}"
                 if (ROOT / "assets" / "img" / "portraits" / f"{a['id']}.webp").exists()
-                else (f"assets/img/thumb/{a['portrait']}.webp" if a.get("portrait") else works[0]["thumb"])
+                else (f"assets/img/thumb/{a['portrait']}.webp?v={MEDIA_VERSION}" if a.get("portrait") else works[0]["thumb"])
             ),
             "portraitId": a.get("portrait") or works[0]["id"],
             "color": portrait_img.get("color", "#141210") if portrait_img else "#141210",
