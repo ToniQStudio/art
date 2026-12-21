@@ -1102,6 +1102,7 @@
       closeWatch(false);
     }
   });
+  watchImg.addEventListener('click', () => closeWatch(false));
   bindMagnifier(watchImg);
   audio.addEventListener('timeupdate', updateWatchHud);
   audio.addEventListener('loadedmetadata', updateWatchHud);

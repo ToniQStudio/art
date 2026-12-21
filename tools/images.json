@@ -2179,12 +2179,12 @@
   "w": 564
  },
  "rublev-john": {
-  "color": "#88664f",
-  "h": 717,
   "id": "rublev-john",
-  "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAABQBACdASocAA4APt1apkyopSOiMAgBEBuJbACdMoABpCKkBTapncFP8ueAAP7QX6g34c+RjEWvfSMc2DvHp8IsalS9fl7stz7EF9q6wdsAgSNrJaqqqxTubdkzdHLnjGwbtb0+EOt3I0elDEpfkyBaXeV8mzFlzxdFO/5dicyi9UFJ4Zl84B1E7aCrPCOGou7yf/00Us8ccak8ysbL7ctCoAIfa1sMtJ0f+9k2D6c0z0AD9cJVKAAA",
-  "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Moscou%2C_galerie_Tretiakov_Icons_by_Dyonisius_et_ses_fils%2C_D%C3%A9isis_%28d%C3%A9tail_-_Saint_Jean_Baptiste%2C_l%27Ap%C3%B4tre_Paul%2C_Saint_Demetrius%29.jpg/1920px-Moscou%2C_galerie_Tretiakov_Icons_by_Dyonisius_et_ses_fils%2C_D%C3%A9isis_%28d%C3%A9tail_-_Saint_Jean_Baptiste%2C_l%27Ap%C3%B4tre_Paul%2C_Saint_Demetrius%29.jpg",
-  "w": 1400
+  "w": 510,
+  "h": 1500,
+  "color": "#916f3d",
+  "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAADwBACdASoKABwAPt1cpkyopSOiMAgBEBuJbACdMoRwACr5Mr9ORAoFytdKO8VrgAAA+RFNPGmDNHTmsP9NazxNUiR1xug0dYlCSebkTi/1cde5dLJtepupOUB4UP54lB/XTAoBXdDT6WXQIGHxDGwYPVnaYlErijB6Xr06CuL8lqB+zDCt7uYyPW8OURqmEukRQwnVnSQIAYAA",
+  "source": "user-provided"
  },
  "rublev-last-judgment": {
   "color": "#5c5c59",
@@ -6379,5 +6379,13 @@
   "color": "#2d2721",
   "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBQCdASoTABwAPt1YpkyopKOiMBgMARAbiWUAw6wQ8NIG1ZZ6W+WCnhuicbmGw4qYAAD+40IuvDbMDzrF6mK+pZt3St43AIQZwNg81S1+eGeRSPQLfijE/JrkKyzNHdFyyRdcL2AiEk2SN/onI1nxumpDUtbte1BcpLtdSOMjwAAA",
   "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Virgin_of_the_Rocks_(National_Gallery_London)_02.jpg"
+ },
+ "rublev-saviour-in-powers": {
+  "id": "rublev-saviour-in-powers",
+  "w": 1256,
+  "h": 1800,
+  "color": "#925129",
+  "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAAAwBwCdASoUABwAPt1eqU4opSOiMBgIARAbiWwAnTKEddaCvPYWBpkp2AB1oG46Gsi5gFVPRRyXnHfCOD3q9x09msAA+REn60E1fElwHIx2kG5zd/swcuEGZLkoQMLElyBxVGC0wIOh3Bc0b4NaRC1bd8EDr4p9t0PpWAz3oKcHOv/96o5/wSpYsq1e9eQrD+chLXu2gEs/wsSHI/ld+PdQIlRe8oRuo1vtLud4Dl6j0dTO9Xhh5vc+VZzQ/PRfQxpFXRXtLPVF33g8VbhHWgxT69WxVMp/EgTbtRA7+dqGTz+0bm4TTdUFY/ltc7xHqX95GFFeUmxIjZO5uMs4s1FpbdrK42gA",
+  "source": "user-provided"
  }
 }

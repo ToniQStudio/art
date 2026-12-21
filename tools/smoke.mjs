@@ -123,7 +123,7 @@ if (hasPlay) {
   }))()`);
   await shot('05-watch');
 
-  await evaluate(`document.getElementById('watch').click()`);
+  await evaluate(`document.getElementById('watchImg').click()`);
   await sleep(600);
   report.exited = await evaluate(`(() => ({
     hidden: document.getElementById('watch').hidden,
@@ -165,7 +165,7 @@ if (await evaluate(`!!document.getElementById('playBtn') && !document.getElement
   await evaluate(`document.getElementById('playBtn').click()`);
   await sleep(700);
   await shot('10-mobile-watch');
-  await evaluate(`document.getElementById('watch').click()`);
+  await evaluate(`document.getElementById('watchImg').click()`);
   await sleep(400);
 }
 
