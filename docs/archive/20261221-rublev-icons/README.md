@@ -21,3 +21,7 @@
 
 `data.js?v=20261221d`, `app.js?v=20261221b`, `ambient.js?v=20261221a`, `main.css?v=20261221a`;
 `GUIDE_VERSION=20261221a`, `AUDIO_VERSION=20261221a`, `MEDIA_VERSION=20261221c`, `MUSIC_VERSION=20261221a`.
+
+## Повышение качества «Иоанна Предтечи»
+
+Первоначальная замена использовала присланный файл 510×1500; в карточке его ширина оказывалась меньше ширины колонки. Найден тот же образ в Wikimedia Commons (public domain) в разрешении 1000×3036: `John the Baptist from Vasilyevskiy chin (15th c., GTG).jpg`. Новые производные: full 593×1800 WebP q88, thumb 960×2915 WebP q86 (для этой высокой иконы карточка получает ширину 960 px, а не обычные 480 по длинной стороне). `MEDIA_VERSION=20261221d`, `data.js?v=20261221e`.
