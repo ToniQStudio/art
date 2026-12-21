@@ -195,14 +195,14 @@
       "id": "nineteenth-silence",
       "era": "nineteenth",
       "tone": "silence",
-      "title": "Людвиг ван Бетховен — Eroica: Marcia funebre",
+      "title": "Ференц Лист — Funérailles",
       "file": "assets/music/nineteenth-silence.m4a",
-      "duration": 927.79,
+      "duration": 641.71,
       "license": "Public domain",
-      "source": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Symphony_No._3_in_E_flat_major,_Op._55_%27Eroica%27_-_II._Marcia_funebre._Adagio_assai_(Musopen_Symphony).flac",
-      "artist": "Ludwig van Beethoven",
-      "credit": "This work comes from the non profit U.S. organization  Musopen  where it is available at the following link:    https://musopen.org/music/1562      The Musopen website requires all uploaders to \"represent and warrant that content uploaded to the site is in the public domain\" (see  FAQ #4 ).     Musopen's own works ( \"Musopen Materials\" and \"Musopen Service\", not user content or publ",
-      "commonsTitle": "File:Beethoven - Symphony No. 3 in E flat major, Op. 55 'Eroica' - II. Marcia funebre. Adagio assai (Musopen Symphony).flac"
+      "source": "https://commons.wikimedia.org/wiki/File:Liszt-_Funerailles.ogg",
+      "artist": "Jorge Bolet",
+      "credit": "Everest Records, 1960",
+      "commonsTitle": "File:Liszt- Funerailles.ogg"
     },
     {
       "id": "nineteenth-sacred",

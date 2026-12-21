@@ -26,7 +26,7 @@
 | baroque | sacred | И. С. Бах — Air on the G String |
 | nineteenth | action | Рихард Вагнер — Ride of the Valkyries |
 | nineteenth | lyric | Роберт Шуман — Träumerei |
-| nineteenth | silence | Людвиг ван Бетховен — Eroica: Marcia funebre |
+| nineteenth | silence | Ференц Лист — Funérailles |
 | nineteenth | sacred | В. А. Моцарт — Requiem: Introitus |
 | impressionism | action | Камиль Сен-Санс — Aquarium |
 | impressionism | lyric | Клод Дебюсси — Clair de lune |
@@ -66,3 +66,7 @@
 ## Версии
 
 `data.js?v=20261221c`, `ambient.js?v=20261221a`, `app.js?v=20261221a`, `main.css?v=20261221a`, `MUSIC_VERSION=20261221a`.
+
+## Замена XIX век · Тишина — 21.12.2026
+
+Бетховен, «Eroica: Marcia funebre» заменён на **Ференца Листа — Funérailles** (Jorge Bolet, 1960; Wikimedia Commons, public domain; 10:41 после среза 4,08 с пустого начала). Файл `assets/music/nineteenth-silence.m4a`; `MUSIC_VERSION=20261221b`, `data.js?v=20261221g`. Покрытие и число треков не изменились.
