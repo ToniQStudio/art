@@ -372,7 +372,7 @@
       max-width: 52ch;
       margin-top: clamp(16px, 2vw, 24px);
       color: var(--paper-2);
-      font-size: clamp(14px, 1.3vw, 17px);
+      font-size: clamp(14px, 1.3cqi, 18px);
       line-height: 1.55;
     }
     .ghost-grid {
@@ -634,7 +634,7 @@
       max-width: 100%;
       margin: clamp(8px, 1.2vh, 13px) auto 0;
       color: var(--paper-2);
-      font-size: clamp(12px, 1.02vw, 15px);
+      font-size: clamp(14px, 0.65vw, 18px);
       line-height: 1.45;
       text-shadow: 0 2px 20px rgba(0, 0, 0, 0.82);
     }
@@ -700,9 +700,13 @@
       .ghost-card { min-height: 180px; }
       .scroll-fade { height: clamp(90px, 16vh, 150px); }
     }
+    @media (min-width: 761px) and (max-width: 820px) {
+      .center__inner { width: calc(100% - 24px); }
+    }
     @media (max-width: 420px) {
       .panel__sub { font-size: 13px; line-height: 1.4; }
       .center__lede { font-size: 13px; }
+      .panel__content-note { font-size: 13px; }
     }
     @media (max-height: 620px) {
       .center { padding-top: 84px; }
@@ -916,8 +920,11 @@
       const asset = (value) => new URL(String(value).replace(/^\//, ''), assetBase).href;
 
       const museumSources = (data.museums || []).map((museum) => museum.photo).filter(Boolean);
-      const artSources = (data.intro || []).map((item) => item.src).filter(Boolean);
-      if (!artSources.length) artSources.push(...(data.paintings || []).slice(0, 24).map((painting) => painting.thumb).filter(Boolean));
+      const portraitSources = (data.artists || [])
+        .filter((artist) => !artist.hidden)
+        .map((artist) => artist.portrait)
+        .filter(Boolean);
+      if (!portraitSources.length) portraitSources.push(...(data.intro || []).map((item) => item.src).filter(Boolean));
 
       function seeded(seed) {
         let state = seed >>> 0;
@@ -951,14 +958,16 @@
           tile.className = 'panel__tile';
           tile.style.setProperty('--i', i);
           tile.style.backgroundImage = `url("${asset(source)}")`;
-          tile.style.backgroundPosition = `${(35 + random() * 30).toFixed(1)}% ${(35 + random() * 30).toFixed(1)}%`;
+          const posX = 35 + random() * 30;
+          const posY = kind === 'artists' ? 16 + random() * 22 : 35 + random() * 30;
+          tile.style.backgroundPosition = `${posX.toFixed(1)}% ${posY.toFixed(1)}%`;
           fragment.appendChild(tile);
         }
         holder.appendChild(fragment);
       }
 
       buildMosaic('museums', museumSources);
-      buildMosaic('artists', artSources);
+      buildMosaic('artists', portraitSources);
 
       const norm = (value) => String(value || '').toLowerCase().replace(/ё/g, 'е').trim();
       const escapeHtml = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (ch) => ({
