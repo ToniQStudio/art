@@ -969,20 +969,20 @@
   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/3840px-Tsunami_by_hokusai_19th_century.jpg"
  },
  "kahlo-column": {
-  "color": "#8a7d72",
-  "h": 358,
+  "color": "#a29577",
+  "h": 1170,
   "id": "kahlo-column",
-  "lqip": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4IAABAACQBgCdASoVABwAPt1gqE4opaOiMBgIARAbiWgAnTKDKuIIDiAqoskonlcOEwL8tvGb1vs1Zrnurrh8crgAAPHf+KwHF3X0EJAvlQe0ZcbMYx8hOS8xmki0RErENBwhLTG30YsfOwIsDEc3mWItp/Lmw8wuN5L9Q59VVgj35rAbUHOt0uS6E8mTwfeOpManv6HWeKKwcrq0SM8FCkdxVdwAmz2bGqpl9Fis+psA7PiOgj7uHf7mNNaFJHpS4THrLK7m3hJoLv3jUWWctBOlmRFHp6LT5iTGBiNctdyfjLLq5B5no/3Z18hGm5j50PZegVhgLI0QNzEU/fdJt2KjAAAA",
-  "source": "https://upload.wikimedia.org/wikipedia/en/4/4b/The_Broken_Column.jpg",
-  "w": 270
+  "lqip": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAAAwBgCdASoWABwAPt1aqU6opKOiMBgIARAbiWYAsR6DJY/oAPyQJzijVYZ2xhExwHEv2B3rRnoYSLEAAMqu4xt90+zXNC8FLlKog/Alw2gWNIXeNnUiadryWFC+tIg4pc6mZXrPESyOYfIv0mjgTKBHshWfbDwuHygn+gaASmLePA2/Fcfd2Rl4+rrzjSa38FvfOyf/dfRjk4EwJNMgIGCNzIP9KGdcirlHqy/pLHno8eAGdz1I06Ct05/ZfZawDzEYr9u/TaGypoHojKugj6xDP5I0tfn89c3qVEf04zNb3U77QVwKU7TcMAAAAA==",
+  "source": "https://www.fridakahlo.org/assets/img/paintings/the-broken-column.jpg",
+  "w": 900
  },
  "kahlo-thorn": {
-  "color": "#736f41",
-  "h": 360,
+  "color": "#6f6050",
+  "h": 1051,
   "id": "kahlo-thorn",
-  "lqip": "data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAACwBgCdASoWABwAPt1irE8opaQiKAqpEBuJbAC2+vI6gNMw0AGLr7sB2oVMZvKzc8LupMaMYkrKg6JR9L+wAAD2u3ENWy/cBg/DvVDwRf9KsMN5WxH5ZWIOqeTmBanc0QDady8pOtWcAOtOSfci/SMvwySKJAICcybuqHDPp+q3svcRyjHTuzeSprbTYqMRhLngaffR66InFoqWvvq3hHaLsF6zlsAqN6p9dFgEDbkz4po5CpxUeVBW8ax3oB0WeZ+/8+uyFMjl9K+p9loZ7NEjiOZA3LTuXIGJp8n1QpVB5y1Rh/2YEuSUf/A+wmP5WLZftbh+6997V4MFpRncxNRx08v5wgkLIyI4MJ88MiZK1ASnpMdoWN/+G6b+rbAA",
-  "source": "https://upload.wikimedia.org/wikipedia/en/1/1e/Frida_Kahlo_%28self_portrait%29.jpg",
-  "w": 277
+  "lqip": "data:image/webp;base64,UklGRh4BAABXRUJQVlA4IBIBAACQBgCdASoVABwAPt1gp04opaOiMBgIARAbiWoArCDmg7oQDWmEWtdC3IozRoD35hBOCThzwqmSD+CL36gAAP6qcJkASL4/+/iN5D26S/5f4Yh8XtZzkCKLlid+8dgxzPIPU1V7mBIb2gyMvghvZJjRwNl7kAk9xDkYjj+g7lsCnY+JfuVXKxgvYdt969IpTdk1VpFXF7GHVqSoqWnj77YW4NmtOs8zMkzvHbGdi8+bLxxbYVNZi0XVq6Oao7yXcQsH4QcBEGYmE+h18sIO8M5xU1+t41YkJfySuYBmklHUVd9fds2CkXW06x9eWgZHn7b3LJXWhkGS6YF+fen4mWChO3eO/ozSvn0OK3VWgcv/BUAA",
+  "source": "https://www.fridakahlo.org/assets/img/paintings/self-portrait-with-necklace-of-thorns.jpg",
+  "w": 800
  },
  "kahlo-two-fridas": {
   "color": "#9e988d",
