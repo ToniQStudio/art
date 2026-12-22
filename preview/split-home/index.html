@@ -172,7 +172,7 @@
       transition: transform 1.5s var(--ease), filter 0.8s var(--ease), opacity 0.7s var(--ease);
     }
     .panel--museums .panel__mosaic { filter: saturate(0.55) contrast(1.08) brightness(0.63) sepia(0.08); }
-    /* Портреты: только квадратные карточки, без зазоров; весь портрет внутри квадрата. */
+    /* Портреты: квадратные карточки без зазоров; кадр целиком заполняет квадрат. */
     .panel--artists .panel__mosaic {
       grid-auto-rows: max-content;
       align-content: start;
@@ -183,29 +183,7 @@
       position: relative;
       aspect-ratio: 1 / 1;
       overflow: hidden;
-      isolation: isolate;
-    }
-    .panel--artists .panel__tile::before {
-      content: "";
-      position: absolute;
-      inset: -8%;
-      z-index: 0;
-      background-image: var(--art);
-      background-position: center;
-      background-repeat: no-repeat;
       background-size: cover;
-      filter: blur(13px) saturate(0.75) brightness(0.6);
-      transform: scale(1.08);
-    }
-    .panel--artists .panel__tile::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-      background-image: var(--art);
-      background-position: center;
-      background-repeat: no-repeat;
-      background-size: contain;
     }
     .panel__tile {
       min-width: 0;
@@ -1002,9 +980,7 @@
           const tile = document.createElement('div');
           tile.className = 'panel__tile';
           tile.style.setProperty('--i', i);
-          const artUrl = `url("${asset(source)}")`;
-          tile.style.setProperty('--art', artUrl);
-          tile.style.backgroundImage = artUrl;
+          tile.style.backgroundImage = `url("${asset(source)}")`;
           const posX = 35 + random() * 30;
           const posY = kind === 'artists' ? 16 + random() * 22 : 35 + random() * 30;
           tile.style.backgroundPosition = `${posX.toFixed(1)}% ${posY.toFixed(1)}%`;
