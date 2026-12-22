@@ -308,9 +308,7 @@
     }
   }
 
-  function show(next, options = {}) {
-    if (!['museums', 'artists'].includes(next)) next = 'split';
-    const changed = !visible || next !== current;
+  function applyShow(next, options, changed) {
     visible = true;
     root.hidden = false;
     document.body.classList.add('is-split');
@@ -320,6 +318,24 @@
     if (changed) window.setTimeout(() => { ensureMosaic('museums'); ensureMosaic('artists'); }, 1050);
     const skip = document.querySelector('.skip-link');
     if (skip) { skip.setAttribute('href', '#stage'); skip.textContent = 'К выбору раздела'; }
+  }
+
+  function show(next, options = {}) {
+    if (!['museums', 'artists'].includes(next)) next = 'split';
+    const changed = !visible || next !== current;
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Меняем раскладку один раз, а переход между состояниями делает композитор через
+    // View Transitions. Ширина панели больше не анимируется: сетки не пересчитываются
+    // 60 раз в секунду и карточки не «догоняют» шторку.
+    if (changed && visible && document.startViewTransition && !reduced) {
+      let applied = false;
+      try {
+        document.startViewTransition(() => { applied = true; applyShow(next, options, changed); });
+        return;
+      } catch (e) { if (!applied) applyShow(next, options, changed); }
+      return;
+    }
+    applyShow(next, options, changed);
   }
 
   function hide() {
