@@ -45,7 +45,7 @@
       overflow: hidden;
       isolation: isolate;
       container-type: inline-size;
-      transition: width 0.95s var(--ease);
+      transition: width 0.7s var(--ease);
     }
     .panel--museums { left: 0; width: 50%; border-right: 1px solid rgba(200, 164, 92, 0.25); }
     .panel--artists { right: 0; width: 50%; }
@@ -112,7 +112,7 @@
       background: var(--ink);
       transform: scale(1.002);
       filter: saturate(0.7) contrast(1.04) brightness(0.7);
-      transition: transform 1.5s var(--ease), filter 0.8s var(--ease), opacity 0.7s var(--ease);
+      transition: opacity 0.7s var(--ease);
     }
     .panel--museums .panel__mosaic { filter: saturate(0.55) contrast(1.08) brightness(0.63) sepia(0.08); }
     /* Квадратные портреты и широкие фотографии музеев: без зазоров, кадр заполняет карточку. */
@@ -201,6 +201,10 @@
     }
     .panel--artists .panel__sub { margin-left: auto; }
     .split[data-state="split"] .panel__intro { bottom: clamp(94px, 15.5vh, 154px); }
+    .split[data-state="museums"] .panel--museums .panel__intro,
+    .split[data-state="artists"] .panel--artists .panel__intro {
+      translate: 0 calc(-1 * var(--panel-scroll, 0px));
+    }
 
     .split[data-state="split"] .panel:hover .panel__mosaic {
       transform: scale(1.035);

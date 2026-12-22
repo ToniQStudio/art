@@ -36,28 +36,58 @@
     return result;
   }
 
-  function buildMosaic(kind, sources, count = 24) {
+  const mosaics = new Map();
+
+  function appendMosaicTile(state) {
+    const { kind, holder, sequence, random } = state;
+    const i = state.count++;
+    const source = sequence[i % sequence.length];
+    const tile = document.createElement('div');
+    tile.className = 'panel__tile';
+    tile.style.setProperty('--i', i % 36);
+    tile.style.backgroundImage = `url("${asset(source)}")`;
+    const posX = 35 + random() * 30;
+    const posY = kind === 'artists' ? 16 + random() * 22 : 35 + random() * 30;
+    tile.style.backgroundPosition = `${posX.toFixed(1)}% ${posY.toFixed(1)}%`;
+    holder.appendChild(tile);
+  }
+
+  // Держим только те плитки, которые реально закрывают экран.
+  // Раньше всегда было 96 музейных и 192 портретных плиток — лишние пересчитывались при каждом кадре анимации.
+  function ensureMosaic(kind) {
+    const state = mosaics.get(kind);
+    const view = root.dataset.state || 'split';
+    if (!state || (view !== 'split' && view !== kind) || !state.holder.clientWidth) return;
+    const { holder } = state;
+    if (!state.count) appendMosaicTile(state);
+    const first = holder.firstElementChild;
+    const tileHeight = first ? first.offsetHeight : 0;
+    const columns = getComputedStyle(holder).gridTemplateColumns.split(/\s+/).filter(Boolean).length;
+    if (!tileHeight || !columns) return;
+    const target = columns * (Math.ceil(holder.clientHeight / tileHeight) + 1);
+    while (state.count < target) appendMosaicTile(state);
+  }
+
+  function buildMosaic(kind, sources) {
     const holder = root.querySelector(`[data-mosaic="${kind}"]`);
     if (!holder || !sources.length) return;
     const random = seeded(kind === 'museums' ? 211 : 733);
     const sequence = shuffled(sources, random);
-    const fragment = document.createDocumentFragment();
-    for (let i = 0; i < count; i += 1) {
-      const source = sequence[i % sequence.length];
-      const tile = document.createElement('div');
-      tile.className = 'panel__tile';
-      tile.style.setProperty('--i', i % 36);
-      tile.style.backgroundImage = `url("${asset(source)}")`;
-      const posX = 35 + random() * 30;
-      const posY = kind === 'artists' ? 16 + random() * 22 : 35 + random() * 30;
-      tile.style.backgroundPosition = `${posX.toFixed(1)}% ${posY.toFixed(1)}%`;
-      fragment.appendChild(tile);
-    }
-    holder.appendChild(fragment);
+    mosaics.set(kind, { kind, holder, sequence, random, count: 0 });
+    ensureMosaic(kind);
   }
 
-  buildMosaic('museums', museumSources, 96);
-  buildMosaic('artists', portraitSources, 192);
+  buildMosaic('museums', museumSources);
+  buildMosaic('artists', portraitSources);
+
+  let mosaicResizeTimer = 0;
+  window.addEventListener('resize', () => {
+    window.clearTimeout(mosaicResizeTimer);
+    mosaicResizeTimer = window.setTimeout(() => {
+      ensureMosaic('museums');
+      ensureMosaic('artists');
+    }, 180);
+  });
 
   const norm = (value) => String(value || '').toLowerCase().replace(/ё/g, 'е').trim();
   const escapeHtml = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (ch) => ({
@@ -238,7 +268,10 @@
     current = next;
     root.dataset.state = next;
     if (changed) {
-      panels.forEach((panel) => { panel.scrollTop = 0; });
+      panels.forEach((panel) => {
+        panel.scrollTop = 0;
+        panel.style.setProperty('--panel-scroll', '0px');
+      });
       root.classList.remove('is-scrolled');
     }
     root.querySelectorAll('.panel__hit').forEach((hit) => {
@@ -284,6 +317,7 @@
     setView(next, { changed, focus: options.focus !== undefined ? options.focus : booted });
     booted = true;
     window.scrollTo(0, 0);
+    if (changed) window.setTimeout(() => { ensureMosaic('museums'); ensureMosaic('artists'); }, 1050);
     const skip = document.querySelector('.skip-link');
     if (skip) { skip.setAttribute('href', '#stage'); skip.textContent = 'К выбору раздела'; }
   }
@@ -376,6 +410,7 @@
 
   panels.forEach((panel) => {
     panel.addEventListener('scroll', () => {
+      panel.style.setProperty('--panel-scroll', `${panel.scrollTop}px`);
       if (panel.dataset.panel === current) {
         root.classList.toggle('is-scrolled', panel.scrollTop > 24);
       }
