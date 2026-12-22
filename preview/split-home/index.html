@@ -449,15 +449,20 @@
       position: absolute;
       z-index: 28;
       top: clamp(18px, 2.2vw, 30px);
-      left: 50%;
-      transform: translateX(-50%);
-      width: min(calc(100% - 2 * var(--gut)), 390px);
+      left: 0;
+      right: 0;
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
+      width: 100%;
+      padding: 0 var(--gut);
+      pointer-events: none;
     }
-    .screen-search { flex: 1 1 auto; min-width: 0; max-width: 260px; }
+    .screen-tools > * { pointer-events: auto; }
+    .split[data-state="museums"] .screen-tools { justify-content: flex-start; }
+    .split[data-state="artists"] .screen-tools { justify-content: flex-end; }
+    .screen-search { flex: 0 1 260px; width: 260px; min-width: 0; max-width: 260px; }
     .screen-search__field {
       display: flex;
       align-items: center;
@@ -656,42 +661,31 @@
       pointer-events: none;
     }
 
-    /* --- логотип возвращает к двум равным половинам --- */
+    /* --- логотип в общей шапке --- */
     .home-mark {
-      position: absolute;
-      z-index: 30;
-      top: clamp(22px, 3.2vw, 42px);
-      left: var(--gut);
-      display: flex;
+      flex: none;
+      display: inline-flex;
       align-items: center;
-      gap: clamp(12px, 1.3vw, 19px);
-      padding: 8px 4px;
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-      transition: opacity 0.35s ease 0.3s, visibility 0.35s ease 0.3s;
+      justify-content: center;
+      padding: 0;
+      line-height: 0;
     }
     .home-mark img {
-      width: clamp(64px, 5.8vw, 92px);
+      width: clamp(58px, 5.2vw, 78px);
       height: auto;
+      transition: opacity 0.25s ease;
     }
-    .split:not([data-state="split"]) .home-mark {
-      opacity: 1;
-      visibility: visible;
-      pointer-events: auto;
-    }
-    .split[data-state="artists"] .home-mark { left: auto; right: var(--gut); }
-    .home-mark:focus-visible { outline-offset: 6px; }
+    .home-mark:hover img { opacity: 0.84; }
+    .home-mark:focus-visible { outline-offset: 5px; }
 
     .split-status { position: absolute; }
 
     @media (max-width: 760px) {
-      .screen-tools { top: 14px; width: min(calc(100% - 24px), 330px); }
-      .screen-search { max-width: none; }
+      .screen-tools { top: 14px; padding: 0 12px; gap: 8px; }
+      .screen-search { width: auto; max-width: none; flex: 0 1 clamp(120px, 38vw, 160px); }
       .center { display: flex; flex-direction: column; justify-content: center; align-items: center; }
       .center__studio { position: static; transform: none; margin-top: 18px; }
       .center__lede-line { white-space: normal; }
-      .home-mark { top: clamp(64px, 17vw, 84px); }
       .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .panel--museums { border-right-width: 1px; }
       .panel__intro { left: 16px; right: 16px; }
@@ -877,11 +871,10 @@
       <a class="center__studio" href="https://www.toniqstudio.ru" target="_blank" rel="noopener">ToniQ Studio</a>
     </div>
 
-    <button class="home-mark" type="button" data-reset aria-label="art! — вернуться к двум панелям">
-      <img src="../../assets/img/logo.svg" width="1240" height="660" alt="">
-    </button>
-
-    <div class="screen-tools" role="group" aria-label="Поиск и звук">
+    <div class="screen-tools" role="group" aria-label="Логотип, поиск и звук">
+      <button class="home-mark" type="button" data-reset aria-label="art! — вернуться к двум панелям">
+        <img src="../../assets/img/logo.svg" width="1240" height="660" alt="">
+      </button>
       <div class="screen-search" role="search">
         <label class="visually-hidden" for="splitSearch">Поиск по сайту</label>
         <div class="screen-search__field">
@@ -1089,7 +1082,11 @@
           content.inert = content.closest('.panel').dataset.panel !== next;
         });
         center.inert = next !== 'split';
-        homeMark.inert = next === 'split';
+        const tools = root.querySelector('.screen-tools');
+        if (tools) {
+          if (next === 'artists') tools.appendChild(homeMark);
+          else tools.insertBefore(homeMark, tools.firstElementChild);
+        }
         document.title = next === 'split'
           ? 'art! — тестовая главная: две панели'
           : `${next === 'museums' ? 'Музеи' : 'Художники'} — art!`;
