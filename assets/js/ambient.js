@@ -18,12 +18,12 @@ window.Ambient = (function () {
   let enabled = readPref();
   let ducked = false;
   let mood = 'gallery';
-  let desiredTrack = '';
   let started = false;
-  let initialized = false;
-  let active = null;
-  let decks = [];
-  let sequence = 0;
+  let record = null;
+  let recordLoadingId = '';
+  let recordToken = 0;
+  let cachedBufferId = '';
+  let cachedBuffer = null;
 
   const gallery = createGallery();
 
@@ -38,7 +38,9 @@ window.Ambient = (function () {
   function getState() {
     if (!enabled) return 'suspended';
     if (mood === 'gallery') return gallery.running ? 'running' : 'suspended';
-    return active && !active.el.paused ? 'running' : 'suspended';
+    if (record) return record.ctx.state === 'running' ? 'running' : 'suspended';
+    // While a recorded buffer is loading, the neutral gallery can still be audible.
+    return gallery.running ? 'running' : 'suspended';
   }
 
   function notify() {
@@ -306,12 +308,13 @@ window.Ambient = (function () {
       stop,
       pause,
       setDucked,
+      ensureContext() { if (!ctx && !init()) return null; return ctx; },
       get running() { return Boolean(playing && ctx && ctx.state === 'running'); },
       get state() { return ctx ? ctx.state : 'suspended'; },
     };
   }
 
-  /* ---------- записанные треки картин (HTMLAudio, два дека) ---------- */
+  /* ---------- записанные треки картин (Web Audio) ---------- */
 
   function normalizeMood(name) {
     return name === 'gallery' || BY_ID.has(name) ? name : 'gallery';
@@ -322,123 +325,119 @@ window.Ambient = (function () {
     return ducked ? DUCK_FACTOR : 1;
   }
 
-  function stopFade(deck) {
-    if (deck.fadeTimer) {
-      clearInterval(deck.fadeTimer);
-      deck.fadeTimer = 0;
+  function ensureAudioContext() {
+    const ctx = gallery.ensureContext();
+    if (!ctx) return null;
+    if (ctx.state === 'suspended') {
+      const resumed = ctx.resume();
+      if (resumed && resumed.then) resumed.then(notify).catch(() => {});
     }
+    return ctx;
   }
 
-  function fade(deck, target, duration, done) {
-    stopFade(deck);
-    target = Math.max(0, Math.min(1, target));
-    if (!duration) {
-      try { deck.el.volume = target; } catch (e) { /* ignore */ }
-      if (done) done();
-      return;
-    }
-    const from = deck.el.volume;
-    const startedAt = performance.now();
-    deck.fadeTimer = setInterval(() => {
-      const k = Math.min(1, (performance.now() - startedAt) / duration);
-      try { deck.el.volume = from + (target - from) * k; } catch (e) { /* ignore */ }
-      if (k >= 1) {
-        stopFade(deck);
-        if (done) done();
-      }
-    }, 30);
+  function rampGain(node, ctx, target, seconds) {
+    const now = ctx.currentTime;
+    const param = node.gain;
+    try {
+      param.cancelScheduledValues(now);
+      param.setValueAtTime(param.value, now);
+      param.linearRampToValueAtTime(Math.max(0.0001, target), now + Math.max(0.02, seconds));
+    } catch (e) { /* ignore */ }
   }
 
-  function init() {
-    if (initialized) return;
-    initialized = true;
-    if (!TRACKS.length || !window.Audio) return;
-    decks = [0, 1].map((index) => {
-      const el = new Audio();
-      el.preload = 'auto';
-      el.playsInline = true;
-      el.loop = true;
-      el.volume = 0;
-      const deck = { el, track: null, fadeTimer: 0, pending: false, index };
-      el.addEventListener('ended', () => {
-        if (deck !== active || !enabled) return;
-        // One listed recording per cell: restart it if a browser ends a looped element.
-        try { el.currentTime = 0; } catch (e) { /* ignore */ }
-        beginPlay(deck, START_MS, null);
-      });
-      el.addEventListener('error', () => {
-        if (deck !== active || !enabled || !el.getAttribute('src')) return;
-        // A broken file returns to the neutral gallery instead of leaving a silent scene.
-        if (mood !== 'gallery') setMood('gallery');
-      });
-      return deck;
+  function fadeRecordTo(target, fadeMs) {
+    if (!record) return;
+    rampGain(record.gain, record.ctx, target, fadeMs / 1000);
+  }
+
+  function stopRecord(fadeMs) {
+    recordToken += 1;
+    recordLoadingId = '';
+    if (!record) return;
+    const old = record;
+    record = null;
+    const now = old.ctx.currentTime;
+    try {
+      old.gain.gain.cancelScheduledValues(now);
+      old.gain.gain.setValueAtTime(old.gain.gain.value, now);
+      old.gain.gain.linearRampToValueAtTime(0.0001, now + Math.max(0.02, fadeMs / 1000));
+      old.source.stop(now + Math.max(0.02, fadeMs / 1000) + 0.02);
+    } catch (e) { /* source may already have stopped */ }
+  }
+
+  function decodeAudio(ctx, bytes) {
+    return new Promise((resolve, reject) => {
+      let settled = false;
+      const ok = (buffer) => { if (!settled) { settled = true; resolve(buffer); } };
+      const fail = (error) => { if (!settled) { settled = true; reject(error || new Error('decode')); } };
+      try {
+        const maybe = ctx.decodeAudioData(bytes, ok, fail);
+        if (maybe && typeof maybe.then === 'function') maybe.then(ok, fail);
+      } catch (e) { fail(e); }
     });
   }
 
-  function beginPlay(deck, fadeMs, previous) {
-    const token = ++sequence;
-    deck.pending = true;
-    let promise;
-    try { promise = deck.el.play(); } catch (e) { promise = Promise.reject(e); }
-    if (!promise || typeof promise.then !== 'function') {
-      deck.pending = false;
+  function loadBuffer(track) {
+    if (cachedBufferId === track.id && cachedBuffer) return Promise.resolve(cachedBuffer);
+    const ctx = gallery.ensureContext();
+    if (!ctx) return Promise.reject(new Error('no audio context'));
+    return fetch(track.file, { cache: 'force-cache' })
+      .then((response) => {
+        if (!response.ok) throw new Error('music ' + response.status);
+        return response.arrayBuffer();
+      })
+      .then((bytes) => decodeAudio(ctx, bytes))
+      .then((buffer) => {
+        cachedBufferId = track.id;
+        cachedBuffer = buffer;
+        return buffer;
+      });
+  }
+
+  function startTrack(trackId, fadeMs) {
+    const track = BY_ID.get(trackId);
+    if (!track) {
+      mood = 'gallery';
+      startGallery(fadeMs);
+      notify();
       return;
     }
-    promise.then(() => {
-      deck.pending = false;
-      if (token !== sequence || deck !== active || !enabled) return;
-      fade(deck, targetVolume(), fadeMs);
-      if (previous && previous !== deck) {
-        fade(previous, 0, fadeMs, () => {
-          if (previous !== active) {
-            try { previous.el.pause(); } catch (e) { /* ignore */ }
-          }
-        });
-      }
+    const ctx = ensureAudioContext();
+    if (!ctx) {
+      mood = 'gallery';
+      startGallery(fadeMs);
+      notify();
+      return;
+    }
+    if (record) stopRecord(fadeMs);
+    const token = ++recordToken;
+    recordLoadingId = trackId;
+    loadBuffer(track).then((buffer) => {
+      if (token !== recordToken || mood !== trackId || !enabled || !started) return;
+      recordLoadingId = '';
+      const source = ctx.createBufferSource();
+      source.buffer = buffer;
+      source.loop = true;
+      const gain = ctx.createGain();
+      gain.gain.value = 0;
+      source.connect(gain);
+      gain.connect(ctx.destination);
+      record = { id: trackId, track, source, gain, ctx };
+      source.onended = () => {
+        try { source.disconnect(); gain.disconnect(); } catch (e) { /* ignore */ }
+      };
+      try { source.start(0); } catch (e) { /* ignore */ }
+      rampGain(gain, ctx, targetVolume(), fadeMs / 1000);
+      gallery.stop(fadeMs / 1000);
       notify();
     }).catch(() => {
-      deck.pending = false;
-      if (token !== sequence || deck !== active) return;
-      // Autoplay can be blocked until the first gesture; start() retries it.
-      if (previous && previous !== deck) {
-        try { previous.el.pause(); } catch (e) { /* ignore */ }
-      }
+      if (token !== recordToken || mood !== trackId) return;
+      recordLoadingId = '';
+      mood = 'gallery';
+      startGallery(fadeMs);
       notify();
     });
-  }
-
-  function switchTo(trackId, fadeMs) {
-    const track = BY_ID.get(trackId);
-    if (!track) return;
-    init();
-    if (!decks.length) return;
-    const old = active;
-    const next = old === decks[0] ? decks[1] : decks[0];
-    stopFade(next);
-    next.pending = false;
-    try { next.el.pause(); } catch (e) { /* ignore */ }
-    next.track = track;
-    next.el.src = track.file;
-    next.el.loop = true;
-    next.el.volume = 0;
-    try { next.el.currentTime = 0; } catch (e) { /* ignore */ }
-    active = next;
-    desiredTrack = track.id;
-    beginPlay(next, fadeMs, old);
-  }
-
-  function stopTrack(fadeMs) {
-    if (!decks.length) { active = null; return; }
-    sequence += 1;
-    active = null;
-    for (const deck of decks) {
-      if (deck.el.paused && deck.el.volume === 0) continue;
-      fade(deck, 0, fadeMs, () => {
-        if (active !== deck) {
-          try { deck.el.pause(); } catch (e) { /* ignore */ }
-        }
-      });
-    }
+    notify();
   }
 
   function startGallery(fadeMs) {
@@ -453,42 +452,36 @@ window.Ambient = (function () {
       startGallery(START_MS);
       return;
     }
-    init();
-    if (!TRACKS.length) {
+    if (!BY_ID.has(mood)) {
       mood = 'gallery';
       startGallery(START_MS);
       return;
     }
-    if (!desiredTrack || !BY_ID.has(desiredTrack) || desiredTrack !== mood) desiredTrack = mood;
-    if (!active || !active.track || active.track.id !== desiredTrack) {
-      switchTo(desiredTrack, START_MS);
+    const ctx = ensureAudioContext();
+    if (!ctx) {
+      mood = 'gallery';
+      startGallery(START_MS);
       return;
     }
-    if (active.pending) return;
-    if (active.el.paused) {
-      beginPlay(active, START_MS, null);
-    } else {
-      fade(active, targetVolume(), FADE_MS);
+    if (record && record.id === mood) {
+      rampGain(record.gain, record.ctx, targetVolume(), FADE_MS / 1000);
       notify();
+      return;
     }
+    if (recordLoadingId === mood) return;
+    startTrack(mood, START_MS);
   }
 
   function setMood(name) {
     const next = normalizeMood(name);
     if (next === mood) return;
-    const previous = mood;
     mood = next;
-    if (!enabled || !started) {
-      desiredTrack = next === 'gallery' ? '' : next;
-      return;
-    }
+    if (!enabled || !started) return;
     if (next === 'gallery') {
-      stopTrack(FADE_MS);
+      stopRecord(FADE_MS);
       startGallery(FADE_MS);
     } else {
-      if (previous === 'gallery') gallery.stop(FADE_MS / 1000);
-      desiredTrack = next;
-      switchTo(next, FADE_MS);
+      startTrack(next, FADE_MS);
     }
     notify();
   }
@@ -506,33 +499,17 @@ window.Ambient = (function () {
       return;
     }
     started = false;
-    if (mood === 'gallery') {
-      gallery.stop(OFF_MS / 1000);
-      notify();
-      return;
-    }
-    for (const deck of decks) {
-      if (!deck.el.paused || deck.el.volume > 0) {
-        fade(deck, 0, OFF_MS, () => {
-          if (!enabled) {
-            try { deck.el.pause(); } catch (e) { /* ignore */ }
-          }
-        });
-      }
-    }
+    if (mood === 'gallery') gallery.stop(OFF_MS / 1000);
+    else stopRecord(OFF_MS);
     notify();
   }
 
   function pause() {
     if (mood === 'gallery') {
       gallery.pause();
-    } else {
-      for (const deck of decks) {
-        if (!deck.el.paused) {
-          stopFade(deck);
-          try { deck.el.pause(); } catch (e) { /* ignore */ }
-        }
-      }
+    } else if (record && record.ctx.state === 'running') {
+      const suspended = record.ctx.suspend();
+      if (suspended && suspended.then) suspended.then(notify).catch(() => {});
     }
     notify();
   }
@@ -544,12 +521,10 @@ window.Ambient = (function () {
 
   function duck(value) {
     ducked = Boolean(value);
-    if (mood === 'gallery') {
-      gallery.setDucked(ducked);
-      return;
+    gallery.setDucked(ducked);
+    if (record) {
+      fadeRecordTo(targetVolume(), 900);
     }
-    if (!active || !enabled) return;
-    fade(active, targetVolume(), 900);
   }
 
   return {
@@ -563,10 +538,12 @@ window.Ambient = (function () {
     get ready() { return TRACKS.length > 0 || Boolean(window.AudioContext || window.webkitAudioContext); },
     get state() { return getState(); },
     get mood() { return mood; },
-    get track() { return mood !== 'gallery' && active && active.track ? active.track : null; },
+    get ducked() { return ducked; },
+    get track() { return mood !== 'gallery' && record ? record.track : null; },
     get volume() {
-      if (mood === 'gallery') return gallery.running ? (ducked ? DUCK_FACTOR : 1) : 0;
-      return active ? active.el.volume : 0;
+      if (record) return record.gain.gain.value;
+      if (gallery.running) return ducked ? DUCK_FACTOR : 1;
+      return 0;
     },
   };
 })();

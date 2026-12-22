@@ -45,6 +45,15 @@ async function evaluate(expression, awaitPromise = false) {
   return res.result.value;
 }
 const report = {};
+async function waitFor(expression, timeout = 12000, interval = 200) {
+  const end = Date.now() + timeout;
+  while (Date.now() < end) {
+    if (await evaluate(expression)) return true;
+    await sleep(interval);
+  }
+  return false;
+}
+
 await send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
 await send('Page.navigate', { url: `${BASE}/` });
 await sleep(2500);
@@ -68,10 +77,11 @@ for (const key of ['baroque-silence', 'twentieth-abstract', 'renaissance-lyric']
   await visit(`#/painting/${p}`, 1500);
   const before = await evaluate(`({ mood: Ambient.mood, track: Ambient.track?.id || null, state: Ambient.state })`);
   await evaluate(`document.getElementById('playBtn').click()`);
-  await sleep(1800);
+  await waitFor(`Ambient.track && Ambient.mood === ${JSON.stringify(key)}`, 15000);
+  await sleep(300);
   const during = await evaluate(`({ open: !document.getElementById('watch').hidden, mood: Ambient.mood, track: Ambient.track?.id || null, state: Ambient.state })`);
   await evaluate(`document.getElementById('watchClose').click()`);
-  await sleep(1700);
+  await waitFor(`Ambient.mood === 'gallery' && Ambient.state === 'running'`, 9000);
   const after = await evaluate(`({ open: !document.getElementById('watch').hidden, mood: Ambient.mood, track: Ambient.track?.id || null, state: Ambient.state })`);
   checks.push({ key, painting: p, before, during, after });
 }
@@ -82,10 +92,14 @@ report.paintingBefore = await evaluate(`({ hash: location.hash, mood: Ambient.mo
 const hasPlay = await evaluate(`!!document.getElementById('playBtn') && !document.getElementById('playBtn').disabled`);
 if (hasPlay) {
   await evaluate(`document.getElementById('playBtn').click()`);
-  await sleep(1800);
-  report.watchDucked = await evaluate(`({ open: !document.getElementById('watch').hidden, mood: Ambient.mood, state: Ambient.state, track: Ambient.track?.id || null, volume: +Ambient.volume.toFixed(2), ducked: Ambient.volume < 0.6 })`);
+  await waitFor(`Ambient.track && Ambient.mood === 'medieval-lyric'`, 15000);
+  await sleep(300);
+  report.watchDucked = await evaluate(`({ open: !document.getElementById('watch').hidden, mood: Ambient.mood, state: Ambient.state, track: Ambient.track?.id || null, volume: +Ambient.volume.toFixed(2), ambientDucked: Ambient.ducked, ducked: Ambient.volume < 0.6 })`);
+  await waitFor(`document.getElementById('watchStatus')?.dataset.state === 'playing'`, 12000);
+  await sleep(1200);
+  report.guideWithMusic = await evaluate(`({ watchState: document.getElementById('watchStatus')?.dataset.state, times: document.getElementById('watchTimes')?.textContent, mood: Ambient.mood, state: Ambient.state, track: Ambient.track?.id || null, ambientDucked: Ambient.ducked })`);
   await evaluate(`document.getElementById('watchClose').click()`);
-  await sleep(1700);
+  await waitFor(`Ambient.mood === 'gallery' && Ambient.state === 'running'`, 9000);
   report.afterClose = await evaluate(`({ open: !document.getElementById('watch').hidden, mood: Ambient.mood, state: Ambient.state, track: Ambient.track?.id || null, volume: +Ambient.volume.toFixed(2) })`);
 }
 report.creditsLinkOnSite = await evaluate(`!!document.querySelector('a[href="music.html"]')`);
@@ -93,14 +107,15 @@ await evaluate(`document.getElementById('soundToggle').click()`);
 await sleep(1200);
 report.soundOff = await evaluate(`({ enabled: Ambient.enabled, state: Ambient.state, stored: localStorage.getItem('art.sound'), pressed: document.getElementById('soundToggle').getAttribute('aria-pressed') })`);
 await evaluate(`document.getElementById('soundToggle').click()`);
-await sleep(1600);
+await waitFor(`Ambient.enabled && Ambient.state === 'running'`, 6000);
 report.soundOn = await evaluate(`({ enabled: Ambient.enabled, state: Ambient.state, stored: localStorage.getItem('art.sound'), pressed: document.getElementById('soundToggle').getAttribute('aria-pressed'), mood: Ambient.mood, track: Ambient.track?.id || null })`);
 report.checks = {
   neutralHome: report.initial.mood === 'gallery' && report.initial.track === null && report.initial.state === 'running',
   creditsLinkRemoved: report.creditsLinkOnSite === false,
   mappingsOnlyInView: checks.every((c) => c.skipped || (c.before.mood === 'gallery' && c.before.track === null && c.during.mood === c.key && c.during.track === c.key && c.after.mood === 'gallery' && c.after.track === null)),
   paintingNeutralBeforePlay: report.paintingBefore.mood === 'gallery' && report.paintingBefore.track === null,
-  duckedInView: report.watchDucked && report.watchDucked.track === 'medieval-lyric' && report.watchDucked.ducked === true,
+  duckedInView: report.watchDucked && report.watchDucked.track === 'medieval-lyric' && report.watchDucked.ambientDucked === true,
+  musicContinuesWithGuide: report.guideWithMusic && report.guideWithMusic.watchState === 'playing' && /^0:0[1-9]|^0:[1-5][0-9]/.test(report.guideWithMusic.times || '') && report.guideWithMusic.mood === 'medieval-lyric' && report.guideWithMusic.track === 'medieval-lyric' && report.guideWithMusic.state === 'running' && report.guideWithMusic.ambientDucked === true,
   neutralAfterClose: report.afterClose && report.afterClose.mood === 'gallery' && report.afterClose.track === null && report.afterClose.state === 'running',
   soundToggle: report.soundOff.enabled === false && report.soundOn.enabled === true && report.soundOn.mood === 'gallery' && report.soundOn.track === null && report.soundOn.state === 'running',
 };

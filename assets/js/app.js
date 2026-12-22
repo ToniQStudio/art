@@ -844,6 +844,8 @@
     clearTimeout(watchAudioTimer);
     if (!imageOnly && p.audio) {
       audio.src = p.audio;
+      audio.loop = false;
+      audio.autoplay = false;
       audio.currentTime = 0;
       scheduleWatchAudio();
     }
@@ -865,8 +867,12 @@
   function closeWatch(silent) {
     if (watch.hidden) return;
     hideMagnifier();
+    const audioWasEnded = watchEnded;
     audio.pause();
-    audio.currentTime = 0;
+    // On Tizen, assigning currentTime after 'ended' starts playback again
+    // even when loop/autoplay are false. Leave a finished guide parked at
+    // its end; a fresh openWatch assigns a fresh src.
+    if (!audioWasEnded) audio.currentTime = 0;
     clearTimeout(watchAudioTimer);
     watch.hidden = true;
     watchPaused = false;
@@ -1099,7 +1105,6 @@
   audio.addEventListener('play', () => {
     if (watchEnded) {
       audio.pause();
-      audio.currentTime = 0;
       return;
     }
     updateWatchHud();
@@ -1109,6 +1114,10 @@
     watchEnded = true;
     watchPaused = false;
     watchAudioStarted = false;
+    clearTimeout(watchAudioTimer);
+    watchAudioTimer = 0;
+    audio.loop = false;
+    audio.autoplay = false;
     audio.pause();
     updateWatchPause();
     showWatchControls();
