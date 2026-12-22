@@ -463,7 +463,7 @@
     .screen-tools > * { pointer-events: auto; }
     .split[data-state="museums"] .screen-tools { justify-content: flex-start; }
     .split[data-state="artists"] .screen-tools { justify-content: flex-end; }
-    .split[data-state="split"] .screen-tools .home-mark { display: none; }
+    .split[data-state="split"] .screen-tools { display: none; }
     .screen-search { flex: 0 1 260px; width: 260px; min-width: 0; max-width: 260px; }
     .screen-search__field {
       display: flex;
@@ -639,6 +639,7 @@
       text-shadow: 0 2px 20px rgba(0, 0, 0, 0.82);
     }
     .center__lede-line { white-space: nowrap; }
+    .center__sound { margin-top: clamp(14px, 2.4vh, 22px); pointer-events: auto; }
     .center__studio {
       position: absolute;
       left: 50%;
@@ -873,6 +874,17 @@
         </h1>
         <p class="center__slogan">Услышь картины!</p>
         <p class="center__lede"><span class="center__lede-line">За слоями краски скрыты судьбы людей, их страсти, желания и истории, которые не увидеть глазами</span><br><span class="center__lede-line">Прислушайтесь — и они раскроют вам свои тайны</span></p>
+        <button class="screen-sound center__sound" id="splitSoundCenter" data-sound type="button" aria-pressed="false" aria-label="Включить звук">
+          <svg class="screen-sound__on" viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+            <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
+            <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <svg class="screen-sound__off" viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+            <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
+            <path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span class="screen-sound__label">Звук</span>
+        </button>
       </div>
       <a class="center__studio" href="https://www.toniqstudio.ru" target="_blank" rel="noopener">ToniQ Studio</a>
     </div>
@@ -889,7 +901,7 @@
         </div>
         <div class="screen-search__results" id="splitSearchResults" aria-live="polite" hidden></div>
       </div>
-      <button class="screen-sound" id="splitSound" type="button" aria-pressed="false" aria-label="Включить звук">
+      <button class="screen-sound" id="splitSound" data-sound type="button" aria-pressed="false" aria-label="Включить звук">
         <svg class="screen-sound__on" viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
           <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
           <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
@@ -1158,26 +1170,29 @@
         applyState(view === 'museums' || view === 'artists' ? view : 'split', { url: false });
       });
 
-      const soundBtn = document.getElementById('splitSound');
+      const soundButtons = Array.from(document.querySelectorAll('[data-sound]'));
       const ambient = window.Ambient || null;
       function reflectSound() {
-        if (!soundBtn) return;
         const on = Boolean(ambient && ambient.state === 'running');
-        soundBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
-        soundBtn.setAttribute('aria-label', on ? 'Выключить звук' : 'Включить звук');
+        soundButtons.forEach((button) => {
+          button.setAttribute('aria-pressed', on ? 'true' : 'false');
+          button.setAttribute('aria-label', on ? 'Выключить звук' : 'Включить звук');
+        });
       }
-      if (soundBtn && ambient) {
+      if (soundButtons.length && ambient) {
         reflectSound();
         document.addEventListener('art:audio', reflectSound);
-        soundBtn.addEventListener('click', () => {
-          const pressed = soundBtn.getAttribute('aria-pressed') === 'true';
-          if (pressed && ambient.state !== 'running') {
-            ambient.start();
+        soundButtons.forEach((button) => {
+          button.addEventListener('click', () => {
+            const pressed = button.getAttribute('aria-pressed') === 'true';
+            if (pressed && ambient.state !== 'running') {
+              ambient.start();
+              reflectSound();
+              return;
+            }
+            ambient.setEnabled(!pressed);
             reflectSound();
-            return;
-          }
-          ambient.setEnabled(!pressed);
-          reflectSound();
+          });
         });
       }
 
