@@ -81,7 +81,8 @@
       top: 9%;
       bottom: 9%;
       left: 50%;
-      width: 1px;
+      width: 2px;
+      transform: translateX(-50%);
       background: linear-gradient(transparent, rgba(200, 164, 92, 0.56), transparent);
       pointer-events: none;
       transition: opacity 0.4s ease;
@@ -461,8 +462,14 @@
       pointer-events: none;
     }
     .screen-tools > * { pointer-events: auto; }
-    .split[data-state="museums"] .screen-tools { justify-content: flex-start; }
-    .split[data-state="artists"] .screen-tools { justify-content: flex-end; }
+    .split[data-state="museums"] .screen-tools {
+      justify-content: flex-end;
+      padding-right: calc(var(--rail) + var(--gut));
+    }
+    .split[data-state="artists"] .screen-tools {
+      justify-content: flex-start;
+      padding-left: calc(var(--rail) + var(--gut));
+    }
     .split[data-state="split"] .screen-tools { display: none; }
     .screen-search { flex: 0 1 260px; width: 260px; min-width: 0; max-width: 260px; }
     .screen-search__field {
@@ -1107,8 +1114,8 @@
         center.inert = next !== 'split';
         const tools = root.querySelector('.screen-tools');
         if (tools) {
-          if (next === 'artists') tools.appendChild(homeMark);
-          else tools.insertBefore(homeMark, tools.firstElementChild);
+          if (next === 'artists') tools.insertBefore(homeMark, tools.firstElementChild);
+          else tools.appendChild(homeMark);
         }
         document.title = next === 'split'
           ? 'art! — тестовая главная: две панели'
