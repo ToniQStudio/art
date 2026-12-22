@@ -220,7 +220,7 @@
       transition: color 0.35s ease, text-shadow 0.35s ease;
     }
     .panel__sub {
-      max-width: 31ch;
+      max-width: 44ch;
       margin-top: clamp(12px, 1.8vh, 20px);
       font-size: clamp(14px, 1.3cqi, 18px);
       line-height: 1.45;
@@ -552,6 +552,8 @@
     .split-status { position: absolute; }
 
     @media (max-width: 760px) {
+      .center { display: flex; flex-direction: column; justify-content: center; align-items: center; }
+      .center__studio { position: static; transform: none; margin-top: 18px; }
       .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .panel--museums { border-right-width: 1px; }
       .panel__intro { left: 16px; right: 16px; }
@@ -594,7 +596,7 @@
         <div class="panel__wash" aria-hidden="true"></div>
         <div class="panel__intro">
           <h2 class="panel__title" id="title-museums">Музеи</h2>
-          <p class="panel__sub">Собрания, в которых начинается история искусства.</p>
+          <p class="panel__sub">От древности до XX века: собрания, без которых трудно представить историю искусства. Выберите музей — внутри вас ждёт коллекция</p>
         </div>
       </div>
       <div class="panel__content" tabindex="-1">
@@ -661,7 +663,7 @@
         <div class="panel__wash" aria-hidden="true"></div>
         <div class="panel__intro">
           <h2 class="panel__title" id="title-artists">Художники</h2>
-          <p class="panel__sub">Лента мастеров от Средневековья до наших дней.</p>
+          <p class="panel__sub">От Средневековья до XX века: художники, без которых трудно представить историю искусства. Выберите имя — внутри откроется галерея мастера</p>
         </div>
       </div>
       <div class="panel__content" tabindex="-1">
