@@ -90,7 +90,7 @@
     const artistsActive = kind === 'artists';
     headNav.innerHTML = `
       <a class="head-tab${artistsActive ? '' : ' is-active'}" href="#/museums"${artistsActive ? '' : ' aria-current="page"'}>Музеи</a>
-      <a class="head-tab${artistsActive ? ' is-active' : ''}" href="#/"${artistsActive ? ' aria-current="page"' : ''}>Художники</a>
+      <a class="head-tab${artistsActive ? ' is-active' : ''}" href="#/artists"${artistsActive ? ' aria-current="page"' : ''}>Художники</a>
     `;
   }
 
@@ -307,7 +307,7 @@
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     if (window.Ambient) window.Ambient.setMood('gallery');
     const artist = ARTIST.get(id);
-    if (!artist || artist.hidden) { gallery(); return; }
+    if (!artist || artist.hidden) { location.replace('#/artists'); return; }
     const works = (WORKS.get(id) || []).slice().sort(byYear);
     main.innerHTML = `
       <section class="artist-page">
@@ -380,7 +380,7 @@
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
     if (window.Ambient) window.Ambient.setMood('gallery');
     const museum = MUSEUM.get(id);
-    if (!museum) { museumsPage(); return; }
+    if (!museum) { location.replace('#/museums'); return; }
     const works = (museum.works || []).map((wid) => PAINTING.get(wid)).filter(Boolean).sort(byYear);
     main.innerHTML = `
       <section class="museum-page">
@@ -448,7 +448,7 @@
   function paintingPage(id) {
     setHeadNav('');
     const p = PAINTING.get(id);
-    if (!p) { gallery(); return; }
+    if (!p) { location.replace('#/'); return; }
     const artist = ARTIST.get(p.artist);
     const rawHash = location.hash.replace(/^#\/?/, '');
     const query = rawHash.includes('?') ? rawHash.slice(rawHash.indexOf('?') + 1) : '';
@@ -978,21 +978,22 @@
 
   function route() {
     closeWatch(true);
-    const atStart = !location.hash || location.hash === '#/';
-    if (atStart && history.state && history.state.introEntry) {
-      if (window.Intro && document.getElementById('intro').classList.contains('is-done')) {
-        gallery();
-        window.Intro.show();
-      }
-      return;
-    }
     const raw = location.hash.replace(/^#\/?/, '');
     const [kind, rawId] = raw.split('/');
     const [id] = String(rawId || '').split('?');
     if (window.Ambient) window.Ambient.setMood('gallery');
-    if (['artist', 'painting', 'museums', 'museum'].includes(kind) && !document.getElementById('intro').classList.contains('is-done')) {
-      if (window.Intro && window.Intro.skip) window.Intro.skip();
+
+    // Главная и два её раздела живут в общем split-экране.
+    if (!kind || kind === 'museums' || kind === 'artists') {
+      if (window.SplitHome) {
+        const view = kind === 'museums' || kind === 'artists' ? kind : 'split';
+        window.SplitHome.show(view);
+        window.scrollTo(0, 0);
+        return;
+      }
     }
+    if (window.SplitHome) window.SplitHome.hide();
+
     if (kind === 'artist') {
       artistPage(id);
       if (restoreDetailScroll(history.state)) {
@@ -1000,24 +1001,15 @@
         return;
       }
     } else if (kind === 'painting') paintingPage(id);
-    else if (kind === 'museums') {
-      museumsPage();
-      if (restoreMuseums(history.state)) {
-        main.focus({ preventScroll: true });
-        return;
-      }
-    } else if (kind === 'museum') {
+    else if (kind === 'museum') {
       museumPage(id);
       if (restoreDetailScroll(history.state)) {
         main.focus({ preventScroll: true });
         return;
       }
     } else {
-      gallery();
-      if (restoreGallery(history.state)) {
-        main.focus({ preventScroll: true });
-        return;
-      }
+      location.replace('#/');
+      return;
     }
     window.scrollTo(0, 0);
     main.focus({ preventScroll: true });
@@ -1025,10 +1017,12 @@
 
   function goHome() {
     closeWatch(true);
-    try { history.replaceState(null, '', '#/'); } catch (e) { /* ignore */ }
-    if (window.Ambient) window.Ambient.setMood('gallery');
-    gallery();
-    window.scrollTo(0, 0);
+    if (location.hash === '#/' || !location.hash) {
+      if (window.SplitHome) window.SplitHome.show('split');
+      window.scrollTo(0, 0);
+    } else {
+      location.hash = '#/';
+    }
   }
 
   window.ArtHome = goHome;

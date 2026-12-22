@@ -19,51 +19,106 @@
   <link rel="preload" href="assets/fonts/golos-6.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/fonts.css">
   <link rel="stylesheet" href="assets/css/main.css?v=20261221b">
+  <link rel="stylesheet" href="assets/css/split-home.css?v=20261222a">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebSite","name":"art!","url":"https://artseum.ru/","inLanguage":"ru-RU","description":"Галерея с аудиогидом: 80 художников, 8 эпох, 837 картин и 837 аудиогидов."}
   </script>
 </head>
-<body class="is-intro">
+<body class="is-split">
 
   <a class="skip-link" href="#main">К содержанию</a>
 
-  <div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Вход в галерею" tabindex="-1">
-    <div class="intro__mosaic" id="mosaic" aria-hidden="true"></div>
-    <div class="intro__veil" aria-hidden="true"></div>
-    <div class="intro__grain" aria-hidden="true"></div>
-    <div class="intro__ui">
-      <p class="intro__kicker">галерея, которая звучит</p>
-      <h1 class="intro__title"><img class="intro__logo" src="assets/img/logo.svg" width="1240" height="660" alt="art!"></h1>
-      <p class="intro__slogan">Услышь картины!</p>
-      <p class="intro__lede">
-        <span class="intro__lede-line">За слоями краски скрыты судьбы людей, их страсти, желания и истории, которые не увидеть глазами</span>
-        <span class="intro__lede-line">Прислушайтесь — и они раскроют вам свои тайны</span>
-      </p>
-      <div class="intro__choices" role="group" aria-label="С чего начать">
-        <a class="intro-choice" href="#/museums" data-enter data-target="#/museums">
-          <span class="intro-choice__name">Музеи</span>
-          <span class="intro-choice__line" aria-hidden="true"></span>
-          <span class="intro-choice__text">Собрания, в которых начинается история искусства.</span>
-        </a>
-        <a class="intro-choice" href="#/" data-enter data-target="#/">
-          <span class="intro-choice__name">Художники</span>
-          <span class="intro-choice__line" aria-hidden="true"></span>
-          <span class="intro-choice__text">Лента мастеров от Средневековья до наших дней.</span>
-        </a>
+  <div class="split" id="stage" data-state="split" tabindex="-1" aria-label="art! — стартовый экран">
+    <section class="panel panel--museums" data-panel="museums" id="panel-museums" aria-labelledby="title-museums" tabindex="-1">
+      <div class="panel__hero">
+        <div class="panel__mosaic" data-mosaic="museums" aria-hidden="true"></div>
+        <div class="panel__wash" aria-hidden="true"></div>
+        <div class="panel__intro">
+          <h2 class="panel__title" id="title-museums">Музеи</h2>
+          <p class="panel__sub">От древности до XX века: собрания, без которых трудно представить историю искусства. Выберите музей — внутри вас ждёт коллекция</p>
+        </div>
       </div>
+      <div class="panel__content" tabindex="-1">
+        <div class="panel__content-inner" data-feed="museums"></div>
+      </div>
+      <button class="panel__hit" type="button" data-open="museums" aria-controls="panel-museums" aria-label="Открыть раздел «Музеи»">
+        <span class="panel__rail" aria-hidden="true">
+          <span class="panel__rail-label">Музеи</span>
+        </span>
+      </button>
+    </section>
+
+    <section class="panel panel--artists" data-panel="artists" id="panel-artists" aria-labelledby="title-artists" tabindex="-1">
+      <div class="panel__hero">
+        <div class="panel__mosaic" data-mosaic="artists" aria-hidden="true"></div>
+        <div class="panel__wash" aria-hidden="true"></div>
+        <div class="panel__intro">
+          <h2 class="panel__title" id="title-artists">Художники</h2>
+          <p class="panel__sub">От Средневековья до XX века: художники, без которых трудно представить историю искусства. Выберите имя — внутри откроется галерея мастера</p>
+        </div>
+      </div>
+      <div class="panel__content" tabindex="-1">
+        <div class="panel__content-inner" data-feed="artists"></div>
+      </div>
+      <button class="panel__hit" type="button" data-open="artists" aria-controls="panel-artists" aria-label="Открыть раздел «Художники»">
+        <span class="panel__rail" aria-hidden="true">
+          <span class="panel__rail-label">Художники</span>
+        </span>
+      </button>
+    </section>
+
+    <div class="scroll-fade" aria-hidden="true"></div>
+
+    <div class="center">
+      <div class="center__inner">
+        <h1 class="center__logo">
+          <button class="center__brand" type="button" data-reset aria-label="art! — вернуться к выбору раздела">
+            <img src="assets/img/logo.svg" width="1240" height="660" alt="art!">
+          </button>
+        </h1>
+        <p class="center__slogan">Услышь картины!</p>
+        <p class="center__lede"><span class="center__lede-line">За слоями краски скрыты судьбы людей, их страсти, желания и истории, которые не увидеть глазами</span><br><span class="center__lede-line">Прислушайтесь — и они раскроют вам свои тайны</span></p>
+        <button class="screen-sound center__sound" id="splitSoundCenter" data-sound type="button" aria-pressed="false" aria-label="Включить звук">
+          <svg class="screen-sound__on" viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+            <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
+            <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <svg class="screen-sound__off" viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+            <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
+            <path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span class="screen-sound__label">Звук</span>
+        </button>
+      </div>
+      <a class="center__studio" href="https://www.toniqstudio.ru" target="_blank" rel="noopener">ToniQ Studio</a>
     </div>
-    <button class="sound intro-sound" id="introSound" type="button" aria-pressed="true" aria-label="Выключить звук">
-      <svg class="sound__on" viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
-        <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
-        <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
-      <svg class="sound__off" viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
-        <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
-        <path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
-      <span class="sound__label">Звук</span>
-    </button>
-    <a class="intro__studio" href="https://www.toniqstudio.ru" target="_blank" rel="noopener">ToniQ Studio</a>
+
+    <div class="screen-tools" role="group" aria-label="Логотип, поиск и звук">
+      <button class="home-mark" type="button" data-reset aria-label="art! — вернуться к двум панелям">
+        <img src="assets/img/logo.svg" width="1240" height="660" alt="">
+      </button>
+      <div class="screen-search" role="search">
+        <label class="visually-hidden" for="splitSearch">Поиск по сайту</label>
+        <div class="screen-search__field">
+          <svg class="screen-search__icon" viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input class="screen-search__input" id="splitSearch" type="search" placeholder="Поиск" autocomplete="off" spellcheck="false" aria-controls="splitSearchResults" aria-expanded="false">
+        </div>
+        <div class="screen-search__results" id="splitSearchResults" aria-live="polite" hidden></div>
+      </div>
+      <button class="screen-sound" id="splitSound" data-sound type="button" aria-pressed="false" aria-label="Включить звук">
+        <svg class="screen-sound__on" viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+          <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
+          <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <svg class="screen-sound__off" viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+          <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
+          <path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="screen-sound__label">Звук</span>
+      </button>
+    </div>
+
+    <p class="visually-hidden split-status" id="splitStatus" role="status" aria-live="polite"></p>
   </div>
 
   <header class="head" id="head">
@@ -118,7 +173,7 @@
 
   <script src="assets/js/data.js?v=20261222d"></script>
   <script src="assets/js/ambient.js?v=20261222a"></script>
-  <script src="assets/js/intro.js?v=20261216j"></script>
-  <script src="assets/js/app.js?v=20261222a"></script>
+  <script src="assets/js/split-home.js?v=20261222a"></script>
+  <script src="assets/js/app.js?v=20261222e"></script>
 </body>
 </html>

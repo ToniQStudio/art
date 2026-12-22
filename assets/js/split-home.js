@@ -1,0 +1,385 @@
+(() => {
+  const root = document.getElementById('stage');
+  const panels = Array.from(root.querySelectorAll('.panel'));
+  const center = root.querySelector('.center');
+  const homeMark = root.querySelector('.home-mark');
+  const status = document.getElementById('splitStatus');
+  const data = window.ART || {};
+
+  const assetBase = new URL('./', location.href).href;
+  const asset = (value) => new URL(String(value).replace(/^\//, ''), assetBase).href;
+
+  const museumSources = (data.museums || []).map((museum) => museum.panorama || museum.photo).filter(Boolean);
+  const portraitSources = (data.artists || [])
+    .filter((artist) => !artist.hidden)
+    .map((artist) => artist.portrait)
+    .filter(Boolean);
+  if (!portraitSources.length) portraitSources.push(...(data.intro || []).map((item) => item.src).filter(Boolean));
+
+  function seeded(seed) {
+    let state = seed >>> 0;
+    return () => {
+      state += 0x6D2B79F5;
+      let t = state;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function shuffled(list, random) {
+    const result = list.slice();
+    for (let i = result.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(random() * (i + 1));
+      [result[i], result[j]] = [result[j], result[i]];
+    }
+    return result;
+  }
+
+  function buildMosaic(kind, sources, count = 24) {
+    const holder = root.querySelector(`[data-mosaic="${kind}"]`);
+    if (!holder || !sources.length) return;
+    const random = seeded(kind === 'museums' ? 211 : 733);
+    const sequence = shuffled(sources, random);
+    const fragment = document.createDocumentFragment();
+    for (let i = 0; i < count; i += 1) {
+      const source = sequence[i % sequence.length];
+      const tile = document.createElement('div');
+      tile.className = 'panel__tile';
+      tile.style.setProperty('--i', i % 36);
+      tile.style.backgroundImage = `url("${asset(source)}")`;
+      const posX = 35 + random() * 30;
+      const posY = kind === 'artists' ? 16 + random() * 22 : 35 + random() * 30;
+      tile.style.backgroundPosition = `${posX.toFixed(1)}% ${posY.toFixed(1)}%`;
+      fragment.appendChild(tile);
+    }
+    holder.appendChild(fragment);
+  }
+
+  buildMosaic('museums', museumSources, 96);
+  buildMosaic('artists', portraitSources, 192);
+
+  const norm = (value) => String(value || '').toLowerCase().replace(/ё/g, 'е').trim();
+  const escapeHtml = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (ch) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+  }[ch]));
+  const siteHome = '';
+  const MUSEUM_ORDER = ['louvre', 'vatican', 'met', 'uffizi', 'russian-museum', 'tretyakov', 'national-gallery', 'hermitage', 'orsay', 'prado', 'moma', 'rijksmuseum', 'pushkin', 'guggenheim'];
+
+  function yearStart(value) {
+    const text = String(value || '').toLowerCase();
+    const match = text.match(/(1[0-9]{3}|20[0-9]{2}|[0-9]{3})/);
+    if (match) return Number(match[1]);
+    if (/xii\b|xii\s*век/.test(text)) return 1100;
+    if (/xi\b|xi\s*век/.test(text)) return 1000;
+    if (/xiii\b|xiii\s*век/.test(text)) return 1200;
+    if (/xiv\b|xiv\s*век/.test(text)) return 1300;
+    if (/xv\b|xv\s*век/.test(text)) return 1400;
+    if (/xvi\b|xvi\s*век/.test(text)) return 1500;
+    if (/xvii\b|xvii\s*век/.test(text)) return 1600;
+    if (/xviii\b|xviii\s*век/.test(text)) return 1700;
+    if (/xix\b|xix\s*век/.test(text)) return 1800;
+    if (/xx\b|xx\s*век/.test(text)) return 1900;
+    return Number.POSITIVE_INFINITY;
+  }
+
+  function renderFeeds() {
+    const museumHost = root.querySelector('[data-feed="museums"]');
+    const artistHost = root.querySelector('[data-feed="artists"]');
+    if (museumHost) {
+      const rank = new Map(MUSEUM_ORDER.map((id, index) => [id, index]));
+      const museums = (data.museums || []).slice().sort((a, b) =>
+        (rank.get(a.id) ?? MUSEUM_ORDER.length) - (rank.get(b.id) ?? MUSEUM_ORDER.length)
+        || (b.works?.length || 0) - (a.works?.length || 0)
+        || String(a.name).localeCompare(String(b.name), 'ru'));
+      museumHost.innerHTML = `<div class="feed-museum-grid">${museums.map((museum) => `
+        <a class="feed-museum-card" href="#/museum/${encodeURIComponent(museum.id)}" data-museum-id="${escapeHtml(museum.id)}">
+          <div class="feed-museum-card__media">
+            <img src="${escapeHtml(asset(museum.photo))}" alt="${escapeHtml(museum.photoAlt || museum.name)}" loading="lazy" decoding="async">
+          </div>
+          <div class="feed-museum-card__body">
+            <h3 class="feed-museum-card__name">${escapeHtml(museum.name)}</h3>
+            <p class="feed-museum-card__place">${escapeHtml(museum.city)} · ${escapeHtml(museum.country)}</p>
+          </div>
+        </a>`).join('')}</div>`;
+    }
+    if (artistHost) {
+      artistHost.innerHTML = (data.eras || []).map((era) => {
+        const artists = (data.artists || [])
+          .filter((artist) => artist.era === era.id && !artist.hidden)
+          .sort((a, b) => yearStart(a.years) - yearStart(b.years) || String(a.name).localeCompare(String(b.name), 'ru'));
+        if (!artists.length) return '';
+        return `<section class="feed-era" aria-labelledby="feed-era-${escapeHtml(era.id)}">
+          <header class="feed-era__head">
+            <h3 class="feed-era__name" id="feed-era-${escapeHtml(era.id)}">${escapeHtml(era.name)}</h3>
+            <p class="feed-era__years">${escapeHtml(era.years)}</p>
+            <p class="feed-era__desc">${escapeHtml(era.description)}</p>
+          </header>
+          <div class="feed-artist-grid">
+            ${artists.map((artist) => `
+              <a class="feed-artist-card" href="#/artist/${encodeURIComponent(artist.id)}" data-artist-id="${escapeHtml(artist.id)}">
+                <div class="feed-artist-card__img">
+                  <img src="${escapeHtml(asset(artist.portrait))}" alt="${escapeHtml(artist.name)}" loading="lazy" decoding="async">
+                </div>
+                <h4 class="feed-artist-card__name">${escapeHtml(artist.name)}</h4>
+                <p class="feed-artist-card__years">${escapeHtml(artist.years)}</p>
+              </a>`).join('')}
+          </div>
+        </section>`;
+      }).join('');
+    }
+  }
+
+  renderFeeds();
+  const searchInput = document.getElementById('splitSearch');
+  const searchResults = document.getElementById('splitSearchResults');
+  const searchRoot = searchInput ? searchInput.closest('.screen-search') : null;
+
+  function closeSearch() {
+    if (searchResults) searchResults.hidden = true;
+    if (searchInput) searchInput.setAttribute('aria-expanded', 'false');
+  }
+
+  if (searchInput && searchResults && searchRoot) {
+    const museumByWork = new Map();
+    for (const museum of data.museums || []) {
+      for (const workId of museum.works || []) museumByWork.set(workId, museum);
+    }
+    const artistIndex = (data.artists || [])
+      .filter((artist) => !artist.hidden)
+      .map((artist) => ({ artist, hay: norm([artist.name, artist.original, artist.years].filter(Boolean).join(' ')) }));
+    const museumIndex = (data.museums || [])
+      .map((museum) => ({ museum, hay: norm([museum.name, museum.city, museum.country].filter(Boolean).join(' ')) }));
+    const paintingIndex = (data.paintings || [])
+      .map((painting) => {
+        const artist = (data.artists || []).find((item) => item.id === painting.artist);
+        const museum = museumByWork.get(painting.id);
+        return {
+          painting, artist, museum,
+          hay: norm([painting.title, artist && artist.name, artist && artist.original, museum && museum.name, museum && museum.city, museum && museum.country].filter(Boolean).join(' ')),
+        };
+      });
+    const setSearchOpen = (open) => {
+      searchResults.hidden = !open;
+      searchInput.setAttribute('aria-expanded', String(open));
+    };
+    const renderSearch = () => {
+      const query = norm(searchInput.value);
+      if (!query) { searchResults.innerHTML = ''; setSearchOpen(false); return; }
+      const artists = artistIndex
+        .filter((item) => item.hay.includes(query))
+        .sort((x, y) => Number(norm(y.artist.name).startsWith(query)) - Number(norm(x.artist.name).startsWith(query)))
+        .slice(0, 5);
+      const museums = museumIndex
+        .filter((item) => item.hay.includes(query))
+        .sort((x, y) => Number(norm(y.museum.name).startsWith(query)) - Number(norm(x.museum.name).startsWith(query)))
+        .slice(0, 4);
+      const paintings = paintingIndex
+        .filter((item) => item.hay.includes(query))
+        .sort((x, y) => Number(norm(y.painting.title).startsWith(query)) - Number(norm(x.painting.title).startsWith(query)))
+        .slice(0, 8);
+      if (!artists.length && !museums.length && !paintings.length) {
+        setSearchOpen(true);
+        searchResults.innerHTML = '<p class="screen-search__empty">Ничего не найдено. Попробуйте художника, музей или картину.</p>';
+        return;
+      }
+      const group = (title, items, markup) => `<section class="screen-search__group">
+        <h2 class="screen-search__heading">${title}<span>${items.length}</span></h2>
+        ${markup}
+      </section>`;
+      const item = (href, image, name, meta, extra = '') => `<a class="screen-search__item" href="${href}">
+        <img class="screen-search__thumb${extra}" src="${escapeHtml(asset(image))}" alt="" loading="lazy" decoding="async">
+        <span class="screen-search__copy"><span class="screen-search__name">${escapeHtml(name)}</span><span class="screen-search__meta">${escapeHtml(meta)}</span></span>
+      </a>`;
+      searchResults.innerHTML = [
+        artists.length ? group('Художники', artists, artists.map(({ artist }) => item(`#/artist/${encodeURIComponent(artist.id)}`, artist.portrait, artist.name, artist.years || '', ' screen-search__thumb--artist')).join('')) : '',
+        museums.length ? group('Музеи', museums, museums.map(({ museum }) => item(`#/museum/${encodeURIComponent(museum.id)}`, museum.photo, museum.name, [museum.city, museum.country].filter(Boolean).join(' · '))).join('')) : '',
+        paintings.length ? group('Картины', paintings, paintings.map(({ painting, artist, museum }) => item(`#/painting/${encodeURIComponent(painting.id)}`, painting.thumb, painting.title, [artist && artist.name, museum && museum.name].filter(Boolean).join(' · '))).join('')) : '',
+      ].join('');
+      setSearchOpen(true);
+    };
+    searchInput.addEventListener('input', renderSearch);
+    searchInput.addEventListener('focus', () => { if (norm(searchInput.value)) renderSearch(); });
+    searchInput.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        event.stopPropagation();
+        searchInput.value = '';
+        searchResults.innerHTML = '';
+        setSearchOpen(false);
+        searchInput.blur();
+      }
+      if (event.key === 'Enter' && !event.isComposing) {
+        const first = searchResults.querySelector('.screen-search__item');
+        if (first) { event.preventDefault(); first.click(); }
+      }
+    });
+    searchResults.addEventListener('click', (event) => {
+      if (event.target.closest('.screen-search__item')) setSearchOpen(false);
+    });
+    document.addEventListener('pointerdown', (event) => {
+      if (!searchRoot.contains(event.target)) closeSearch();
+    });
+  }
+
+  const stateText = {
+    split: 'Выберите раздел: Музеи или Художники.',
+    museums: 'Открыт раздел «Музеи». Лента музеев.',
+    artists: 'Открыт раздел «Художники». Лента мастеров.',
+  };
+
+  let current = 'split';
+  let visible = false;
+  let booted = false;
+
+  function setView(next, { changed = true, focus = true } = {}) {
+    if (!['split', 'museums', 'artists'].includes(next)) next = 'split';
+    closeSearch();
+    current = next;
+    root.dataset.state = next;
+    if (changed) {
+      panels.forEach((panel) => { panel.scrollTop = 0; });
+      root.classList.remove('is-scrolled');
+    }
+    root.querySelectorAll('.panel__hit').forEach((hit) => {
+      const active = hit.dataset.open === next;
+      hit.inert = active;
+      hit.setAttribute('aria-expanded', active ? 'true' : 'false');
+    });
+    root.querySelectorAll('.panel__content').forEach((content) => {
+      content.inert = content.closest('.panel').dataset.panel !== next;
+    });
+    center.inert = next !== 'split';
+    document.title = next === 'split' ? 'art! — услышь картины' : `${next === 'museums' ? 'Музеи' : 'Художники'} — art!`;
+    status.textContent = stateText[next];
+
+    // Returning from a museum/artist page restores the exact list position.
+    const saved = history.state;
+    if (saved && saved.splitView === next && Number.isFinite(saved.splitScroll)) {
+      const panel = root.querySelector(`.panel[data-panel="${next}"]`);
+      window.requestAnimationFrame(() => {
+        if (!visible || current !== next) return;
+        if (panel) panel.scrollTop = Math.max(0, saved.splitScroll);
+        root.classList.toggle('is-scrolled', Boolean(panel && panel.scrollTop > 24));
+      });
+    }
+
+    if (changed && focus) {
+      window.setTimeout(() => {
+        if (!visible || current !== next) return;
+        const target = next === 'split'
+          ? center.querySelector('[data-reset]')
+          : root.querySelector(`.panel[data-panel="${next}"] .panel__content`);
+        if (target) target.focus({ preventScroll: true });
+      }, next === 'split' ? 60 : 520);
+    }
+  }
+
+  function show(next, options = {}) {
+    if (!['museums', 'artists'].includes(next)) next = 'split';
+    const changed = !visible || next !== current;
+    visible = true;
+    root.hidden = false;
+    document.body.classList.add('is-split');
+    setView(next, { changed, focus: options.focus !== undefined ? options.focus : booted });
+    booted = true;
+    window.scrollTo(0, 0);
+    const skip = document.querySelector('.skip-link');
+    if (skip) { skip.setAttribute('href', '#stage'); skip.textContent = 'К выбору раздела'; }
+  }
+
+  function hide() {
+    if (!visible && root.hidden) return;
+    visible = false;
+    closeSearch();
+    document.body.classList.remove('is-split');
+    root.hidden = true;
+    root.classList.remove('is-scrolled');
+    const skip = document.querySelector('.skip-link');
+    if (skip) { skip.setAttribute('href', '#main'); skip.textContent = 'К содержанию'; }
+  }
+
+  window.SplitHome = { show, hide, current: () => current };
+
+  root.addEventListener('click', (event) => {
+    if (window.Ambient && window.Ambient.enabled && window.Ambient.state !== 'running') window.Ambient.start();
+    const opener = event.target.closest('[data-open]');
+    if (opener) {
+      const panel = opener.closest('.panel');
+      if (panel) {
+        const target = panel.dataset.panel === 'museums' ? '#/museums' : '#/artists';
+        if (location.hash !== target) location.hash = target;
+        return;
+      }
+    }
+    if (event.target.closest('[data-reset]')) {
+      event.preventDefault();
+      if (location.hash === '#/' || !location.hash) show('split');
+      else location.hash = '#/';
+      return;
+    }
+    const link = event.target.closest('a[href^="#/"]');
+    if (link) {
+      const panel = link.closest('.panel');
+      try {
+        history.replaceState({ ...(history.state || {}), splitView: current, splitScroll: panel ? panel.scrollTop : 0 }, '');
+      } catch (e) { /* history may be unavailable */ }
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (!visible || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
+    const target = event.target;
+    if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable)) return;
+    if (event.key === 'Escape' && current !== 'split') {
+      event.preventDefault();
+      location.hash = '#/';
+    }
+    if (event.key === 'ArrowLeft' && current !== 'split') {
+      event.preventDefault();
+      location.hash = '#/museums';
+    }
+    if (event.key === 'ArrowRight' && current !== 'split') {
+      event.preventDefault();
+      location.hash = '#/artists';
+    }
+  });
+
+  const soundButtons = Array.from(document.querySelectorAll('[data-sound]'));
+  const ambient = window.Ambient || null;
+  function reflectSound() {
+    const on = Boolean(ambient && ambient.state === 'running');
+    soundButtons.forEach((button) => {
+      button.setAttribute('aria-pressed', on ? 'true' : 'false');
+      button.setAttribute('aria-label', on ? 'Выключить звук' : 'Включить звук');
+    });
+  }
+  if (soundButtons.length && ambient) {
+    reflectSound();
+    document.addEventListener('art:audio', reflectSound);
+    soundButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        const pressed = button.getAttribute('aria-pressed') === 'true';
+        if (pressed && ambient.state !== 'running') {
+          ambient.start();
+          document.dispatchEvent(new CustomEvent('art:sound', { detail: { sound: true } }));
+          reflectSound();
+          return;
+        }
+        const nextSound = !pressed;
+        ambient.setEnabled(nextSound);
+        document.dispatchEvent(new CustomEvent('art:sound', { detail: { sound: nextSound } }));
+        reflectSound();
+      });
+    });
+  }
+
+  panels.forEach((panel) => {
+    panel.addEventListener('scroll', () => {
+      if (panel.dataset.panel === current) {
+        root.classList.toggle('is-scrolled', panel.scrollTop > 24);
+      }
+    }, { passive: true });
+  });
+
+})();

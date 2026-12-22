@@ -70,23 +70,24 @@ const report = {};
 await viewport(1440, 900);
 
 await goto(`${BASE}/`, 2600);
-report.intro = await evaluate(`(() => ({
-  tiles: document.querySelectorAll('.tile').length,
-  title: document.querySelector('.intro__title')?.textContent.trim(),
-  button: document.querySelector('[data-enter]')?.textContent.trim(),
-  bodyIntro: document.body.classList.contains('is-intro')
+report.home = await evaluate(`(() => ({
+  state: document.getElementById('stage')?.dataset.state,
+  bodySplit: document.body.classList.contains('is-split'),
+  museums: document.querySelectorAll('.feed-museum-card').length,
+  artists: document.querySelectorAll('.feed-artist-card').length,
+  title: document.title,
+  oldIntroGone: !document.getElementById('intro')
 }))()`);
-await shot('01-intro');
+await shot('01-split-home');
 
-await evaluate(`document.querySelector('[data-enter][data-target="#/"]').click()`);
+await evaluate(`document.querySelector('[data-open="artists"]').click()`);
 await sleep(1400);
 report.gallery = await evaluate(`(() => ({
-  introDone: document.getElementById('intro').classList.contains('is-done'),
-  eras: document.querySelectorAll('.era').length,
-  artists: document.querySelectorAll('.artist-card').length,
-  audioIcons: document.querySelectorAll('.work-card__audio').length,
-  firstEra: document.querySelector('.era__name')?.textContent,
-  h1: document.querySelector('#main h1')?.textContent.trim()
+  state: document.getElementById('stage')?.dataset.state,
+  eras: document.querySelectorAll('.feed-era').length,
+  artists: document.querySelectorAll('.feed-artist-card').length,
+  firstEra: document.querySelector('.feed-era__name')?.textContent,
+  heroTitle: document.querySelector('.panel--artists .panel__title')?.textContent.trim()
 }))()`);
 await shot('02-gallery');
 
@@ -135,11 +136,12 @@ if (hasPlay) {
 }
 
 await evaluate(`document.querySelector('.brand').click()`);
-await sleep(600);
+await sleep(900);
 report.home = await evaluate(`(() => ({
   hash: location.hash,
-  intro: !document.getElementById('intro').classList.contains('is-done'),
-  eras: document.querySelectorAll('.era').length
+  state: document.getElementById('stage')?.dataset.state,
+  bodySplit: document.body.classList.contains('is-split'),
+  eras: document.querySelectorAll('.feed-era').length
 }))()`);
 
 // landscape painting
@@ -225,13 +227,14 @@ await sleep(400);
 await goto(`${BASE}/#/museums`, 1400);
 report.museums = await evaluate(`(() => ({
   hash: location.hash,
-  cards: document.querySelectorAll('.museum-card').length,
-  title: document.querySelector('.museums__title')?.textContent,
-  first: document.querySelector('.museum-card')?.getAttribute('href')
+  state: document.getElementById('stage')?.dataset.state,
+  cards: document.querySelectorAll('.feed-museum-card').length,
+  title: document.querySelector('.panel--museums .panel__title')?.textContent,
+  first: document.querySelector('.feed-museum-card')?.getAttribute('href')
 }))()`);
 await shot('11-museums');
 
-await evaluate(`document.querySelector('.museum-card').click()`);
+await evaluate(`document.querySelector('.feed-museum-card').click()`);
 await sleep(900);
 report.museum = await evaluate(`(() => ({
   hash: location.hash,
