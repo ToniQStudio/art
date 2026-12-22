@@ -72,7 +72,7 @@
       border-radius: 999px;
     }
 
-    /* Видимая часть открытого раздела: стоим на верху страницы и уезжаем вверх при скролле. */
+    /* Видимая часть открытого раздела: фон остаётся на месте, а лента с текстом едет поверх него. */
     .panel__hero {
       position: relative;
       width: 100%;
@@ -80,6 +80,12 @@
       height: 100dvh;
       overflow: hidden;
       isolation: isolate;
+    }
+    .split[data-state="museums"] .panel--museums .panel__hero,
+    .split[data-state="artists"] .panel--artists .panel__hero {
+      position: sticky;
+      top: 0;
+      z-index: 0;
     }
     .panel__hero::after {
       content: "";
@@ -287,7 +293,7 @@
       position: relative;
       z-index: 2;
       padding: clamp(58px, 8vw, 118px) clamp(24px, 5vw, 88px) clamp(120px, 18vh, 220px);
-      background: var(--ink);
+      background: linear-gradient(180deg, rgba(11, 10, 9, 0) 0, var(--ink) clamp(70px, 10vh, 118px), var(--ink) 100%);
       opacity: 0;
       visibility: hidden;
       transition: opacity 0.45s ease 0.28s;

@@ -91,6 +91,18 @@ report.gallery = await evaluate(`(() => ({
 }))()`);
 await shot('02-gallery');
 
+await evaluate(`document.querySelector('.panel--artists').scrollTop = 400`);
+await sleep(300);
+report.sticky = await evaluate(`(() => {
+  const p = document.querySelector('.panel--artists');
+  const h = p.querySelector('.panel__hero').getBoundingClientRect();
+  const c = p.querySelector('.panel__content').getBoundingClientRect();
+  const r = p.getBoundingClientRect();
+  return { scroll: p.scrollTop, heroOffset: Math.round(h.top - r.top), contentOffset: Math.round(c.top - r.top), contentFade: getComputedStyle(p.querySelector('.panel__content')).backgroundImage.includes('linear-gradient') };
+})()`);
+await evaluate(`document.querySelector('.panel--artists').scrollTop = 0`);
+await sleep(150);
+
 await evaluate(`document.querySelector('a[href="#/artist/leonardo"]').click()`);
 await sleep(1200);
 report.artist = await evaluate(`(() => ({
