@@ -587,7 +587,8 @@
       inset: 0;
       z-index: 20;
       display: grid;
-      place-items: center;
+      place-items: start center;
+      padding-top: clamp(104px, 12vh, 136px);
       pointer-events: none;
       transition: opacity 0.38s ease, transform 0.75s var(--ease), visibility 0.38s ease;
     }
@@ -595,46 +596,45 @@
       content: "";
       position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse 54% 59% at 50% 46%, rgba(7, 6, 5, 0.9) 0%, rgba(7, 6, 5, 0.76) 37%, rgba(7, 6, 5, 0.25) 66%, transparent 84%);
+      background: radial-gradient(ellipse 38% 34% at 50% 24%, rgba(7, 6, 5, 0.84) 0%, rgba(7, 6, 5, 0.62) 42%, rgba(7, 6, 5, 0.16) 72%, transparent 88%);
     }
     .center__inner {
       position: relative;
-      width: min(calc(100% - 2 * var(--gut)), 1040px);
-      transform: translateY(-7vh);
+      width: min(calc(100% - 2 * var(--gut)), 900px);
       text-align: center;
     }
     .center__kicker {
-      margin-bottom: clamp(10px, 1.8vh, 18px);
+      margin-bottom: clamp(6px, 1vh, 10px);
       color: var(--gold);
-      font-size: 10px;
+      font-size: 9px;
       line-height: 1.2;
-      letter-spacing: 0.32em;
+      letter-spacing: 0.28em;
       text-transform: uppercase;
       text-shadow: 0 2px 24px rgba(0, 0, 0, 0.8);
     }
     .center__logo { margin: 0; line-height: 0; }
     .center__brand { display: inline-block; cursor: pointer; pointer-events: auto; }
     .center__brand img {
-      width: clamp(210px, 23vw, 345px);
+      width: clamp(140px, 14vw, 210px);
       height: auto;
-      filter: drop-shadow(0 26px 56px rgba(0, 0, 0, 0.58));
+      filter: drop-shadow(0 16px 32px rgba(0, 0, 0, 0.48));
     }
     .center__slogan {
-      margin-top: clamp(12px, 2vh, 20px);
+      margin-top: clamp(8px, 1.2vh, 13px);
       font-family: var(--display);
-      font-size: clamp(28px, 3.15vw, 46px);
+      font-size: clamp(22px, 2.1vw, 32px);
       line-height: 1;
       letter-spacing: 0.01em;
       color: var(--gold);
-      text-shadow: 0 2px 24px rgba(0, 0, 0, 0.8);
+      text-shadow: 0 2px 20px rgba(0, 0, 0, 0.8);
     }
     .center__lede {
       max-width: 100%;
-      margin: clamp(11px, 1.6vh, 17px) auto 0;
+      margin: clamp(8px, 1.2vh, 13px) auto 0;
       color: var(--paper-2);
-      font-size: clamp(13px, 1.25vw, 18px);
-      line-height: 1.5;
-      text-shadow: 0 2px 24px rgba(0, 0, 0, 0.82);
+      font-size: clamp(12px, 1.02vw, 15px);
+      line-height: 1.45;
+      text-shadow: 0 2px 20px rgba(0, 0, 0, 0.82);
     }
     .center__lede-line { white-space: nowrap; }
     .center__studio {
@@ -683,8 +683,8 @@
     @media (max-width: 760px) {
       .screen-tools { top: 14px; padding: 0 12px; gap: 8px; }
       .screen-search { width: auto; max-width: none; flex: 0 1 clamp(120px, 38vw, 160px); }
-      .center { display: flex; flex-direction: column; justify-content: center; align-items: center; }
-      .center__studio { position: static; transform: none; margin-top: 18px; }
+      .center { display: flex; flex-direction: column; justify-content: flex-start; align-items: center; padding-top: clamp(84px, 12vh, 104px); }
+      .center__studio { position: static; transform: none; margin-top: 14px; }
       .center__lede-line { white-space: normal; }
       .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .panel--museums { border-right-width: 1px; }
@@ -703,7 +703,7 @@
       .center__lede { font-size: 13px; }
     }
     @media (max-height: 620px) {
-      .center__inner { transform: translateY(-4vh); }
+      .center { padding-top: 84px; }
       .center__lede { display: none; }
       .panel__sub { margin-top: 8px; }
       .panel__intro { bottom: 22px; }
