@@ -319,21 +319,14 @@
       writing-mode: vertical-rl;
       text-orientation: mixed;
       font-family: var(--display);
-      font-size: clamp(24px, 2.45vw, 40px);
+      font-size: clamp(26px, 2.75vw, 44px);
       line-height: 1;
       letter-spacing: 0.11em;
       white-space: nowrap;
       color: var(--paper);
       text-shadow: 0 2px 18px rgba(0, 0, 0, 0.7);
     }
-    .panel__rail-arrow {
-      color: var(--gold);
-      font-size: 22px;
-      line-height: 1;
-      transition: transform 0.3s var(--ease);
-    }
     .panel__hit:hover .panel__rail-label { color: var(--gold); }
-    .panel__hit:hover .panel__rail-arrow { transform: translateX(4px); }
 
     .split[data-state="museums"] .panel--artists .panel__intro,
     .split[data-state="artists"] .panel--museums .panel__intro {
@@ -356,7 +349,6 @@
     .panel__content {
       position: relative;
       z-index: 2;
-      min-height: 150vh;
       padding: clamp(58px, 8vw, 118px) clamp(24px, 5vw, 88px) clamp(120px, 18vh, 220px);
       background: var(--ink);
       opacity: 0;
@@ -370,81 +362,113 @@
     }
     .panel__content:focus { outline: none; }
     .panel__content-inner { width: min(100%, 1240px); margin: 0 auto; }
-    .panel__content-kicker {
-      margin-bottom: clamp(10px, 1.4vw, 16px);
-      color: var(--gold);
-      font-size: 10px;
-      line-height: 1.3;
-      letter-spacing: 0.23em;
-      text-transform: uppercase;
-    }
-    .panel__content-title {
-      font-family: var(--display);
-      font-size: clamp(42px, 5.6vw, 86px);
-      font-weight: 500;
-      line-height: 0.93;
-      letter-spacing: -0.035em;
-      color: var(--paper);
-    }
-    .panel__content-note {
-      max-width: 52ch;
-      margin-top: clamp(16px, 2vw, 24px);
-      color: var(--paper-2);
-      font-size: clamp(14px, 1.3cqi, 18px);
-      line-height: 1.55;
-    }
-    .ghost-grid {
+
+    /* Реальные ленты с главной сайта: карточки не ведут глубже. */
+    .feed-museum-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: clamp(14px, 1.7vw, 26px);
-      margin-top: clamp(38px, 5vw, 72px);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(60px, 7.5vw, 108px) clamp(24px, 3vw, 44px);
     }
-    .ghost-card {
+    .feed-museum-card,
+    .feed-artist-card {
       position: relative;
-      min-height: clamp(210px, 24vw, 310px);
-      padding: clamp(18px, 2vw, 28px);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      overflow: hidden;
-      border: 1px solid rgba(200, 164, 92, 0.2);
-      background:
-        linear-gradient(135deg, rgba(200, 164, 92, 0.085), transparent 43%),
-        linear-gradient(160deg, #17130f, #100e0b 70%);
+      display: block;
+      min-width: 0;
+      padding: 10px;
+      border: 1px solid rgba(200, 164, 92, 0.26);
+      background: linear-gradient(155deg, #17130e 0%, #100d0a 62%, #0c0a08 100%);
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.24);
     }
-    .ghost-card::before {
+    .feed-museum-card::before,
+    .feed-artist-card::before {
       content: "";
       position: absolute;
-      right: -70px;
-      bottom: -80px;
-      width: 260px;
-      height: 260px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(200, 164, 92, 0.14), transparent 68%);
+      inset: 5px;
+      z-index: 2;
+      border: 1px solid rgba(200, 164, 92, 0.14);
+      pointer-events: none;
     }
-    .ghost-card__art {
-      display: block;
+    .feed-museum-card__media {
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: var(--ink-2);
+    }
+    .feed-museum-card__media img,
+    .feed-artist-card__img img {
       width: 100%;
-      height: 54%;
-      min-height: 92px;
-      border: 1px solid rgba(200, 164, 92, 0.16);
-      background: linear-gradient(110deg, rgba(243, 238, 228, 0.06) 0%, rgba(243, 238, 228, 0.015) 42%, rgba(243, 238, 228, 0.06) 100%);
+      height: 100%;
+      object-fit: cover;
     }
-    .ghost-card__line {
-      position: relative;
-      z-index: 1;
+    .feed-museum-card__media img { object-position: 50% 45%; }
+    .feed-museum-card__body { padding-top: 16px; }
+    .feed-museum-card__name {
+      margin: 0;
+      font-family: var(--display);
+      font-size: clamp(22px, 1.9vw, 28px);
+      font-weight: 400;
+      line-height: 1.12;
+      text-align: left;
+      color: var(--paper);
+    }
+    .feed-museum-card__place {
+      margin: 4px 0 0;
+      color: var(--paper-2);
+      font-size: 14px;
+      letter-spacing: 0.01em;
+    }
+
+    .feed-era { padding: clamp(120px, 15vw, 220px) 0 0; }
+    .feed-era:first-child { padding-top: 0; }
+    .feed-era__head { display: block; margin-bottom: 48px; }
+    .feed-era__name {
+      margin: 0;
+      font-family: var(--display);
+      font-size: clamp(48px, 6.8vw, 88px);
+      font-weight: 400;
+      line-height: 0.95;
+      letter-spacing: -0.025em;
+    }
+    .feed-era__years {
       display: block;
-      width: 46%;
-      height: 1px;
-      margin-top: auto;
-      background: rgba(200, 164, 92, 0.44);
-    }
-    .ghost-card__line + .ghost-card__line { width: 27%; margin-top: 13px; background: rgba(243, 238, 228, 0.22); }
-    .panel__content-end {
-      margin-top: clamp(42px, 5vw, 72px);
-      color: var(--muted);
-      font-size: 12px;
+      margin: 12px 0 0;
+      font-size: 16px;
       letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .feed-era__desc {
+      max-width: 64ch;
+      margin: 20px 0 0;
+      font-family: var(--body);
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--paper-2);
+    }
+    .feed-artist-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(60px, 7.5vw, 108px) clamp(24px, 3vw, 44px);
+    }
+    .feed-artist-card__img {
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: var(--ink-2);
+    }
+    .feed-artist-card__img img { object-position: 50% 22%; }
+    .feed-artist-card__name {
+      margin: 14px 0 0;
+      font-family: var(--display);
+      font-size: clamp(22px, 1.9vw, 28px);
+      font-weight: 400;
+      line-height: 1.12;
+      text-align: left;
+      color: var(--paper);
+    }
+    .feed-artist-card__years {
+      margin: 4px 0 0;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--paper-2);
+      letter-spacing: 0.01em;
     }
 
     /* Нижний градиент появляется поверх контента именно при прокрутке. */
@@ -696,6 +720,24 @@
 
     .split-status { position: absolute; }
 
+    @media (max-width: 1100px) {
+      .feed-artist-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(55px, 7vw, 80px) clamp(20px, 3vw, 36px); }
+    }
+    @media (max-width: 820px) {
+      .feed-museum-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(55px, 7vw, 80px) clamp(20px, 3vw, 36px); }
+      .feed-artist-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(48px, 6vw, 72px) clamp(24px, 2.5vw, 32px); }
+      .feed-era { padding: 80px 0 0; }
+      .feed-era:first-child { padding-top: 0; }
+      .feed-era__head { margin-bottom: 30px; }
+      .feed-era__name { font-size: clamp(40px, 7vw, 56px); }
+    }
+    @media (max-width: 600px) {
+      .feed-museum-grid, .feed-artist-grid { grid-template-columns: 1fr; gap: 56px; }
+      .feed-museum-card__name, .feed-artist-card__name { font-size: 24px; }
+      .feed-artist-card__years { font-size: 13.5px; }
+      .feed-era__name { font-size: 38px; }
+      .feed-era__years { font-size: 14px; }
+    }
     @media (max-width: 760px) {
       .screen-tools { top: 14px; padding: 0 12px; gap: 8px; }
       .screen-search { width: auto; max-width: none; flex: 0 1 clamp(120px, 38vw, 160px); }
@@ -709,9 +751,6 @@
       .panel__title { font-size: clamp(34px, 17.5cqi, 110px); letter-spacing: -0.045em; }
       .center__lede { max-width: 34ch; }
       .panel__content { padding: 58px 22px 150px; }
-      .panel__content-title { font-size: clamp(36px, 9vw, 56px); }
-      .ghost-grid { grid-template-columns: 1fr; }
-      .ghost-card { min-height: 180px; }
       .scroll-fade { height: clamp(90px, 16vh, 150px); }
     }
     @media (min-width: 761px) and (max-width: 820px) {
@@ -720,7 +759,6 @@
     @media (max-width: 420px) {
       .panel__sub { font-size: 13px; line-height: 1.4; }
       .center__lede { font-size: 13px; }
-      .panel__content-note { font-size: 13px; }
     }
     @media (max-height: 620px) {
       .center { padding-top: 84px; }
@@ -751,59 +789,11 @@
         </div>
       </div>
       <div class="panel__content" tabindex="-1">
-        <div class="panel__content-inner">
-          <p class="panel__content-kicker">раздел в работе</p>
-          <h2 class="panel__content-title">Здесь появится<br>список музеев</h2>
-          <p class="panel__content-note">Это временные карточки-заглушки: проверяем прокрутку, градиент и переход. Настоящий список добавим позже.</p>
-          <div class="ghost-grid" aria-hidden="true">
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          </div>
-          <p class="panel__content-end">Конец тестовой заглушки раздела «Музеи».</p>
-        </div>
+        <div class="panel__content-inner" data-feed="museums"></div>
       </div>
       <button class="panel__hit" type="button" data-open="museums" aria-controls="panel-museums" aria-label="Открыть раздел «Музеи»">
         <span class="panel__rail" aria-hidden="true">
           <span class="panel__rail-label">Музеи</span>
-          <span class="panel__rail-arrow">→</span>
         </span>
       </button>
     </section>
@@ -818,59 +808,11 @@
         </div>
       </div>
       <div class="panel__content" tabindex="-1">
-        <div class="panel__content-inner">
-          <p class="panel__content-kicker">раздел в работе</p>
-          <h2 class="panel__content-title">Здесь появится<br>лента художников</h2>
-          <p class="panel__content-note">Это временные карточки-заглушки: проверяем прокрутку, градиент и переход. Настоящий список добавим позже.</p>
-          <div class="ghost-grid" aria-hidden="true">
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          <div class="ghost-card" aria-hidden="true">
-            <span class="ghost-card__art"></span>
-            <span class="ghost-card__line"></span>
-            <span class="ghost-card__line"></span>
-          </div>
-          </div>
-          <p class="panel__content-end">Конец тестовой заглушки раздела «Художники».</p>
-        </div>
+        <div class="panel__content-inner" data-feed="artists"></div>
       </div>
       <button class="panel__hit" type="button" data-open="artists" aria-controls="panel-artists" aria-label="Открыть раздел «Художники»">
         <span class="panel__rail" aria-hidden="true">
           <span class="panel__rail-label">Художники</span>
-          <span class="panel__rail-arrow">←</span>
         </span>
       </button>
     </section>
@@ -998,6 +940,73 @@
         '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
       }[ch]));
       const siteHome = new URL('../../index.html', location.href).href;
+      const MUSEUM_ORDER = ['louvre', 'vatican', 'met', 'uffizi', 'russian-museum', 'tretyakov', 'national-gallery', 'hermitage', 'orsay', 'prado', 'moma', 'rijksmuseum', 'pushkin', 'guggenheim'];
+
+      function yearStart(value) {
+        const text = String(value || '').toLowerCase();
+        const match = text.match(/(1[0-9]{3}|20[0-9]{2}|[0-9]{3})/);
+        if (match) return Number(match[1]);
+        if (/xii\b|xii\s*век/.test(text)) return 1100;
+        if (/xi\b|xi\s*век/.test(text)) return 1000;
+        if (/xiii\b|xiii\s*век/.test(text)) return 1200;
+        if (/xiv\b|xiv\s*век/.test(text)) return 1300;
+        if (/xv\b|xv\s*век/.test(text)) return 1400;
+        if (/xvi\b|xvi\s*век/.test(text)) return 1500;
+        if (/xvii\b|xvii\s*век/.test(text)) return 1600;
+        if (/xviii\b|xviii\s*век/.test(text)) return 1700;
+        if (/xix\b|xix\s*век/.test(text)) return 1800;
+        if (/xx\b|xx\s*век/.test(text)) return 1900;
+        return Number.POSITIVE_INFINITY;
+      }
+
+      function renderFeeds() {
+        const museumHost = root.querySelector('[data-feed="museums"]');
+        const artistHost = root.querySelector('[data-feed="artists"]');
+        if (museumHost) {
+          const rank = new Map(MUSEUM_ORDER.map((id, index) => [id, index]));
+          const museums = (data.museums || []).slice().sort((a, b) =>
+            (rank.get(a.id) ?? MUSEUM_ORDER.length) - (rank.get(b.id) ?? MUSEUM_ORDER.length)
+            || (b.works?.length || 0) - (a.works?.length || 0)
+            || String(a.name).localeCompare(String(b.name), 'ru'));
+          museumHost.innerHTML = `<div class="feed-museum-grid">${museums.map((museum) => `
+            <article class="feed-museum-card">
+              <div class="feed-museum-card__media">
+                <img src="${escapeHtml(asset(museum.photo))}" alt="${escapeHtml(museum.photoAlt || museum.name)}" loading="lazy" decoding="async">
+              </div>
+              <div class="feed-museum-card__body">
+                <h3 class="feed-museum-card__name">${escapeHtml(museum.name)}</h3>
+                <p class="feed-museum-card__place">${escapeHtml(museum.city)} · ${escapeHtml(museum.country)}</p>
+              </div>
+            </article>`).join('')}</div>`;
+        }
+        if (artistHost) {
+          artistHost.innerHTML = (data.eras || []).map((era) => {
+            const artists = (data.artists || [])
+              .filter((artist) => artist.era === era.id && !artist.hidden)
+              .sort((a, b) => yearStart(a.years) - yearStart(b.years) || String(a.name).localeCompare(String(b.name), 'ru'));
+            if (!artists.length) return '';
+            return `<section class="feed-era" aria-labelledby="feed-era-${escapeHtml(era.id)}">
+              <header class="feed-era__head">
+                <h3 class="feed-era__name" id="feed-era-${escapeHtml(era.id)}">${escapeHtml(era.name)}</h3>
+                <p class="feed-era__years">${escapeHtml(era.years)}</p>
+                <p class="feed-era__desc">${escapeHtml(era.description)}</p>
+              </header>
+              <div class="feed-artist-grid">
+                ${artists.map((artist) => `
+                  <article class="feed-artist-card">
+                    <div class="feed-artist-card__img">
+                      <img src="${escapeHtml(asset(artist.portrait))}" alt="${escapeHtml(artist.name)}" loading="lazy" decoding="async">
+                    </div>
+                    <h4 class="feed-artist-card__name">${escapeHtml(artist.name)}</h4>
+                    <p class="feed-artist-card__years">${escapeHtml(artist.years)}</p>
+                  </article>`).join('')}
+              </div>
+            </section>`;
+          }).join('');
+        }
+      }
+
+      renderFeeds();
       const searchInput = document.getElementById('splitSearch');
       const searchResults = document.getElementById('splitSearchResults');
       const searchRoot = searchInput ? searchInput.closest('.screen-search') : null;
