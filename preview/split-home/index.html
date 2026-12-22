@@ -659,7 +659,7 @@
     /* --- логотип отдельно от поиска и звука --- */
     .home-mark {
       position: absolute;
-      top: clamp(18px, 2.2vw, 30px);
+      top: 0;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -667,8 +667,8 @@
       padding: 0;
       line-height: 0;
     }
-    .split[data-state="museums"] .home-mark { right: var(--gut); left: auto; }
-    .split[data-state="artists"] .home-mark { left: var(--gut); right: auto; }
+    .split[data-state="museums"] .home-mark { right: calc(var(--rail) + var(--gut)); left: auto; }
+    .split[data-state="artists"] .home-mark { left: calc(var(--rail) + var(--gut)); right: auto; }
     .home-mark img {
       width: clamp(58px, 5.2vw, 78px);
       height: auto;
