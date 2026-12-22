@@ -187,6 +187,8 @@
       overflow: hidden;
       background-size: cover;
     }
+    .panel--museums .panel__mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .panel--artists .panel__mosaic { grid-template-columns: repeat(8, minmax(0, 1fr)); }
     .panel__tile {
       min-width: 0;
       min-height: 0;
@@ -694,17 +696,14 @@
 
     .split-status { position: absolute; }
 
-    @media (max-width: 1000px) and (min-width: 761px) {
-      .panel__mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    }
     @media (max-width: 760px) {
       .screen-tools { top: 14px; padding: 0 12px; gap: 8px; }
       .screen-search { width: auto; max-width: none; flex: 0 1 clamp(120px, 38vw, 160px); }
       .center { display: flex; flex-direction: column; justify-content: flex-start; align-items: center; padding-top: clamp(84px, 12vh, 104px); }
       .center__studio { position: static; transform: none; margin-top: 14px; }
       .center__lede-line { white-space: normal; }
-      .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .panel--artists .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .panel--museums .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .panel--artists .panel__mosaic { grid-template-columns: repeat(4, minmax(0, 1fr)); }
       .panel--museums { border-right-width: 1px; }
       .panel__intro { left: 16px; right: 16px; }
       .panel__title { font-size: clamp(34px, 17.5cqi, 110px); letter-spacing: -0.045em; }
@@ -981,7 +980,7 @@
           const source = sequence[i % sequence.length];
           const tile = document.createElement('div');
           tile.className = 'panel__tile';
-          tile.style.setProperty('--i', i);
+          tile.style.setProperty('--i', i % 36);
           tile.style.backgroundImage = `url("${asset(source)}")`;
           const posX = 35 + random() * 30;
           const posY = kind === 'artists' ? 16 + random() * 22 : 35 + random() * 30;
@@ -992,7 +991,7 @@
       }
 
       buildMosaic('museums', museumSources, 96);
-      buildMosaic('artists', portraitSources, 96);
+      buildMosaic('artists', portraitSources, 192);
 
       const norm = (value) => String(value || '').toLowerCase().replace(/ё/g, 'е').trim();
       const escapeHtml = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (ch) => ({
