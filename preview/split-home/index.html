@@ -172,13 +172,15 @@
       transition: transform 1.5s var(--ease), filter 0.8s var(--ease), opacity 0.7s var(--ease);
     }
     .panel--museums .panel__mosaic { filter: saturate(0.55) contrast(1.08) brightness(0.63) sepia(0.08); }
-    /* Портреты: квадратные карточки без зазоров; кадр целиком заполняет квадрат. */
+    /* Квадратные портреты и широкие фотографии музеев: без зазоров, кадр заполняет карточку. */
+    .panel--museums .panel__mosaic,
     .panel--artists .panel__mosaic {
       grid-auto-rows: max-content;
       align-content: start;
       gap: 0;
       overflow: hidden;
     }
+    .panel--museums .panel__tile { aspect-ratio: 16 / 9; }
     .panel--artists .panel__tile {
       position: relative;
       aspect-ratio: 1 / 1;
@@ -693,7 +695,7 @@
     .split-status { position: absolute; }
 
     @media (max-width: 1000px) and (min-width: 761px) {
-      .panel--artists .panel__mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .panel__mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     @media (max-width: 760px) {
       .screen-tools { top: 14px; padding: 0 12px; gap: 8px; }
@@ -942,7 +944,7 @@
       const assetBase = new URL('../../', location.href).href;
       const asset = (value) => new URL(String(value).replace(/^\//, ''), assetBase).href;
 
-      const museumSources = (data.museums || []).map((museum) => museum.photo).filter(Boolean);
+      const museumSources = (data.museums || []).map((museum) => museum.panorama || museum.photo).filter(Boolean);
       const portraitSources = (data.artists || [])
         .filter((artist) => !artist.hidden)
         .map((artist) => artist.portrait)
@@ -989,7 +991,7 @@
         holder.appendChild(fragment);
       }
 
-      buildMosaic('museums', museumSources);
+      buildMosaic('museums', museumSources, 96);
       buildMosaic('artists', portraitSources, 96);
 
       const norm = (value) => String(value || '').toLowerCase().replace(/ё/g, 'е').trim();
