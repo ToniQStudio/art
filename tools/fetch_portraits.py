@@ -157,6 +157,8 @@ LOCAL = {
     "petrov-vodkin": "tools/portraits-src/petrov-vodkin.jpg",
     "polenov": "tools/portraits-src/polenov.jpg",
     "savrasov": "tools/portraits-src/savrasov.jpg",
+    # портрет Сомова прислан пользователем 22.12.2026
+    "somov": "tools/portraits-src/somov.jpg",
 }
 LOCAL_CROPS = {
     # (x0, y0, x1, y1) в долях исходника — убираем поля и подписи гравюр
@@ -164,6 +166,8 @@ LOCAL_CROPS = {
     "cimabue": (0.0, 0.0, 1.0, 0.78),
     "simone-martini": (0.0, 0.0, 1.0, 0.87),
     "toulouse-lautrec": (0.0, 0.0, 1.0, 0.62),
+    # сдвиг влево: лицо Сомова ближе к центру, правый край пальто не нужен
+    "somov": (0.0, 0.0, 0.87, 1.0),
 }
 FALLBACKS = {}
 

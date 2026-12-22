@@ -69,7 +69,7 @@ cd /Users/user/Documents/deepseek-harness/default-workspace/Projects/art
 - `assets/js/app.js?v=...` — только если менялся `app.js`;
 - `assets/css/main.css?v=...` — только если менялся CSS.
 
-Значения на 21.12.2026: `data.js?v=20261222c`, `app.js?v=20261222a`, `ambient.js?v=20261222a`, `main.css?v=20261221b`, `GUIDE_VERSION=20261221a`, `AUDIO_VERSION=20261221a`, `MEDIA_VERSION=20261222b`, `MUSIC_VERSION=20261221c`. Перед работой проверь актуальные значения в файлах.
+Значения на 21.12.2026: `data.js?v=20261222d`, `app.js?v=20261222a`, `ambient.js?v=20261222a`, `main.css?v=20261221b`, `GUIDE_VERSION=20261221a`, `AUDIO_VERSION=20261221a`, `MEDIA_VERSION=20261222c`, `MUSIC_VERSION=20261221c`. Перед работой проверь актуальные значения в файлах.
 
 ### 1.4. Сборка
 
