@@ -172,6 +172,41 @@
       transition: transform 1.5s var(--ease), filter 0.8s var(--ease), opacity 0.7s var(--ease);
     }
     .panel--museums .panel__mosaic { filter: saturate(0.55) contrast(1.08) brightness(0.63) sepia(0.08); }
+    /* Портреты: только квадратные карточки, без зазоров; весь портрет внутри квадрата. */
+    .panel--artists .panel__mosaic {
+      grid-auto-rows: max-content;
+      align-content: start;
+      gap: 0;
+      overflow: hidden;
+    }
+    .panel--artists .panel__tile {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .panel--artists .panel__tile::before {
+      content: "";
+      position: absolute;
+      inset: -8%;
+      z-index: 0;
+      background-image: var(--art);
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      filter: blur(13px) saturate(0.75) brightness(0.6);
+      transform: scale(1.08);
+    }
+    .panel--artists .panel__tile::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background-image: var(--art);
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: contain;
+    }
     .panel__tile {
       min-width: 0;
       min-height: 0;
@@ -679,6 +714,9 @@
 
     .split-status { position: absolute; }
 
+    @media (max-width: 1000px) and (min-width: 761px) {
+      .panel--artists .panel__mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
     @media (max-width: 760px) {
       .screen-tools { top: 14px; padding: 0 12px; gap: 8px; }
       .screen-search { width: auto; max-width: none; flex: 0 1 clamp(120px, 38vw, 160px); }
@@ -686,6 +724,7 @@
       .center__studio { position: static; transform: none; margin-top: 14px; }
       .center__lede-line { white-space: normal; }
       .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .panel--artists .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .panel--museums { border-right-width: 1px; }
       .panel__intro { left: 16px; right: 16px; }
       .panel__title { font-size: clamp(34px, 17.5cqi, 110px); letter-spacing: -0.045em; }
@@ -963,7 +1002,9 @@
           const tile = document.createElement('div');
           tile.className = 'panel__tile';
           tile.style.setProperty('--i', i);
-          tile.style.backgroundImage = `url("${asset(source)}")`;
+          const artUrl = `url("${asset(source)}")`;
+          tile.style.setProperty('--art', artUrl);
+          tile.style.backgroundImage = artUrl;
           const posX = 35 + random() * 30;
           const posY = kind === 'artists' ? 16 + random() * 22 : 35 + random() * 30;
           tile.style.backgroundPosition = `${posX.toFixed(1)}% ${posY.toFixed(1)}%`;
@@ -973,7 +1014,7 @@
       }
 
       buildMosaic('museums', museumSources);
-      buildMosaic('artists', portraitSources);
+      buildMosaic('artists', portraitSources, 96);
 
       const norm = (value) => String(value || '').toLowerCase().replace(/ё/g, 'е').trim();
       const escapeHtml = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (ch) => ({
