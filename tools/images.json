@@ -985,12 +985,12 @@
   "w": 800
  },
  "kahlo-two-fridas": {
-  "color": "#9e988d",
-  "h": 317,
+  "color": "#8f807a",
+  "h": 903,
   "id": "kahlo-two-fridas",
-  "lqip": "data:image/webp;base64,UklGRjIBAABXRUJQVlA4ICYBAACwBgCdASocABwAPt1orFEopaQiqAgBEBuJZACw86giUVbOHZaPBWIzbc8p4HmpeUWDMdHK9zsF/LwYJd6qAADcQEzFTsxhil3LltaL90tqdwHZ2KDRLNt+rj0xgr6C4ULhOxpx4Bq4cKtOLpdRr/0SuBp27BTUjcIe9rdsHYik7Tp/mQvVE3oPUSiRiS0OsKdmkEWG3UxUmXwVj3WqnyskKqdEsHnfimq9TlxgWPeDkTavq32kFaKl3OVVUJJ6feJyEuPgBUWq7lN+PZbQSncqS2nHC7L6dwMI8Z7PgtP0NGJ9eZHxrwej+TqQy8KgPJzhLirbrEZzcfZP6VZLChjDomN2PRBR24QJrd0/I/vElq1wDgCXkhqOaRYqBEAHyK41E/ifAAA=",
-  "source": "https://upload.wikimedia.org/wikipedia/en/f/f9/The_Two_Fridas.jpg",
-  "w": 315
+  "lqip": "data:image/webp;base64,UklGRkIBAABXRUJQVlA4IDYBAADQBgCdASocABwAPt1iqk+opSOiKAqpEBuJagC26HEwANb4PbLA0ljPgWP60iI86HuUrAc/WFmxyxwWf2IC6gAA9eLfWsy7aT5OqVEH+473tbGZqrMtFqNC1Tb3Zsr+ExndyFSwGKZZB19Ace7Vl+8ddHe7ZEaa1kNIzYdQ+Fn/5VrOoB3AuNRaSviloSet+ovaXn3g67L43FKFTc+DTnDKsYTJAHCwhvTT+LLAdq3qC4dMzUNTAAIC50wPtCiThW57ITmJqGnfQDoAaQwcr3X8F+He1Kv9UImmOEtZ/0lgE19Er/rkurGNDLX6aV3f7eufKKd3TLO6iXmCsQuwj5+wtxjJVWXBqAs/0hikoDr/HhyiqVIJc7IIbaa3+7xx6jNvIFX3r/+lQjAloHz5B97R4bADDAAA",
+  "source": "https://www.fridakahlo.org/assets/img/paintings/the-two-fridas.jpg",
+  "w": 900
  },
  "kandinsky-comp6": {
   "color": "#817463",
