@@ -239,6 +239,7 @@
       text-wrap: balance;
     }
     .panel--artists .panel__sub { margin-left: auto; }
+    .split[data-state="split"] .panel__intro { bottom: clamp(85px, 14vh, 140px); }
 
     .split[data-state="split"] .panel:hover .panel__mosaic {
       transform: scale(1.035);
@@ -462,6 +463,7 @@
     .screen-tools > * { pointer-events: auto; }
     .split[data-state="museums"] .screen-tools { justify-content: flex-start; }
     .split[data-state="artists"] .screen-tools { justify-content: flex-end; }
+    .split[data-state="split"] .screen-tools .home-mark { display: none; }
     .screen-search { flex: 0 1 260px; width: 260px; min-width: 0; max-width: 260px; }
     .screen-search__field {
       display: flex;
