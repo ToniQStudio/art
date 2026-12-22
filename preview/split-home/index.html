@@ -462,14 +462,8 @@
       pointer-events: none;
     }
     .screen-tools > * { pointer-events: auto; }
-    .split[data-state="museums"] .screen-tools {
-      justify-content: flex-end;
-      padding-right: calc(var(--rail) + var(--gut));
-    }
-    .split[data-state="artists"] .screen-tools {
-      justify-content: flex-start;
-      padding-left: calc(var(--rail) + var(--gut));
-    }
+    .split[data-state="museums"] .screen-tools { justify-content: flex-start; }
+    .split[data-state="artists"] .screen-tools { justify-content: flex-end; }
     .split[data-state="split"] .screen-tools { display: none; }
     .screen-search { flex: 0 1 260px; width: 260px; min-width: 0; max-width: 260px; }
     .screen-search__field {
@@ -612,15 +606,6 @@
       width: min(calc(100% - 2 * var(--gut)), 900px);
       text-align: center;
     }
-    .center__kicker {
-      margin-bottom: clamp(6px, 1vh, 10px);
-      color: var(--gold);
-      font-size: 9px;
-      line-height: 1.2;
-      letter-spacing: 0.28em;
-      text-transform: uppercase;
-      text-shadow: 0 2px 24px rgba(0, 0, 0, 0.8);
-    }
     .center__logo { margin: 0; line-height: 0; }
     .center__brand { display: inline-block; cursor: pointer; pointer-events: auto; }
     .center__brand img {
@@ -671,15 +656,19 @@
       pointer-events: none;
     }
 
-    /* --- логотип в общей шапке --- */
+    /* --- логотип отдельно от поиска и звука --- */
     .home-mark {
-      flex: none;
+      position: absolute;
+      top: clamp(18px, 2.2vw, 30px);
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      height: 38px;
       padding: 0;
       line-height: 0;
     }
+    .split[data-state="museums"] .home-mark { right: var(--gut); left: auto; }
+    .split[data-state="artists"] .home-mark { left: var(--gut); right: auto; }
     .home-mark img {
       width: clamp(58px, 5.2vw, 78px);
       height: auto;
@@ -701,7 +690,6 @@
       .panel__intro { left: 16px; right: 16px; }
       .panel__title { font-size: clamp(34px, 17.5cqi, 110px); letter-spacing: -0.045em; }
       .center__lede { max-width: 34ch; }
-      .center__kicker { letter-spacing: 0.22em; }
       .panel__content { padding: 58px 22px 150px; }
       .panel__content-title { font-size: clamp(36px, 9vw, 56px); }
       .ghost-grid { grid-template-columns: 1fr; }
@@ -873,7 +861,6 @@
 
     <div class="center">
       <div class="center__inner">
-        <p class="center__kicker">галерея, которая звучит</p>
         <h1 class="center__logo">
           <button class="center__brand" type="button" data-reset aria-label="art! — вернуться к выбору раздела">
             <img src="../../assets/img/logo.svg" width="1240" height="660" alt="art!">
@@ -1112,11 +1099,6 @@
           content.inert = content.closest('.panel').dataset.panel !== next;
         });
         center.inert = next !== 'split';
-        const tools = root.querySelector('.screen-tools');
-        if (tools) {
-          if (next === 'artists') tools.insertBefore(homeMark, tools.firstElementChild);
-          else tools.appendChild(homeMark);
-        }
         document.title = next === 'split'
           ? 'art! — тестовая главная: две панели'
           : `${next === 'museums' ? 'Музеи' : 'Художники'} — art!`;
