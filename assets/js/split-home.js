@@ -45,6 +45,7 @@
     const tile = document.createElement('div');
     tile.className = 'panel__tile';
     tile.style.setProperty('--i', i % 36);
+    tile.dataset.photoIndex = String(i % sequence.length);
     tile.style.backgroundImage = `url("${asset(source)}")`;
     const posX = 35 + random() * 30;
     const posY = kind === 'artists' ? 16 + random() * 22 : 35 + random() * 30;
@@ -438,5 +439,63 @@
       }
     }, { passive: true });
   });
+
+  // Тихая смена фотографий на стартовой развилке: раз в 4,6 с по одной плитке
+  // на сторону плавно проявляет следующий кадр. В открытых разделах и при
+  // скрытой вкладке таймер ничего не делает; при reduced-motion не запускается.
+  const PHOTO_FADE_MS = 1500;
+  const photoCursor = { museums: 0, artists: 0 };
+  let photoCycleTimer = 0;
+  const photoMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+
+  function changeTilePhoto(tile, state) {
+    if (!tile || tile.dataset.photoChanging === '1') return;
+    const currentIndex = Number(tile.dataset.photoIndex || 0);
+    const nextIndex = (currentIndex + 1) % state.sequence.length;
+    const source = state.sequence[nextIndex];
+    const url = `url("${asset(source)}")`;
+    tile.dataset.photoChanging = '1';
+    const loader = new Image();
+    loader.onload = () => {
+      if (!tile.isConnected) {
+        delete tile.dataset.photoChanging;
+        return;
+      }
+      tile.style.setProperty('--next-photo', url);
+      tile.classList.add('is-photo-changing');
+      tile.dataset.photoIndex = String(nextIndex);
+      window.setTimeout(() => {
+        tile.style.backgroundImage = url;
+        tile.classList.remove('is-photo-changing');
+        delete tile.dataset.photoChanging;
+      }, PHOTO_FADE_MS);
+    };
+    loader.onerror = () => { delete tile.dataset.photoChanging; };
+    loader.src = asset(source);
+  }
+
+  function rotatePhotos() {
+    if (!visible || current !== 'split' || document.hidden) return;
+    for (const kind of ['museums', 'artists']) {
+      const state = mosaics.get(kind);
+      if (!state) continue;
+      const tiles = state.holder.children;
+      if (!tiles.length) continue;
+      const tile = tiles[photoCursor[kind] % tiles.length];
+      photoCursor[kind] += 1;
+      changeTilePhoto(tile, state);
+    }
+  }
+
+  function syncPhotoCycle() {
+    if (photoMotion && photoMotion.matches) {
+      if (photoCycleTimer) window.clearInterval(photoCycleTimer);
+      photoCycleTimer = 0;
+      return;
+    }
+    if (!photoCycleTimer) photoCycleTimer = window.setInterval(rotatePhotos, 4600);
+  }
+  syncPhotoCycle();
+  if (photoMotion && photoMotion.addEventListener) photoMotion.addEventListener('change', syncPhotoCycle);
 
 })();

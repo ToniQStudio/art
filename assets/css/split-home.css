@@ -15,16 +15,20 @@
       content: "";
       position: absolute;
       z-index: 7;
-      top: 0;
-      bottom: 0;
+      top: 9%;
+      bottom: 9%;
       left: 50%;
       width: 1px;
       transform: translateX(-50%);
-      background: rgba(255, 255, 255, 0.16);
+      background: linear-gradient(transparent, rgba(200, 164, 92, 0.68) 28%, rgba(200, 164, 92, 0.68) 72%, transparent);
       pointer-events: none;
       transition: opacity 0.4s ease;
     }
     .split:not([data-state="split"])::after { opacity: 0; }
+    /* Золотая линия сверху заканчивается ровно на кнопке «Звук». */
+    .split[data-state="split"]::after {
+      bottom: calc(clamp(22px, 4vh, 42px) + 48px + 38px);
+    }
     .split::before {
       content: "";
       position: absolute;
@@ -142,6 +146,7 @@
     .panel--museums .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .panel--artists .panel__mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .panel__tile {
+      position: relative;
       min-width: 0;
       min-height: 0;
       background-position: 50% 50%;
@@ -151,6 +156,19 @@
       animation: split-tile-in 1s var(--ease) both;
       animation-delay: calc(var(--i, 0) * 28ms);
     }
+    .panel__tile::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: var(--next-photo, none);
+      background-position: inherit;
+      background-repeat: inherit;
+      background-size: inherit;
+      opacity: 0;
+      transition: opacity 1.5s var(--ease);
+      pointer-events: none;
+    }
+    .panel__tile.is-photo-changing::after { opacity: 1; }
     @keyframes split-tile-in {
       from { opacity: 0; transform: scale(1.06); }
       to { opacity: 1; transform: none; }
@@ -171,16 +189,16 @@
         linear-gradient(180deg, rgba(7, 6, 5, 0.3) 0%, rgba(7, 6, 5, 0.06) 31%, rgba(7, 6, 5, 0.42) 61%, rgba(7, 6, 5, 0.96) 100%),
         linear-gradient(90deg, rgba(7, 6, 5, 0.28) 0%, transparent 32%, transparent 66%, rgba(7, 6, 5, 0.5) 100%);
     }
-    /* Стартовая развилка: базовая тёмная вуаль 45%; поверх неё — мягкие
-       49%-ные радиальные затемнения (в сумме ≈72%) под логотипом и подписями. */
-    .split[data-state="split"] .panel__wash { background: rgba(12, 12, 14, 0.45); }
-    .split[data-state="split"] .panel__intro::before {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      inset: -80px -90px -70px -90px;
-      background: radial-gradient(ellipse 62% 68% at 50% 52%, rgba(12, 12, 14, 0.49) 0%, rgba(12, 12, 14, 0.4) 38%, rgba(12, 12, 14, 0.14) 72%, transparent 92%);
-      pointer-events: none;
+    /* Стартовая развилка: одна непрерывная вуаль 45% с мягкой полосой до 72%
+       под заголовками — без отдельной подложки и её видимых краёв. */
+    .split[data-state="split"] .panel__wash {
+      background: linear-gradient(180deg,
+        rgba(12, 12, 14, 0.45) 0%,
+        rgba(12, 12, 14, 0.45) 26%,
+        rgba(12, 12, 14, 0.72) 40%,
+        rgba(12, 12, 14, 0.72) 60%,
+        rgba(12, 12, 14, 0.45) 74%,
+        rgba(12, 12, 14, 0.45) 100%);
     }
 
     /* --- подписи половин --- */
@@ -657,21 +675,46 @@
     .center__lede-line { white-space: nowrap; }
     .center__sound {
       position: absolute;
-      top: clamp(18px, 2.2vw, 30px);
-      right: var(--gut);
-      left: auto;
-      bottom: auto;
-      transform: none;
+      left: 50%;
+      bottom: calc(clamp(22px, 4vh, 42px) + 48px);
+      transform: translateX(-50%);
       pointer-events: auto;
-      opacity: 0.78;
-      animation: sound-attract 4.2s ease-in-out infinite;
-      transition: opacity 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease), background 0.25s var(--ease);
+      isolation: isolate;
+      animation: sound-attract 3.2s ease-in-out infinite;
     }
-    .center__sound:hover { opacity: 1; }
-    .center__sound[aria-pressed='false'] { color: var(--paper-2); border-color: rgba(243, 238, 228, 0.26); }
+    /* Маленький ромб связывает вертикальную линию с кнопкой в одну деталь. */
+    .center__sound::before {
+      content: "";
+      position: absolute;
+      z-index: 2;
+      left: 50%;
+      top: -4px;
+      width: 8px;
+      height: 8px;
+      border: 1px solid var(--ink);
+      background: var(--gold);
+      box-shadow: 0 0 16px rgba(200, 164, 92, 0.7);
+      transform: translateX(-50%) rotate(45deg);
+      pointer-events: none;
+    }
+    .center__sound__wave {
+      position: absolute;
+      z-index: -1;
+      inset: -1px;
+      border: 1px solid rgba(200, 164, 92, 0.7);
+      border-radius: inherit;
+      opacity: 0;
+      pointer-events: none;
+      animation: sound-wave 3.2s cubic-bezier(0.2, 0.7, 0.25, 1) infinite;
+    }
+    .center__sound__wave--late { animation-delay: 1.6s; }
+    @keyframes sound-wave {
+      0% { opacity: 0.55; transform: scale(1); }
+      65%, 100% { opacity: 0; transform: scale(1.32); }
+    }
     @keyframes sound-attract {
       0%, 100% { box-shadow: 0 0 0 0 rgba(200, 164, 92, 0); }
-      50% { box-shadow: 0 0 18px 0 rgba(200, 164, 92, 0.16); }
+      50% { box-shadow: 0 0 24px 0 rgba(200, 164, 92, 0.28); }
     }
     .center__studio {
       position: absolute;
@@ -742,7 +785,6 @@
       .screen-tools { top: 14px; padding: 0 12px; gap: 8px; }
       .screen-search { width: auto; max-width: none; flex: 0 1 clamp(120px, 38vw, 160px); }
       .center { display: flex; flex-direction: column; justify-content: flex-start; align-items: center; padding-top: clamp(64px, 8.4vh, 88px); }
-      .center__sound { top: 14px; right: 12px; }
       .center__lede-line { white-space: normal; }
       .panel--museums .panel__mosaic,
       .panel--artists .panel__mosaic { grid-template-columns: 1fr; }
@@ -773,7 +815,8 @@
         animation-delay: 0ms !important;
         transition-duration: 0.01ms !important;
       }
-      .center__sound { animation: none !important; }
+      .center__sound,
+      .center__sound__wave { animation: none !important; }
     }
 
     /* --- встраивание в основной сайт: на split-экране скрываем обычный chrome --- */
