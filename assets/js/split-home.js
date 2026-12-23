@@ -89,6 +89,7 @@
     mosaicResizeTimer = window.setTimeout(() => {
       ensureMosaic('museums');
       ensureMosaic('artists');
+      alignRailToHeading();
     }, 180);
   });
 
@@ -265,6 +266,19 @@
   let visible = false;
   let booted = false;
 
+  function alignRailToHeading() {
+    if (current === 'split') {
+      root.style.removeProperty('--rail-shift');
+      return;
+    }
+    const title = root.querySelector(`.panel[data-panel="${current}"] .panel__title`);
+    if (!title) return;
+    const titleRect = title.getBoundingClientRect();
+    const rootRect = root.getBoundingClientRect();
+    const shift = titleRect.top + titleRect.height / 2 - (rootRect.top + rootRect.height / 2);
+    root.style.setProperty('--rail-shift', `${shift.toFixed(1)}px`);
+  }
+
   function setView(next, { changed = true, focus = true } = {}) {
     if (!['split', 'museums', 'artists'].includes(next)) next = 'split';
     closeSearch();
@@ -288,6 +302,8 @@
     center.inert = next !== 'split';
     document.title = next === 'split' ? 'art! — услышь картины' : `${next === 'museums' ? 'Музеи' : 'Художники'} — art!`;
     status.textContent = stateText[next];
+    if (next === 'split') root.style.removeProperty('--rail-shift');
+    else window.requestAnimationFrame(alignRailToHeading);
 
     // Returning from a museum/artist page restores the exact list position.
     const saved = history.state;
@@ -318,7 +334,7 @@
     setView(next, { changed, focus: options.focus !== undefined ? options.focus : booted });
     booted = true;
     window.scrollTo(0, 0);
-    if (changed) window.setTimeout(() => { ensureMosaic('museums'); ensureMosaic('artists'); }, 1050);
+    if (changed) window.setTimeout(() => { ensureMosaic('museums'); ensureMosaic('artists'); alignRailToHeading(); }, 1050);
     const skip = document.querySelector('.skip-link');
     if (skip) { skip.setAttribute('href', '#stage'); skip.textContent = 'К выбору раздела'; }
   }
@@ -555,5 +571,9 @@
   }
   syncPhotoCycle();
   if (photoMotion && photoMotion.addEventListener) photoMotion.addEventListener('change', syncPhotoCycle);
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => { if (visible) alignRailToHeading(); });
+  }
 
 })();

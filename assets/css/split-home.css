@@ -193,17 +193,8 @@
         linear-gradient(180deg, rgba(7, 6, 5, 0.3) 0%, rgba(7, 6, 5, 0.06) 31%, rgba(7, 6, 5, 0.42) 61%, rgba(7, 6, 5, 0.96) 100%),
         linear-gradient(90deg, rgba(7, 6, 5, 0.28) 0%, transparent 32%, transparent 66%, rgba(7, 6, 5, 0.5) 100%);
     }
-    /* Стартовая развилка: одна непрерывная вуаль 45% с мягкой полосой до 72%
-       под заголовками — без отдельной подложки и её видимых краёв. */
-    .split[data-state="split"] .panel__wash {
-      background: linear-gradient(180deg,
-        rgba(12, 12, 14, 0.45) 0%,
-        rgba(12, 12, 14, 0.45) 26%,
-        rgba(12, 12, 14, 0.72) 40%,
-        rgba(12, 12, 14, 0.72) 60%,
-        rgba(12, 12, 14, 0.45) 74%,
-        rgba(12, 12, 14, 0.45) 100%);
-    }
+    /* Стартовая развилка: одна ровная тёмная вуаль, без градиентов. */
+    .split[data-state="split"] .panel__wash { background: rgba(12, 12, 14, 0.55); }
 
     /* --- подписи половин --- */
     .panel__intro {
@@ -211,7 +202,7 @@
       z-index: 3;
       left: clamp(24px, 4vw, 62px);
       right: clamp(24px, 4vw, 62px);
-      bottom: clamp(100px, 12vh, 130px);
+      bottom: calc(clamp(100px, 12vh, 130px) + 64px);
       pointer-events: none;
       text-shadow: 0 2px 26px rgba(0, 0, 0, 0.75);
       transition: opacity 0.45s ease, visibility 0.45s ease, transform 0.85s var(--ease);
@@ -300,7 +291,8 @@
       gap: 18px;
       opacity: 0;
       visibility: hidden;
-      transition: opacity 0.35s ease, visibility 0.35s ease;
+      transform: translateY(var(--rail-shift, 0px));
+      transition: opacity 0.35s ease, visibility 0.35s ease, transform 0.55s var(--ease);
     }
     .split[data-state="museums"] .panel--artists .panel__rail,
     .split[data-state="artists"] .panel--museums .panel__rail {
@@ -631,13 +623,7 @@
       pointer-events: none;
       transition: opacity 0.38s ease, transform 0.75s var(--ease), visibility 0.38s ease;
     }
-    .center::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      background: radial-gradient(ellipse 52% 31% at 50% 23%, rgba(12, 12, 14, 0.49) 0%, rgba(12, 12, 14, 0.4) 42%, rgba(12, 12, 14, 0.14) 74%, transparent 96%);
-    }
+    .center::before { display: none; }
     .center__inner {
       position: relative;
       width: min(calc(100% - 2 * var(--gut)), 900px);
@@ -780,7 +766,7 @@
     @media (max-width: 900px) {
       /* На средних и узких экранах поднимаем общий низ текста, иначе
          центральная кнопка «Звук» перекроет левую/правую подпись. */
-      .panel__intro { bottom: clamp(170px, 20vh, 210px); }
+      .panel__intro { bottom: calc(clamp(170px, 20vh, 210px) + 64px); }
     }
     @media (max-width: 760px) {
       .screen-tools { top: 14px; padding: 0 12px; gap: 8px; }
