@@ -129,8 +129,8 @@
       overflow: hidden;
       background-size: cover;
     }
-    .panel--museums .panel__mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .panel--artists .panel__mosaic { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+    .panel--museums .panel__mosaic { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .panel--artists .panel__mosaic { grid-template-columns: repeat(6, minmax(0, 1fr)); }
     .panel__tile {
       min-width: 0;
       min-height: 0;
@@ -168,7 +168,7 @@
       z-index: 3;
       left: clamp(24px, 4vw, 62px);
       right: clamp(24px, 4vw, 62px);
-      bottom: clamp(28px, 5.2vh, 58px);
+      bottom: clamp(70px, 9vh, 96px);
       pointer-events: none;
       text-shadow: 0 2px 26px rgba(0, 0, 0, 0.75);
       transition: opacity 0.45s ease, visibility 0.45s ease, transform 0.85s var(--ease);
@@ -199,14 +199,13 @@
       text-wrap: balance;
     }
     .panel--artists .panel__sub { margin-left: auto; }
-    .split[data-state="split"] .panel__intro { bottom: clamp(94px, 15.5vh, 154px); }
+    .split[data-state="split"] .panel__intro { bottom: clamp(150px, 22vh, 230px); }
     .split[data-state="museums"] .panel--museums .panel__intro,
     .split[data-state="artists"] .panel--artists .panel__intro {
       translate: 0 calc(-1 * var(--panel-scroll, 0px));
     }
 
     .split[data-state="split"] .panel:hover .panel__mosaic {
-      transform: scale(1.035);
       filter: saturate(0.85) contrast(1.04) brightness(0.8);
     }
     .split[data-state="split"] .panel--museums:hover .panel__mosaic {
@@ -620,7 +619,13 @@
       text-shadow: 0 2px 20px rgba(0, 0, 0, 0.82);
     }
     .center__lede-line { white-space: nowrap; }
-    .center__sound { margin-top: clamp(14px, 2.4vh, 22px); pointer-events: auto; }
+    .center__sound {
+      position: absolute;
+      left: 50%;
+      bottom: calc(clamp(22px, 4vh, 42px) + 48px);
+      transform: translateX(-50%);
+      pointer-events: auto;
+    }
     .center__studio {
       position: absolute;
       left: 50%;
@@ -691,6 +696,7 @@
       .screen-search { width: auto; max-width: none; flex: 0 1 clamp(120px, 38vw, 160px); }
       .center { display: flex; flex-direction: column; justify-content: flex-start; align-items: center; padding-top: clamp(84px, 12vh, 104px); }
       .center__studio { position: static; transform: none; margin-top: 14px; }
+      .center__sound { position: static; left: auto; bottom: auto; transform: none; margin-top: 14px; }
       .center__lede-line { white-space: normal; }
       .panel--museums .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .panel--artists .panel__mosaic { grid-template-columns: repeat(4, minmax(0, 1fr)); }
