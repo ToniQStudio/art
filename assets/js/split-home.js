@@ -356,13 +356,13 @@
     setView(next, { changed, focus: options.focus !== undefined ? options.focus : booted });
     booted = true;
     window.scrollTo(0, 0);
-    if (changed) window.setTimeout(() => { ensureMosaic('museums'); ensureMosaic('artists'); alignRailToHeading(); }, 1050);
+    if (changed) window.setTimeout(() => { ensureMosaic('museums'); ensureMosaic('artists'); alignRailToHeading(); }, 1550);
     const skip = document.querySelector('.skip-link');
     if (skip) { skip.setAttribute('href', '#stage'); skip.textContent = 'К выбору раздела'; }
   }
 
   let panelMotionTimer = 0;
-  const PANEL_MOTION_MS = 940;
+  const PANEL_MOTION_MS = 1500;
 
   function show(next, options = {}) {
     if (!['museums', 'artists'].includes(next)) next = 'split';
@@ -489,7 +489,7 @@
   // поэтому подборка получается разнообразнее.
   // В открытых разделах и при скрытой вкладке таймер ничего не делает; при
   // reduced-motion не запускается.
-  const PHOTO_FADE_MS = 1500;
+  const PHOTO_FADE_MS = 2200;
   const PHOTO_MIN_DELAY = 500;
   const PHOTO_MAX_DELAY = 1000;
   const photoLast = { museums: [], artists: [] };
