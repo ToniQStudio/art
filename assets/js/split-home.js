@@ -9,7 +9,9 @@
   const assetBase = new URL('./', location.href).href;
   const asset = (value) => new URL(String(value).replace(/^\//, ''), assetBase).href;
 
-  const museumSources = (data.museums || []).map((museum) => museum.panorama || museum.photo).filter(Boolean);
+  const museumSources = [...new Set((data.museums || [])
+    .flatMap((museum) => [museum.panorama, museum.photo])
+    .filter(Boolean))];
   const portraitSources = (data.artists || [])
     .filter((artist) => !artist.hidden)
     .map((artist) => artist.portrait)
@@ -441,22 +443,44 @@
   });
 
   // Тихая смена фотографий на стартовой развилке: в случайные моменты
-  // (раз в 3–6 с) на разных участках обеих половин плавно меняются 1–2 плитки.
+  // (раз в 1–2 с) на разных участках обеих половин плавно меняются 1–2 плитки.
+  // Следующий кадр выбирается из ещё не показанных на странице фотографий,
+  // поэтому подборка получается разнообразнее.
   // В открытых разделах и при скрытой вкладке таймер ничего не делает; при
   // reduced-motion не запускается.
   const PHOTO_FADE_MS = 1500;
-  const PHOTO_MIN_DELAY = 3000;
-  const PHOTO_MAX_DELAY = 6000;
+  const PHOTO_MIN_DELAY = 1000;
+  const PHOTO_MAX_DELAY = 2000;
   const photoLast = { museums: [], artists: [] };
   let photoCycleTimer = 0;
   const photoMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
 
+  function chooseNextPhotoIndex(state, tile, currentIndex) {
+    const total = state.sequence.length;
+    const used = new Set();
+    for (const other of state.holder.children) {
+      if (other !== tile) used.add(Number(other.dataset.photoIndex));
+    }
+    const available = [];
+    for (let i = 0; i < total; i += 1) {
+      if (i !== currentIndex && !used.has(i)) available.push(i);
+    }
+    if (!available.length) {
+      for (let i = 0; i < total; i += 1) if (i !== currentIndex) available.push(i);
+    }
+    if (!available.length) return currentIndex;
+    return available[Math.floor(Math.random() * available.length)];
+  }
+
   function changeTilePhoto(tile, state) {
     if (!tile || tile.dataset.photoChanging === '1') return;
     const currentIndex = Number(tile.dataset.photoIndex || 0);
-    const nextIndex = (currentIndex + 1) % state.sequence.length;
+    const nextIndex = chooseNextPhotoIndex(state, tile, currentIndex);
     const source = state.sequence[nextIndex];
     const url = `url("${asset(source)}")`;
+    // Резервируем новый кадр сразу, чтобы второй выбор в этом же такте
+    // не взял тот же файл на соседнюю плитку.
+    tile.dataset.photoIndex = String(nextIndex);
     tile.dataset.photoChanging = '1';
     const loader = new Image();
     loader.onload = () => {
@@ -466,14 +490,16 @@
       }
       tile.style.setProperty('--next-photo', url);
       tile.classList.add('is-photo-changing');
-      tile.dataset.photoIndex = String(nextIndex);
       window.setTimeout(() => {
         tile.style.backgroundImage = url;
         tile.classList.remove('is-photo-changing');
         delete tile.dataset.photoChanging;
       }, PHOTO_FADE_MS);
     };
-    loader.onerror = () => { delete tile.dataset.photoChanging; };
+    loader.onerror = () => {
+      tile.dataset.photoIndex = String(currentIndex);
+      delete tile.dataset.photoChanging;
+    };
     loader.src = asset(source);
   }
 
@@ -485,9 +511,11 @@
     if (!total) return null;
     const recent = photoLast[kind];
     const free = [];
-    for (let i = 0; i < total; i += 1) if (!recent.includes(i)) free.push(i);
-    const pool = free.length ? free : Array.from({ length: total }, (_, i) => i);
-    const index = pool[Math.floor(Math.random() * pool.length)];
+    for (let i = 0; i < total; i += 1) {
+      if (!recent.includes(i) && tiles[i].dataset.photoChanging !== '1') free.push(i);
+    }
+    if (!free.length) return null;
+    const index = free[Math.floor(Math.random() * free.length)];
     recent.push(index);
     while (recent.length > Math.min(3, total - 1)) recent.shift();
     return { tile: tiles[index], state };
