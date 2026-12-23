@@ -282,7 +282,6 @@
     .split[data-state="museums"] .panel--artists .panel__wash,
     .split[data-state="artists"] .panel--museums .panel__wash {
       opacity: 0;
-      visibility: hidden;
     }
     .split[data-state="museums"] .panel--artists .panel__hero::after,
     .split[data-state="artists"] .panel--museums .panel__hero::after { opacity: 0; }
@@ -316,14 +315,14 @@
       color: var(--paper);
       text-shadow: 0 2px 18px rgba(0, 0, 0, 0.7);
     }
+    /* В закрытой створке музеев вертикальная надпись перевёрнута на 180°. */
+    .split[data-state="artists"] .panel--museums .panel__rail-label { transform: rotate(180deg); }
     .split[data-state="museums"] .panel--artists .panel__intro,
     .split[data-state="artists"] .panel--museums .panel__intro {
       opacity: 0;
       visibility: hidden;
-      transform: translateX(26px);
-      transition: opacity 0.55s var(--ease), visibility 0.55s var(--ease), transform 1s var(--ease);
+      transition: opacity 0.65s var(--ease), visibility 0.65s var(--ease);
     }
-    .split[data-state="artists"] .panel--museums .panel__intro { transform: translateX(-26px); }
 
     /* --- открытый раздел: светлее фон, тёмный низ и скролл к контенту --- */
     .split[data-state="museums"] .panel--museums .panel__mosaic,
@@ -338,6 +337,9 @@
       position: relative;
       z-index: 2;
       display: none;
+      width: calc(100vw - var(--rail));
+      opacity: 0;
+      transition: opacity 1.15s var(--ease);
       --content-fade: clamp(140px, 20vh, 236px);
       padding: clamp(240px, 32vw, 560px) clamp(24px, 5vw, 88px) clamp(120px, 18vh, 220px);
       background: linear-gradient(180deg,
@@ -348,8 +350,9 @@
         var(--ink) var(--content-fade),
         var(--ink) 100%);
     }
+    .split:not([data-state="split"]) .panel__content { display: block; }
     .split[data-state="museums"] .panel--museums .panel__content,
-    .split[data-state="artists"] .panel--artists .panel__content { display: block; }
+    .split[data-state="artists"] .panel--artists .panel__content { opacity: 1; }
     .panel__content:focus { outline: none; }
     .panel__content-inner { width: min(100%, 1240px); margin: 0 auto; }
 
@@ -758,6 +761,9 @@
 
     .split-status { position: absolute; }
 
+    @media (min-width: 1024px) {
+      .panel__sub { width: 46ch; }
+    }
     @media (max-width: 1100px) {
       .feed-artist-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(55px, 7vw, 80px) clamp(20px, 3vw, 36px); }
     }

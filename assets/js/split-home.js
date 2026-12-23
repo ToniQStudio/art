@@ -315,11 +315,14 @@
 
   function setView(next, { changed = true, focus = true } = {}) {
     if (!['split', 'museums', 'artists'].includes(next)) next = 'split';
+    const previous = current;
     closeSearch();
     current = next;
     root.dataset.state = next;
     if (changed) {
       panels.forEach((panel) => {
+        const outgoing = previous !== 'split' && next !== 'split' && panel.dataset.panel === previous;
+        if (outgoing) return;
         panel.scrollTop = 0;
         panel.style.setProperty('--panel-scroll', '0px');
       });
@@ -374,19 +377,14 @@
   }
 
   let panelMotionTimer = 0;
+  let toolsSwitchTimer = 0;
   const PANEL_MOTION_MS = 1500;
+  const TOOLS_FADE_OUT_MS = 280;
+  const TOOLS_FADE_IN_MS = 550;
+  const TOOLS_EASE = 'cubic-bezier(0.42, 0, 0.58, 1)';
 
-  function show(next, options = {}) {
-    if (!['museums', 'artists'].includes(next)) next = 'split';
-    const changed = !visible || next !== current;
-    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    // Плавное движение створок: состояния меняют их ширину, а класс на время
-    // перехода включает CSS-анимацию ширины и подписей. После кадра с классом
-    // меняем data-state — тогда браузер видит стартовое значение transition.
-    const animate = changed && visible && !reduced;
-    const toolsBefore = animate && current !== 'split' && next !== 'split'
-      ? Array.from(root.querySelectorAll('.screen-tools > *'), (el) => el.getBoundingClientRect())
-      : null;
+  function commitShow(next, options, changed, animate) {
+    const previous = current;
     let railShift = null;
     if (animate && next !== 'split') railShift = measureRailShiftFor(next);
     if (animate) {
@@ -397,19 +395,13 @@
     applyShow(next, options, changed);
     ensureMosaic('museums');
     ensureMosaic('artists');
-    if (toolsBefore) {
-      root.querySelectorAll('.screen-tools > *').forEach((el, i) => {
-        const before = toolsBefore[i];
-        const after = el.getBoundingClientRect();
-        if (!before || typeof el.animate !== 'function') return;
-        const dx = before.left - after.left;
-        const dy = before.top - after.top;
-        if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) return;
-        el.animate(
-          [{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'translate(0px, 0px)' }],
-          { duration: 1100, easing: 'cubic-bezier(0.42, 0, 0.58, 1)' }
-        );
-      });
+    if (animate && next !== 'split' && previous !== 'split') {
+      const outgoing = root.querySelector(`.panel[data-panel="${previous}"]`);
+      window.setTimeout(() => {
+        if (current !== next || !outgoing) return;
+        outgoing.scrollTop = 0;
+        outgoing.style.setProperty('--panel-scroll', '0px');
+      }, PANEL_MOTION_MS + 100);
     }
     if (animate) {
       window.clearTimeout(panelMotionTimer);
@@ -417,9 +409,48 @@
     }
   }
 
+  function show(next, options = {}) {
+    if (!['museums', 'artists'].includes(next)) next = 'split';
+    const changed = !visible || next !== current;
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Плавное движение створок: состояния меняют их ширину, а класс на время
+    // перехода включает CSS-анимацию ширины и подписей. После кадра с классом
+    // меняем data-state — тогда браузер видит стартовое значение transition.
+    const animate = changed && visible && !reduced;
+    const tools = root.querySelector('.screen-tools');
+    window.clearTimeout(toolsSwitchTimer);
+    toolsSwitchTimer = 0;
+    if (tools) tools.getAnimations().filter((a) => a.id === 'tools-swap').forEach((a) => a.cancel());
+
+    if (animate && current !== 'split' && next !== 'split' && tools && typeof tools.animate === 'function') {
+      // Header не перелетает: сначала гаснет на старом месте, затем после
+      // смены состояния появляется уже на новом, не двигаясь по горизонтали.
+      const fadeOut = tools.animate(
+        [{ opacity: getComputedStyle(tools).opacity }, { opacity: 0 }],
+        { id: 'tools-swap', duration: TOOLS_FADE_OUT_MS, easing: TOOLS_EASE, fill: 'forwards' }
+      );
+      toolsSwitchTimer = window.setTimeout(() => {
+        toolsSwitchTimer = 0;
+        if (!visible) { fadeOut.cancel(); return; }
+        fadeOut.cancel();
+        commitShow(next, options, changed, animate);
+        tools.animate(
+          [{ opacity: 0 }, { opacity: 1 }],
+          { id: 'tools-swap', duration: TOOLS_FADE_IN_MS, easing: TOOLS_EASE }
+        );
+      }, TOOLS_FADE_OUT_MS);
+      return;
+    }
+    commitShow(next, options, changed, animate);
+  }
+
   function hide() {
     if (!visible && root.hidden) return;
     window.clearTimeout(panelMotionTimer);
+    window.clearTimeout(toolsSwitchTimer);
+    toolsSwitchTimer = 0;
+    const tools = root.querySelector('.screen-tools');
+    if (tools) tools.getAnimations().filter((a) => a.id === 'tools-swap').forEach((a) => a.cancel());
     root.classList.remove('is-panel-moving');
     visible = false;
     closeSearch();
