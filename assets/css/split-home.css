@@ -238,15 +238,6 @@
       text-wrap: balance;
     }
     .panel--artists .panel__sub { margin-left: auto; }
-    .split[data-state="split"] .panel__intro {
-      bottom: 50%;
-      translate: 0 50%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-    }
-    .split[data-state="split"] .panel__sub { margin-left: auto; margin-right: auto; }
     .split[data-state="museums"] .panel--museums .panel__intro,
     .split[data-state="artists"] .panel--artists .panel__intro {
       translate: 0 calc(-1 * var(--panel-scroll, 0px));
@@ -781,6 +772,11 @@
       .feed-era__name { font-size: 38px; }
       .feed-era__years { font-size: 14px; }
     }
+    @media (max-width: 900px) {
+      /* На средних и узких экранах поднимаем общий низ текста, иначе
+         центральная кнопка «Звук» перекроет левую/правую подпись. */
+      .panel__intro { bottom: clamp(145px, 17vh, 180px); }
+    }
     @media (max-width: 760px) {
       .screen-tools { top: 14px; padding: 0 12px; gap: 8px; }
       .screen-search { width: auto; max-width: none; flex: 0 1 clamp(120px, 38vw, 160px); }
@@ -807,7 +803,6 @@
       .center { padding-top: 84px; }
       .center__lede { display: none; }
       .panel__sub { margin-top: 8px; }
-      .panel__intro { bottom: 22px; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {

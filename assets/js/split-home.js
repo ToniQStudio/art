@@ -443,14 +443,14 @@
   });
 
   // Тихая смена фотографий на стартовой развилке: в случайные моменты
-  // (раз в 1–2 с) на разных участках обеих половин плавно меняются 1–2 плитки.
+  // (раз в 0,5–1 с) на разных участках обеих половин плавно меняются 1–2 плитки.
   // Следующий кадр выбирается из ещё не показанных на странице фотографий,
   // поэтому подборка получается разнообразнее.
   // В открытых разделах и при скрытой вкладке таймер ничего не делает; при
   // reduced-motion не запускается.
   const PHOTO_FADE_MS = 1500;
-  const PHOTO_MIN_DELAY = 1000;
-  const PHOTO_MAX_DELAY = 2000;
+  const PHOTO_MIN_DELAY = 500;
+  const PHOTO_MAX_DELAY = 1000;
   const photoLast = { museums: [], artists: [] };
   let photoCycleTimer = 0;
   const photoMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
