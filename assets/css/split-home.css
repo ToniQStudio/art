@@ -58,7 +58,7 @@
     .split[data-state="artists"] .panel--museums { width: var(--rail); }
     .split[data-state="artists"] .panel--artists { width: calc(100% - var(--rail)); }
     /* В исходной развилке единственная осевая линия — ::after, которая заканчивается на кнопке «Звук». */
-    .split[data-state="split"] .panel--museums { border-right-color: transparent; }
+    .split[data-state="split"] .panel--museums { border-right-width: 0; }
     .split.is-panel-moving .panel { transition: width 0.88s var(--ease); }
     .split.is-panel-moving .panel__intro {
       transition: opacity 0.45s ease, visibility 0.45s ease, transform 0.85s var(--ease), bottom 0.88s var(--ease), translate 0.88s var(--ease);
@@ -145,6 +145,10 @@
     }
     .panel--museums .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .panel--artists .panel__mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    /* На стартовой обе половины показывают ровно по 4 полных ряда: высота
+       ряда общая, поэтому у музеев и портретов совпадает число рядов. */
+    .split[data-state="split"] .panel__mosaic { grid-auto-rows: calc(100dvh / 4); }
+    .split[data-state="split"] .panel__tile { aspect-ratio: auto; }
     .panel__tile {
       position: relative;
       min-width: 0;
@@ -207,7 +211,7 @@
       z-index: 3;
       left: clamp(24px, 4vw, 62px);
       right: clamp(24px, 4vw, 62px);
-      bottom: clamp(70px, 9vh, 96px);
+      bottom: clamp(100px, 12vh, 130px);
       pointer-events: none;
       text-shadow: 0 2px 26px rgba(0, 0, 0, 0.75);
       transition: opacity 0.45s ease, visibility 0.45s ease, transform 0.85s var(--ease);
@@ -230,7 +234,7 @@
       transition: color 0.35s ease, text-shadow 0.35s ease;
     }
     .panel__sub {
-      max-width: 40ch;
+      max-width: 46ch;
       margin-top: clamp(18px, 2.6vh, 28px);
       font-size: 16px;
       line-height: 1.5;
@@ -245,6 +249,7 @@
 
     .split[data-state="split"] .panel__mosaic {
       filter: grayscale(1) contrast(0.82) brightness(0.62) blur(2px);
+      transform: none;
       transition: opacity 0.7s var(--ease), filter 0.55s var(--ease);
     }
     .split[data-state="split"] .panel:hover .panel__mosaic {
@@ -775,7 +780,7 @@
     @media (max-width: 900px) {
       /* На средних и узких экранах поднимаем общий низ текста, иначе
          центральная кнопка «Звук» перекроет левую/правую подпись. */
-      .panel__intro { bottom: clamp(145px, 17vh, 180px); }
+      .panel__intro { bottom: clamp(170px, 20vh, 210px); }
     }
     @media (max-width: 760px) {
       .screen-tools { top: 14px; padding: 0 12px; gap: 8px; }
