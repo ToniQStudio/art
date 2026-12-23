@@ -266,6 +266,13 @@
   let visible = false;
   let booted = false;
 
+  function railShiftForTitle(title) {
+    if (!title) return 0;
+    const titleRect = title.getBoundingClientRect();
+    const rootRect = root.getBoundingClientRect();
+    return titleRect.top + titleRect.height / 2 - (rootRect.top + rootRect.height / 2);
+  }
+
   function alignRailToHeading() {
     if (current === 'split') {
       root.style.removeProperty('--rail-shift');
@@ -273,10 +280,25 @@
     }
     const title = root.querySelector(`.panel[data-panel="${current}"] .panel__title`);
     if (!title) return;
-    const titleRect = title.getBoundingClientRect();
-    const rootRect = root.getBoundingClientRect();
-    const shift = titleRect.top + titleRect.height / 2 - (rootRect.top + rootRect.height / 2);
-    root.style.setProperty('--rail-shift', `${shift.toFixed(1)}px`);
+    root.style.setProperty('--rail-shift', `${railShiftForTitle(title).toFixed(1)}px`);
+  }
+
+  // До начала анимации меряем геометрию будущего открытого состояния без
+  // переходов. Это позволяет сразу поставить вертикальную подпись на её
+  // итоговый уровень — без видимого «опускания» после раскрытия створки.
+  function measureRailShiftFor(next) {
+    const previousState = root.dataset.state;
+    root.classList.add('is-measuring');
+    root.dataset.state = next;
+    const title = root.querySelector(`.panel[data-panel="${next}"] .panel__title`);
+    const shift = railShiftForTitle(title);
+    root.dataset.state = previousState;
+    // Фиксируем восстановленное состояние до снятия запрета переходов:
+    // иначе прежним вычисленным значением ширины останется открытая панель
+    // и штатная анимация раскрытия не запустится.
+    void root.offsetWidth;
+    root.classList.remove('is-measuring');
+    return shift;
   }
 
   function setView(next, { changed = true, focus = true } = {}) {
@@ -303,7 +325,7 @@
     document.title = next === 'split' ? 'art! — услышь картины' : `${next === 'museums' ? 'Музеи' : 'Художники'} — art!`;
     status.textContent = stateText[next];
     if (next === 'split') root.style.removeProperty('--rail-shift');
-    else window.requestAnimationFrame(alignRailToHeading);
+    else if (!root.classList.contains('is-panel-moving')) window.requestAnimationFrame(alignRailToHeading);
 
     // Returning from a museum/artist page restores the exact list position.
     const saved = history.state;
@@ -350,10 +372,13 @@
     // перехода включает CSS-анимацию ширины и подписей. После кадра с классом
     // меняем data-state — тогда браузер видит стартовое значение transition.
     const animate = changed && visible && !reduced;
+    let railShift = null;
+    if (animate && next !== 'split') railShift = measureRailShiftFor(next);
     if (animate) {
       root.classList.add('is-panel-moving');
       void root.offsetWidth;
     }
+    if (railShift !== null) root.style.setProperty('--rail-shift', `${railShift.toFixed(1)}px`);
     applyShow(next, options, changed);
     if (animate) {
       window.clearTimeout(panelMotionTimer);

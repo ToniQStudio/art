@@ -60,6 +60,9 @@
     /* В исходной развилке единственная осевая линия — ::after, которая заканчивается на кнопке «Звук». */
     .split[data-state="split"] .panel--museums { border-right-width: 0; }
     .split.is-panel-moving .panel { transition: width 0.88s var(--ease); }
+    .split.is-measuring *,
+    .split.is-measuring *::before,
+    .split.is-measuring *::after { transition: none !important; }
     .split.is-panel-moving .panel__intro {
       transition: opacity 0.45s ease, visibility 0.45s ease, transform 0.85s var(--ease), bottom 0.88s var(--ease), translate 0.88s var(--ease);
     }
@@ -292,7 +295,7 @@
       opacity: 0;
       visibility: hidden;
       transform: translateY(var(--rail-shift, 0px));
-      transition: opacity 0.35s ease, visibility 0.35s ease, transform 0.55s var(--ease);
+      transition: opacity 0.35s ease, visibility 0.35s ease;
     }
     .split[data-state="museums"] .panel--artists .panel__rail,
     .split[data-state="artists"] .panel--museums .panel__rail {
