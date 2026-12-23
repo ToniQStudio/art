@@ -378,7 +378,7 @@
 
   let panelMotionTimer = 0;
   let toolsSwitchTimer = 0;
-  const PANEL_MOTION_MS = 1250;
+  const PANEL_MOTION_MS = 1900;
   const TOOLS_FADE_OUT_MS = 650;
   const TOOLS_FADE_IN_MS = 550;
   const TOOLS_EASE = 'cubic-bezier(0.42, 0, 0.58, 1)';
@@ -617,8 +617,13 @@
       tile.style.setProperty('--next-photo', url);
       tile.classList.add('is-photo-changing');
       window.setTimeout(() => {
+        // Сначала фиксируем новый кадр в фоне и без перехода возвращаем
+        // ::after к opacity 0, чтобы следующий кроссфейд всегда начинался с нуля.
+        tile.classList.add('is-photo-snap');
         tile.style.backgroundImage = url;
         tile.classList.remove('is-photo-changing');
+        void tile.offsetWidth;
+        tile.classList.remove('is-photo-snap');
         delete tile.dataset.photoChanging;
       }, PHOTO_FADE_MS);
     };
