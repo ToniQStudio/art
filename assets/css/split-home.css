@@ -25,6 +25,12 @@
       transition: opacity 0.4s ease;
     }
     .split:not([data-state="split"])::after { opacity: 0; }
+    /* Линия сверху заканчивается ровно на кнопке «Звук», а не проходит за ней. */
+    @media (min-width: 761px) {
+      .split[data-state="split"]::after {
+        bottom: calc(clamp(22px, 4vh, 42px) + 48px + 38px);
+      }
+    }
     .split::before {
       content: "";
       position: absolute;
@@ -52,6 +58,15 @@
     .split[data-state="museums"] .panel--artists { width: var(--rail); }
     .split[data-state="artists"] .panel--museums { width: var(--rail); }
     .split[data-state="artists"] .panel--artists { width: calc(100% - var(--rail)); }
+    /* В исходной развилке единственная осевая линия — ::after, которая заканчивается на кнопке «Звук». */
+    .split[data-state="split"] .panel--museums { border-right-color: transparent; }
+    .split.is-panel-moving .panel { transition: width 0.88s var(--ease); }
+    .split.is-panel-moving .panel__intro {
+      transition: opacity 0.45s ease, visibility 0.45s ease, transform 0.85s var(--ease), bottom 0.88s var(--ease);
+    }
+    .split.is-panel-moving .panel__mosaic {
+      transition: opacity 0.7s var(--ease), transform 0.88s var(--ease), filter 0.88s var(--ease);
+    }
 
     .split[data-state="museums"] .panel--museums,
     .split[data-state="artists"] .panel--artists {
@@ -253,12 +268,13 @@
       gap: 18px;
       opacity: 0;
       visibility: hidden;
-      transition: opacity 0.35s ease 0.32s, visibility 0.35s ease 0.32s;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
     }
     .split[data-state="museums"] .panel--artists .panel__rail,
     .split[data-state="artists"] .panel--museums .panel__rail {
       opacity: 1;
       visibility: visible;
+      transition-delay: 0.32s;
     }
     .panel__rail-label {
       writing-mode: vertical-rl;
@@ -625,6 +641,42 @@
       bottom: calc(clamp(22px, 4vh, 42px) + 48px);
       transform: translateX(-50%);
       pointer-events: auto;
+      isolation: isolate;
+      animation: sound-attract 3.2s ease-in-out infinite;
+    }
+    /* Маленький ромб связывает вертикальную линию с кнопкой в одну деталь. */
+    .center__sound::before {
+      content: "";
+      position: absolute;
+      z-index: 2;
+      left: 50%;
+      top: -4px;
+      width: 8px;
+      height: 8px;
+      border: 1px solid var(--ink);
+      background: var(--gold);
+      box-shadow: 0 0 16px rgba(200, 164, 92, 0.7);
+      transform: translateX(-50%) rotate(45deg);
+      pointer-events: none;
+    }
+    .center__sound__wave {
+      position: absolute;
+      z-index: -1;
+      inset: -1px;
+      border: 1px solid rgba(200, 164, 92, 0.7);
+      border-radius: inherit;
+      opacity: 0;
+      pointer-events: none;
+      animation: sound-wave 3.2s cubic-bezier(0.2, 0.7, 0.25, 1) infinite;
+    }
+    .center__sound__wave--late { animation-delay: 1.6s; }
+    @keyframes sound-wave {
+      0% { opacity: 0.55; transform: scale(1); }
+      65%, 100% { opacity: 0; transform: scale(1.32); }
+    }
+    @keyframes sound-attract {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(200, 164, 92, 0); }
+      50% { box-shadow: 0 0 24px 0 rgba(200, 164, 92, 0.28); }
     }
     .center__studio {
       position: absolute;
@@ -726,6 +778,8 @@
         animation-delay: 0ms !important;
         transition-duration: 0.01ms !important;
       }
+      .center__sound,
+      .center__sound__wave { animation: none !important; }
     }
 
     /* --- встраивание в основной сайт: на split-экране скрываем обычный chrome --- */
@@ -747,7 +801,3 @@
     .feed-artist-card:hover .feed-artist-card__img img { transform: scale(1.04); filter: brightness(1.04); }
     .feed-museum-card__media img,
     .feed-artist-card__img img { transition: transform 1.2s var(--ease), filter 0.6s; }
-
-    /* Переход между состояниями развилки — один снимок старого и новый кадр средствами композитора. */
-    ::view-transition-old(root),
-    ::view-transition-new(root) { animation-duration: 0.24s; animation-timing-function: var(--ease); }

@@ -320,26 +320,32 @@
     if (skip) { skip.setAttribute('href', '#stage'); skip.textContent = 'К выбору раздела'; }
   }
 
+  let panelMotionTimer = 0;
+  const PANEL_MOTION_MS = 940;
+
   function show(next, options = {}) {
     if (!['museums', 'artists'].includes(next)) next = 'split';
     const changed = !visible || next !== current;
     const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    // Меняем раскладку один раз, а переход между состояниями делает композитор через
-    // View Transitions. Ширина панели больше не анимируется: сетки не пересчитываются
-    // 60 раз в секунду и карточки не «догоняют» шторку.
-    if (changed && visible && document.startViewTransition && !reduced) {
-      let applied = false;
-      try {
-        document.startViewTransition(() => { applied = true; applyShow(next, options, changed); });
-        return;
-      } catch (e) { if (!applied) applyShow(next, options, changed); }
-      return;
+    // Плавное движение створок: состояния меняют их ширину, а класс на время
+    // перехода включает CSS-анимацию ширины и подписей. После кадра с классом
+    // меняем data-state — тогда браузер видит стартовое значение transition.
+    const animate = changed && visible && !reduced;
+    if (animate) {
+      root.classList.add('is-panel-moving');
+      void root.offsetWidth;
     }
     applyShow(next, options, changed);
+    if (animate) {
+      window.clearTimeout(panelMotionTimer);
+      panelMotionTimer = window.setTimeout(() => root.classList.remove('is-panel-moving'), PANEL_MOTION_MS);
+    }
   }
 
   function hide() {
     if (!visible && root.hidden) return;
+    window.clearTimeout(panelMotionTimer);
+    root.classList.remove('is-panel-moving');
     visible = false;
     closeSearch();
     document.body.classList.remove('is-split');
