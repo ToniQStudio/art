@@ -60,19 +60,21 @@
     .split[data-state="artists"] .panel--artists { width: calc(100% - var(--rail)); }
     /* В исходной развилке единственная осевая линия — ::after, которая заканчивается на кнопке «Звук». */
     .split[data-state="split"] .panel--museums { border-right-width: 0; }
-    .split.is-panel-moving .panel { transition: width 1.35s var(--ease); }
+    .split.is-panel-moving .panel { transition: width 1.1s var(--ease); }
     .split.is-measuring *,
     .split.is-measuring *::before,
     .split.is-measuring *::after { transition: none !important; }
     .split.is-panel-moving .panel__intro {
-      transition: opacity 0.65s var(--ease), visibility 0.65s var(--ease), transform 1.15s var(--ease), bottom 1.35s var(--ease), translate 1.35s var(--ease);
+      transition: opacity 0.65s var(--ease), visibility 0.65s var(--ease), transform 1.1s var(--ease), bottom 1.1s var(--ease), translate 1.1s var(--ease);
     }
+    .split.is-panel-moving[data-state="museums"] .panel--museums .panel__intro { --intro-enter-x: -100vw; }
+    .split.is-panel-moving[data-state="artists"] .panel--artists .panel__intro { --intro-enter-x: 100vw; }
     .split.is-panel-moving[data-state="museums"] .panel--museums .panel__intro,
     .split.is-panel-moving[data-state="artists"] .panel--artists .panel__intro {
-      animation: split-intro-late 1.5s var(--ease) both;
+      animation: split-intro-late 1.25s var(--ease) both;
     }
     .split.is-panel-moving .panel__mosaic {
-      transition: opacity 1s var(--ease), transform 1.35s var(--ease), filter 1.35s var(--ease);
+      transition: opacity 1s var(--ease), transform 1.1s var(--ease), filter 1.1s var(--ease);
     }
 
     .split[data-state="museums"] .panel--museums,
@@ -187,8 +189,8 @@
       to { opacity: 1; transform: none; }
     }
     @keyframes split-intro-late {
-      0%, 75% { opacity: 0; }
-      100% { opacity: 1; }
+      0%, 75% { opacity: 0; transform: translateX(var(--intro-enter-x, 0px)); }
+      100% { opacity: 1; transform: translateX(0); }
     }
 
     .panel__wash {
@@ -262,7 +264,7 @@
     .split[data-state="split"]:has(.panel:hover) .panel:not(:hover) .panel__mosaic {
       filter: grayscale(1) contrast(0.82) brightness(0.42) blur(2px);
     }
-    .panel:hover .panel__title { color: var(--gold); }
+    .split[data-state="split"] .panel:hover .panel__title { color: var(--gold); }
 
     /* --- уехавшая створка остаётся узкой, заметно более тёмной полоской --- */
     .panel__hit {
@@ -321,8 +323,11 @@
       letter-spacing: 0.11em;
       white-space: nowrap;
       color: var(--paper);
+      transition: color 0.5s var(--ease);
       text-shadow: 0 2px 18px rgba(0, 0, 0, 0.7);
     }
+    .split[data-state="museums"] .panel--artists .panel__hit:hover .panel__rail-label,
+    .split[data-state="artists"] .panel--museums .panel__hit:hover .panel__rail-label { color: var(--gold); }
     /* Вертикальная надпись музеев всегда перевёрнута: в закрытой створке она видна, при закрытии плавно тает, не переворачиваясь. */
     .panel--museums .panel__rail-label { transform: rotate(180deg); }
     .split[data-state="museums"] .panel--artists .panel__intro,

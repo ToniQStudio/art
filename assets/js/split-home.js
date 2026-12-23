@@ -371,15 +371,15 @@
     setView(next, { changed, focus: options.focus !== undefined ? options.focus : booted });
     booted = true;
     window.scrollTo(0, 0);
-    if (changed) window.setTimeout(() => { ensureMosaic('museums'); ensureMosaic('artists'); alignRailToHeading(); }, 1550);
+    if (changed) window.setTimeout(() => { ensureMosaic('museums'); ensureMosaic('artists'); alignRailToHeading(); }, 1300);
     const skip = document.querySelector('.skip-link');
     if (skip) { skip.setAttribute('href', '#stage'); skip.textContent = 'К выбору раздела'; }
   }
 
   let panelMotionTimer = 0;
   let toolsSwitchTimer = 0;
-  const PANEL_MOTION_MS = 1500;
-  const TOOLS_FADE_OUT_MS = 280;
+  const PANEL_MOTION_MS = 1250;
+  const TOOLS_FADE_OUT_MS = 650;
   const TOOLS_FADE_IN_MS = 550;
   const TOOLS_EASE = 'cubic-bezier(0.42, 0, 0.58, 1)';
 
@@ -409,6 +409,48 @@
     }
   }
 
+  function clearToolsSwap() {
+    window.clearTimeout(toolsSwitchTimer);
+    toolsSwitchTimer = 0;
+    const tools = root.querySelector('.screen-tools');
+    if (!tools) return;
+    tools.getAnimations().filter((a) => a.id === 'tools-swap').forEach((a) => a.cancel());
+    tools.querySelectorAll(':scope > *').forEach((el) => {
+      el.getAnimations().filter((a) => a.id === 'tools-swap').forEach((a) => a.cancel());
+    });
+  }
+
+  function startToolsSwap(oldRects, tools) {
+    if (!tools || typeof tools.animate !== 'function') return;
+    Array.from(tools.children).forEach((el, i) => {
+      const before = oldRects[i];
+      if (!before) return;
+      const after = el.getBoundingClientRect();
+      const dx = before.left - after.left;
+      const dy = before.top - after.top;
+      if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) return;
+      // Сначала держим элементы на старой стороне, пока они гаснут: это не
+      // перелёт, а исчезновение на прежнем месте. После паузы появляются на новом.
+      el.animate(
+        [{ transform: `translate(${dx}px, ${dy}px)` }, { transform: `translate(${dx}px, ${dy}px)` }],
+        { id: 'tools-swap', duration: TOOLS_FADE_OUT_MS, fill: 'forwards' }
+      );
+    });
+    tools.animate(
+      [{ opacity: 1 }, { opacity: 0 }],
+      { id: 'tools-swap', duration: TOOLS_FADE_OUT_MS, easing: TOOLS_EASE, fill: 'forwards' }
+    );
+    toolsSwitchTimer = window.setTimeout(() => {
+      toolsSwitchTimer = 0;
+      if (!visible) { clearToolsSwap(); return; }
+      clearToolsSwap();
+      tools.animate(
+        [{ opacity: 0 }, { opacity: 1 }],
+        { id: 'tools-swap', duration: TOOLS_FADE_IN_MS, easing: TOOLS_EASE }
+      );
+    }, TOOLS_FADE_OUT_MS);
+  }
+
   function show(next, options = {}) {
     if (!['museums', 'artists'].includes(next)) next = 'split';
     const changed = !visible || next !== current;
@@ -417,40 +459,21 @@
     // перехода включает CSS-анимацию ширины и подписей. После кадра с классом
     // меняем data-state — тогда браузер видит стартовое значение transition.
     const animate = changed && visible && !reduced;
-    const tools = root.querySelector('.screen-tools');
-    window.clearTimeout(toolsSwitchTimer);
-    toolsSwitchTimer = 0;
-    if (tools) tools.getAnimations().filter((a) => a.id === 'tools-swap').forEach((a) => a.cancel());
-
-    if (animate && current !== 'split' && next !== 'split' && tools && typeof tools.animate === 'function') {
-      // Header не перелетает: сначала гаснет на старом месте, затем после
-      // смены состояния появляется уже на новом, не двигаясь по горизонтали.
-      const fadeOut = tools.animate(
-        [{ opacity: getComputedStyle(tools).opacity }, { opacity: 0 }],
-        { id: 'tools-swap', duration: TOOLS_FADE_OUT_MS, easing: TOOLS_EASE, fill: 'forwards' }
-      );
-      toolsSwitchTimer = window.setTimeout(() => {
-        toolsSwitchTimer = 0;
-        if (!visible) { fadeOut.cancel(); return; }
-        fadeOut.cancel();
-        commitShow(next, options, changed, animate);
-        tools.animate(
-          [{ opacity: 0 }, { opacity: 1 }],
-          { id: 'tools-swap', duration: TOOLS_FADE_IN_MS, easing: TOOLS_EASE }
-        );
-      }, TOOLS_FADE_OUT_MS);
-      return;
-    }
+    clearToolsSwap();
+    const switchingSides = animate && current !== 'split' && next !== 'split';
+    const toolsBefore = switchingSides
+      ? Array.from(root.querySelectorAll('.screen-tools > *'), (el) => el.getBoundingClientRect())
+      : null;
+    // Панели и текст запускаем сразу; header гаснет одновременно с движением
+    // панели, но медленнее, оставаясь на прежнем месте до полного исчезновения.
     commitShow(next, options, changed, animate);
+    if (toolsBefore) startToolsSwap(toolsBefore, root.querySelector('.screen-tools'));
   }
 
   function hide() {
     if (!visible && root.hidden) return;
     window.clearTimeout(panelMotionTimer);
-    window.clearTimeout(toolsSwitchTimer);
-    toolsSwitchTimer = 0;
-    const tools = root.querySelector('.screen-tools');
-    if (tools) tools.getAnimations().filter((a) => a.id === 'tools-swap').forEach((a) => a.cancel());
+    clearToolsSwap();
     root.classList.remove('is-panel-moving');
     visible = false;
     closeSearch();
