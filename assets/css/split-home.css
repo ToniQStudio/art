@@ -67,6 +67,10 @@
     .split.is-panel-moving .panel__intro {
       transition: opacity 0.65s var(--ease), visibility 0.65s var(--ease), transform 1.15s var(--ease), bottom 1.35s var(--ease), translate 1.35s var(--ease);
     }
+    .split.is-panel-moving[data-state="museums"] .panel--museums .panel__intro,
+    .split.is-panel-moving[data-state="artists"] .panel--artists .panel__intro {
+      animation: split-intro-late 1.5s var(--ease) both;
+    }
     .split.is-panel-moving .panel__mosaic {
       transition: opacity 1s var(--ease), transform 1.35s var(--ease), filter 1.35s var(--ease);
     }
@@ -152,8 +156,8 @@
       overflow: hidden;
       background-size: cover;
     }
-    .split[data-state="split"] .panel--museums .panel__mosaic { grid-template-columns: repeat(2, calc((100vw - var(--rail)) / 4)); }
-    .split[data-state="split"] .panel--artists .panel__mosaic { grid-template-columns: repeat(3, calc((100vw - var(--rail)) / 6)); }
+    .split[data-state="split"] .panel--museums .panel__mosaic { grid-template-columns: repeat(2, calc((100vw - var(--rail)) / 4)); justify-content: flex-end; }
+    .split[data-state="split"] .panel--artists .panel__mosaic { grid-template-columns: repeat(3, calc((100vw - var(--rail)) / 6)); justify-content: flex-start; }
     .panel__tile {
       position: relative;
       min-width: 0;
@@ -163,7 +167,7 @@
       background-size: cover;
       opacity: 0;
       animation: split-tile-in 1.5s var(--ease) both;
-      animation-delay: calc(var(--i, 0) * 34ms);
+      animation-delay: 0s;
     }
     .panel__tile::after {
       content: "";
@@ -181,6 +185,10 @@
     @keyframes split-tile-in {
       from { opacity: 0; transform: scale(1.06); }
       to { opacity: 1; transform: none; }
+    }
+    @keyframes split-intro-late {
+      0%, 75% { opacity: 0; }
+      100% { opacity: 1; }
     }
 
     .panel__wash {
@@ -315,8 +323,8 @@
       color: var(--paper);
       text-shadow: 0 2px 18px rgba(0, 0, 0, 0.7);
     }
-    /* В закрытой створке музеев вертикальная надпись перевёрнута на 180°. */
-    .split[data-state="artists"] .panel--museums .panel__rail-label { transform: rotate(180deg); }
+    /* Вертикальная надпись музеев всегда перевёрнута: в закрытой створке она видна, при закрытии плавно тает, не переворачиваясь. */
+    .panel--museums .panel__rail-label { transform: rotate(180deg); }
     .split[data-state="museums"] .panel--artists .panel__intro,
     .split[data-state="artists"] .panel--museums .panel__intro {
       opacity: 0;
