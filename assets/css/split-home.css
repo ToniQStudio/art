@@ -135,24 +135,25 @@
     /* Квадратные портреты и широкие фотографии музеев: без зазоров, кадр заполняет карточку. */
     .panel--museums .panel__mosaic,
     .panel--artists .panel__mosaic {
-      grid-auto-rows: max-content;
+      grid-auto-rows: calc(100dvh / 4);
       align-content: start;
+      justify-content: center;
       gap: 0;
       overflow: hidden;
     }
-    .panel--museums .panel__tile { aspect-ratio: 16 / 10; }
+    /* Плитка одного размера и на старте, и в открытой панели: при раскрытии
+       добавляются колонки, а не увеличиваются фотографии. */
+    .panel--museums .panel__mosaic { grid-template-columns: repeat(4, calc((100vw - var(--rail)) / 4)); }
+    .panel--artists .panel__mosaic { grid-template-columns: repeat(6, calc((100vw - var(--rail)) / 6)); }
+    .panel--museums .panel__tile { aspect-ratio: auto; }
     .panel--artists .panel__tile {
       position: relative;
-      aspect-ratio: 1 / 1;
+      aspect-ratio: auto;
       overflow: hidden;
       background-size: cover;
     }
-    .panel--museums .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .panel--artists .panel__mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    /* На стартовой обе половины показывают ровно по 4 полных ряда: высота
-       ряда общая, поэтому у музеев и портретов совпадает число рядов. */
-    .split[data-state="split"] .panel__mosaic { grid-auto-rows: calc(100dvh / 4); }
-    .split[data-state="split"] .panel__tile { aspect-ratio: auto; }
+    .split[data-state="split"] .panel--museums .panel__mosaic { grid-template-columns: repeat(2, calc((100vw - var(--rail)) / 4)); }
+    .split[data-state="split"] .panel--artists .panel__mosaic { grid-template-columns: repeat(3, calc((100vw - var(--rail)) / 6)); }
     .panel__tile {
       position: relative;
       min-width: 0;
@@ -220,7 +221,7 @@
     .panel__title {
       max-width: 100%;
       font-family: var(--display);
-      font-size: clamp(40px, 15.5cqi, 145px);
+      font-size: clamp(32px, 7.75vw, 145px);
       font-weight: 500;
       line-height: 0.82;
       letter-spacing: -0.035em;
@@ -266,7 +267,7 @@
       cursor: pointer;
       transition: background 0.5s var(--ease), opacity 0.5s var(--ease), visibility 0.5s var(--ease);
     }
-    .panel__hit:hover { background: rgba(200, 164, 92, 0.045); }
+    .split[data-state="split"] .panel__hit:hover { background: rgba(200, 164, 92, 0.045); }
     .panel__hit:focus-visible { outline: 2px solid var(--gold); outline-offset: -8px; }
     .split[data-state="museums"] .panel--museums .panel__hit,
     .split[data-state="artists"] .panel--artists .panel__hit {
@@ -315,8 +316,6 @@
       color: var(--paper);
       text-shadow: 0 2px 18px rgba(0, 0, 0, 0.7);
     }
-    .panel__hit:hover .panel__rail-label { color: var(--gold); }
-
     .split[data-state="museums"] .panel--artists .panel__intro,
     .split[data-state="artists"] .panel--museums .panel__intro {
       opacity: 0;
@@ -329,7 +328,7 @@
     /* --- открытый раздел: светлее фон, тёмный низ и скролл к контенту --- */
     .split[data-state="museums"] .panel--museums .panel__mosaic,
     .split[data-state="artists"] .panel--artists .panel__mosaic {
-      transform: scale(1.035);
+      transform: none;
       filter: saturate(0.78) contrast(1.04) brightness(0.64);
     }
     .split[data-state="museums"] .panel--museums .panel__wash,
@@ -492,11 +491,21 @@
       width: 100%;
       padding: 0 var(--gut);
       pointer-events: none;
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      transition: opacity 0.55s var(--ease), transform 0.75s var(--ease), visibility 0s linear 0s;
     }
     .screen-tools > * { pointer-events: auto; }
     .split[data-state="museums"] .screen-tools { justify-content: flex-start; }
     .split[data-state="artists"] .screen-tools { justify-content: flex-end; }
-    .split[data-state="split"] .screen-tools { display: none; }
+    .split[data-state="split"] .screen-tools {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-12px);
+      pointer-events: none;
+      transition: opacity 0.55s var(--ease), transform 0.75s var(--ease), visibility 0s linear 0.55s;
+    }
     .screen-search { flex: 0 1 260px; width: 260px; min-width: 0; max-width: 260px; }
     .screen-search__field {
       display: flex;
@@ -767,6 +776,9 @@
       .feed-era__name { font-size: 38px; }
       .feed-era__years { font-size: 14px; }
     }
+    @media (max-width: 1100px) {
+      .panel__sub { font-size: 15px; }
+    }
     @media (max-width: 900px) {
       /* На средних и узких экранах поднимаем общий низ текста, иначе
          центральная кнопка «Звук» перекроет левую/правую подпись. */
@@ -778,11 +790,12 @@
       .center { display: flex; flex-direction: column; justify-content: flex-start; align-items: center; padding-top: clamp(64px, 8.4vh, 88px); }
       .center__lede-line { white-space: normal; }
       .panel--museums .panel__mosaic,
-      .panel--artists .panel__mosaic { grid-template-columns: 1fr; }
-      .panel--museums .panel__tile { aspect-ratio: 1 / 1; }
+      .panel--artists .panel__mosaic { grid-template-columns: repeat(2, calc((100vw - var(--rail)) / 2)); }
+      .split[data-state="split"] .panel--museums .panel__mosaic,
+      .split[data-state="split"] .panel--artists .panel__mosaic { grid-template-columns: calc((100vw - var(--rail)) / 2); }
       .panel--museums { border-right-width: 1px; }
       .panel__intro { left: 16px; right: 16px; }
-      .panel__title { font-size: clamp(32px, 15.5cqi, 100px); letter-spacing: -0.04em; }
+      .panel__title { letter-spacing: -0.04em; }
       .center__lede { max-width: 34ch; }
       .panel__content { padding: 240px 22px 150px; }
       .scroll-fade { height: clamp(90px, 16vh, 150px); }
@@ -804,6 +817,7 @@
         animation-duration: 0.01ms !important;
         animation-delay: 0ms !important;
         transition-duration: 0.01ms !important;
+        transition-delay: 0s !important;
       }
       .center__sound,
       .center__sound__wave { animation: none !important; }

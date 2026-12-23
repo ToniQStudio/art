@@ -43,11 +43,19 @@
   function appendMosaicTile(state) {
     const { kind, holder, sequence, random } = state;
     const i = state.count++;
-    const source = sequence[i % sequence.length];
+    let photoIndex = i % sequence.length;
+    const usedIndexes = new Set(Array.from(holder.children, (el) => Number(el.dataset.photoIndex)));
+    if (usedIndexes.has(photoIndex)) {
+      for (let k = 1; k < sequence.length; k += 1) {
+        const candidate = (photoIndex + k) % sequence.length;
+        if (!usedIndexes.has(candidate)) { photoIndex = candidate; break; }
+      }
+    }
+    const source = sequence[photoIndex];
     const tile = document.createElement('div');
     tile.className = 'panel__tile';
     tile.style.setProperty('--i', i % 36);
-    tile.dataset.photoIndex = String(i % sequence.length);
+    tile.dataset.photoIndex = String(photoIndex);
     tile.style.backgroundImage = `url("${asset(source)}")`;
     const posX = 35 + random() * 30;
     const posY = kind === 'artists' ? 16 + random() * 22 : 35 + random() * 30;
@@ -69,6 +77,10 @@
     if (!tileHeight || !columns) return;
     const target = columns * (Math.ceil(holder.clientHeight / tileHeight) + 1);
     while (state.count < target) appendMosaicTile(state);
+    while (state.count > target && holder.lastElementChild) {
+      state.count -= 1;
+      holder.lastElementChild.remove();
+    }
   }
 
   function buildMosaic(kind, sources) {
@@ -372,6 +384,9 @@
     // перехода включает CSS-анимацию ширины и подписей. После кадра с классом
     // меняем data-state — тогда браузер видит стартовое значение transition.
     const animate = changed && visible && !reduced;
+    const toolsBefore = animate && current !== 'split' && next !== 'split'
+      ? Array.from(root.querySelectorAll('.screen-tools > *'), (el) => el.getBoundingClientRect())
+      : null;
     let railShift = null;
     if (animate && next !== 'split') railShift = measureRailShiftFor(next);
     if (animate) {
@@ -380,6 +395,22 @@
     }
     if (railShift !== null) root.style.setProperty('--rail-shift', `${railShift.toFixed(1)}px`);
     applyShow(next, options, changed);
+    ensureMosaic('museums');
+    ensureMosaic('artists');
+    if (toolsBefore) {
+      root.querySelectorAll('.screen-tools > *').forEach((el, i) => {
+        const before = toolsBefore[i];
+        const after = el.getBoundingClientRect();
+        if (!before || typeof el.animate !== 'function') return;
+        const dx = before.left - after.left;
+        const dy = before.top - after.top;
+        if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) return;
+        el.animate(
+          [{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'translate(0px, 0px)' }],
+          { duration: 1100, easing: 'cubic-bezier(0.42, 0, 0.58, 1)' }
+        );
+      });
+    }
     if (animate) {
       window.clearTimeout(panelMotionTimer);
       panelMotionTimer = window.setTimeout(() => root.classList.remove('is-panel-moving'), PANEL_MOTION_MS);
