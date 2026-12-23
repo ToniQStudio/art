@@ -42,6 +42,7 @@
       pointer-events: none;
       background: linear-gradient(180deg, rgba(11, 10, 9, 0.92) 0%, rgba(11, 10, 9, 0.64) 38%, transparent 100%);
     }
+    .split[data-state="split"]::before { opacity: 0; }
 
     /* --- две створки --- */
     .panel {
@@ -175,6 +176,20 @@
       background:
         linear-gradient(180deg, rgba(7, 6, 5, 0.3) 0%, rgba(7, 6, 5, 0.06) 31%, rgba(7, 6, 5, 0.42) 61%, rgba(7, 6, 5, 0.96) 100%),
         linear-gradient(90deg, rgba(7, 6, 5, 0.28) 0%, transparent 32%, transparent 66%, rgba(7, 6, 5, 0.5) 100%);
+    }
+    /* На стартовой развилке нет сплошных верхнего и нижнего градиентов:
+       затемнение остаётся только за текстовыми блоками. */
+    .split[data-state="split"] .panel__wash { background: none; }
+    .split[data-state="split"] .panel__intro::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: -90px -120px -90px -120px;
+      background: radial-gradient(ellipse 58% 70% at 28% 52%, rgba(7, 6, 5, 0.9) 0%, rgba(7, 6, 5, 0.7) 38%, rgba(7, 6, 5, 0.24) 67%, transparent 84%);
+      pointer-events: none;
+    }
+    .split[data-state="split"] .panel--artists .panel__intro::before {
+      background: radial-gradient(ellipse 58% 70% at 72% 52%, rgba(7, 6, 5, 0.9) 0%, rgba(7, 6, 5, 0.7) 38%, rgba(7, 6, 5, 0.24) 67%, transparent 84%);
     }
 
     /* --- подписи половин --- */
@@ -603,7 +618,9 @@
       content: "";
       position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse 38% 34% at 50% 24%, rgba(7, 6, 5, 0.84) 0%, rgba(7, 6, 5, 0.62) 42%, rgba(7, 6, 5, 0.16) 72%, transparent 88%);
+      background:
+        radial-gradient(ellipse 56% 48% at 50% 25%, rgba(7, 6, 5, 0.88) 0%, rgba(7, 6, 5, 0.7) 34%, rgba(7, 6, 5, 0.36) 60%, rgba(7, 6, 5, 0.1) 82%, transparent 100%),
+        radial-gradient(ellipse 30% 26% at 50% 25%, rgba(7, 6, 5, 0.32) 0%, transparent 75%);
     }
     .center__inner {
       position: relative;
