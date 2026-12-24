@@ -795,7 +795,7 @@ a { color: inherit; text-decoration: none; }
   transition: border-color 0.35s var(--ease), transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
 }
 .artist-card__img {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 9 / 16;
   overflow: hidden;
   background: var(--ink-2);
 }
@@ -822,13 +822,23 @@ a { color: inherit; text-decoration: none; }
 .artist-page { padding: 68px 0 100px; }
 .artist-page__portrait {
   width: min(360px, 64vw);
-  aspect-ratio: 4 / 5;
   margin: 0 0 26px;
+  padding: 8px;
   overflow: hidden;
-  border: 1px solid var(--line);
-  background: var(--ink-2);
+  border: 1px solid var(--frame-line);
+  background: #0e0d0b;
+  transition: border-color 0.3s;
 }
-.artist-page__portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+.artist-page__portrait:hover { border-color: rgba(243, 238, 228, 0.3); }
+.artist-page__portrait img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  object-position: 50% 20%;
+  transition: filter 0.4s;
+}
+.artist-page__portrait:hover img { filter: brightness(1.04); }
 .museum-page__figure img,
 .artist-page__portrait img { cursor: zoom-in; }
 .artist-page__name {

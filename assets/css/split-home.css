@@ -481,7 +481,7 @@
       gap: clamp(60px, 7.5vw, 108px) clamp(24px, 3vw, 44px);
     }
     .feed-artist-card__img {
-      aspect-ratio: 4 / 5;
+      aspect-ratio: 9 / 16;
       overflow: hidden;
       background: var(--ink-2);
     }
