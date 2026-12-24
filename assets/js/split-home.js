@@ -9,13 +9,21 @@
   const assetBase = new URL('./', location.href).href;
   const asset = (value) => new URL(String(value).replace(/^\//, ''), assetBase).href;
 
+  // Для стартовой мозаики — облегчённые варианты (assets/img/mosaic), полные
+  // исходники остаются в лентах и на страницах картин. Один и тот же data-путь
+  // превращается в имя миниатюры заменой «/» на «-».
+  const mosaicThumb = (value) => {
+    const clean = String(value).split('?', 1)[0].replace(/^\/+/, '').replace(/^assets\/img\//, '');
+    return `assets/img/mosaic/${clean.replace(/\//g, '-')}`;
+  };
   const museumSources = [...new Set((data.museums || [])
     .flatMap((museum) => [museum.panorama, museum.photo])
-    .filter(Boolean))];
+    .filter(Boolean))].map(mosaicThumb);
   const portraitSources = (data.artists || [])
     .filter((artist) => !artist.hidden)
     .map((artist) => artist.portrait)
-    .filter(Boolean);
+    .filter(Boolean)
+    .map(mosaicThumb);
   if (!portraitSources.length) portraitSources.push(...(data.intro || []).map((item) => item.src).filter(Boolean));
 
   function seeded(seed) {
@@ -75,7 +83,7 @@
     const tileHeight = first ? first.offsetHeight : 0;
     const columns = getComputedStyle(holder).gridTemplateColumns.split(/\s+/).filter(Boolean).length;
     if (!tileHeight || !columns) return;
-    const target = columns * (Math.ceil(holder.clientHeight / tileHeight) + 1);
+    const target = columns * Math.ceil(holder.clientHeight / tileHeight);
     while (state.count < target) appendMosaicTile(state);
     while (state.count > target && holder.lastElementChild) {
       state.count -= 1;

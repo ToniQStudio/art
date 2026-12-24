@@ -167,8 +167,8 @@
       background-position: 50% 50%;
       background-repeat: no-repeat;
       background-size: cover;
-      opacity: 0;
-      animation: split-tile-in 1.5s var(--ease) both;
+      opacity: 1;
+      animation: split-tile-in 1.5s var(--ease);
       animation-delay: 0s;
     }
     .panel__tile::after {
@@ -255,19 +255,18 @@
     }
 
     .split[data-state="split"] .panel__mosaic {
-      filter: grayscale(1) contrast(0.82) brightness(0.62) blur(2px);
+      filter: grayscale(1) contrast(0.82);
+      opacity: 0.62;
       transform: none;
       transition: opacity 1s var(--ease), filter 0.9s var(--ease);
     }
+    /* В покое и при hover меняется только opacity (композитный слой), а не
+       градиентный фильтр на весь экран: это дешевле для видеокарты. */
     .split[data-state="split"]:not(.is-panel-moving) .panel__mosaic {
-      transition: opacity 1s var(--ease), filter 0.24s var(--ease);
+      transition: opacity 0.24s var(--ease), filter 0.24s var(--ease);
     }
-    .split[data-state="split"] .panel:hover .panel__mosaic {
-      filter: grayscale(1) contrast(0.82) brightness(0.85) blur(2px);
-    }
-    .split[data-state="split"]:has(.panel:hover) .panel:not(:hover) .panel__mosaic {
-      filter: grayscale(1) contrast(0.82) brightness(0.42) blur(2px);
-    }
+    .split[data-state="split"] .panel:hover .panel__mosaic { opacity: 0.85; }
+    .split[data-state="split"]:has(.panel:hover) .panel:not(:hover) .panel__mosaic { opacity: 0.42; }
     .split[data-state="split"] .panel:hover .panel__title { color: var(--gold); }
 
     /* --- уехавшая створка остаётся узкой, заметно более тёмной полоской --- */
@@ -299,6 +298,12 @@
     }
     .split[data-state="museums"] .panel--artists .panel__hero::after,
     .split[data-state="artists"] .panel--museums .panel__hero::after { opacity: 0; }
+    .split[data-state="museums"]:not(.is-panel-moving) .panel--artists .panel__mosaic,
+    .split[data-state="artists"]:not(.is-panel-moving) .panel--museums .panel__mosaic,
+    .split[data-state="museums"]:not(.is-panel-moving) .panel--artists .panel__wash,
+    .split[data-state="artists"]:not(.is-panel-moving) .panel--museums .panel__wash,
+    .split[data-state="museums"]:not(.is-panel-moving) .panel--artists .panel__hero::after,
+    .split[data-state="artists"]:not(.is-panel-moving) .panel--museums .panel__hero::after { visibility: hidden; }
     .panel__rail {
       position: absolute;
       inset: 0;
@@ -370,6 +375,8 @@
     .split:not([data-state="split"]) .panel__content { display: block; }
     .split[data-state="museums"] .panel--museums .panel__content,
     .split[data-state="artists"] .panel--artists .panel__content { opacity: 1; }
+    .split[data-state="museums"]:not(.is-panel-moving) .panel--artists .panel__content,
+    .split[data-state="artists"]:not(.is-panel-moving) .panel--museums .panel__content { visibility: hidden; }
     .panel__content:focus { outline: none; }
     .panel__content-inner { width: min(100%, 1240px); margin: 0 auto; }
 
@@ -695,7 +702,6 @@
       transform: translateX(-50%);
       pointer-events: auto;
       isolation: isolate;
-      animation: sound-attract 4.8s ease-in-out infinite;
     }
     .center__sound__wave {
       position: absolute;
@@ -711,10 +717,6 @@
     @keyframes sound-wave {
       0% { opacity: 0.55; transform: scale(1); }
       65%, 100% { opacity: 0; transform: scale(1.32); }
-    }
-    @keyframes sound-attract {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(200, 164, 92, 0); }
-      50% { box-shadow: 0 0 24px 0 rgba(200, 164, 92, 0.28); }
     }
     .center__studio {
       position: absolute;

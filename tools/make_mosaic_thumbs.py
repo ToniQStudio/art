@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+"""Build small WebP variants used only by the start-screen photo mosaic.
+
+The modal/feed pages keep the full-size originals. Rebuilding is safe:
+source paths come from assets/js/data.js (window.ART); output is deterministic.
+"""
+from pathlib import Path
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'assets/js/data.js'
+OUT = ROOT / 'assets/img/mosaic'
+
+
+def load_data():
+    text = DATA.read_text(encoding='utf-8')
+    prefix = 'window.ART='
+    assert text.startswith(prefix)
+    import json
+    return json.loads(text[len(prefix):].rstrip().rstrip(';'))
+
+
+def dest(src: str) -> Path:
+    clean = src.split('?', 1)[0]
+    prefix = 'assets/img/'
+    assert clean.startswith(prefix), clean
+    stem = clean[len(prefix):].rsplit('.', 1)[0]
+    return OUT / (stem.replace('/', '-') + '.webp')
+
+
+def main():
+    data = load_data()
+    sources = []
+    for museum in data.get('museums', []):
+        sources += [museum.get('panorama'), museum.get('photo')]
+    for artist in data.get('artists', []):
+        if not artist.get('hidden'):
+            sources.append(artist.get('portrait'))
+    sources = [s for s in dict.fromkeys(sources) if s]
+    OUT.mkdir(parents=True, exist_ok=True)
+    before = after = 0
+    for src in sources:
+        path = ROOT / src.split('?', 1)[0]
+        before += path.stat().st_size
+        im = Image.open(path).convert('RGB')
+        if '/portraits/' in src:
+            max_w = 480
+        elif '/panoramas/' in src:
+            max_w = 900
+        else:
+            max_w = 480
+        if im.width > max_w:
+            h = round(im.height * max_w / im.width)
+            im = im.resize((max_w, h), Image.Resampling.LANCZOS)
+        target = dest(src)
+        im.save(target, 'WEBP', quality=73, method=6)
+        after += target.stat().st_size
+    print(f'{len(sources)} mosaic thumbs; originals {before/1024:.0f} KB -> {after/1024:.0f} KB')
+
+
+if __name__ == '__main__':
+    main()
