@@ -103,6 +103,34 @@
   buildMosaic('museums', museumSources);
   buildMosaic('artists', portraitSources);
 
+  // При раскрытии в мозаику добавляются новые плитки. Заранее (в простое)
+  // загружаем и декодируем картинки будущих открытых колонок, чтобы их
+  // появление не совпало с движением створки и не вызывало рывок.
+  const mosaicWarmups = [];
+  function warmMosaicPreloads() {
+    if (navigator.connection && navigator.connection.saveData) return;
+    const compact = window.matchMedia && window.matchMedia('(max-width: 760px)').matches;
+    const limits = compact ? [['museums', 8], ['artists', 8]] : [['museums', 16], ['artists', 24]];
+    for (const [kind, limit] of limits) {
+      const state = mosaics.get(kind);
+      if (!state) continue;
+      for (const source of state.sequence.slice(state.count, limit)) {
+        const img = new Image();
+        img.decoding = 'async';
+        if (img.fetchPriority) img.fetchPriority = 'low';
+        img.src = asset(source);
+        mosaicWarmups.push(img);
+        if (typeof img.decode === 'function') img.decode().catch(() => {});
+      }
+    }
+  }
+  function scheduleMosaicWarmups() {
+    if ('requestIdleCallback' in window) window.requestIdleCallback(warmMosaicPreloads, { timeout: 1200 });
+    else window.setTimeout(warmMosaicPreloads, 700);
+  }
+  if (document.readyState === 'complete') scheduleMosaicWarmups();
+  else window.addEventListener('load', scheduleMosaicWarmups, { once: true });
+
   let mosaicResizeTimer = 0;
   window.addEventListener('resize', () => {
     window.clearTimeout(mosaicResizeTimer);
@@ -308,6 +336,14 @@
   // итоговый уровень — без видимого «опускания» после раскрытия створки.
   function measureRailShiftFor(next) {
     const previousState = root.dataset.state;
+    // Временная смена data-state для замера может снять overflow-y с уходящей
+    // панели и сбросить её scrollTop. Сохраняем и возвращаем позицию, чтобы
+    // лента не прыгала вверх в момент переключения.
+    const scrollback = panels.map((panel) => ({
+      panel,
+      top: panel.scrollTop,
+      custom: panel.style.getPropertyValue('--panel-scroll'),
+    }));
     root.classList.add('is-measuring');
     root.dataset.state = next;
     const title = root.querySelector(`.panel[data-panel="${next}"] .panel__title`);
@@ -317,6 +353,11 @@
     // иначе прежним вычисленным значением ширины останется открытая панель
     // и штатная анимация раскрытия не запустится.
     void root.offsetWidth;
+    for (const entry of scrollback) {
+      entry.panel.scrollTop = entry.top;
+      if (entry.custom) entry.panel.style.setProperty('--panel-scroll', entry.custom);
+      else entry.panel.style.removeProperty('--panel-scroll');
+    }
     root.classList.remove('is-measuring');
     return shift;
   }
@@ -395,6 +436,8 @@
     const previous = current;
     let railShift = null;
     if (animate && next !== 'split') railShift = measureRailShiftFor(next);
+    const crossing = animate && previous !== 'split' && next !== 'split';
+    root.classList.toggle('is-panel-crossing', crossing);
     if (animate) {
       root.classList.add('is-panel-moving');
       void root.offsetWidth;
@@ -413,7 +456,7 @@
     }
     if (animate) {
       window.clearTimeout(panelMotionTimer);
-      panelMotionTimer = window.setTimeout(() => root.classList.remove('is-panel-moving'), PANEL_MOTION_MS);
+      panelMotionTimer = window.setTimeout(() => root.classList.remove('is-panel-moving', 'is-panel-crossing'), PANEL_MOTION_MS);
     }
   }
 
@@ -482,7 +525,7 @@
     if (!visible && root.hidden) return;
     window.clearTimeout(panelMotionTimer);
     clearToolsSwap();
-    root.classList.remove('is-panel-moving');
+    root.classList.remove('is-panel-moving', 'is-panel-crossing');
     visible = false;
     closeSearch();
     document.body.classList.remove('is-split');

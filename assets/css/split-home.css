@@ -50,7 +50,6 @@
       bottom: 0;
       overflow: hidden;
       isolation: isolate;
-      container-type: inline-size;
     }
     .panel--museums { left: 0; width: 50%; border-right: 1px solid rgba(200, 164, 92, 0.25); }
     .panel--artists { right: 0; width: 50%; }
@@ -372,7 +371,9 @@
         var(--ink) var(--content-fade),
         var(--ink) 100%);
     }
-    .split:not([data-state="split"]) .panel__content { display: block; }
+    .split[data-state="museums"] .panel--museums .panel__content,
+    .split[data-state="artists"] .panel--artists .panel__content,
+    .split.is-panel-crossing .panel__content { display: block; }
     .split[data-state="museums"] .panel--museums .panel__content,
     .split[data-state="artists"] .panel--artists .panel__content { opacity: 1; }
     .split[data-state="museums"]:not(.is-panel-moving) .panel--artists .panel__content,
