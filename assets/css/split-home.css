@@ -75,6 +75,20 @@
     .split.is-panel-moving .panel__mosaic {
       transition: opacity 1s var(--ease), transform 1.1s var(--ease), filter 1.1s var(--ease);
     }
+    /* Переключение уже открытых створок слева↔справа: заметно быстрее,
+       отзывчивее в начале и с чуть более коротким кроссфейдом. */
+    .split.is-panel-moving.is-panel-crossing .panel { transition: width 0.72s cubic-bezier(0.2, 0.65, 0.2, 1); }
+    .split.is-panel-moving.is-panel-crossing .panel__intro {
+      transition: opacity 0.45s var(--ease), visibility 0.45s var(--ease), transform 0.72s var(--ease), bottom 0.72s var(--ease), translate 0.72s var(--ease);
+    }
+    .split.is-panel-moving.is-panel-crossing .panel__mosaic {
+      transition: opacity 0.45s var(--ease), transform 0.72s var(--ease);
+    }
+    .split.is-panel-crossing .panel__wash,
+    .split.is-panel-crossing .panel__hero::after { transition-duration: 0.5s; }
+    .split.is-panel-crossing .panel__content { transition-duration: 0.55s; }
+    .split.is-panel-moving.is-panel-crossing[data-state="museums"] .panel--museums .panel__intro,
+    .split.is-panel-moving.is-panel-crossing[data-state="artists"] .panel--artists .panel__intro { animation-duration: 1.0s; }
 
     .split[data-state="museums"] .panel--museums,
     .split[data-state="artists"] .panel--artists {

@@ -434,9 +434,21 @@
 
   function commitShow(next, options, changed, animate) {
     const previous = current;
-    let railShift = null;
-    if (animate && next !== 'split') railShift = measureRailShiftFor(next);
     const crossing = animate && previous !== 'split' && next !== 'split';
+    let railShift = null;
+    if (animate && next !== 'split') {
+      if (crossing) {
+        // При переключении слева↔справа оба заголовка уже одной геометрии.
+        // Достаточно сравнить их текущие центры и не переключать состояние
+        // дважды только ради замера — это убирает лишний layout перед стартом.
+        const currentTitle = root.querySelector(`.panel[data-panel="${previous}"] .panel__title`);
+        const nextTitle = root.querySelector(`.panel[data-panel="${next}"] .panel__title`);
+        const direct = railShiftForTitle(nextTitle);
+        if (currentTitle && Math.abs(direct - railShiftForTitle(currentTitle)) < 0.5) railShift = direct;
+      }
+      if (railShift === null) railShift = measureRailShiftFor(next);
+    }
+    const motionMs = crossing ? 1100 : PANEL_MOTION_MS;
     root.classList.toggle('is-panel-crossing', crossing);
     if (animate) {
       root.classList.add('is-panel-moving');
@@ -452,11 +464,11 @@
         if (current !== next || !outgoing) return;
         outgoing.scrollTop = 0;
         outgoing.style.setProperty('--panel-scroll', '0px');
-      }, PANEL_MOTION_MS + 100);
+      }, motionMs + 100);
     }
     if (animate) {
       window.clearTimeout(panelMotionTimer);
-      panelMotionTimer = window.setTimeout(() => root.classList.remove('is-panel-moving', 'is-panel-crossing'), PANEL_MOTION_MS);
+      panelMotionTimer = window.setTimeout(() => root.classList.remove('is-panel-moving', 'is-panel-crossing'), motionMs);
     }
   }
 
