@@ -348,31 +348,15 @@
        уезжает не текст, а непрозрачная лента, которая поднимается снизу
        и перекрывает его. */
 
+    /* Стартовая развилка выглядит чисто, как открытые панели: без фильтра,
+       прозрачности и hover-вуали над карточками. Единственный слой —
+       нижний градиент hero::after. */
     .split[data-state="split"] .panel__mosaic {
-      filter: grayscale(1) contrast(0.82);
-      opacity: 0.62;
+      filter: none;
+      opacity: 1;
       transform: none;
-      transition: opacity 1s var(--ease), filter 0.9s var(--ease);
-    }
-    /* В покое и при hover меняется только opacity (композитный слой), а не
-       градиентный фильтр на весь экран: это дешевле для видеокарты. */
-    .split[data-state="split"]:not(.is-panel-moving) .panel__mosaic {
-      transition: opacity 0.24s var(--ease), filter 0.24s var(--ease);
     }
     .split[data-state="split"] .panel:hover .panel__title { color: var(--gold); }
-    /* Hover: ровно 50% чёрного поверх карточек, под текстом. Никаких
-       дополнительных цветных плашек; заголовок по-прежнему становится
-       золотым. Слой лежит ниже ::after, поэтому нижний градиент остаётся. */
-    .panel__hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: 2;
-      background: rgba(0, 0, 0, 0);
-      pointer-events: none;
-      transition: background-color 0.24s var(--ease);
-    }
-    .split[data-state="split"] .panel:hover .panel__hero::before { background: rgba(0, 0, 0, 0.5); }
 
     /* --- уехавшая створка остаётся узкой, заметно более тёмной полоской --- */
     .panel__hit {
