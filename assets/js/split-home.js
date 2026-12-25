@@ -496,17 +496,31 @@
   // зафиксирована CSS-классом is-panel-crossing, поэтому плитки не растут.
   function slideMuseumMosaic(previous, next) {
     const mosaic = root.querySelector('.panel--museums .panel__mosaic');
-    const content = root.querySelector('.panel--museums .panel__content');
-    if (!mosaic || !content || typeof mosaic.animate !== 'function') return;
-    const fullWidth = content.getBoundingClientRect().width;
+    const activeContent = root.querySelector(`.panel[data-panel="${next}"] .panel__content`);
+    if (!mosaic || !activeContent || typeof mosaic.animate !== 'function') return;
+    const fullWidth = activeContent.getBoundingClientRect().width;
     const rail = root.clientWidth - fullWidth;
-    const distance = fullWidth - rail;
-    if (!(distance > 0)) return;
-    const openingMuseum = next === 'museums';
+    if (!(fullWidth > 0) || rail <= 0) return;
+    let from = 0;
+    let to = 0;
+    if (next === 'museums') {
+      // «Музеи» входят слева: из равного старта 720 → сдвиг −(1351−720),
+      // из рельса — −(1351−89). Правый край мозаики точно следует за
+      // растущей панелью, поэтому плитки не масштабируются.
+      const startWidth = previous === 'split' ? root.clientWidth / 2 : rail;
+      from = startWidth - fullWidth;
+      to = 0;
+    } else {
+      // Закрывающиеся «Музеи» уезжают влево: от края экрана (открытая панель
+      // или равный старт) до рельса.
+      from = 0;
+      to = rail - fullWidth;
+    }
+    if (from === to && from === 0) return;
     const animation = mosaic.animate(
       [
-        { transform: `translateX(${openingMuseum ? -distance : 0}px)` },
-        { transform: `translateX(${openingMuseum ? 0 : -distance}px)` },
+        { transform: `translateX(${from}px)` },
+        { transform: `translateX(${to}px)` },
       ],
       { duration: CROSSING_MOTION_MS, easing: CROSSING_EASE, fill: 'both' }
     );
@@ -521,7 +535,8 @@
 
   function commitShow(next, options, changed, animate) {
     const previous = current;
-    const crossing = animate && previous !== 'split' && next !== 'split';
+    const crossing = animate && next !== 'split';
+    const sides = animate && previous !== 'split' && next !== 'split';
     const returningToSplit = animate && next === 'split' && previous !== 'split';
     if (animate) clearPanelSlide();
     let railShift = null;
@@ -536,6 +551,7 @@
     }
     const motionMs = crossing ? CROSSING_CLEANUP_MS : returningToSplit ? 1150 : PANEL_MOTION_MS;
     root.classList.toggle('is-panel-crossing', crossing);
+    root.classList.toggle('is-panel-switching-sides', sides);
     root.classList.toggle('is-center-delayed', returningToSplit);
     if (animate) {
       root.classList.add('is-panel-moving');
@@ -557,7 +573,7 @@
     if (animate) {
       window.clearTimeout(panelMotionTimer);
       panelMotionTimer = window.setTimeout(() => {
-        root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-center-delayed');
+        root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-panel-switching-sides', 'is-center-delayed');
         clearPanelSlide();
       }, motionMs);
     }
@@ -629,7 +645,7 @@
     window.clearTimeout(panelMotionTimer);
     clearToolsSwap();
     clearPanelSlide();
-    root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-center-delayed');
+    root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-panel-switching-sides', 'is-center-delayed');
     visible = false;
     closeSearch();
     document.body.classList.remove('is-split');
@@ -808,7 +824,7 @@
   }
 
   function rotatePhotos() {
-    if (!visible || document.hidden) return;
+    if (!visible || document.hidden || root.classList.contains('is-panel-moving')) return;
     // На старте меняются обе половины; в открытом разделе — его видимая
     // мозаика. Ритм и плавность те же: 1–2 случайные плитки раз в 0,5–1 с.
     const kinds = current === 'split' ? ['museums', 'artists'] : [current];
