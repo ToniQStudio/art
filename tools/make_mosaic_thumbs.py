@@ -5,11 +5,13 @@ The modal/feed pages keep the full-size originals. Rebuilding is safe:
 source paths come from assets/js/data.js (window.ART); output is deterministic.
 """
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'assets/js/data.js'
 OUT = ROOT / 'assets/img/mosaic'
+PORTRAIT_SIZE = 256          # квадратные плитки стартовой, не портреты лент
+PORTRAIT_QUALITY = 55
 
 
 def load_data():
@@ -44,18 +46,25 @@ def main():
         before += path.stat().st_size
         im = Image.open(path).convert('RGB')
         if '/portraits/' in src:
-            max_w = 480
-        elif '/panoramas/' in src:
-            max_w = 900
+            # Стартовая мозаика показывает портреты квадратами 1:1 под
+            # background-position:50% 20%. Сразу кадрируем в квадрат и
+            # сильно облегчаем: этих файлов ВНЕ стартовой мозаики нет.
+            im = ImageOps.fit(im, (PORTRAIT_SIZE, PORTRAIT_SIZE), method=Image.Resampling.LANCZOS, centering=(0.5, 0.2))
+            max_w = PORTRAIT_SIZE
+            quality = PORTRAIT_QUALITY
         else:
-            max_w = 480
-        if im.width > max_w:
-            h = round(im.height * max_w / im.width)
-            im = im.resize((max_w, h), Image.Resampling.LANCZOS)
+            if '/panoramas/' in src:
+                max_w = 900
+            else:
+                max_w = 480
+            quality = 73
+            if im.width > max_w:
+                h = round(im.height * max_w / im.width)
+                im = im.resize((max_w, h), Image.Resampling.LANCZOS)
         target = dest(src)
-        im.save(target, 'WEBP', quality=73, method=6)
+        im.save(target, 'WEBP', quality=quality, method=6)
         after += target.stat().st_size
-    print(f'{len(sources)} mosaic thumbs; originals {before/1024:.0f} KB -> {after/1024:.0f} KB')
+    print(f'{len(sources)} mosaic thumbs; originals {before/1024:.0f} KB -> {after/1024:.0f} KB (portraits {PORTRAIT_SIZE}px q{PORTRAIT_QUALITY})')
 
 
 if __name__ == '__main__':
