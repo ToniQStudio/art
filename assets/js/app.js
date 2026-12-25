@@ -312,11 +312,15 @@
     main.innerHTML = `
       <section class="artist-page">
         <div class="wrap">
-          <div class="artist-page__portrait">
-            <img src="${artist.portrait}" alt="${esc(artist.name)}" decoding="async" fetchpriority="high">
+          <div class="artist-page__hero">
+            <div class="artist-page__portrait">
+              <img src="${artist.portrait}" alt="${esc(artist.name)}" decoding="async" fetchpriority="high">
+            </div>
+            <div class="artist-page__identity">
+              <h1 class="artist-page__name">${esc(artist.name)}</h1>
+              <p class="artist-page__years">${esc(artist.years)}</p>
+            </div>
           </div>
-          <h1 class="artist-page__name">${esc(artist.name)}</h1>
-          <p class="artist-page__years">${esc(artist.years)}</p>
           <div class="artist-page__bio">
             ${(artist.bio || artist.note || '').split('\n\n').map((part) => `<p>${esc(part)}</p>`).join('')}
           </div>

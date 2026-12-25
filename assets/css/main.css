@@ -820,9 +820,15 @@ a { color: inherit; text-decoration: none; }
 /* --- художник --- */
 
 .artist-page { padding: 68px 0 100px; }
+.artist-page .wrap {
+  --artist-work-gap: clamp(20px, 3vw, 36px);
+  --artist-col: calc((100% - 2 * var(--artist-work-gap)) / 3);
+  --artist-name-gap: calc(var(--artist-col) / 2 + var(--artist-work-gap));
+}
+.artist-page__hero { position: relative; }
 .artist-page__portrait {
-  width: min(360px, 64vw);
-  margin: 0 0 26px;
+  width: var(--artist-col);
+  margin: 0;
   padding: 8px;
   overflow: hidden;
   border: 1px solid var(--frame-line);
@@ -841,6 +847,16 @@ a { color: inherit; text-decoration: none; }
 .artist-page__portrait:hover img { filter: brightness(1.04); }
 .museum-page__figure img,
 .artist-page__portrait img { cursor: zoom-in; }
+.artist-page__identity {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 50%;
+  min-width: 0;
+}
 .artist-page__name {
   font-family: var(--display);
   font-size: clamp(38px, 6vw, 64px);
@@ -856,8 +872,9 @@ a { color: inherit; text-decoration: none; }
   color: var(--paper-2);
 }
 .artist-page__bio {
+  width: 50%;
   max-width: 72ch;
-  margin: 30px 0 58px;
+  margin: 30px 0 calc(var(--artist-name-gap) / 2) 50%;
   text-align: left;
   font-family: var(--body);
   font-size: 16px;
@@ -871,6 +888,7 @@ a { color: inherit; text-decoration: none; }
   gap: clamp(20px, 3vw, 36px);
   align-items: start;
 }
+.artist-page .works { gap: var(--artist-work-gap); }
 .work-card { display: block; min-width: 0; }
 .work-card__img {
   position: relative;
@@ -1534,7 +1552,11 @@ body.is-watch .main { visibility: hidden; }
   .era__name { font-size: clamp(40px, 7vw, 56px); }
   .artist-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(48px, 6vw, 72px) clamp(24px, 2.5vw, 32px); }
   .works { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
-  .artist-page__bio { margin-bottom: 36px; }
+  .artist-page .wrap { --artist-col: 100%; }
+  .artist-page .works { max-width: none; margin: 0; }
+  .artist-page__portrait { width: var(--artist-col); margin-left: 0; margin-right: 0; }
+  .artist-page__identity { position: static; width: var(--artist-col); margin: 26px 0 0; }
+  .artist-page__bio { width: var(--artist-col); max-width: none; margin: 30px 0 36px; }
   .painting-page__figure { padding: 10px var(--gut) 0; }
   .painting-page__info { padding: 14px var(--gut) max(18px, env(safe-area-inset-bottom)); }
   .painting-page__head { flex-wrap: wrap; gap: 12px; }
@@ -1577,7 +1599,6 @@ body.is-watch .main { visibility: hidden; }
   .artist-grid { grid-template-columns: 1fr; gap: 72px; }
   .artist-card__name { font-size: 24px; margin-top: 13px; }
   .artist-card__years { font-size: 13.5px; }
-  .artist-page__portrait { width: min(240px, 64vw); }
   .detail-nav__label { display: none; }
   .detail-nav__thumb { width: 38px; height: 46px; }
   .detail-nav__item { gap: 9px; }
