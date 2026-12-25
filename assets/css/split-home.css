@@ -175,6 +175,7 @@
       aspect-ratio: 1 / 1;
       overflow: hidden;
       background-size: cover;
+      background-position: 50% 20%;
     }
     .split[data-state="split"] .panel--museums .panel__mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .split[data-state="split"] .panel--artists .panel__mosaic { grid-template-columns: repeat(4, minmax(0, 1fr)); }

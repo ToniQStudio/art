@@ -49,7 +49,7 @@
   const mosaics = new Map();
 
   function appendMosaicTile(state) {
-    const { kind, holder, sequence, random } = state;
+    const { kind, holder, sequence } = state;
     const i = state.count++;
     let photoIndex = i % sequence.length;
     const usedIndexes = new Set(Array.from(holder.children, (el) => Number(el.dataset.photoIndex)));
@@ -65,9 +65,6 @@
     tile.style.setProperty('--i', i % 36);
     tile.dataset.photoIndex = String(photoIndex);
     tile.style.backgroundImage = `url("${asset(source)}")`;
-    const posX = 35 + random() * 30;
-    const posY = kind === 'artists' ? 16 + random() * 22 : 35 + random() * 30;
-    tile.style.backgroundPosition = `${posX.toFixed(1)}% ${posY.toFixed(1)}%`;
     holder.appendChild(tile);
     const motion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     // На старте плитки входят красиво. Во время же раскрытия/переключения
@@ -749,8 +746,11 @@
   }
 
   function rotatePhotos() {
-    if (!visible || current !== 'split' || document.hidden) return;
-    for (const kind of ['museums', 'artists']) {
+    if (!visible || document.hidden) return;
+    // На старте меняются обе половины; в открытом разделе — его видимая
+    // мозаика. Ритм и плавность те же: 1–2 случайные плитки раз в 0,5–1 с.
+    const kinds = current === 'split' ? ['museums', 'artists'] : [current];
+    for (const kind of kinds) {
       const count = 1 + (Math.random() < 0.38 ? 1 : 0);
       for (let i = 0; i < count; i += 1) {
         const picked = takeRandomTile(kind);
