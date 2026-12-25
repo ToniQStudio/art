@@ -1,5 +1,10 @@
     .split {
       --rail: clamp(54px, 6.2vw, 92px);
+      /* Единая полоса контента лент: внутренний отступ до .panel__content-inner
+         (max-width 1240px центрируется внутри открытой створки). От этой
+         переменной выравниваются поиск, заголовок, текст, логотип и звук. */
+      --feed-pad: clamp(24px, 5vw, 88px);
+      --feed-inset: max(var(--feed-pad), calc((100vw - var(--rail) - 1240px) / 2));
       --intro-bottom: calc(clamp(100px, 12vh, 130px) + 64px);
       --ink-2: #12100e;
       --muted: #9f9584;
@@ -269,6 +274,15 @@
       flex-direction: column;
       align-items: flex-end;
       text-align: right;
+    }
+    .split[data-state="museums"] .panel--museums .panel__intro {
+      left: var(--feed-inset);
+      /* у музеев внешняя 1px правая рамка, поэтому вычитаем её */
+      right: calc(var(--feed-inset) - 1px);
+    }
+    .split[data-state="artists"] .panel--artists .panel__intro {
+      left: var(--feed-inset);
+      right: var(--feed-inset);
     }
     .panel__title {
       max-width: 100%;
@@ -598,8 +612,16 @@
       transition: opacity 0.55s var(--ease), transform 0.75s var(--ease), visibility 0s linear 0s;
     }
     .screen-tools > * { pointer-events: auto; }
-    .split[data-state="museums"] .screen-tools { justify-content: flex-start; }
-    .split[data-state="artists"] .screen-tools { justify-content: flex-end; }
+    .split[data-state="museums"] .screen-tools {
+      justify-content: flex-start;
+      padding-left: var(--feed-inset);
+      padding-right: calc(var(--rail) + var(--feed-inset));
+    }
+    .split[data-state="artists"] .screen-tools {
+      justify-content: flex-end;
+      padding-left: calc(var(--rail) + var(--feed-inset));
+      padding-right: var(--feed-inset);
+    }
     .split[data-state="split"] .screen-tools {
       opacity: 0;
       visibility: hidden;
@@ -653,6 +675,11 @@
       border: 1px solid rgba(200, 164, 92, 0.28);
       background: rgba(18, 15, 12, 0.98);
       box-shadow: 0 24px 70px rgba(0, 0, 0, 0.5);
+    }
+    .split[data-state="museums"] .screen-search__results {
+      left: 0;
+      transform: none;
+      width: min(460px, calc(100vw - 2 * var(--feed-inset)));
     }
     .screen-search__results[hidden] { display: none; }
     .screen-search__group { padding: 10px 0; }
@@ -836,8 +863,8 @@
       padding: 0;
       line-height: 0;
     }
-    .split[data-state="museums"] .home-mark { right: calc(var(--rail) + var(--gut)); left: auto; }
-    .split[data-state="artists"] .home-mark { left: calc(var(--rail) + var(--gut)); right: auto; }
+    .split[data-state="museums"] .home-mark { right: calc(var(--rail) + var(--feed-inset)); left: auto; }
+    .split[data-state="artists"] .home-mark { left: calc(var(--rail) + var(--feed-inset)); right: auto; }
     .home-mark img {
       width: clamp(58px, 5.2vw, 78px);
       height: auto;
@@ -887,8 +914,10 @@
       .center__sound { padding: 0 12px; }
     }
     @media (max-width: 760px) {
-      .screen-tools { top: 14px; padding: 0 12px; gap: 8px; }
-      .screen-search { width: auto; max-width: none; flex: 0 1 clamp(120px, 38vw, 160px); }
+      .split { --feed-pad: 22px; }
+      .screen-tools { top: 14px; gap: 8px; }
+      .screen-search { width: auto; max-width: none; flex: 0 1 clamp(96px, 30vw, 120px); }
+      .home-mark img { width: clamp(40px, 4vw, 46px); }
       .center { display: flex; flex-direction: column; justify-content: flex-start; align-items: center; padding-top: clamp(64px, 8.4vh, 88px); }
       .center__lede-line { white-space: normal; }
       .panel--museums { border-right-width: 1px; }
