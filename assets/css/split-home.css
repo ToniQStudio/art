@@ -104,7 +104,6 @@
       background: transparent;
       transition: none;
     }
-    .split.is-panel-moving.is-panel-crossing[data-state="museums"] .panel--museums { z-index: 2; }
     .split.is-panel-moving .panel__hit { pointer-events: none; }
     .split.is-panel-moving.is-panel-crossing .panel--museums .panel__mosaic,
     .split.is-panel-moving.is-panel-crossing .panel--artists .panel__mosaic { filter: none; }
@@ -427,14 +426,15 @@
        Artists→Museums). Входящая продолжает кроссфейд как обычно. */
     .split.is-panel-switching-sides[data-state="museums"] .panel--artists .panel__content,
     .split.is-panel-switching-sides[data-state="artists"] .panel--museums .panel__content { display: none; }
-    /* При переключении двух открытых панелей оставляем только главное —
-       composited-слайд героев (WAAPI). Многочисленные CSS-переходы текста,
-       вуалей и opacity в этот момент создавали десятки Animation-объектов
-       и провоцировали пропуски кадров; они отключаются и включаются снова
-       сразу после окончания перехода. */
-    .split.is-panel-switching-sides *,
-    .split.is-panel-switching-sides *::before,
-    .split.is-panel-switching-sides *::after {
+    /* Только для Artists→Museums: оба героя уже едут композитными
+       translateX, а панель «Музеи» стоит на полной ширине. В этом
+       направлении вторичные CSS-переходы не нужны и только создают
+       десятки Animation-объектов. Ширина .panel при этом не важна.
+       Для обратного Museums→Artists правило НЕ применяется: там ширина
+       левой створки обязана плавно уменьшаться вплотную к правой. */
+    .split.is-panel-switching-sides[data-state="museums"] *,
+    .split.is-panel-switching-sides[data-state="museums"] *::before,
+    .split.is-panel-switching-sides[data-state="museums"] *::after {
       transition-duration: 0s !important;
       animation-duration: 0s !important;
       animation-delay: 0s !important;

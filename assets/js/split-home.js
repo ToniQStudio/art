@@ -560,14 +560,9 @@
     if (!(fullWidth > 0) || rail <= 0) return;
     const startWindow = previous === 'split' ? root.clientWidth / 2 : rail;
     const from = startWindow - fullWidth;
-    // Artists→Museums: вместо второго движущегося full-screen слоя —
-    // плавное проявление входящей панели поверх уходящей. Тот же итог,
-    // но ни одного нового full-screen transform-растра в этом переходе.
-    const frames = previous === 'artists'
-      ? [{ opacity: 0 }, { opacity: 1 }]
-      : [{ transform: `translateX(${from}px)` }, { transform: 'translateX(0px)' }];
-    if (previous !== 'artists' && from === 0) return;
-    const animation = hero.animate(frames,
+    if (from === 0) return;
+    const animation = hero.animate(
+      [{ transform: `translateX(${from}px)` }, { transform: 'translateX(0px)' }],
       { duration: CROSSING_MOTION_MS, easing: CROSSING_EASE, fill: 'both' }
     );
     panelMuseumHeroAnimations.push(animation);
@@ -636,14 +631,11 @@
     ensureMosaic('museums');
     ensureMosaic('artists');
     if (crossing) {
-      // Закрытие музеев (Museums→Artists) остаётся на прежней, уже плавной
-      // схеме. Открытие музеев (split/Artists→Museums) — на composited hero.
+      // Обе створки всегда едут одновременно: закрывающаяся и открывающаяся
+      // панели делят одну движущуюся границу. Никаких fade/перекрытий.
       if (next === 'museums') slideMuseumHero(previous);
       else slideMuseumMosaic(previous, next);
-      // Artists→Museums: «Музеи» едут поверх художников одним слоем.
-      // Второй одновременный full-screen transform давал лишний пропуск
-      // кадра в самом начале закрытия «Художников».
-      if (!(previous === 'artists' && next === 'museums')) slideArtistPanel(previous, next);
+      slideArtistPanel(previous, next);
     }
     if (animate && next !== 'split' && previous !== 'split') {
       const outgoing = root.querySelector(`.panel[data-panel="${previous}"]`);
