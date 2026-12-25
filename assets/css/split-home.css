@@ -6,6 +6,8 @@
       --feed-pad: clamp(24px, 5vw, 88px);
       --feed-inset: max(var(--feed-pad), calc((100vw - var(--rail) - 1240px) / 2));
       --intro-bottom: calc(clamp(100px, 12vh, 130px) + 64px);
+      --scroll-cue-size: clamp(36px, 2.4vw, 44px);
+      --scroll-cue-gap: 8vh;
       --ink-2: #12100e;
       --muted: #9f9584;
       --ease: cubic-bezier(0.42, 0, 0.58, 1);
@@ -338,6 +340,71 @@
       text-wrap: balance;
     }
     .panel--artists .panel__sub { margin-left: auto; }
+    /* Стрелка «к списку» под заголовком/текстом активной панели: плавно
+       покачивается по вертикали и пульсирует кольцом. Клик прокручивает
+       панель; после начала скролла стрелка уезжает из вида. */
+    .panel__scroll {
+      position: absolute;
+      top: calc(100% + var(--scroll-cue-gap));
+      display: grid;
+      place-items: center;
+      width: var(--scroll-cue-size);
+      height: var(--scroll-cue-size);
+      padding: 0;
+      border: 1px solid rgba(200, 164, 92, 0.68);
+      border-radius: 50%;
+      color: var(--gold);
+      background: rgba(11, 10, 9, 0.34);
+      pointer-events: auto;
+      cursor: pointer;
+      animation: scroll-cue-bob 1.9s var(--ease) infinite;
+      transition: opacity 0.35s var(--ease), visibility 0.35s var(--ease), background-color 0.25s var(--ease), border-color 0.25s var(--ease);
+    }
+    .panel--museums .panel__scroll { left: 0; }
+    .panel--artists .panel__scroll { right: 0; }
+    .panel__scroll svg { width: 47%; height: 47%; display: block; }
+    .panel__scroll::after {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border: 1px solid rgba(200, 164, 92, 0.58);
+      border-radius: 50%;
+      pointer-events: none;
+      animation: scroll-cue-pulse 2.2s var(--ease) infinite;
+    }
+    .panel__scroll:hover { border-color: var(--gold); background: rgba(11, 10, 9, 0.55); }
+    .panel__scroll:focus-visible, .panel-arrow:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+    .split.is-scrolled .panel__scroll { opacity: 0; visibility: hidden; pointer-events: none; }
+
+    /* Стрелки у закрытой панели: центрированы на цветной границе и
+       показывают направление к соседнему разделу. Это ссылки на его hash. */
+    .panel-arrow {
+      position: absolute;
+      z-index: 19;
+      bottom: calc(var(--intro-bottom) - var(--scroll-cue-gap) - var(--scroll-cue-size) * 0.5);
+      display: grid;
+      place-items: center;
+      width: var(--scroll-cue-size);
+      height: var(--scroll-cue-size);
+      border: 1px solid rgba(200, 164, 92, 0.68);
+      border-radius: 50%;
+      background: rgba(11, 10, 9, 0.34);
+      color: var(--gold);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translate(-50%, 50%);
+      transition: opacity 0.3s var(--ease), visibility 0.3s var(--ease), background-color 0.25s var(--ease), border-color 0.25s var(--ease);
+    }
+    .panel-arrow--museums { left: var(--rail); }
+    .panel-arrow--artists { left: calc(100% - var(--rail)); }
+    .panel-arrow svg { width: 47%; height: 47%; display: block; }
+    .panel-arrow--museums svg { transform: rotate(90deg); }
+    .panel-arrow--artists svg { transform: rotate(-90deg); }
+    .panel-arrow:hover { border-color: var(--gold); background: rgba(11, 10, 9, 0.55); }
+    .split[data-state="artists"] .panel-arrow--museums,
+    .split[data-state="museums"] .panel-arrow--artists { opacity: 1; visibility: visible; pointer-events: auto; }
+    .split.is-panel-moving .panel-arrow { opacity: 0; visibility: hidden; pointer-events: none; }
     /* Заголовок и подзаголовок панели остаются на месте при прокрутке:
        уезжает не текст, а непрозрачная лента, которая поднимается снизу
        и перекрывает его. */
@@ -1021,7 +1088,9 @@
         transition-delay: 0s !important;
       }
       .center__sound,
-      .center__sound__wave { animation: none !important; }
+      .center__sound__wave,
+      .panel__scroll,
+      .panel__scroll::after { animation: none !important; }
     }
 
     /* --- встраивание в основной сайт: на split-экране скрываем обычный chrome --- */
@@ -1055,3 +1124,13 @@
     .split.is-panel-crossing.is-panel-switching-sides .panel__content { transition-duration: 0.275s; }
     .split.is-panel-moving.is-panel-crossing.is-panel-switching-sides[data-state="museums"] .panel--museums .panel__intro,
     .split.is-panel-moving.is-panel-crossing.is-panel-switching-sides[data-state="artists"] .panel--artists .panel__intro { animation-duration: 0.5s; }
+
+    @keyframes scroll-cue-bob {
+      0%, 100% { translate: 0 0; }
+      50% { translate: 0 7px; }
+    }
+    @keyframes scroll-cue-pulse {
+      0% { scale: 1; opacity: 0.55; }
+      60% { opacity: 0.22; }
+      100% { scale: 1.68; opacity: 0; }
+    }

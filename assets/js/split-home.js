@@ -760,6 +760,18 @@
 
   root.addEventListener('click', (event) => {
     if (window.Ambient && window.Ambient.enabled && window.Ambient.state !== 'running') window.Ambient.start();
+    const scrollCue = event.target.closest('[data-scroll-down]');
+    if (scrollCue) {
+      const panel = scrollCue.closest('.panel');
+      if (panel) {
+        const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        panel.scrollBy({
+          top: Math.round(panel.clientHeight * 0.82),
+          behavior: reduced ? 'auto' : 'smooth'
+        });
+      }
+      return;
+    }
     const opener = event.target.closest('[data-open]');
     if (opener) {
       const panel = opener.closest('.panel');
