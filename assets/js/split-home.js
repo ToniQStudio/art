@@ -599,10 +599,20 @@
     if (from === to) return;
     // Only the 100vh hero and the tiny rail label move. The hit-area button
     // and the 23 000-px feed stay out of the compositor layer.
-    const animations = [hero, railLabel].map((element) => element.animate(
-      [{ transform: `translateX(${from}px)` }, { transform: `translateX(${to}px)` }],
-      { duration: CROSSING_MOTION_MS, easing: CROSSING_EASE, fill: 'both' }
-    ));
+    // The rail keeps its CSS transform: translateY(var(--rail-shift)) for
+    // optical alignment, so animate its horizontal offset via the independent
+    // `translate` property instead of overwriting `transform` (otherwise the
+    // closed-panel caption jumps from the top before settling into place).
+    const animations = [
+      hero.animate(
+        [{ transform: `translateX(${from}px)` }, { transform: `translateX(${to}px)` }],
+        { duration: CROSSING_MOTION_MS, easing: CROSSING_EASE, fill: 'both' }
+      ),
+      railLabel.animate(
+        [{ translate: `${from}px 0px` }, { translate: `${to}px 0px` }],
+        { duration: CROSSING_MOTION_MS, easing: CROSSING_EASE, fill: 'both' }
+      )
+    ];
     panelArtistSlideAnimations = animations;
     Promise.all(animations.map((animation) => animation.finished)).then(() => {
       if (panelArtistSlideAnimations === animations) root.classList.add('is-slide-done');
@@ -629,6 +639,8 @@
     root.classList.toggle('is-panel-crossing', crossing);
     root.classList.toggle('is-panel-switching-sides', sides);
     root.classList.toggle('is-center-delayed', returningToSplit);
+    root.classList.toggle('is-returning-from-artists', returningToSplit && previous === 'artists');
+    root.classList.toggle('is-returning-from-museums', returningToSplit && previous === 'museums');
     if (animate) {
       root.classList.add('is-panel-moving');
       void root.offsetWidth;
@@ -655,7 +667,7 @@
     if (animate) {
       window.clearTimeout(panelMotionTimer);
       panelMotionTimer = window.setTimeout(() => {
-        root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-panel-switching-sides', 'is-center-delayed');
+        root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-panel-switching-sides', 'is-center-delayed', 'is-returning-from-artists', 'is-returning-from-museums');
         clearPanelSlide();
       }, motionMs);
     }
@@ -727,7 +739,7 @@
     window.clearTimeout(panelMotionTimer);
     clearToolsSwap();
     clearPanelSlide();
-    root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-panel-switching-sides', 'is-center-delayed');
+    root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-panel-switching-sides', 'is-center-delayed', 'is-returning-from-artists', 'is-returning-from-museums');
     visible = false;
     closeSearch();
     document.body.classList.remove('is-split');

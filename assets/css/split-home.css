@@ -43,7 +43,7 @@
       top: 0;
       left: 0;
       right: 0;
-      height: 98px;
+      height: calc(98px * 4 / 3); /* было 98px: +1/3 высоты */
       pointer-events: none;
       background: linear-gradient(180deg, rgba(11, 10, 9, 0.92) 0%, rgba(11, 10, 9, 0.64) 38%, transparent 100%);
     }
@@ -77,6 +77,24 @@
     .split.is-panel-moving[data-state="museums"] .panel--museums .panel__intro,
     .split.is-panel-moving[data-state="artists"] .panel--artists .panel__intro {
       animation: split-intro-late 1.8s var(--ease) both;
+    }
+    /* Возврат по логотипу: у бывшей закрытой створки контент держит уже
+       итоговую полуширину, поэтому плитки и текст не увеличиваются и не
+       перетекают. Заголовок въезжает из-за своего бокового края экрана. */
+    .split.is-panel-moving[data-state="split"].is-returning-from-artists .panel--museums .panel__hero,
+    .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--artists .panel__hero { width: 50vw; }
+    .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--artists .panel__hero {
+      position: absolute;
+      top: 0;
+      right: 0;
+    }
+    .split.is-panel-moving[data-state="split"].is-returning-from-artists .panel--museums .panel__intro {
+      --intro-enter-x: -100vw;
+      animation: split-intro-late 1.15s var(--ease) both;
+    }
+    .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--artists .panel__intro {
+      --intro-enter-x: 100vw;
+      animation: split-intro-late 1.15s var(--ease) both;
     }
     .split.is-panel-moving .panel__mosaic {
       transition: opacity 1s var(--ease), transform 1.1s var(--ease), filter 1.1s var(--ease);
