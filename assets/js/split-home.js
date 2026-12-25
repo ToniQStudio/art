@@ -344,11 +344,16 @@
   let visible = false;
   let booted = false;
 
-  function railShiftForTitle(title) {
-    if (!title) return 0;
-    const titleRect = title.getBoundingClientRect();
-    const rootRect = root.getBoundingClientRect();
-    return titleRect.top + titleRect.height / 2 - (rootRect.top + rootRect.height / 2);
+  // Скрытая створка показывает вертикальный заголовок. Его нижний край
+  // должен совпадать с нижним краем подзаголовка открытой панели. Считаем
+  // поправку к уже действующему translateY (0 в старте).
+  function railShiftForCaption(next) {
+    const caption = root.querySelector(`.panel[data-panel="${next}"] .panel__sub`);
+    const hidden = next === 'museums' ? 'artists' : 'museums';
+    const railLabel = root.querySelector(`.panel[data-panel="${hidden}"] .panel__rail-label`);
+    if (!caption || !railLabel) return 0;
+    const shiftNow = parseFloat(root.style.getPropertyValue('--rail-shift')) || 0;
+    return shiftNow + caption.getBoundingClientRect().bottom - railLabel.getBoundingClientRect().bottom;
   }
 
   function alignRailToHeading() {
@@ -356,9 +361,7 @@
       root.style.removeProperty('--rail-shift');
       return;
     }
-    const title = root.querySelector(`.panel[data-panel="${current}"] .panel__title`);
-    if (!title) return;
-    root.style.setProperty('--rail-shift', `${railShiftForTitle(title).toFixed(1)}px`);
+    root.style.setProperty('--rail-shift', `${railShiftForCaption(current).toFixed(1)}px`);
   }
 
   // До начала анимации меряем геометрию будущего открытого состояния без
@@ -376,8 +379,7 @@
     }));
     root.classList.add('is-measuring');
     root.dataset.state = next;
-    const title = root.querySelector(`.panel[data-panel="${next}"] .panel__title`);
-    const shift = railShiftForTitle(title);
+    const shift = railShiftForCaption(next);
     root.dataset.state = previousState;
     // Фиксируем восстановленное состояние до снятия запрета переходов:
     // иначе прежним вычисленным значением ширины останется открытая панель
@@ -457,29 +459,72 @@
 
   let panelMotionTimer = 0;
   let toolsSwitchTimer = 0;
+  let panelSlideAnimation = null;
   const PANEL_MOTION_MS = 1900;
+  const CROSSING_MOTION_MS = 720;
+  const CROSSING_CLEANUP_MS = 1100;
+  const CROSSING_EASE = 'cubic-bezier(0.2, 0.65, 0.2, 1)';
   const TOOLS_FADE_OUT_MS = 650;
   const TOOLS_FADE_IN_MS = 550;
   const TOOLS_EASE = 'cubic-bezier(0.42, 0, 0.58, 1)';
 
+  function clearPanelSlide() {
+    if (panelSlideAnimation) {
+      panelSlideAnimation.cancel();
+      panelSlideAnimation = null;
+    }
+    root.classList.remove('is-slide-done');
+  }
+
+  // Музеи прижаты к левому краю экрана. Чтобы при переключении их мозаика
+  // уходила к этому краю (а не просто обрезалась справа), сдвигаем её на
+  // разницу между полной шириной открытой панели и шириной её рельса.
+  // Художники прижаты вправо: их мозаика уезжает/выезжает сама вместе с
+  // движущейся левой границей панели. Ширина мозаики на время перехода
+  // зафиксирована CSS-классом is-panel-crossing, поэтому плитки не растут.
+  function slideMuseumMosaic(previous, next) {
+    const mosaic = root.querySelector('.panel--museums .panel__mosaic');
+    const content = root.querySelector('.panel--museums .panel__content');
+    if (!mosaic || !content || typeof mosaic.animate !== 'function') return;
+    const fullWidth = content.getBoundingClientRect().width;
+    const rail = root.clientWidth - fullWidth;
+    const distance = fullWidth - rail;
+    if (!(distance > 0)) return;
+    const openingMuseum = next === 'museums';
+    const animation = mosaic.animate(
+      [
+        { transform: `translateX(${openingMuseum ? -distance : 0}px)` },
+        { transform: `translateX(${openingMuseum ? 0 : -distance}px)` },
+      ],
+      { duration: CROSSING_MOTION_MS, easing: CROSSING_EASE, fill: 'both' }
+    );
+    // Не снимаем fill после 720 мс: иначе уходящая мозаика на мгновение
+    // прыгнет обратно к левому краю, пока до 1100 мс ещё действует класс
+    // перехода. Анимацию снимет общий таймер вместе с классом.
+    panelSlideAnimation = animation;
+    animation.finished.then(() => {
+      if (panelSlideAnimation === animation) root.classList.add('is-slide-done');
+    }, () => {});
+  }
+
   function commitShow(next, options, changed, animate) {
     const previous = current;
     const crossing = animate && previous !== 'split' && next !== 'split';
+    const returningToSplit = animate && next === 'split' && previous !== 'split';
+    if (animate) clearPanelSlide();
     let railShift = null;
     if (animate && next !== 'split') {
       if (crossing) {
-        // При переключении слева↔справа оба заголовка уже одной геометрии.
-        // Достаточно сравнить их текущие центры и не переключать состояние
-        // дважды только ради замера — это убирает лишний layout перед стартом.
-        const currentTitle = root.querySelector(`.panel[data-panel="${previous}"] .panel__title`);
-        const nextTitle = root.querySelector(`.panel[data-panel="${next}"] .panel__title`);
-        const direct = railShiftForTitle(nextTitle);
-        if (currentTitle && Math.abs(direct - railShiftForTitle(currentTitle)) < 0.5) railShift = direct;
+        // У «Музеев» и «Художников» подписи разной высоты, поэтому одной
+        // прежней поправки недостаточно. Но обе подписи-заголовка уже есть
+        // в DOM, и их можно измерить без временной смены состояния.
+        railShift = railShiftForCaption(next);
       }
       if (railShift === null) railShift = measureRailShiftFor(next);
     }
-    const motionMs = crossing ? 1100 : PANEL_MOTION_MS;
+    const motionMs = crossing ? CROSSING_CLEANUP_MS : returningToSplit ? 1150 : PANEL_MOTION_MS;
     root.classList.toggle('is-panel-crossing', crossing);
+    root.classList.toggle('is-center-delayed', returningToSplit);
     if (animate) {
       root.classList.add('is-panel-moving');
       void root.offsetWidth;
@@ -488,6 +533,7 @@
     applyShow(next, options, changed);
     ensureMosaic('museums');
     ensureMosaic('artists');
+    if (crossing) slideMuseumMosaic(previous, next);
     if (animate && next !== 'split' && previous !== 'split') {
       const outgoing = root.querySelector(`.panel[data-panel="${previous}"]`);
       window.setTimeout(() => {
@@ -498,7 +544,10 @@
     }
     if (animate) {
       window.clearTimeout(panelMotionTimer);
-      panelMotionTimer = window.setTimeout(() => root.classList.remove('is-panel-moving', 'is-panel-crossing'), motionMs);
+      panelMotionTimer = window.setTimeout(() => {
+        root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-center-delayed');
+        clearPanelSlide();
+      }, motionMs);
     }
   }
 
@@ -567,7 +616,8 @@
     if (!visible && root.hidden) return;
     window.clearTimeout(panelMotionTimer);
     clearToolsSwap();
-    root.classList.remove('is-panel-moving', 'is-panel-crossing');
+    clearPanelSlide();
+    root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-center-delayed');
     visible = false;
     closeSearch();
     document.body.classList.remove('is-split');

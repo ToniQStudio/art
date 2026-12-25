@@ -81,9 +81,14 @@
     .split.is-panel-moving.is-panel-crossing .panel__intro {
       transition: opacity 0.45s var(--ease), visibility 0.45s var(--ease), transform 0.72s var(--ease), bottom 0.72s var(--ease), translate 0.72s var(--ease);
     }
-    .split.is-panel-moving.is-panel-crossing .panel__mosaic {
-      transition: opacity 0.45s var(--ease), transform 0.72s var(--ease);
+    .split.is-panel-moving.is-panel-crossing .panel--museums .panel__mosaic,
+    .split.is-panel-moving.is-panel-crossing .panel--artists .panel__mosaic {
+      width: calc(100vw - var(--rail));
+      opacity: 1;
+      transition: none;
     }
+    .split.is-panel-crossing.is-slide-done[data-state="artists"] .panel--museums .panel__mosaic,
+    .split.is-panel-crossing.is-slide-done[data-state="museums"] .panel--artists .panel__mosaic { visibility: hidden; }
     .split.is-panel-crossing .panel__wash,
     .split.is-panel-crossing .panel__hero::after { transition-duration: 0.5s; }
     .split.is-panel-crossing .panel__content { transition-duration: 0.55s; }
@@ -756,6 +761,15 @@
       transform: scale(0.985);
       pointer-events: none;
     }
+    /* Возврат по логотипу: сначала обе створки сходятся к середине,
+       и только потом проявляются логотип, тексты, звук и осевая линия. */
+    .split.is-center-delayed .center {
+      opacity: 0;
+      visibility: hidden;
+      transform: scale(0.985);
+      pointer-events: none;
+    }
+    .split.is-center-delayed::after { opacity: 0; }
 
     /* --- логотип отдельно от поиска и звука --- */
     .home-mark {
