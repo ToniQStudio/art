@@ -322,6 +322,18 @@
     .split[data-state="split"] .panel:hover .panel__mosaic { opacity: 0.85; }
     .split[data-state="split"]:has(.panel:hover) .panel:not(:hover) .panel__mosaic { opacity: 0.42; }
     .split[data-state="split"] .panel:hover .panel__title { color: var(--gold); }
+    /* Hover-подсветка — нейтральная тёмная вуаль под текстом, а не цветная
+       плашка поверх всей панели. Заголовок остаётся золотым. */
+    .panel__hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: rgba(8, 7, 6, 0);
+      pointer-events: none;
+      transition: background-color 0.24s var(--ease);
+    }
+    .split[data-state="split"] .panel:hover .panel__hero::before { background: rgba(8, 7, 6, 0.32); }
 
     /* --- уехавшая створка остаётся узкой, заметно более тёмной полоской --- */
     .panel__hit {
@@ -334,7 +346,7 @@
       cursor: pointer;
       transition: background 0.22s var(--ease), opacity 0.5s var(--ease), visibility 0.5s var(--ease);
     }
-    .split[data-state="split"] .panel__hit:hover { background: rgba(200, 164, 92, 0.045); }
+    .split[data-state="split"] .panel__hit:hover { background: transparent; }
     .panel__hit:focus-visible { outline: 2px solid var(--gold); outline-offset: -8px; }
     .split[data-state="museums"] .panel--museums .panel__hit,
     .split[data-state="artists"] .panel--artists .panel__hit {
