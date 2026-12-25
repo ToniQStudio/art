@@ -22,6 +22,9 @@
   // Отдельный низковесный набор стартовых портретов: квадратные 256×256 WebP q55.
   // Версия в URL сбрасывает старый 480×640 кэш после пересборки.
   const portraitMosaicThumb = (value) => `${mosaicThumb(value)}?v=20261225g`;
+  // Карточки художников внутри стартовой панели: 600×800 WebP q72 вместо
+  // полноразмерных 1800×2400. Отдельный набор, страницы художников не тронуты.
+  const feedPortraitThumb = (artist) => `assets/img/portraits-feed/${encodeURIComponent(artist.id)}.webp?v=20261225h`;
   const portraitSources = (data.artists || [])
     .filter((artist) => !artist.hidden)
     .map((artist) => artist.portrait)
@@ -246,7 +249,7 @@
             ${artists.map((artist) => `
               <a class="feed-artist-card" href="#/artist/${encodeURIComponent(artist.id)}" data-artist-id="${escapeHtml(artist.id)}">
                 <div class="feed-artist-card__img">
-                  <img src="${escapeHtml(asset(artist.portrait))}" alt="${escapeHtml(artist.name)}" loading="lazy" decoding="async">
+                  <img src="${escapeHtml(asset(feedPortraitThumb(artist)))}" alt="${escapeHtml(artist.name)}" loading="lazy" decoding="async" fetchpriority="low">
                 </div>
                 <h4 class="feed-artist-card__name">${escapeHtml(artist.name)}</h4>
                 <p class="feed-artist-card__years">${escapeHtml(artist.years)}</p>

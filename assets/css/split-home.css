@@ -400,7 +400,16 @@
     .split[data-state="museums"]:not(.is-panel-moving) .panel--artists .panel__content,
     .split[data-state="artists"]:not(.is-panel-moving) .panel--museums .panel__content { visibility: hidden; }
     .panel__content:focus { outline: none; }
-    .panel__content-inner { width: min(100%, 1240px); margin: 0 auto; }
+    .panel__content-inner {
+      width: min(100%, 1240px);
+      margin: 0 auto;
+      /* Лента художников — 80 карточек, ~23 000 px высоты. Не раскладываем
+         и не грузим её полноразмерные портреты, пока она вне вьюпорта:
+         стартовая мозаика и переключение створок не должны ждать этот блок. */
+      content-visibility: auto;
+      contain-intrinsic-size: auto 23000px;
+    }
+    .panel--museums .panel__content-inner { contain-intrinsic-size: auto 3300px; }
 
     /* Реальные ленты с главной сайта: карточки не ведут глубже. */
     .feed-museum-grid {
