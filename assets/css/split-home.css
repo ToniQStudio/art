@@ -101,15 +101,19 @@
        в крупные колонки, а просто уезжают в сторону (кадр режется краем
        панели). После окончания перехода действует обычная раскладка split. */
     /* Класс возврата остаётся до следующей смены состояния: после приезда
-       к центру сетка НЕ переключается обратно на 4/3 колонки. Иначе карточки
-       в последнем кадре перестраивались бы и меняли размер. */
-    .split[data-state="split"].is-returning-from-artists .panel--artists .panel__mosaic {
-      width: calc(100vw - var(--rail));
-      grid-template-columns: repeat(8, minmax(0, 1fr));
-    }
+       к центру ОБЕ створки НЕ переключаются обратно на split-сетку 3/4
+       колонок. Сохраняется открытая раскладка мозаики (6 колонок / 225 px
+       у музеев и 8 колонок / 168.8 px у художников), то есть квадратные
+       художники того же размера, что и на открытой панели. */
+    .split[data-state="split"].is-returning-from-artists .panel--museums .panel__mosaic,
     .split[data-state="split"].is-returning-from-museums .panel--museums .panel__mosaic {
       width: calc(100vw - var(--rail));
       grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+    .split[data-state="split"].is-returning-from-artists .panel--artists .panel__mosaic,
+    .split[data-state="split"].is-returning-from-museums .panel--artists .panel__mosaic {
+      width: calc(100vw - var(--rail));
+      grid-template-columns: repeat(8, minmax(0, 1fr));
     }
     .split.is-panel-moving .panel__mosaic {
       transition: opacity 1s var(--ease), transform 1.1s var(--ease), filter 1.1s var(--ease);
