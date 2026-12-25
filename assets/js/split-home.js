@@ -21,7 +21,7 @@
     .filter(Boolean))].map(mosaicThumb);
   // Отдельный низковесный набор стартовых портретов: квадратные 256×256 WebP q55.
   // Версия в URL сбрасывает старый 480×640 кэш после пересборки.
-  const portraitMosaicThumb = (value) => `${mosaicThumb(value)}?v=20261225f`;
+  const portraitMosaicThumb = (value) => `${mosaicThumb(value)}?v=20261225g`;
   const portraitSources = (data.artists || [])
     .filter((artist) => !artist.hidden)
     .map((artist) => artist.portrait)
