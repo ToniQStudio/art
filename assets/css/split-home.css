@@ -290,10 +290,9 @@
       text-wrap: balance;
     }
     .panel--artists .panel__sub { margin-left: auto; }
-    .split[data-state="museums"] .panel--museums .panel__intro,
-    .split[data-state="artists"] .panel--artists .panel__intro {
-      translate: 0 calc(-1 * var(--panel-scroll, 0px));
-    }
+    /* Заголовок и подзаголовок панели остаются на месте при прокрутке:
+       уезжает не текст, а непрозрачная лента, которая поднимается снизу
+       и перекрывает его. */
 
     .split[data-state="split"] .panel__mosaic {
       filter: grayscale(1) contrast(0.82);
@@ -413,7 +412,7 @@
       width: calc(100vw - var(--rail));
       opacity: 0;
       transition: opacity 1.15s var(--ease);
-      padding: clamp(240px, 32vw, 560px) clamp(24px, 5vw, 88px) clamp(120px, 18vh, 220px);
+      padding: clamp(120px, 16vw, 280px) clamp(24px, 5vw, 88px) clamp(120px, 18vh, 220px);
       /* Непрозрачная подложка ленты: раньше верхний градиент был прозрачным
          и при прокрутке сквозь ленту просвечивала sticky-мозаика hero. */
       background: var(--ink);
@@ -896,7 +895,7 @@
       .panel__intro { left: 16px; right: 16px; }
       .panel__title { letter-spacing: -0.04em; }
       .center__lede { max-width: 34ch; }
-      .panel__content { padding: 240px 22px 150px; }
+      .panel__content { padding: 120px 22px 150px; }
       .scroll-fade { height: clamp(90px, 16vh, 150px); }
     }
     @media (min-width: 761px) and (max-width: 820px) {
