@@ -357,6 +357,18 @@
       transform: none;
     }
     .split[data-state="split"] .panel:hover .panel__title { color: var(--gold); }
+    /* Возвращённый hover: 50% чёрного только на наведённой панели, под
+       текстом и под нижним градиентом. В покое слоя нет. */
+    .panel__hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: rgba(0, 0, 0, 0);
+      pointer-events: none;
+      transition: background-color 0.24s var(--ease);
+    }
+    .split[data-state="split"] .panel:hover .panel__hero::before { background: rgba(0, 0, 0, 0.5); }
 
     /* --- уехавшая створка остаётся узкой, заметно более тёмной полоской --- */
     .panel__hit {
@@ -870,6 +882,14 @@
       pointer-events: none;
     }
     .split.is-center-delayed::after { opacity: 0; }
+    /* Клик по половине на старте: центральные логотип, осевая линия,
+       кнопка «Звук» и ссылка исчезают в том же кадре — без fade-перехода
+       во время открытия панели. Возврат по логотипу (is-center-delayed)
+       идёт отдельным сценарием и это правило не затрагивает. */
+    .split.is-panel-moving:not([data-state="split"]):not(.is-center-delayed) .center,
+    .split.is-panel-moving:not([data-state="split"]):not(.is-center-delayed)::after {
+      transition: none !important;
+    }
 
     /* --- логотип отдельно от поиска и звука --- */
     .home-mark {
@@ -993,3 +1013,15 @@
     .feed-artist-card:hover .feed-artist-card__img img { transform: scale(1.04); filter: brightness(1.04); }
     .feed-museum-card__media img,
     .feed-artist-card__img img { transition: transform 0.55s var(--ease), filter 0.4s var(--ease); }
+
+    /* Открытая ↔ открытая панель: всё переключение в два раза быстрее.
+       Только sides — открытие из старта и возврат по логотипу не меняются. */
+    .split.is-panel-moving.is-panel-crossing.is-panel-switching-sides .panel { transition-duration: 0.36s; }
+    .split.is-panel-moving.is-panel-crossing.is-panel-switching-sides .panel__intro {
+      transition-duration: 0.225s, 0.225s, 0.36s, 0.36s, 0.36s;
+    }
+    .split.is-panel-crossing.is-panel-switching-sides .panel__wash,
+    .split.is-panel-crossing.is-panel-switching-sides .panel__hero::after { transition-duration: 0.25s; }
+    .split.is-panel-crossing.is-panel-switching-sides .panel__content { transition-duration: 0.275s; }
+    .split.is-panel-moving.is-panel-crossing.is-panel-switching-sides[data-state="museums"] .panel--museums .panel__intro,
+    .split.is-panel-moving.is-panel-crossing.is-panel-switching-sides[data-state="artists"] .panel--artists .panel__intro { animation-duration: 0.5s; }

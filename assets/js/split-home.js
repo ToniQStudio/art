@@ -513,7 +513,7 @@
   // Художники прижаты вправо: их мозаика уезжает/выезжает сама вместе с
   // движущейся левой границей панели. Ширина мозаики на время перехода
   // зафиксирована CSS-классом is-panel-crossing, поэтому плитки не растут.
-  function slideMuseumMosaic(previous, next) {
+  function slideMuseumMosaic(previous, next, duration = CROSSING_MOTION_MS) {
     const mosaic = root.querySelector('.panel--museums .panel__mosaic');
     const activeContent = root.querySelector(`.panel[data-panel="${next}"] .panel__content`);
     if (!mosaic || !activeContent || typeof mosaic.animate !== 'function') return;
@@ -541,7 +541,7 @@
         { transform: `translateX(${from}px)` },
         { transform: `translateX(${to}px)` },
       ],
-      { duration: CROSSING_MOTION_MS, easing: CROSSING_EASE, fill: 'both' }
+      { duration, easing: CROSSING_EASE, fill: 'both' }
     );
     // Не снимаем fill после 720 мс: иначе уходящая мозаика на мгновение
     // прыгнет обратно к левому краю, пока до 1100 мс ещё действует класс
@@ -556,7 +556,7 @@
   // ширину и ведём только hero-слой через translateX. Раньше здесь была
   // width-анимация правого края, которая на каждом кадре пересчитывала
   // сетку и давала рывки при Artists→Museums (и split→Museums).
-  function slideMuseumHero(previous) {
+  function slideMuseumHero(previous, duration = CROSSING_MOTION_MS) {
     const panel = root.querySelector('.panel--museums');
     const activeContent = root.querySelector('.panel--museums .panel__content');
     if (!panel || !activeContent) return;
@@ -570,7 +570,7 @@
     if (from === 0) return;
     const animation = hero.animate(
       [{ transform: `translateX(${from}px)` }, { transform: 'translateX(0px)' }],
-      { duration: CROSSING_MOTION_MS, easing: CROSSING_EASE, fill: 'both' }
+      { duration, easing: CROSSING_EASE, fill: 'both' }
     );
     panelMuseumHeroAnimations.push(animation);
     animation.finished.then(() => {
@@ -582,7 +582,7 @@
   // (она пересчитывает сетку каждый кадр), а композитным transform.
   // Двигаем только hero и рельс: вся лента художников (~23 000 px) остаётся
   // вне композитного слоя, иначе Chrome растрирует гигантскую поверхность.
-  function slideArtistPanel(previous, next) {
+  function slideArtistPanel(previous, next, duration = CROSSING_MOTION_MS) {
     const panel = root.querySelector('.panel--artists');
     const activeContent = root.querySelector(`.panel[data-panel="${next}"] .panel__content`);
     if (!panel || !activeContent) return;
@@ -606,11 +606,11 @@
     const animations = [
       hero.animate(
         [{ transform: `translateX(${from}px)` }, { transform: `translateX(${to}px)` }],
-        { duration: CROSSING_MOTION_MS, easing: CROSSING_EASE, fill: 'both' }
+        { duration, easing: CROSSING_EASE, fill: 'both' }
       ),
       railLabel.animate(
         [{ translate: `${from}px 0px` }, { translate: `${to}px 0px` }],
-        { duration: CROSSING_MOTION_MS, easing: CROSSING_EASE, fill: 'both' }
+        { duration, easing: CROSSING_EASE, fill: 'both' }
       )
     ];
     panelArtistSlideAnimations = animations;
@@ -635,7 +635,10 @@
       }
       if (railShift === null) railShift = measureRailShiftFor(next);
     }
-    const motionMs = crossing ? CROSSING_CLEANUP_MS : returningToSplit ? 1150 : PANEL_MOTION_MS;
+    const crossingDuration = sides ? CROSSING_MOTION_MS / 2 : CROSSING_MOTION_MS;
+    const motionMs = crossing
+      ? (sides ? CROSSING_CLEANUP_MS / 2 : CROSSING_CLEANUP_MS)
+      : returningToSplit ? 1150 : PANEL_MOTION_MS;
     root.classList.toggle('is-panel-crossing', crossing);
     root.classList.toggle('is-panel-switching-sides', sides);
     root.classList.toggle('is-center-delayed', returningToSplit);
@@ -652,9 +655,9 @@
     if (crossing) {
       // Обе створки всегда едут одновременно: закрывающаяся и открывающаяся
       // панели делят одну движущуюся границу. Никаких fade/перекрытий.
-      if (next === 'museums') slideMuseumHero(previous);
-      else slideMuseumMosaic(previous, next);
-      slideArtistPanel(previous, next);
+      if (next === 'museums') slideMuseumHero(previous, crossingDuration);
+      else slideMuseumMosaic(previous, next, crossingDuration);
+      slideArtistPanel(previous, next, crossingDuration);
     }
     if (animate && next !== 'split' && previous !== 'split') {
       const outgoing = root.querySelector(`.panel[data-panel="${previous}"]`);
@@ -687,8 +690,10 @@
     });
   }
 
-  function startToolsSwap(oldRects, tools) {
+  function startToolsSwap(oldRects, tools, speed = 1) {
     if (!tools || typeof tools.animate !== 'function') return;
+    const fadeOut = TOOLS_FADE_OUT_MS * speed;
+    const fadeIn = TOOLS_FADE_IN_MS * speed;
     Array.from(tools.children).forEach((el, i) => {
       const before = oldRects[i];
       if (!before) return;
@@ -700,12 +705,12 @@
       // перелёт, а исчезновение на прежнем месте. После паузы появляются на новом.
       el.animate(
         [{ transform: `translate(${dx}px, ${dy}px)` }, { transform: `translate(${dx}px, ${dy}px)` }],
-        { id: 'tools-swap', duration: TOOLS_FADE_OUT_MS, fill: 'forwards' }
+        { id: 'tools-swap', duration: fadeOut, fill: 'forwards' }
       );
     });
     tools.animate(
       [{ opacity: 1 }, { opacity: 0 }],
-      { id: 'tools-swap', duration: TOOLS_FADE_OUT_MS, easing: TOOLS_EASE, fill: 'forwards' }
+      { id: 'tools-swap', duration: fadeOut, easing: TOOLS_EASE, fill: 'forwards' }
     );
     toolsSwitchTimer = window.setTimeout(() => {
       toolsSwitchTimer = 0;
@@ -713,9 +718,9 @@
       clearToolsSwap();
       tools.animate(
         [{ opacity: 0 }, { opacity: 1 }],
-        { id: 'tools-swap', duration: TOOLS_FADE_IN_MS, easing: TOOLS_EASE }
+        { id: 'tools-swap', duration: fadeIn, easing: TOOLS_EASE }
       );
-    }, TOOLS_FADE_OUT_MS);
+    }, fadeOut);
   }
 
   function show(next, options = {}) {
@@ -734,7 +739,7 @@
     // Панели и текст запускаем сразу; header гаснет одновременно с движением
     // панели, но медленнее, оставаясь на прежнем месте до полного исчезновения.
     commitShow(next, options, changed, animate);
-    if (toolsBefore) startToolsSwap(toolsBefore, root.querySelector('.screen-tools'));
+    if (toolsBefore) startToolsSwap(toolsBefore, root.querySelector('.screen-tools'), switchingSides ? 0.5 : 1);
   }
 
   function hide() {
