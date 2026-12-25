@@ -168,7 +168,8 @@
       transition: opacity 0.95s var(--ease);
     }
     .split[data-state="museums"] .panel--museums .panel__hero::after,
-    .split[data-state="artists"] .panel--artists .panel__hero::after { opacity: 1; }
+    .split[data-state="artists"] .panel--artists .panel__hero::after,
+    .split[data-state="split"] .panel__hero::after { opacity: 1; }
 
     .panel__mosaic {
       position: absolute;
@@ -255,8 +256,9 @@
         linear-gradient(180deg, rgba(7, 6, 5, 0.3) 0%, rgba(7, 6, 5, 0.06) 31%, rgba(7, 6, 5, 0.42) 61%, rgba(7, 6, 5, 0.96) 100%),
         linear-gradient(90deg, rgba(7, 6, 5, 0.28) 0%, transparent 32%, transparent 66%, rgba(7, 6, 5, 0.5) 100%);
     }
-    /* Стартовая развилка: одна ровная тёмная вуаль, без градиентов. */
-    .split[data-state="split"] .panel__wash { background: rgba(12, 12, 14, 0.55); }
+    /* Стартовая развилка: никакой цветной/тёмной вуали над карточками.
+       Единственный допустимый слой — нижний градиент hero::after. */
+    .split[data-state="split"] .panel__wash { background: none; }
 
     /* --- подписи половин --- */
     .panel__intro {
@@ -319,21 +321,20 @@
     .split[data-state="split"]:not(.is-panel-moving) .panel__mosaic {
       transition: opacity 0.24s var(--ease), filter 0.24s var(--ease);
     }
-    .split[data-state="split"] .panel:hover .panel__mosaic { opacity: 0.85; }
-    .split[data-state="split"]:has(.panel:hover) .panel:not(:hover) .panel__mosaic { opacity: 0.42; }
     .split[data-state="split"] .panel:hover .panel__title { color: var(--gold); }
-    /* Hover-подсветка — нейтральная тёмная вуаль под текстом, а не цветная
-       плашка поверх всей панели. Заголовок остаётся золотым. */
+    /* Hover: ровно 50% чёрного поверх карточек, под текстом. Никаких
+       дополнительных цветных плашек; заголовок по-прежнему становится
+       золотым. Слой лежит ниже ::after, поэтому нижний градиент остаётся. */
     .panel__hero::before {
       content: "";
       position: absolute;
       inset: 0;
       z-index: 2;
-      background: rgba(8, 7, 6, 0);
+      background: rgba(0, 0, 0, 0);
       pointer-events: none;
       transition: background-color 0.24s var(--ease);
     }
-    .split[data-state="split"] .panel:hover .panel__hero::before { background: rgba(8, 7, 6, 0.32); }
+    .split[data-state="split"] .panel:hover .panel__hero::before { background: rgba(0, 0, 0, 0.5); }
 
     /* --- уехавшая створка остаётся узкой, заметно более тёмной полоской --- */
     .panel__hit {
