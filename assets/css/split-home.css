@@ -100,11 +100,14 @@
        пока её ширина уменьшается до половины, картинки не перестраиваются
        в крупные колонки, а просто уезжают в сторону (кадр режется краем
        панели). После окончания перехода действует обычная раскладка split. */
-    .split.is-panel-moving[data-state="split"].is-returning-from-artists .panel--artists .panel__mosaic {
+    /* Класс возврата остаётся до следующей смены состояния: после приезда
+       к центру сетка НЕ переключается обратно на 4/3 колонки. Иначе карточки
+       в последнем кадре перестраивались бы и меняли размер. */
+    .split[data-state="split"].is-returning-from-artists .panel--artists .panel__mosaic {
       width: calc(100vw - var(--rail));
       grid-template-columns: repeat(8, minmax(0, 1fr));
     }
-    .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--museums .panel__mosaic {
+    .split[data-state="split"].is-returning-from-museums .panel--museums .panel__mosaic {
       width: calc(100vw - var(--rail));
       grid-template-columns: repeat(6, minmax(0, 1fr));
     }

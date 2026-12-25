@@ -667,8 +667,11 @@
     if (animate) {
       window.clearTimeout(panelMotionTimer);
       panelMotionTimer = window.setTimeout(() => {
-        root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-panel-switching-sides', 'is-center-delayed', 'is-returning-from-artists', 'is-returning-from-museums');
+        root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-panel-switching-sides', 'is-center-delayed');
         clearPanelSlide();
+        // is-returning-from-* остаются до следующего commitShow: иначе
+        // активная мозаика переключится на обычную split-сетку и карточки
+        // перестроятся уже после того, как панели остановились.
       }, motionMs);
     }
   }
