@@ -222,7 +222,13 @@
         (rank.get(a.id) ?? MUSEUM_ORDER.length) - (rank.get(b.id) ?? MUSEUM_ORDER.length)
         || (b.works?.length || 0) - (a.works?.length || 0)
         || String(a.name).localeCompare(String(b.name), 'ru'));
-      museumHost.innerHTML = `<div class="feed-museum-grid">${museums.map((museum) => `
+      museumHost.innerHTML = `<section class="feed-era" aria-labelledby="feed-museums-title">
+        <header class="feed-era__head">
+          <h3 class="feed-era__name" id="feed-museums-title">Музеи мира</h3>
+          <p class="feed-era__years">От античности до современности</p>
+          <p class="feed-era__desc">Музейные залы собирают искусство в одно пространство: здесь встречаются эпохи, страны и школы — от древних собраний до авангарда XX века. Лувр, Прадо, Уффици, Третьяковка — каждое собрание по-своему рассказывает, как менялся взгляд человека на мир.</p>
+        </header>
+        <div class="feed-museum-grid">${museums.map((museum) => `
         <a class="feed-museum-card" href="#/museum/${encodeURIComponent(museum.id)}" data-museum-id="${escapeHtml(museum.id)}">
           <div class="feed-museum-card__media">
             <img src="${escapeHtml(asset(museum.photo))}" alt="${escapeHtml(museum.photoAlt || museum.name)}" loading="lazy" decoding="async">
@@ -231,7 +237,8 @@
             <h3 class="feed-museum-card__name">${escapeHtml(museum.name)}</h3>
             <p class="feed-museum-card__place">${escapeHtml(museum.city)} · ${escapeHtml(museum.country)}</p>
           </div>
-        </a>`).join('')}</div>`;
+        </a>`).join('')}</div>
+      </section>`;
     }
     if (artistHost) {
       artistHost.innerHTML = (data.eras || []).map((era) => {
