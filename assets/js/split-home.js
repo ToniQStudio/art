@@ -670,11 +670,10 @@
     if (animate) {
       window.clearTimeout(panelMotionTimer);
       panelMotionTimer = window.setTimeout(() => {
-        root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-panel-switching-sides', 'is-center-delayed');
+        root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-panel-switching-sides', 'is-center-delayed', 'is-returning-from-artists', 'is-returning-from-museums');
         clearPanelSlide();
-        // is-returning-from-* остаются до следующего commitShow: иначе
-        // активная мозаика переключится на обычную split-сетку и карточки
-        // перестроятся уже после того, как панели остановились.
+        // После остановки возврата снимаем и returning-классы: split снова
+        // получает обычную сетку — строго 3 колонки музеев и 4 художников.
       }, motionMs);
     }
   }
@@ -842,8 +841,8 @@
   });
 
   // Тихая смена фотографий на стартовой развилке: в случайные моменты
-  // (раз в 0,5–1 с) на разных участках обеих половин плавно меняются 1–2 плитки.
-  // Следующий кадр выбирается из ещё не показанных на странице фотографий,
+  // (раз в 0,5–1 с) на разных участках обеих половин плавно меняются 2–4 плитки.
+  // Следующий кадр не совпадает с видимыми и с недавними показанными,
   // поэтому подборка получается разнообразнее.
   // В открытых разделах и при скрытой вкладке таймер ничего не делает; при
   // reduced-motion не запускается.
@@ -851,6 +850,7 @@
   const PHOTO_MIN_DELAY = 500;
   const PHOTO_MAX_DELAY = 1000;
   const photoLast = { museums: [], artists: [] };
+  const photoRecent = { museums: [], artists: [] };
   let photoCycleTimer = 0;
   const photoMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
 
@@ -860,15 +860,22 @@
     for (const other of state.holder.children) {
       if (other !== tile) used.add(Number(other.dataset.photoIndex));
     }
-    const available = [];
+    const recent = photoRecent[state.kind] || [];
+    let available = [];
     for (let i = 0; i < total; i += 1) {
-      if (i !== currentIndex && !used.has(i)) available.push(i);
+      if (i !== currentIndex && !used.has(i) && !recent.includes(i)) available.push(i);
+    }
+    if (!available.length) {
+      for (let i = 0; i < total; i += 1) if (i !== currentIndex && !used.has(i)) available.push(i);
     }
     if (!available.length) {
       for (let i = 0; i < total; i += 1) if (i !== currentIndex) available.push(i);
     }
     if (!available.length) return currentIndex;
-    return available[Math.floor(Math.random() * available.length)];
+    const picked = available[Math.floor(Math.random() * available.length)];
+    recent.push(picked);
+    while (recent.length > Math.min(16, total - 1)) recent.shift();
+    return picked;
   }
 
   function changeTilePhoto(tile, state) {
@@ -914,6 +921,7 @@
     const total = tiles.length;
     if (!total) return null;
     const recent = photoLast[kind];
+    const recentLimit = Math.min(12, total - 1, Math.max(3, Math.round(total * 0.6)));
     const free = [];
     for (let i = 0; i < total; i += 1) {
       if (!recent.includes(i) && tiles[i].dataset.photoChanging !== '1') free.push(i);
@@ -921,17 +929,20 @@
     if (!free.length) return null;
     const index = free[Math.floor(Math.random() * free.length)];
     recent.push(index);
-    while (recent.length > Math.min(3, total - 1)) recent.shift();
+    while (recent.length > recentLimit) recent.shift();
     return { tile: tiles[index], state };
   }
 
   function rotatePhotos() {
     if (!visible || document.hidden || root.classList.contains('is-panel-moving')) return;
     // На старте меняются обе половины; в открытом разделе — его видимая
-    // мозаика. Ритм и плавность те же: 1–2 случайные плитки раз в 0,5–1 с.
+    // мозаика. Ритм и плавность те же, но на такт меняются 2–4 плитки.
     const kinds = current === 'split' ? ['museums', 'artists'] : [current];
     for (const kind of kinds) {
-      const count = 1 + (Math.random() < 0.38 ? 1 : 0);
+      // Больше карточек в каждом такте: 2–4 вместо 1–2. Позиции выбираются
+      // без повтора из широкого окна последних, а новый кадр не совпадает
+      // с видимыми и с последними 16 показанными — подборка разнообразнее.
+      const count = 2 + Math.floor(Math.random() * 3);
       for (let i = 0; i < count; i += 1) {
         const picked = takeRandomTile(kind);
         if (picked) changeTilePhoto(picked.tile, picked.state);

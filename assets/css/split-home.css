@@ -25,7 +25,7 @@
       top: var(--center-line-top, 9%);
       bottom: 9%;
       left: 50%;
-      width: 1px;
+      width: 2px;
       transform: translateX(-50%);
       background: linear-gradient(transparent, rgba(200, 164, 92, 0.68) 28%, rgba(200, 164, 92, 0.68) 72%, transparent);
       pointer-events: none;
@@ -57,7 +57,7 @@
       overflow: hidden;
       isolation: isolate;
     }
-    .panel--museums { left: 0; width: 50%; border-right: 1px solid rgba(200, 164, 92, 0.25); }
+    .panel--museums { left: 0; width: 50%; border-right: 2px solid rgba(200, 164, 92, 0.55); }
     .panel--artists { right: 0; width: 50%; }
     .split[data-state="museums"] .panel--museums { width: calc(100% - var(--rail)); }
     .split[data-state="museums"] .panel--artists { width: var(--rail); }
@@ -99,21 +99,15 @@
     /* При возврате активная створка сохраняет открытую раскладку мозаики:
        пока её ширина уменьшается до половины, картинки не перестраиваются
        в крупные колонки, а просто уезжают в сторону (кадр режется краем
-       панели). После окончания перехода действует обычная раскладка split. */
-    /* Класс возврата остаётся до следующей смены состояния: после приезда
-       к центру ОБЕ створки НЕ переключаются обратно на split-сетку 3/4
-       колонок. Сохраняется открытая раскладка мозаики (6 колонок / 225 px
-       у музеев и 8 колонок / 168.8 px у художников), то есть квадратные
-       художники того же размера, что и на открытой панели. */
-    .split[data-state="split"].is-returning-from-artists .panel--museums .panel__mosaic,
-    .split[data-state="split"].is-returning-from-museums .panel--museums .panel__mosaic {
-      width: calc(100vw - var(--rail));
-      grid-template-columns: repeat(6, minmax(0, 1fr));
-    }
-    .split[data-state="split"].is-returning-from-artists .panel--artists .panel__mosaic,
-    .split[data-state="split"].is-returning-from-museums .panel--artists .panel__mosaic {
+       панели). После окончания перехода действует обычная раскладка split:
+       строго 3 колонки у музеев и 4 у художников, без дробных карточек. */
+    .split.is-panel-moving[data-state="split"].is-returning-from-artists .panel--artists .panel__mosaic {
       width: calc(100vw - var(--rail));
       grid-template-columns: repeat(8, minmax(0, 1fr));
+    }
+    .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--museums .panel__mosaic {
+      width: calc(100vw - var(--rail));
+      grid-template-columns: repeat(6, minmax(0, 1fr));
     }
     .split.is-panel-moving .panel__mosaic {
       transition: opacity 1s var(--ease), transform 1.1s var(--ease), filter 1.1s var(--ease);
@@ -665,7 +659,7 @@
       pointer-events: none;
       transition: opacity 0.55s var(--ease), transform 0.75s var(--ease), visibility 0s linear 0.55s;
     }
-    .screen-search { flex: 0 1 260px; width: 260px; min-width: 0; max-width: 260px; }
+    .screen-search { position: relative; flex: 0 1 260px; width: 260px; min-width: 0; max-width: 260px; }
     .screen-search__field {
       display: flex;
       align-items: center;
@@ -795,9 +789,22 @@
       pointer-events: none;
       transition: opacity 0.6s var(--ease), transform 1.1s var(--ease), visibility 0.6s var(--ease);
     }
-    .center::before { display: none; }
+    .center::before {
+      content: "";
+      position: absolute;
+      z-index: 0;
+      top: clamp(28px, 5vh, 55px);
+      left: 50%;
+      width: min(64vw, 760px);
+      height: clamp(180px, 26vh, 260px);
+      transform: translateX(-50%);
+      border-radius: 50%;
+      pointer-events: none;
+      background: radial-gradient(ellipse at 50% 50%, rgba(7, 6, 5, 0.82) 0%, rgba(7, 6, 5, 0.64) 34%, rgba(7, 6, 5, 0.30) 60%, rgba(7, 6, 5, 0) 78%);
+    }
     .center__inner {
       position: relative;
+      z-index: 1;
       width: min(calc(100% - 2 * var(--gut)), 900px);
       text-align: center;
     }
@@ -961,10 +968,11 @@
       .split { --feed-pad: 22px; }
       .screen-tools { top: 14px; gap: 8px; }
       .screen-search { width: auto; max-width: none; flex: 0 1 clamp(96px, 30vw, 120px); }
+      .screen-search__results { width: min(300px, calc(100vw - 2 * var(--gut) - 100px)); }
       .home-mark img { width: clamp(40px, 4vw, 46px); }
       .center { display: flex; flex-direction: column; justify-content: flex-start; align-items: center; padding-top: clamp(64px, 8.4vh, 88px); }
       .center__lede-line { white-space: normal; }
-      .panel--museums { border-right-width: 1px; }
+      .panel--museums { border-right-width: 2px; }
       .panel__intro { left: 16px; right: 16px; }
       .panel__title { letter-spacing: -0.04em; }
       .center__lede { max-width: 34ch; }
