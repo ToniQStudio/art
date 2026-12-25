@@ -69,6 +69,18 @@
     const posY = kind === 'artists' ? 16 + random() * 22 : 35 + random() * 30;
     tile.style.backgroundPosition = `${posX.toFixed(1)}% ${posY.toFixed(1)}%`;
     holder.appendChild(tile);
+    const motion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // На старте плитки входят красиво. Во время же раскрытия/переключения
+    // новые колонки должны появиться сразу вместе со створкой, а не гаснуть
+    // поверх неё ещё 1,5 с: там уже работает общий crossfade мозаики.
+    if (!motion && !root.classList.contains('is-panel-moving') && typeof tile.animate === 'function') {
+      // WAAPI, а не CSS-анимация: не перезапускается при повторном показе
+      // скрытой створки и не оставляет анимацию в дереве после завершения.
+      tile.animate(
+        [{ opacity: 0, transform: 'scale(1.06)' }, { opacity: 1, transform: 'none' }],
+        { duration: 1500, easing: 'cubic-bezier(0.42, 0, 0.58, 1)' }
+      );
+    }
   }
 
   // Держим только те плитки, которые реально закрывают экран.
@@ -79,10 +91,23 @@
     if (!state || (view !== 'split' && view !== kind) || !state.holder.clientWidth) return;
     const { holder } = state;
     if (!state.count) appendMosaicTile(state);
-    const first = holder.firstElementChild;
-    const tileHeight = first ? first.offsetHeight : 0;
     const columns = getComputedStyle(holder).gridTemplateColumns.split(/\s+/).filter(Boolean).length;
-    if (!tileHeight || !columns) return;
+    if (!columns) return;
+    // Во время анимации ширины 1fr-колонки ещё не финального размера. Для
+    // расчёта нужного числа строк берём ширину, которая будет после перехода,
+    // иначе временно добавляются десятки лишних плиток, а при закрытии они
+    // удаляются и анимируются заново.
+    let panelWidth = 0;
+    if (!root.classList.contains('is-panel-moving')) {
+      panelWidth = holder.clientWidth;
+    } else if (view === 'split') {
+      panelWidth = root.clientWidth / 2;
+    } else {
+      const content = holder.closest('.panel').querySelector('.panel__content');
+      panelWidth = content ? content.getBoundingClientRect().width : holder.clientWidth;
+    }
+    const tileHeight = (panelWidth / columns) * (kind === 'museums' ? 0.75 : 1);
+    if (!tileHeight) return;
     const target = columns * Math.ceil(holder.clientHeight / tileHeight);
     while (state.count < target) appendMosaicTile(state);
     while (state.count > target && holder.lastElementChild) {
@@ -109,11 +134,19 @@
   const mosaicWarmups = [];
   function warmMosaicPreloads() {
     if (navigator.connection && navigator.connection.saveData) return;
-    const compact = window.matchMedia && window.matchMedia('(max-width: 760px)').matches;
-    const limits = compact ? [['museums', 8], ['artists', 8]] : [['museums', 16], ['artists', 24]];
-    for (const [kind, limit] of limits) {
+    const probe = document.createElement('div');
+    probe.style.cssText = 'position:absolute;visibility:hidden;pointer-events:none;width:var(--rail)';
+    root.appendChild(probe);
+    const rail = probe.getBoundingClientRect().width;
+    probe.remove();
+    for (const [kind, columns, tileRatio] of [['museums', 6, 0.75], ['artists', 8, 1]]) {
       const state = mosaics.get(kind);
       if (!state) continue;
+      // Сколько плиток понадобится в открытой панели при текущем окне.
+      const tileWidth = (root.clientWidth - rail) / columns;
+      const tileHeight = tileWidth * tileRatio;
+      const rows = Math.ceil(state.holder.clientHeight / tileHeight);
+      const limit = Math.min(state.sequence.length, columns * rows);
       for (const source of state.sequence.slice(state.count, limit)) {
         const img = new Image();
         img.decoding = 'async';
