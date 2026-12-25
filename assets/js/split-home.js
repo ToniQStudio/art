@@ -478,6 +478,7 @@
   let panelMotionTimer = 0;
   let toolsSwitchTimer = 0;
   let panelSlideAnimation = null;
+  let panelArtistSlideAnimations = [];
   const PANEL_MOTION_MS = 1900;
   const CROSSING_MOTION_MS = 720;
   const CROSSING_CLEANUP_MS = 1100;
@@ -491,6 +492,8 @@
       panelSlideAnimation.cancel();
       panelSlideAnimation = null;
     }
+    for (const animation of panelArtistSlideAnimations) animation.cancel();
+    panelArtistSlideAnimations = [];
     root.classList.remove('is-slide-done');
   }
 
@@ -539,6 +542,37 @@
     }, () => {});
   }
 
+  // Художники прижаты вправо, поэтому их створку ведём не width-анимацией
+  // (она пересчитывает сетку каждый кадр), а композитным transform.
+  // Двигаем только hero и рельс: вся лента художников (~23 000 px) остаётся
+  // вне композитного слоя, иначе Chrome растрирует гигантскую поверхность.
+  function slideArtistPanel(previous, next) {
+    const panel = root.querySelector('.panel--artists');
+    const activeContent = root.querySelector(`.panel[data-panel="${next}"] .panel__content`);
+    if (!panel || !activeContent) return;
+    const hero = panel.querySelector('.panel__hero');
+    const railLabel = panel.querySelector('.panel__rail');
+    if (!hero || !railLabel || typeof hero.animate !== 'function') return;
+    const fullWidth = activeContent.getBoundingClientRect().width;
+    const rail = root.clientWidth - fullWidth;
+    if (!(fullWidth > 0) || rail <= 0) return;
+    const startWindow = previous === 'artists' ? rail : previous === 'split' ? root.clientWidth / 2 : fullWidth;
+    const endWindow = next === 'artists' ? rail : fullWidth;
+    const from = startWindow - rail;
+    const to = endWindow - rail;
+    if (from === to) return;
+    // Only the 100vh hero and the tiny rail label move. The hit-area button
+    // and the 23 000-px feed stay out of the compositor layer.
+    const animations = [hero, railLabel].map((element) => element.animate(
+      [{ transform: `translateX(${from}px)` }, { transform: `translateX(${to}px)` }],
+      { duration: CROSSING_MOTION_MS, easing: CROSSING_EASE, fill: 'both' }
+    ));
+    panelArtistSlideAnimations = animations;
+    Promise.all(animations.map((animation) => animation.finished)).then(() => {
+      if (panelArtistSlideAnimations === animations) root.classList.add('is-slide-done');
+    }, () => {});
+  }
+
   function commitShow(next, options, changed, animate) {
     const previous = current;
     const crossing = animate && next !== 'split';
@@ -567,7 +601,10 @@
     applyShow(next, options, changed);
     ensureMosaic('museums');
     ensureMosaic('artists');
-    if (crossing) slideMuseumMosaic(previous, next);
+    if (crossing) {
+      slideMuseumMosaic(previous, next);
+      slideArtistPanel(previous, next);
+    }
     if (animate && next !== 'split' && previous !== 'split') {
       const outgoing = root.querySelector(`.panel[data-panel="${previous}"]`);
       window.setTimeout(() => {

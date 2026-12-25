@@ -91,6 +91,21 @@
     }
     .split.is-panel-crossing.is-slide-done[data-state="artists"] .panel--museums .panel__mosaic,
     .split.is-panel-crossing.is-slide-done[data-state="museums"] .panel--artists .panel__mosaic { visibility: hidden; }
+    /* Художники едут цельными full-width слоями через translateX: у панели
+       на время перехода фиксированная ширина, поэтому layout самой сетки
+       портретов не пересчитывается ни на одном кадре. */
+    .split.is-panel-moving.is-panel-crossing .panel--artists {
+      width: calc(100vw - var(--rail));
+      background: transparent;
+      transition: none;
+    }
+    .split.is-panel-moving .panel__hit { pointer-events: none; }
+    .split.is-panel-moving.is-panel-crossing .panel--artists .panel__mosaic { filter: none; }
+    .split.is-panel-moving.is-panel-crossing .panel--artists .panel__rail {
+      left: 0;
+      right: auto;
+      width: var(--rail);
+    }
     .split.is-panel-crossing .panel__wash,
     .split.is-panel-crossing .panel__hero::after { transition-duration: 0.5s; }
     .split.is-panel-crossing .panel__content { transition-duration: 0.55s; }
@@ -367,10 +382,22 @@
     }
 
     /* --- открытый раздел: светлее фон, тёмный низ и скролл к контенту --- */
-    .split[data-state="museums"] .panel--museums .panel__mosaic,
-    .split[data-state="artists"] .panel--artists .panel__mosaic {
+    .split[data-state="museums"] .panel--museums .panel__mosaic {
       transform: none;
       filter: saturate(0.78) contrast(1.04) brightness(0.64);
+    }
+    /* У «Художников» в открытом состоянии фильтр на весь экран убран: он
+       перерисовывался на каждом кадре transform-слоя и был источником
+       рывков. Затемнение сделано статичной полупрозрачной вуалью — она
+       едет вместе с hero без filter-растра. */
+    .split[data-state="artists"] .panel--artists .panel__mosaic { transform: none; filter: none; }
+    .split[data-state="artists"] .panel--artists .panel__mosaic::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: rgba(0, 0, 0, 0.36);
+      pointer-events: none;
     }
     .split[data-state="museums"] .panel--museums .panel__wash,
     .split[data-state="artists"] .panel--artists .panel__wash { opacity: 0.6; }
