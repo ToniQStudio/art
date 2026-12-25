@@ -168,8 +168,20 @@
       ensureMosaic('museums');
       ensureMosaic('artists');
       alignRailToHeading();
+      syncCenterLine();
     }, 180);
   });
+
+  // Верх тонкой осевой линии — сразу под центральным текстовым блоком.
+  // Считаем по offset-геометрии (не по rect), чтобы transform скрытого
+  // .center при открытой панели не искажал вычисление.
+  function syncCenterLine() {
+    const inner = center.querySelector('.center__inner');
+    if (!inner) return;
+    const top = center.offsetTop + inner.offsetTop + inner.offsetHeight + 18;
+    root.style.setProperty('--center-line-top', `${top.toFixed(1)}px`);
+  }
+  syncCenterLine();
 
   const norm = (value) => String(value || '').toLowerCase().replace(/ё/g, 'е').trim();
   const escapeHtml = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (ch) => ({
@@ -834,7 +846,7 @@
   if (photoMotion && photoMotion.addEventListener) photoMotion.addEventListener('change', syncPhotoCycle);
 
   if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(() => { if (visible) alignRailToHeading(); });
+    document.fonts.ready.then(() => { if (visible) alignRailToHeading(); syncCenterLine(); });
   }
 
 })();

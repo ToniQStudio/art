@@ -1,5 +1,6 @@
     .split {
       --rail: clamp(54px, 6.2vw, 92px);
+      --intro-bottom: calc(clamp(100px, 12vh, 130px) + 64px);
       --ink-2: #12100e;
       --muted: #9f9584;
       --ease: cubic-bezier(0.42, 0, 0.58, 1);
@@ -16,7 +17,7 @@
       content: "";
       position: absolute;
       z-index: 7;
-      top: 9%;
+      top: var(--center-line-top, 9%);
       bottom: 9%;
       left: 50%;
       width: 1px;
@@ -236,7 +237,7 @@
       z-index: 3;
       left: clamp(24px, 4vw, 62px);
       right: clamp(24px, 4vw, 62px);
-      bottom: calc(clamp(100px, 12vh, 130px) + 64px);
+      bottom: var(--intro-bottom);
       pointer-events: none;
       text-shadow: 0 2px 26px rgba(0, 0, 0, 0.75);
       transition: opacity 0.65s var(--ease), visibility 0.65s var(--ease), transform 1.15s var(--ease);
@@ -821,7 +822,16 @@
     @media (max-width: 900px) {
       /* На средних и узких экранах поднимаем общий низ текста, иначе
          центральная кнопка «Звук» перекроет левую/правую подпись. */
-      .panel__intro { bottom: calc(clamp(170px, 20vh, 210px) + 64px); }
+      .split { --intro-bottom: calc(clamp(170px, 20vh, 210px) + 64px); }
+    }
+    /* На широкой стартовой кнопка «Звук» стоит на уровне подзаголовков,
+       а центральная линия заканчивается ровно на её верхней кромке. */
+    @media (min-width: 1024px) {
+      .center__sound { bottom: var(--intro-bottom); }
+      .split[data-state="split"]::after { bottom: calc(var(--intro-bottom) + 38px); }
+    }
+    @media (min-width: 1024px) and (max-width: 1100px) {
+      .center__sound { padding: 0 12px; }
     }
     @media (max-width: 760px) {
       .screen-tools { top: 14px; padding: 0 12px; gap: 8px; }

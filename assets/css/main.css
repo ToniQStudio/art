@@ -446,17 +446,22 @@ a { color: inherit; text-decoration: none; }
   width: 100%;
   aspect-ratio: 2 / 1;
   margin: 0 0 64px;
+  padding: 8px;
   overflow: hidden;
   border: 1px solid var(--frame-line);
-  background: var(--ink-2);
+  background: #0e0d0b;
+  transition: border-color 0.3s;
 }
+.museum-page__figure:hover { border-color: rgba(243, 238, 228, 0.3); }
 .museum-page__figure img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: 50% 50%;
+  transition: filter 0.4s;
 }
+.museum-page__figure:hover img { filter: brightness(1.04); }
 .museum-page__name {
   margin: 0;
   font-family: var(--display);
@@ -823,7 +828,8 @@ a { color: inherit; text-decoration: none; }
 .artist-page .wrap {
   --artist-work-gap: clamp(20px, 3vw, 36px);
   --artist-col: calc((100% - 2 * var(--artist-work-gap)) / 3);
-  --artist-name-gap: calc(var(--artist-col) / 2 + var(--artist-work-gap));
+  --artist-text-left: calc(var(--artist-col) + var(--artist-work-gap) + var(--artist-col) / 3);
+  --artist-name-gap: calc(var(--artist-text-left) - var(--artist-col));
 }
 .artist-page__hero { position: relative; }
 .artist-page__portrait {
@@ -849,12 +855,12 @@ a { color: inherit; text-decoration: none; }
 .artist-page__portrait img { cursor: zoom-in; }
 .artist-page__identity {
   position: absolute;
-  left: 50%;
+  left: var(--artist-text-left);
   bottom: 0;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  width: 50%;
+  width: calc(100% - var(--artist-text-left));
   min-width: 0;
 }
 .artist-page__name {
@@ -872,9 +878,9 @@ a { color: inherit; text-decoration: none; }
   color: var(--paper-2);
 }
 .artist-page__bio {
-  width: 50%;
+  width: calc(100% - var(--artist-text-left));
   max-width: 72ch;
-  margin: 30px 0 calc(var(--artist-name-gap) / 2) 50%;
+  margin: 30px 0 calc(var(--artist-name-gap) / 2) var(--artist-text-left);
   text-align: left;
   font-family: var(--body);
   font-size: 16px;
