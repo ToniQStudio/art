@@ -99,7 +99,14 @@
       background: transparent;
       transition: none;
     }
+    .split.is-panel-moving.is-panel-crossing[data-state="museums"] .panel--museums {
+      width: calc(100vw - var(--rail));
+      background: transparent;
+      transition: none;
+    }
+    .split.is-panel-moving.is-panel-crossing[data-state="museums"] .panel--museums { z-index: 2; }
     .split.is-panel-moving .panel__hit { pointer-events: none; }
+    .split.is-panel-moving.is-panel-crossing .panel--museums .panel__mosaic,
     .split.is-panel-moving.is-panel-crossing .panel--artists .panel__mosaic { filter: none; }
     .split.is-panel-moving.is-panel-crossing .panel--artists .panel__rail {
       left: 0;
@@ -382,15 +389,13 @@
     }
 
     /* --- открытый раздел: светлее фон, тёмный низ и скролл к контенту --- */
-    .split[data-state="museums"] .panel--museums .panel__mosaic {
-      transform: none;
-      filter: saturate(0.78) contrast(1.04) brightness(0.64);
-    }
-    /* У «Художников» в открытом состоянии фильтр на весь экран убран: он
-       перерисовывался на каждом кадре transform-слоя и был источником
-       рывков. Затемнение сделано статичной полупрозрачной вуалью — она
-       едет вместе с hero без filter-растра. */
+    /* Полноэкранный filter у открытой мозаики убран у обеих панелей: на
+       движущемся transform-слое он перерисовывался каждый кадр и давал
+       пропуски. Затемнение — статичная полупрозрачная вуаль, едет вместе
+       с hero без filter-растра. */
+    .split[data-state="museums"] .panel--museums .panel__mosaic,
     .split[data-state="artists"] .panel--artists .panel__mosaic { transform: none; filter: none; }
+    .split[data-state="museums"] .panel--museums .panel__mosaic::before,
     .split[data-state="artists"] .panel--artists .panel__mosaic::before {
       content: "";
       position: absolute;
@@ -422,6 +427,23 @@
     .split[data-state="museums"] .panel--museums .panel__content,
     .split[data-state="artists"] .panel--artists .panel__content,
     .split.is-panel-switching-sides .panel__content { display: block; }
+    /* Уходящую ленту не монтируем на время переключения: её 23 000 px
+       больше не нужно перестраивать в кадре старта (в том числе при
+       Artists→Museums). Входящая продолжает кроссфейд как обычно. */
+    .split.is-panel-switching-sides[data-state="museums"] .panel--artists .panel__content,
+    .split.is-panel-switching-sides[data-state="artists"] .panel--museums .panel__content { display: none; }
+    /* При переключении двух открытых панелей оставляем только главное —
+       composited-слайд героев (WAAPI). Многочисленные CSS-переходы текста,
+       вуалей и opacity в этот момент создавали десятки Animation-объектов
+       и провоцировали пропуски кадров; они отключаются и включаются снова
+       сразу после окончания перехода. */
+    .split.is-panel-switching-sides *,
+    .split.is-panel-switching-sides *::before,
+    .split.is-panel-switching-sides *::after {
+      transition-duration: 0s !important;
+      animation-duration: 0s !important;
+      animation-delay: 0s !important;
+    }
     .split[data-state="museums"] .panel--museums .panel__content,
     .split[data-state="artists"] .panel--artists .panel__content { opacity: 1; }
     .split[data-state="museums"]:not(.is-panel-moving) .panel--artists .panel__content,

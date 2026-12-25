@@ -479,6 +479,7 @@
   let toolsSwitchTimer = 0;
   let panelSlideAnimation = null;
   let panelArtistSlideAnimations = [];
+  let panelMuseumHeroAnimations = [];
   const PANEL_MOTION_MS = 1900;
   const CROSSING_MOTION_MS = 720;
   const CROSSING_CLEANUP_MS = 1100;
@@ -494,6 +495,8 @@
     }
     for (const animation of panelArtistSlideAnimations) animation.cancel();
     panelArtistSlideAnimations = [];
+    for (const animation of panelMuseumHeroAnimations) animation.cancel();
+    panelMuseumHeroAnimations = [];
     root.classList.remove('is-slide-done');
   }
 
@@ -539,6 +542,37 @@
     panelSlideAnimation = animation;
     animation.finished.then(() => {
       if (panelSlideAnimation === animation) root.classList.add('is-slide-done');
+    }, () => {});
+  }
+
+  // «Музеи» открываются слева: на время их входа фиксируем створке полную
+  // ширину и ведём только hero-слой через translateX. Раньше здесь была
+  // width-анимация правого края, которая на каждом кадре пересчитывала
+  // сетку и давала рывки при Artists→Museums (и split→Museums).
+  function slideMuseumHero(previous) {
+    const panel = root.querySelector('.panel--museums');
+    const activeContent = root.querySelector('.panel--museums .panel__content');
+    if (!panel || !activeContent) return;
+    const hero = panel.querySelector('.panel__hero');
+    if (!hero || typeof hero.animate !== 'function') return;
+    const fullWidth = activeContent.getBoundingClientRect().width;
+    const rail = root.clientWidth - fullWidth;
+    if (!(fullWidth > 0) || rail <= 0) return;
+    const startWindow = previous === 'split' ? root.clientWidth / 2 : rail;
+    const from = startWindow - fullWidth;
+    // Artists→Museums: вместо второго движущегося full-screen слоя —
+    // плавное проявление входящей панели поверх уходящей. Тот же итог,
+    // но ни одного нового full-screen transform-растра в этом переходе.
+    const frames = previous === 'artists'
+      ? [{ opacity: 0 }, { opacity: 1 }]
+      : [{ transform: `translateX(${from}px)` }, { transform: 'translateX(0px)' }];
+    if (previous !== 'artists' && from === 0) return;
+    const animation = hero.animate(frames,
+      { duration: CROSSING_MOTION_MS, easing: CROSSING_EASE, fill: 'both' }
+    );
+    panelMuseumHeroAnimations.push(animation);
+    animation.finished.then(() => {
+      if (panelMuseumHeroAnimations.includes(animation)) root.classList.add('is-slide-done');
     }, () => {});
   }
 
@@ -602,8 +636,14 @@
     ensureMosaic('museums');
     ensureMosaic('artists');
     if (crossing) {
-      slideMuseumMosaic(previous, next);
-      slideArtistPanel(previous, next);
+      // Закрытие музеев (Museums→Artists) остаётся на прежней, уже плавной
+      // схеме. Открытие музеев (split/Artists→Museums) — на composited hero.
+      if (next === 'museums') slideMuseumHero(previous);
+      else slideMuseumMosaic(previous, next);
+      // Artists→Museums: «Музеи» едут поверх художников одним слоем.
+      // Второй одновременный full-screen transform давал лишний пропуск
+      // кадра в самом начале закрытия «Художников».
+      if (!(previous === 'artists' && next === 'museums')) slideArtistPanel(previous, next);
     }
     if (animate && next !== 'split' && previous !== 'split') {
       const outgoing = root.querySelector(`.panel[data-panel="${previous}"]`);
