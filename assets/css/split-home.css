@@ -414,15 +414,10 @@
       width: calc(100vw - var(--rail));
       opacity: 0;
       transition: opacity 1.15s var(--ease);
-      --content-fade: clamp(140px, 20vh, 236px);
       padding: clamp(240px, 32vw, 560px) clamp(24px, 5vw, 88px) clamp(120px, 18vh, 220px);
-      background: linear-gradient(180deg,
-        rgba(11, 10, 9, 0) 0,
-        rgba(11, 10, 9, 0.16) calc(var(--content-fade) * 0.25),
-        rgba(11, 10, 9, 0.5) calc(var(--content-fade) * 0.5),
-        rgba(11, 10, 9, 0.84) calc(var(--content-fade) * 0.75),
-        var(--ink) var(--content-fade),
-        var(--ink) 100%);
+      /* Непрозрачная подложка ленты: раньше верхний градиент был прозрачным
+         и при прокрутке сквозь ленту просвечивала sticky-мозаика hero. */
+      background: var(--ink);
     }
     .split[data-state="museums"] .panel--museums .panel__content,
     .split[data-state="artists"] .panel--artists .panel__content,
