@@ -245,6 +245,7 @@
       position: absolute;
       inset: 0;
       z-index: 1;
+      display: none;
       pointer-events: none;
       background:
         linear-gradient(180deg, rgba(7, 6, 5, 0.3) 0%, rgba(7, 6, 5, 0.06) 31%, rgba(7, 6, 5, 0.42) 61%, rgba(7, 6, 5, 0.96) 100%),
@@ -414,21 +415,10 @@
     }
 
     /* --- открытый раздел: светлее фон, тёмный низ и скролл к контенту --- */
-    /* Полноэкранный filter у открытой мозаики убран у обеих панелей: на
-       движущемся transform-слое он перерисовывался каждый кадр и давал
-       пропуски. Затемнение — статичная полупрозрачная вуаль, едет вместе
-       с hero без filter-растра. */
+    /* На раскрытой панели над карточками не должно быть цветных и тёмных
+       вуалей. Остаётся только нижний градиент hero::after. */
     .split[data-state="museums"] .panel--museums .panel__mosaic,
     .split[data-state="artists"] .panel--artists .panel__mosaic { transform: none; filter: none; }
-    .split[data-state="museums"] .panel--museums .panel__mosaic::before,
-    .split[data-state="artists"] .panel--artists .panel__mosaic::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: 2;
-      background: rgba(0, 0, 0, 0.36);
-      pointer-events: none;
-    }
     .split[data-state="museums"] .panel--museums .panel__wash,
     .split[data-state="artists"] .panel--artists .panel__wash { opacity: 0.6; }
 
