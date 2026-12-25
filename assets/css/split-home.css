@@ -635,6 +635,7 @@
       gap: 10px;
       width: 100%;
       padding: 0 var(--gut);
+      --search-sheet-w: min(460px, calc(100vw - 2 * var(--gut)));
       pointer-events: none;
       opacity: 1;
       visibility: visible;
@@ -659,7 +660,16 @@
       pointer-events: none;
       transition: opacity 0.55s var(--ease), transform 0.75s var(--ease), visibility 0s linear 0.55s;
     }
-    .screen-search { position: relative; flex: 0 1 260px; width: 260px; min-width: 0; max-width: 260px; }
+    /* Поле + промежуток + кнопка «Звук» должны занимать ровно столько же,
+       сколько выпадающий список: 460 − 10 − 90 = 360px. Список ниже
+       привязан к левому краю поля, поэтому все три границы совпадают. */
+    .screen-search {
+      position: relative;
+      flex: 0 0 calc(var(--search-sheet-w) - 100px);
+      width: calc(var(--search-sheet-w) - 100px);
+      min-width: 0;
+      max-width: none;
+    }
     .screen-search__field {
       display: flex;
       align-items: center;
@@ -696,9 +706,8 @@
       position: absolute;
       z-index: 3;
       top: calc(100% + 10px);
-      left: 50%;
-      transform: translateX(-50%);
-      width: min(460px, calc(100vw - 2 * var(--gut)));
+      left: 0;
+      width: var(--search-sheet-w);
       max-height: min(62vh, 540px);
       overflow: auto;
       padding: 8px 0;
@@ -793,14 +802,15 @@
       content: "";
       position: absolute;
       z-index: 0;
-      top: clamp(28px, 5vh, 55px);
+      top: calc(clamp(78px, 9vh, 112px) + clamp(37px, 3.7vw, 56px));
       left: 50%;
-      width: min(64vw, 760px);
-      height: clamp(180px, 26vh, 260px);
-      transform: translateX(-50%);
+      width: min(48vw, 560px);
+      height: clamp(140px, 20vh, 180px);
+      transform: translate(-50%, -50%);
       border-radius: 50%;
       pointer-events: none;
-      background: radial-gradient(ellipse at 50% 50%, rgba(7, 6, 5, 0.82) 0%, rgba(7, 6, 5, 0.64) 34%, rgba(7, 6, 5, 0.30) 60%, rgba(7, 6, 5, 0) 78%);
+      background: radial-gradient(ellipse at 50% 50%, rgba(7, 6, 5, 0.95) 0%, rgba(7, 6, 5, 0.84) 38%, rgba(7, 6, 5, 0.44) 65%, rgba(7, 6, 5, 0) 89%);
+      filter: blur(18px);
     }
     .center__inner {
       position: relative;
@@ -966,9 +976,8 @@
     }
     @media (max-width: 760px) {
       .split { --feed-pad: 22px; }
-      .screen-tools { top: 14px; gap: 8px; }
-      .screen-search { width: auto; max-width: none; flex: 0 1 clamp(96px, 30vw, 120px); }
-      .screen-search__results { width: min(300px, calc(100vw - 2 * var(--gut) - 100px)); }
+      .screen-tools { top: 14px; gap: 8px; --search-sheet-w: min(300px, calc(100vw - 2 * var(--gut) - 100px)); }
+      .screen-search { width: auto; max-width: none; flex: 0 0 calc(var(--search-sheet-w) - 98px); }
       .home-mark img { width: clamp(40px, 4vw, 46px); }
       .center { display: flex; flex-direction: column; justify-content: flex-start; align-items: center; padding-top: clamp(64px, 8.4vh, 88px); }
       .center__lede-line { white-space: normal; }
