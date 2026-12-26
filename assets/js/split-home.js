@@ -126,6 +126,25 @@
     }
   }
 
+  // Закрытая створка после бокового переключения хранит «открытое» число
+  // плиток (48 у художников / 36 у музеев). К возврату её надо снова
+  // подогнать под стартовую половину (4×5=20 / 3×5=15), иначе в половине
+  // экрана 48 карточек складываются в 12 рядов и перекрывают друг друга.
+  // Активную сетку это не трогает: её при возврате только масштабирует CSS.
+  function fitClosedMosaicForSplit(kind) {
+    const state = mosaics.get(kind);
+    if (!state || !root.clientWidth || !state.holder.clientHeight) return;
+    const columns = kind === 'museums' ? 3 : 4;
+    const panelWidth = root.clientWidth / 2;
+    const tileHeight = (panelWidth / columns) * (kind === 'museums' ? 0.75 : 1);
+    const target = columns * Math.ceil(state.holder.clientHeight / tileHeight);
+    while (state.count < target) appendMosaicTile(state);
+    while (state.count > target && state.holder.lastElementChild) {
+      state.count -= 1;
+      state.holder.lastElementChild.remove();
+    }
+  }
+
   function buildMosaic(kind, sources) {
     const holder = root.querySelector(`[data-mosaic="${kind}"]`);
     if (!holder || !sources.length) return;
@@ -685,7 +704,12 @@
     const motionMs = crossing
       ? (sides ? SIDE_CLEANUP_MS : OPENING_CLEANUP_MS)
       : returningToSplit ? RETURN_TO_SPLIT_MS : PANEL_MOTION_MS;
-    if (returningToSplit) syncReturnGeometry(previous);
+    if (returningToSplit) {
+      // Подгоняем только закрытую створку (в обычном случае она уже нужного
+      // размера после cleanup бокового переключения — тогда это no-op).
+      fitClosedMosaicForSplit(previous === 'artists' ? 'museums' : 'artists');
+      syncReturnGeometry(previous);
+    }
     root.classList.toggle('is-panel-crossing', crossing);
     root.classList.toggle('is-panel-switching-sides', sides);
     root.classList.toggle('is-center-delayed', returningToSplit);
@@ -697,8 +721,9 @@
     }
     if (railShift !== null) root.style.setProperty('--rail-shift', `${railShift.toFixed(1)}px`);
     applyShow(next, options, changed);
-    // Возврат по логотипу ничего не пересчитывает в сетке: она уже имеет
+    // Возврат по логотипу не пересчитывает активную сетку: она уже имеет
     // нужные 6/8 колонок и правильное число плиток, её просто отодвигают.
+    // Закрытая же створка заранее подогнана под 4×5 / 3×5 (fitClosedMosaicForSplit).
     if (!returningToSplit) {
       ensureMosaic('museums');
       ensureMosaic('artists');
@@ -729,6 +754,7 @@
         // ensureMosaic не вызываем — иначе число плиток меняется в середине
         // и карточки временно видны половинками. Следующий commitShow снимет
         // эти классы.
+        if (sides) fitClosedMosaicForSplit(previous);
         if (!returningToSplit) {
           ensureMosaic('museums');
           ensureMosaic('artists');
