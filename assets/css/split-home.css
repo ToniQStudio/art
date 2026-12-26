@@ -31,10 +31,17 @@
       transform: translateX(-50%);
       background: linear-gradient(transparent, rgba(200, 164, 92, 0.68) 28%, rgba(200, 164, 92, 0.68) 72%, transparent);
       pointer-events: none;
-      transition: left 0.48s var(--ease);
+      transition: left 0.48s var(--ease), bottom 0.48s var(--ease);
     }
     /* Та же золотая линия служит границей и у открытой створки: при
-       смене состояния она едет вместе с границей по той же траектории. */
+       смене состояния она едет вместе с границей по той же траектории.
+       В центре она остаётся прежней длины (заканчивается над «Звук»),
+       а у закрытой панели продолжается до нижнего края. */
+    .split[data-state="artists"]::after,
+    .split[data-state="museums"]::after {
+      bottom: 0;
+      background: linear-gradient(transparent, rgba(200, 164, 92, 0.68) 28%, rgba(200, 164, 92, 0.68) 100%);
+    }
     .split[data-state="artists"]::after { left: calc(var(--rail) - 1px); }
     .split[data-state="museums"]::after { left: calc(100% - var(--rail) - 1px); }
     .split.is-panel-crossing:not(.is-panel-switching-sides)::after {
@@ -966,7 +973,7 @@
       transform: translate(-50%, -50%);
       border-radius: 50%;
       pointer-events: none;
-      background: radial-gradient(ellipse at 50% 50%, rgba(7, 6, 5, 0.95) 0%, rgba(7, 6, 5, 0.84) 38%, rgba(7, 6, 5, 0.44) 65%, rgba(7, 6, 5, 0) 89%);
+      background: radial-gradient(ellipse at 50% 50%, rgba(7, 6, 5, 0.72) 0%, rgba(7, 6, 5, 0.54) 38%, rgba(7, 6, 5, 0.24) 65%, rgba(7, 6, 5, 0) 89%);
       filter: blur(14px);
     }
     .center__inner {
