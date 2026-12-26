@@ -372,15 +372,22 @@
   let booted = false;
 
   // Скрытая створка показывает вертикальный заголовок. Его нижний край
-  // должен совпадать с нижним краем подзаголовка открытой панели. Считаем
-  // поправку к уже действующему translateY (0 в старте).
+  // совпадает с нижним краем круглой стрелки «к списку» активной панели
+  // (без её покачивания — берём положение покоя). Считаем поправку к уже
+  // действующему translateY (0 в старте).
   function railShiftForCaption(next) {
-    const caption = root.querySelector(`.panel[data-panel="${next}"] .panel__sub`);
+    const scrollCue = root.querySelector(`.panel[data-panel="${next}"] .panel__scroll`);
     const hidden = next === 'museums' ? 'artists' : 'museums';
     const railLabel = root.querySelector(`.panel[data-panel="${hidden}"] .panel__rail-label`);
-    if (!caption || !railLabel) return 0;
+    if (!scrollCue || !railLabel) return 0;
+    const cueRect = scrollCue.getBoundingClientRect();
+    const cssTranslate = getComputedStyle(scrollCue).translate;
+    const bob = cssTranslate && cssTranslate !== 'none'
+      ? (parseFloat(cssTranslate.split(/\s+/)[1]) || 0)
+      : 0;
+    const targetBottom = cueRect.bottom - bob;
     const shiftNow = parseFloat(root.style.getPropertyValue('--rail-shift')) || 0;
-    return shiftNow + caption.getBoundingClientRect().bottom - railLabel.getBoundingClientRect().bottom;
+    return shiftNow + targetBottom - railLabel.getBoundingClientRect().bottom;
   }
 
   function alignRailToHeading() {
