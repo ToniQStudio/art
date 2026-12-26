@@ -135,10 +135,12 @@
     .split[data-state="split"].is-returning-from-museums .panel--museums .panel__mosaic {
       width: calc(100vw - var(--rail));
       grid-template-columns: repeat(6, minmax(0, 1fr));
-      /* Как у художников: только равномерный scale от левого края, без
-         сдвига. Возвращаются те же первые 3 колонки, что были на старте. */
+      /* Панель музеев прижата влево, поэтому при возврате её лента должна
+         одновременно уезжать влево вместе с уходящим правым краем, а не
+         просто обрезаться. Сдвиг ровно на половину экрана, без смены scale
+         (плитка остаётся 240×180). */
       transform-origin: 0 0;
-      transform: scale(var(--return-scale, 1));
+      transform: translateX(-50vw) scale(var(--return-scale, 1));
     }
     @keyframes return-closed-reveal {
       from { opacity: 0; }
