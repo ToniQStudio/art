@@ -101,10 +101,17 @@
     // иначе временно добавляются десятки лишних плиток, а при закрытии они
     // удаляются и анимируются заново.
     let panelWidth = 0;
+    const returningToSplit = root.classList.contains('is-returning-from-artists')
+      || root.classList.contains('is-returning-from-museums');
     if (!root.classList.contains('is-panel-moving')) {
       panelWidth = holder.clientWidth;
     } else if (view === 'split') {
-      panelWidth = root.clientWidth / 2;
+      // При возврате по логотипу открытая сетка ещё живёт на полной ширине
+      // (её 6/8 колонок потом масштабируются на створку, а не перестраиваются
+      // в 3/4). Поэтому для числа строк берём реальную ширину сетки, а не
+      // половину экрана: иначе временно добавляется вдвое больше плиток,
+      // треки сжимаются вдвое и карточки видны половинками.
+      panelWidth = returningToSplit ? holder.clientWidth : root.clientWidth / 2;
     } else {
       const content = holder.closest('.panel').querySelector('.panel__content');
       panelWidth = content ? content.getBoundingClientRect().width : holder.clientWidth;
