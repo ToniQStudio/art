@@ -578,7 +578,7 @@
   // Художники прижаты вправо: их мозаика уезжает/выезжает сама вместе с
   // движущейся левой границей панели. Ширина мозаики на время перехода
   // зафиксирована CSS-классом is-panel-crossing, поэтому плитки не растут.
-  function slideMuseumMosaic(previous, next, duration = CROSSING_MOTION_MS) {
+  function slideMuseumMosaic(previous, next, duration = CROSSING_MOTION_MS, fromReturningMuseums = false) {
     const mosaic = root.querySelector('.panel--museums .panel__mosaic');
     const activeContent = root.querySelector(`.panel[data-panel="${next}"] .panel__content`);
     if (!mosaic || !activeContent || typeof mosaic.animate !== 'function') return;
@@ -587,11 +587,16 @@
     if (!(fullWidth > 0) || rail <= 0) return;
     const scale = parseFloat(root.style.getPropertyValue('--return-scale')) || 1;
     const trackWidth = fullWidth * scale;
-    // slideMuseumMosaic вызывается только для уходящих Музеев. Открытая
-    // лента теперь выровнена по правому краю (translateX(−rail)), поэтому
-    // закрытие начинается с этого положения и уезжает до правого рельса.
-    const from = -rail;
-    const to = rail - trackWidth;
+    // slideMuseumMosaic вызывается только для уходящих Музеев. Сдвиг ленты
+    // должен точно совпадать с изменением ширины панели на каждом кадре.
+    // Старт зависит от того, откуда закрываются Музеи: из обычного split
+    // лента стоит на 0, из открытых Музеев — уже сдвинута на −rail, а из
+    // возвращённого split (после логотипа) — на −50vw.
+    const startWidth = previous === 'split' ? root.clientWidth / 2 : fullWidth;
+    const from = previous === 'split'
+      ? (fromReturningMuseums ? -root.clientWidth / 2 : 0)
+      : -rail;
+    const to = from - (startWidth - rail);
     if (from === to) return;
     const animation = mosaic.animate(
       [
@@ -680,6 +685,8 @@
 
   function commitShow(next, options, changed, animate) {
     const previous = current;
+    const fromReturningMuseums = previous === 'split'
+      && root.classList.contains('is-returning-from-museums');
     const crossing = animate && next !== 'split';
     const sides = animate && previous !== 'split' && next !== 'split';
     const returningToSplit = animate && next === 'split' && previous !== 'split';
@@ -730,7 +737,7 @@
       // Обе створки всегда едут одновременно: закрывающаяся и открывающаяся
       // панели делят одну движущуюся границу. Никаких fade/перекрытий.
       if (next === 'museums') slideMuseumHero(previous, crossingDuration);
-      else slideMuseumMosaic(previous, next, crossingDuration);
+      else slideMuseumMosaic(previous, next, crossingDuration, fromReturningMuseums);
       slideArtistPanel(previous, next, crossingDuration);
     }
     if (animate && next !== 'split' && previous !== 'split') {
