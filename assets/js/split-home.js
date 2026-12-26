@@ -74,18 +74,9 @@
     tile.dataset.photoIndex = String(photoIndex);
     tile.style.backgroundImage = `url("${asset(source)}")`;
     holder.appendChild(tile);
-    const motion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    // На старте плитки входят красиво. Во время же раскрытия/переключения
-    // новые колонки должны появиться сразу вместе со створкой, а не гаснуть
-    // поверх неё ещё 1,5 с: там уже работает общий crossfade мозаики.
-    if (!motion && !root.classList.contains('is-panel-moving') && typeof tile.animate === 'function') {
-      // WAAPI, а не CSS-анимация: не перезапускается при повторном показе
-      // скрытой створки и не оставляет анимацию в дереве после завершения.
-      tile.animate(
-        [{ opacity: 0, transform: 'scale(1.06)' }, { opacity: 1, transform: 'none' }],
-        { duration: 1500, easing: 'cubic-bezier(0.42, 0, 0.58, 1)' }
-      );
-    }
+    // Стартовые плитки должны сразу иметь конечный размер: без входной
+    // анимации scale(1.06)→1, иначе при перезагрузке все карточки заметно
+    // уменьшаются до нужного размера полтора секунды.
   }
 
   // Держим только те плитки, которые реально закрывают экран.
