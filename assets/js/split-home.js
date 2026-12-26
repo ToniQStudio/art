@@ -512,6 +512,10 @@
   const OPENING_MOTION_MS = Math.round(CROSSING_MOTION_MS * 4 / 3); // 960
   const OPENING_CLEANUP_MS = Math.round(CROSSING_CLEANUP_MS * 4 / 3); // 1467
   const RETURN_TO_SPLIT_MS = Math.round(1150 * 4 / 3); // 1533
+  // Боковое переключение: было 360/550 (вдвое быстрее 720/1100), стало
+  // медленнее ещё на треть — 480/733. Раскрытие/скрытие выше не трогаем.
+  const SIDE_MOTION_MS = Math.round(CROSSING_MOTION_MS * 2 / 3); // 480
+  const SIDE_CLEANUP_MS = Math.round(CROSSING_CLEANUP_MS * 2 / 3); // 733
   const CROSSING_EASE = 'cubic-bezier(0.2, 0.65, 0.2, 1)';
   const TOOLS_FADE_OUT_MS = 650;
   const TOOLS_FADE_IN_MS = 550;
@@ -657,9 +661,9 @@
       }
       if (railShift === null) railShift = measureRailShiftFor(next);
     }
-    const crossingDuration = sides ? CROSSING_MOTION_MS / 2 : OPENING_MOTION_MS;
+    const crossingDuration = sides ? SIDE_MOTION_MS : OPENING_MOTION_MS;
     const motionMs = crossing
-      ? (sides ? CROSSING_CLEANUP_MS / 2 : OPENING_CLEANUP_MS)
+      ? (sides ? SIDE_CLEANUP_MS : OPENING_CLEANUP_MS)
       : returningToSplit ? RETURN_TO_SPLIT_MS : PANEL_MOTION_MS;
     if (returningToSplit) syncReturnGeometry(previous);
     root.classList.toggle('is-panel-crossing', crossing);
@@ -766,7 +770,7 @@
     // Панели и текст запускаем сразу; header гаснет одновременно с движением
     // панели, но медленнее, оставаясь на прежнем месте до полного исчезновения.
     commitShow(next, options, changed, animate);
-    if (toolsBefore) startToolsSwap(toolsBefore, root.querySelector('.screen-tools'), switchingSides ? 0.5 : 1);
+    if (toolsBefore) startToolsSwap(toolsBefore, root.querySelector('.screen-tools'), switchingSides ? 2 / 3 : 1);
   }
 
   function hide() {
