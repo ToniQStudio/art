@@ -222,7 +222,6 @@
     .split.is-panel-moving .panel__hit { pointer-events: none; }
     .split.is-panel-moving.is-panel-crossing .panel--museums .panel__mosaic,
     .split.is-panel-moving.is-panel-crossing .panel--artists .panel__mosaic { filter: none; }
-    .split.is-panel-moving.is-panel-crossing .panel--museums .panel__mosaic { filter: grayscale(1); }
     .split.is-panel-moving.is-panel-crossing .panel--artists .panel__rail {
       left: 0;
       right: auto;
@@ -295,7 +294,7 @@
       filter: saturate(0.7) contrast(1.04) brightness(0.7);
       transition: opacity 1s var(--ease);
     }
-    .panel--museums .panel__mosaic { filter: grayscale(1); }
+    .panel--museums .panel__mosaic { filter: saturate(0.55) contrast(1.08) brightness(0.63) sepia(0.08); }
     /* Квадратные портреты и широкие фотографии музеев: без зазоров, кадр заполняет карточку. */
     .panel--museums .panel__mosaic,
     .panel--artists .panel__mosaic {
@@ -489,7 +488,6 @@
       opacity: 1;
       transform: none;
     }
-    .split[data-state="split"] .panel--museums .panel__mosaic { filter: grayscale(1); }
     .split[data-state="split"] .panel:hover .panel__title { color: var(--gold); }
     /* Возвращённый hover: 50% чёрного только на наведённой панели, под
        текстом и под нижним градиентом. В покое слоя нет. */
@@ -595,7 +593,7 @@
          обрезались слева (ряды при этом полной высоты). */
       transform: translateX(calc(-1 * var(--rail))) scale(var(--return-scale, 1));
       transform-origin: 0 0;
-      filter: grayscale(1);
+      filter: none;
     }
     .split[data-state="museums"] .panel--museums .panel__wash,
     .split[data-state="artists"] .panel--artists .panel__wash { opacity: 0.6; }
