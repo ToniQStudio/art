@@ -511,7 +511,15 @@
     setView(next, { changed, focus: options.focus !== undefined ? options.focus : booted });
     booted = true;
     window.scrollTo(0, 0);
-    if (changed) window.setTimeout(() => { ensureMosaic('museums'); ensureMosaic('artists'); alignRailToHeading(); }, 1300);
+    if (changed) window.setTimeout(() => {
+      const returning = root.classList.contains('is-returning-from-artists')
+        || root.classList.contains('is-returning-from-museums');
+      if (!(current === 'split' && returning)) {
+        ensureMosaic('museums');
+        ensureMosaic('artists');
+      }
+      alignRailToHeading();
+    }, 1300);
     const skip = document.querySelector('.skip-link');
     if (skip) { skip.setAttribute('href', '#stage'); skip.textContent = 'К выбору раздела'; }
   }
@@ -689,8 +697,12 @@
     }
     if (railShift !== null) root.style.setProperty('--rail-shift', `${railShift.toFixed(1)}px`);
     applyShow(next, options, changed);
-    ensureMosaic('museums');
-    ensureMosaic('artists');
+    // Возврат по логотипу ничего не пересчитывает в сетке: она уже имеет
+    // нужные 6/8 колонок и правильное число плиток, её просто отодвигают.
+    if (!returningToSplit) {
+      ensureMosaic('museums');
+      ensureMosaic('artists');
+    }
     if (crossing) {
       // Обе створки всегда едут одновременно: закрывающаяся и открывающаяся
       // панели делят одну движущуюся границу. Никаких fade/перекрытий.
@@ -713,11 +725,14 @@
         clearPanelSlide();
         // Возвратные классы остаются до следующей смены состояния: активная
         // сетка уже равномерно увеличена до ширины вьюпорта и ровно занимает
-        // половину экрана (4 целых художника / 3 целых музея), поэтому в
-        // конце нет ни дробных карточек, ни смены размера. Следующий
-        // commitShow снимет эти классы.
-        ensureMosaic('museums');
-        ensureMosaic('artists');
+        // половину экрана (4 целых художника / 3 целых музея). На возврате
+        // ensureMosaic не вызываем — иначе число плиток меняется в середине
+        // и карточки временно видны половинками. Следующий commitShow снимет
+        // эти классы.
+        if (!returningToSplit) {
+          ensureMosaic('museums');
+          ensureMosaic('artists');
+        }
       }, motionMs);
     }
   }
