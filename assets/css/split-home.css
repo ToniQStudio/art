@@ -80,36 +80,66 @@
     .split.is-panel-moving[data-state="artists"] .panel--artists .panel__intro {
       animation: split-intro-late 2.4s var(--ease) both;
     }
-    /* Возврат по логотипу: у бывшей закрытой створки контент держит уже
-       итоговую полуширину, поэтому плитки и текст не увеличиваются и не
-       перетекают. Заголовок въезжает из-за своего бокового края экрана. */
+    /* Возврат по логотипу. Обе створки одновременно движутся к своим
+       половинам: борт каждой остаётся на границе, поэтому зазора и нахлёста
+       нет. Закрытая панель прижата hero к этой границе и реально въезжает
+       из-за края экрана; открытая — уезжает к своему краю. */
     .split.is-panel-moving[data-state="split"].is-returning-from-artists .panel--museums .panel__hero,
-    .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--artists .panel__hero { width: 50vw; }
     .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--artists .panel__hero {
       position: absolute;
       top: 0;
-      right: 0;
+      width: 50vw;
     }
-    .split.is-panel-moving[data-state="split"].is-returning-from-artists .panel--museums .panel__intro {
-      --intro-enter-x: -100vw;
-      animation: split-intro-late 1.5333s var(--ease) both;
+    .split.is-panel-moving[data-state="split"].is-returning-from-artists .panel--museums .panel__hero { left: auto; right: 0; }
+    .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--artists .panel__hero { left: 0; right: auto; }
+
+    /* Пока створки едут к середине, подписи/логотип на старте ещё не
+       показываем: они появляются, когда обе заняли свои половины. */
+    .split.is-panel-moving[data-state="split"].is-returning-from-artists .panel__intro,
+    .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel__intro {
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.32s var(--ease), visibility 0.32s var(--ease);
     }
-    .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--artists .panel__intro {
-      --intro-enter-x: 100vw;
-      animation: split-intro-late 1.5333s var(--ease) both;
-    }
-    /* При возврате активная створка сохраняет открытую раскладку мозаики:
-       пока её ширина уменьшается до половины, картинки не перестраиваются
-       в крупные колонки, а просто уезжают в сторону (кадр режется краем
-       панели). После окончания перехода действует обычная раскладка split:
-       строго 3 колонки у музеев и 4 у художников, без дробных карточек. */
-    .split.is-panel-moving[data-state="split"].is-returning-from-artists .panel--artists .panel__mosaic {
+
+    /* Активная открытая сетка при возврате не меняет количество колонок
+       в середине движения. Она равномерно (без искажения пропорций) растёт
+       до ширины вьюпорта и сдвигается к своему краю; после остановки ровно
+       заполняет половину экрана — 4 целых художника или 3 целых музея.
+       Класс остаётся до следующей смены состояния, поэтому в конце нет
+       скачка размера или смены карточек. */
+    .split[data-state="split"].is-returning-from-artists .panel--artists .panel__mosaic {
       width: calc(100vw - var(--rail));
       grid-template-columns: repeat(8, minmax(0, 1fr));
+      transform-origin: 0 0;
+      transform: scale(var(--return-scale, 1));
     }
-    .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--museums .panel__mosaic {
+    .split[data-state="split"].is-returning-from-museums .panel--museums .panel__mosaic {
       width: calc(100vw - var(--rail));
       grid-template-columns: repeat(6, minmax(0, 1fr));
+      transform-origin: 100% 0;
+      transform: translateX(var(--return-shift, 0px)) scale(var(--return-scale, 1));
+    }
+    @keyframes return-closed-reveal {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes return-hover-out {
+      from { background-color: rgba(0, 0, 0, 0.5); }
+      to { background-color: rgba(0, 0, 0, 0); }
+    }
+    /* Над карточками закрытой створки в начале — сплошная чернота, которая
+       рассеивается синхронно с движением до полностью прозрачной. */
+    .split.is-panel-moving[data-state="split"].is-returning-from-artists .panel--museums .panel__mosaic,
+    .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--artists .panel__mosaic {
+      animation: return-closed-reveal 1.5333s linear both;
+    }
+    /* Hover-вуаль активной панели в момент клика быстро тает (но не
+       исчезает в одном кадре); новый hover на полпути не включаем. */
+    .split.is-panel-moving[data-state="split"] .panel:hover .panel__hero::before { background: transparent; }
+    .split.is-panel-moving[data-state="split"].is-returning-from-artists .panel--artists .panel__hero::before,
+    .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--museums .panel__hero::before {
+      animation: return-hover-out 0.36s var(--ease) both;
     }
     .split.is-panel-moving .panel__mosaic {
       transition: opacity 1.3333s var(--ease), transform 1.4667s var(--ease), filter 1.4667s var(--ease);
@@ -728,6 +758,25 @@
       pointer-events: none;
       transition: opacity 0.7333s var(--ease), transform 1s var(--ease), visibility 0s linear 0.7333s;
     }
+    /* Возврат по логотипу: topbar остаётся на прежних местах открытого
+       раздела и быстро растворяется только по opacity — без прыжка в центр. */
+    .split.is-panel-moving[data-state="split"].is-returning-from-artists .screen-tools {
+      justify-content: flex-end;
+      padding-left: calc(var(--rail) + var(--feed-inset));
+      padding-right: var(--feed-inset);
+    }
+    .split.is-panel-moving[data-state="split"].is-returning-from-museums .screen-tools {
+      justify-content: flex-end;
+      padding-left: var(--feed-inset);
+      padding-right: calc(var(--rail) + var(--feed-inset));
+    }
+    .split.is-panel-moving[data-state="split"].is-returning-from-artists .screen-tools,
+    .split.is-panel-moving[data-state="split"].is-returning-from-museums .screen-tools {
+      transform: translateY(0);
+      transition: opacity 0.33s var(--ease), visibility 0s linear 0.33s;
+    }
+    .split.is-panel-moving[data-state="split"].is-returning-from-artists .home-mark { left: calc(var(--rail) + var(--feed-inset)); right: auto; }
+    .split.is-panel-moving[data-state="split"].is-returning-from-museums .home-mark { left: var(--feed-inset); right: auto; }
     /* Поле + промежуток + кнопка «Звук» должны занимать ровно столько же,
        сколько выпадающий список: 460 − 10 − 90 = 360px. Список ниже
        привязан к левому краю поля, поэтому все три границы совпадают. */

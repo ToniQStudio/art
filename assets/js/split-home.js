@@ -171,6 +171,8 @@
   window.addEventListener('resize', () => {
     window.clearTimeout(mosaicResizeTimer);
     mosaicResizeTimer = window.setTimeout(() => {
+      if (root.classList.contains('is-returning-from-artists')) syncReturnGeometry('artists');
+      else if (root.classList.contains('is-returning-from-museums')) syncReturnGeometry('museums');
       ensureMosaic('museums');
       ensureMosaic('artists');
       alignRailToHeading();
@@ -387,6 +389,21 @@
       return;
     }
     root.style.setProperty('--rail-shift', `${railShiftForCaption(current).toFixed(1)}px`);
+  }
+
+  // Геометрия возврата по логотипу: активная открытая сетка (W = 100vw−rail)
+  // равномерно увеличивается до ширины вьюпорта и заполняет половину ровно
+  // четырьмя/тремя колонками. Для музеев её ещё нужно сдвинуть к левому краю.
+  function syncReturnGeometry(kind) {
+    if (!root.querySelector(`.panel--${kind} .panel__mosaic`)) return;
+    // Та же формула rail, что у .split: clamp(54px, 6.2vw, 92px). Ширина
+    // открытой сетки = 100vw − rail; у активных музеев 2px border-right
+    // делали clientWidth/offsetWidth меньше и давали 2.996 колонки.
+    const rail = Math.min(92, Math.max(54, root.clientWidth * 0.062));
+    const width = root.clientWidth - rail;
+    if (!width) return;
+    root.style.setProperty('--return-scale', String(root.clientWidth / width));
+    root.style.setProperty('--return-shift', `${root.clientWidth / 2 - width}px`);
   }
 
   // До начала анимации меряем геометрию будущего открытого состояния без
@@ -644,6 +661,7 @@
     const motionMs = crossing
       ? (sides ? CROSSING_CLEANUP_MS / 2 : OPENING_CLEANUP_MS)
       : returningToSplit ? RETURN_TO_SPLIT_MS : PANEL_MOTION_MS;
+    if (returningToSplit) syncReturnGeometry(previous);
     root.classList.toggle('is-panel-crossing', crossing);
     root.classList.toggle('is-panel-switching-sides', sides);
     root.classList.toggle('is-center-delayed', returningToSplit);
@@ -675,12 +693,13 @@
     if (animate) {
       window.clearTimeout(panelMotionTimer);
       panelMotionTimer = window.setTimeout(() => {
-        root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-panel-switching-sides', 'is-center-delayed', 'is-returning-from-artists', 'is-returning-from-museums');
+        root.classList.remove('is-panel-moving', 'is-panel-crossing', 'is-panel-switching-sides', 'is-center-delayed');
         clearPanelSlide();
-        // После остановки возврата снимаем и returning-классы: split снова
-        // получает обычную сетку — строго 3 колонки музеев и 4 художников.
-        // Возврат теперь длится 1533ms, поэтому обновляем мозаику уже после
-        // снятия классов (иначе остаётся переполненный 8-колоночный набор).
+        // Возвратные классы остаются до следующей смены состояния: активная
+        // сетка уже равномерно увеличена до ширины вьюпорта и ровно занимает
+        // половину экрана (4 целых художника / 3 целых музея), поэтому в
+        // конце нет ни дробных карточек, ни смены размера. Следующий
+        // commitShow снимет эти классы.
         ensureMosaic('museums');
         ensureMosaic('artists');
       }, motionMs);
