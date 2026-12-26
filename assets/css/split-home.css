@@ -177,6 +177,13 @@
       opacity: 1;
       transition: none;
     }
+    /* Музеи держат тот же масштаб 1.066, что и при возврате: плитка
+       остаётся 240×180 (на 1440) во время переключений и открытия,
+       а не уменьшается до 225×169. */
+    .split.is-panel-moving.is-panel-crossing .panel--museums .panel__mosaic {
+      transform: scale(var(--return-scale, 1));
+      transform-origin: 0 0;
+    }
     .split.is-panel-crossing.is-slide-done[data-state="artists"] .panel--museums .panel__mosaic,
     .split.is-panel-crossing.is-slide-done[data-state="museums"] .panel--artists .panel__mosaic { visibility: hidden; }
 
@@ -574,8 +581,16 @@
     /* --- открытый раздел: светлее фон, тёмный низ и скролл к контенту --- */
     /* На раскрытой панели над карточками не должно быть цветных и тёмных
        вуалей. Остаётся только нижний градиент hero::after. */
-    .split[data-state="museums"] .panel--museums .panel__mosaic,
     .split[data-state="artists"] .panel--artists .panel__mosaic { transform: none; filter: none; }
+    /* Открытые Музеи остаются в том же 6-колоночном масштабе, что и на
+       возврате (иначе после открытия плитка 225px, после возврата 240px).
+       Ширина 1351 × 1.066 = 1440; крайняя правая колонка подрезается. */
+    .split[data-state="museums"] .panel--museums .panel__mosaic {
+      width: calc(100vw - var(--rail));
+      transform: scale(var(--return-scale, 1));
+      transform-origin: 0 0;
+      filter: none;
+    }
     .split[data-state="museums"] .panel--museums .panel__wash,
     .split[data-state="artists"] .panel--artists .panel__wash { opacity: 0.6; }
 

@@ -197,8 +197,8 @@
   window.addEventListener('resize', () => {
     window.clearTimeout(mosaicResizeTimer);
     mosaicResizeTimer = window.setTimeout(() => {
-      if (root.classList.contains('is-returning-from-artists')) syncReturnGeometry('artists');
-      else if (root.classList.contains('is-returning-from-museums')) syncReturnGeometry('museums');
+      syncReturnGeometry('artists');
+      syncReturnGeometry('museums');
       ensureMosaic('museums');
       ensureMosaic('artists');
       alignRailToHeading();
@@ -216,6 +216,11 @@
     root.style.setProperty('--center-line-top', `${top.toFixed(1)}px`);
   }
   syncCenterLine();
+  // --return-scale нужен не только на возврате: открытые Музеи теперь
+  // масштабируют свою 6-колоночную сетку тем же коэффициентом, чтобы
+  // плитка 240×180 не уменьшалась при открытии и не увеличивалась назад.
+  syncReturnGeometry('artists');
+  syncReturnGeometry('museums');
 
   const norm = (value) => String(value || '').toLowerCase().replace(/ё/g, 'е').trim();
   const escapeHtml = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (ch) => ({
@@ -584,26 +589,26 @@
     const fullWidth = activeContent.getBoundingClientRect().width;
     const rail = root.clientWidth - fullWidth;
     if (!(fullWidth > 0) || rail <= 0) return;
+    const scale = parseFloat(root.style.getPropertyValue('--return-scale')) || 1;
+    const trackWidth = fullWidth * scale;
     let from = 0;
     let to = 0;
     if (next === 'museums') {
-      // «Музеи» входят слева: из равного старта 720 → сдвиг −(1351−720),
-      // из рельса — −(1351−89). Правый край мозаики точно следует за
-      // растущей панелью, поэтому плитки не масштабируются.
+      // «Музеи» входят слева: правый край масштабированной ленты точно
+      // следует за растущей панелью.
       const startWidth = previous === 'split' ? root.clientWidth / 2 : rail;
-      from = startWidth - fullWidth;
+      from = startWidth - trackWidth;
       to = 0;
     } else {
-      // Закрывающиеся «Музеи» уезжают влево: от края экрана (открытая панель
-      // или равный старт) до рельса.
+      // Закрывающиеся «Музеи» уезжают влево до рельса.
       from = 0;
-      to = rail - fullWidth;
+      to = rail - trackWidth;
     }
     if (from === to && from === 0) return;
     const animation = mosaic.animate(
       [
-        { transform: `translateX(${from}px)` },
-        { transform: `translateX(${to}px)` },
+        { transform: `translateX(${from}px) scale(${scale})` },
+        { transform: `translateX(${to}px) scale(${scale})` },
       ],
       { duration, easing: CROSSING_EASE, fill: 'both' }
     );
@@ -629,8 +634,10 @@
     const fullWidth = activeContent.getBoundingClientRect().width;
     const rail = root.clientWidth - fullWidth;
     if (!(fullWidth > 0) || rail <= 0) return;
+    const scale = parseFloat(root.style.getPropertyValue('--return-scale')) || 1;
+    const trackWidth = fullWidth * scale;
     const startWindow = previous === 'split' ? root.clientWidth / 2 : rail;
-    const from = startWindow - fullWidth;
+    const from = startWindow - trackWidth;
     if (from === 0) return;
     const animation = hero.animate(
       [{ transform: `translateX(${from}px)` }, { transform: 'translateX(0px)' }],
