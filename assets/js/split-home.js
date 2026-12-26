@@ -507,7 +507,6 @@
   }
 
   let panelMotionTimer = 0;
-  let toolsSwitchTimer = 0;
   let panelSlideAnimation = null;
   let panelArtistSlideAnimations = [];
   let panelMuseumHeroAnimations = [];
@@ -524,9 +523,6 @@
   const SIDE_MOTION_MS = Math.round(CROSSING_MOTION_MS * 2 / 3); // 480
   const SIDE_CLEANUP_MS = Math.round(CROSSING_CLEANUP_MS * 2 / 3); // 733
   const CROSSING_EASE = 'cubic-bezier(0.2, 0.65, 0.2, 1)';
-  const TOOLS_FADE_OUT_MS = 650;
-  const TOOLS_FADE_IN_MS = 550;
-  const TOOLS_EASE = 'cubic-bezier(0.42, 0, 0.58, 1)';
 
   function clearPanelSlide() {
     if (panelSlideAnimation) {
@@ -718,8 +714,6 @@
   }
 
   function clearToolsSwap() {
-    window.clearTimeout(toolsSwitchTimer);
-    toolsSwitchTimer = 0;
     const tools = root.querySelector('.screen-tools');
     if (!tools) return;
     tools.getAnimations().filter((a) => a.id === 'tools-swap').forEach((a) => a.cancel());
@@ -728,10 +722,10 @@
     });
   }
 
-  function startToolsSwap(oldRects, tools, speed = 1) {
+  function startToolsSwap(oldRects, tools) {
     if (!tools || typeof tools.animate !== 'function') return;
-    const fadeOut = TOOLS_FADE_OUT_MS * speed;
-    const fadeIn = TOOLS_FADE_IN_MS * speed;
+    // Header всегда виден: не fade-out/fade-in, а непрерывный переезд
+    // каждого элемента из старой позиции в новую (FLIP через transform).
     Array.from(tools.children).forEach((el, i) => {
       const before = oldRects[i];
       if (!before) return;
@@ -739,26 +733,11 @@
       const dx = before.left - after.left;
       const dy = before.top - after.top;
       if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) return;
-      // Сначала держим элементы на старой стороне, пока они гаснут: это не
-      // перелёт, а исчезновение на прежнем месте. После паузы появляются на новом.
       el.animate(
-        [{ transform: `translate(${dx}px, ${dy}px)` }, { transform: `translate(${dx}px, ${dy}px)` }],
-        { id: 'tools-swap', duration: fadeOut, fill: 'forwards' }
+        [{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'translate(0px, 0px)' }],
+        { id: 'tools-swap', duration: SIDE_MOTION_MS, easing: CROSSING_EASE }
       );
     });
-    tools.animate(
-      [{ opacity: 1 }, { opacity: 0 }],
-      { id: 'tools-swap', duration: fadeOut, easing: TOOLS_EASE, fill: 'forwards' }
-    );
-    toolsSwitchTimer = window.setTimeout(() => {
-      toolsSwitchTimer = 0;
-      if (!visible) { clearToolsSwap(); return; }
-      clearToolsSwap();
-      tools.animate(
-        [{ opacity: 0 }, { opacity: 1 }],
-        { id: 'tools-swap', duration: fadeIn, easing: TOOLS_EASE }
-      );
-    }, fadeOut);
   }
 
   function show(next, options = {}) {
@@ -774,10 +753,10 @@
     const toolsBefore = switchingSides
       ? Array.from(root.querySelectorAll('.screen-tools > *'), (el) => el.getBoundingClientRect())
       : null;
-    // Панели и текст запускаем сразу; header гаснет одновременно с движением
-    // панели, но медленнее, оставаясь на прежнем месте до полного исчезновения.
+    // Панели и текст запускаем сразу; header остаётся видимым и синхронно
+    // переезжает на новое место (без fade-out/fade-in).
     commitShow(next, options, changed, animate);
-    if (toolsBefore) startToolsSwap(toolsBefore, root.querySelector('.screen-tools'), switchingSides ? 2 / 3 : 1);
+    if (toolsBefore) startToolsSwap(toolsBefore, root.querySelector('.screen-tools'));
   }
 
   function hide() {
@@ -803,11 +782,14 @@
     if (scrollCue) {
       const panel = scrollCue.closest('.panel');
       if (panel) {
-        const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        panel.scrollBy({
-          top: Math.round(panel.clientHeight * 0.82),
-          behavior: reduced ? 'auto' : 'smooth'
-        });
+        // Скроллим ровно до начала непрозрачной ленты (.panel__content):
+        // в этот момент чёрный фон поднят до самого верхнего края экрана.
+        const content = panel.querySelector('.panel__content');
+        if (content) {
+          const top = content.getBoundingClientRect().top - panel.getBoundingClientRect().top + panel.scrollTop;
+          const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          panel.scrollTo({ top: Math.round(top), behavior: reduced ? 'auto' : 'smooth' });
+        }
       }
       return;
     }
