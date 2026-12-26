@@ -182,7 +182,7 @@
     /* Музеи держат тот же масштаб 1.066, что и при возврате: плитка
        остаётся 360×180 (2:1, на 1440) во время переключений и открытия. */
     .split.is-panel-moving.is-panel-crossing .panel--museums .panel__mosaic {
-      transform: scale(var(--return-scale, 1));
+      transform: translateX(calc(-1 * var(--rail))) scale(var(--return-scale, 1));
       transform-origin: 0 0;
     }
     .split.is-panel-crossing.is-slide-done[data-state="artists"] .panel--museums .panel__mosaic,
@@ -585,10 +585,13 @@
     .split[data-state="artists"] .panel--artists .panel__mosaic { transform: none; filter: none; }
     /* Открытые Музеи остаются в том же 4-колоночном масштабе, что и на
        возврате: 2:1-плитка 360×180 (1440). Ширина 1351×1.066=1440;
-       крайняя правая колонка подрезается. */
+       лента выровнена по правому краю — подрезается крайняя левая. */
     .split[data-state="museums"] .panel--museums .panel__mosaic {
       width: calc(100vw - var(--rail));
-      transform: scale(var(--return-scale, 1));
+      /* 4 колонки по 360 = 1440 при открытой ширине 1351. Сдвигаем ленту
+         на −rail, чтобы правый край был ровно в границе, а лишние 89px
+         обрезались слева (ряды при этом полной высоты). */
+      transform: translateX(calc(-1 * var(--rail))) scale(var(--return-scale, 1));
       transform-origin: 0 0;
       filter: none;
     }

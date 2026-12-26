@@ -593,20 +593,12 @@
     if (!(fullWidth > 0) || rail <= 0) return;
     const scale = parseFloat(root.style.getPropertyValue('--return-scale')) || 1;
     const trackWidth = fullWidth * scale;
-    let from = 0;
-    let to = 0;
-    if (next === 'museums') {
-      // «Музеи» входят слева: правый край масштабированной ленты точно
-      // следует за растущей панелью.
-      const startWidth = previous === 'split' ? root.clientWidth / 2 : rail;
-      from = startWidth - trackWidth;
-      to = 0;
-    } else {
-      // Закрывающиеся «Музеи» уезжают влево до рельса.
-      from = 0;
-      to = rail - trackWidth;
-    }
-    if (from === to && from === 0) return;
+    // slideMuseumMosaic вызывается только для уходящих Музеев. Открытая
+    // лента теперь выровнена по правому краю (translateX(−rail)), поэтому
+    // закрытие начинается с этого положения и уезжает до правого рельса.
+    const from = -rail;
+    const to = rail - trackWidth;
+    if (from === to) return;
     const animation = mosaic.animate(
       [
         { transform: `translateX(${from}px) scale(${scale})` },
@@ -636,10 +628,10 @@
     const fullWidth = activeContent.getBoundingClientRect().width;
     const rail = root.clientWidth - fullWidth;
     if (!(fullWidth > 0) || rail <= 0) return;
-    const scale = parseFloat(root.style.getPropertyValue('--return-scale')) || 1;
-    const trackWidth = fullWidth * scale;
     const startWindow = previous === 'split' ? root.clientWidth / 2 : rail;
-    const from = startWindow - trackWidth;
+    // Открытая лента имеет базовый сдвиг −rail; чтобы при старте её правый
+    // край был на startWindow, hero должен стоять на startWindow−fullWidth.
+    const from = startWindow - fullWidth;
     if (from === 0) return;
     const animation = hero.animate(
       [{ transform: `translateX(${from}px)` }, { transform: 'translateX(0px)' }],
