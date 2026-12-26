@@ -159,6 +159,25 @@
     }
     .split.is-panel-crossing.is-slide-done[data-state="artists"] .panel--museums .panel__mosaic,
     .split.is-panel-crossing.is-slide-done[data-state="museums"] .panel--artists .panel__mosaic { visibility: hidden; }
+
+    /* Закрывающаяся панель не просто исчезает в последнем кадре: её сетка
+       плавно темнеет (fade к чёрному фону панели) за всё время движения.
+       Тайминг берём чуть короче движения, чтобы к is-slide-done карточки
+       уже были полностью невидимы. */
+    @keyframes closing-panel-fade {
+      from { opacity: 1; }
+      to { opacity: 0; }
+    }
+    .split.is-panel-crossing[data-state="museums"] .panel--artists .panel__mosaic,
+    .split.is-panel-crossing[data-state="artists"] .panel--museums .panel__mosaic {
+      animation: closing-panel-fade 0.92s linear both;
+    }
+    .split.is-panel-crossing.is-panel-switching-sides[data-state="museums"] .panel--artists .panel__mosaic,
+    .split.is-panel-crossing.is-panel-switching-sides[data-state="artists"] .panel--museums .panel__mosaic {
+      /* !important нужен: общий сброс для Artists→Museums обнуляет
+         animation-duration всем потомкам .is-panel-switching-sides. */
+      animation-duration: 0.34s !important;
+    }
     /* Художники едут цельными full-width слоями через translateX: у панели
        на время перехода фиксированная ширина, поэтому layout самой сетки
        портретов не пересчитывается ни на одном кадре. */
