@@ -16,8 +16,10 @@
     const clean = String(value).split('?', 1)[0].replace(/^\/+/, '').replace(/^assets\/img\//, '');
     return `assets/img/mosaic/${clean.replace(/\//g, '-')}`;
   };
+  // Только фотография со страницы музея (та же panorama || photo, что в
+  // .museum-page__figure), без фото из компактных карточек списка музеев.
   const museumSources = [...new Set((data.museums || [])
-    .flatMap((museum) => [museum.panorama, museum.photo])
+    .map((museum) => museum.panorama || museum.photo)
     .filter(Boolean))].map(mosaicThumb);
   // Отдельный низковесный набор стартовых портретов: квадратные 256×256 WebP q55.
   // Версия в URL сбрасывает старый 480×640 кэш после пересборки.
@@ -107,8 +109,8 @@
       panelWidth = holder.clientWidth;
     } else if (view === 'split') {
       // При возврате по логотипу открытая сетка ещё живёт на полной ширине
-      // (её 6/8 колонок потом масштабируются на створку, а не перестраиваются
-      // в 3/4). Поэтому для числа строк берём реальную ширину сетки, а не
+      // (её 4/8 колонок потом масштабируются на створку, а не перестраиваются
+      // в 2/4). Поэтому для числа строк берём реальную ширину сетки, а не
       // половину экрана: иначе временно добавляется вдвое больше плиток,
       // треки сжимаются вдвое и карточки видны половинками.
       panelWidth = returningToSplit ? holder.clientWidth : root.clientWidth / 2;
@@ -116,7 +118,7 @@
       const content = holder.closest('.panel').querySelector('.panel__content');
       panelWidth = content ? content.getBoundingClientRect().width : holder.clientWidth;
     }
-    const tileHeight = (panelWidth / columns) * (kind === 'museums' ? 0.75 : 1);
+    const tileHeight = (panelWidth / columns) * (kind === 'museums' ? 0.5 : 1);
     if (!tileHeight) return;
     const target = columns * Math.ceil(holder.clientHeight / tileHeight);
     while (state.count < target) appendMosaicTile(state);
@@ -128,15 +130,15 @@
 
   // Закрытая створка после бокового переключения хранит «открытое» число
   // плиток (48 у художников / 36 у музеев). К возврату её надо снова
-  // подогнать под стартовую половину (4×5=20 / 3×5=15), иначе в половине
+  // подогнать под стартовую половину (4×5=20 / 2×5=10), иначе в половине
   // экрана 48 карточек складываются в 12 рядов и перекрывают друг друга.
   // Активную сетку это не трогает: её при возврате только масштабирует CSS.
   function fitClosedMosaicForSplit(kind) {
     const state = mosaics.get(kind);
     if (!state || !root.clientWidth || !state.holder.clientHeight) return;
-    const columns = kind === 'museums' ? 3 : 4;
+    const columns = kind === 'museums' ? 2 : 4;
     const panelWidth = root.clientWidth / 2;
-    const tileHeight = (panelWidth / columns) * (kind === 'museums' ? 0.75 : 1);
+    const tileHeight = (panelWidth / columns) * (kind === 'museums' ? 0.5 : 1);
     const target = columns * Math.ceil(state.holder.clientHeight / tileHeight);
     while (state.count < target) appendMosaicTile(state);
     while (state.count > target && state.holder.lastElementChild) {
@@ -168,7 +170,7 @@
     root.appendChild(probe);
     const rail = probe.getBoundingClientRect().width;
     probe.remove();
-    for (const [kind, columns, tileRatio] of [['museums', 6, 0.75], ['artists', 8, 1]]) {
+    for (const [kind, columns, tileRatio] of [['museums', 4, 0.5], ['artists', 8, 1]]) {
       const state = mosaics.get(kind);
       if (!state) continue;
       // Сколько плиток понадобится в открытой панели при текущем окне.
@@ -217,8 +219,8 @@
   }
   syncCenterLine();
   // --return-scale нужен не только на возврате: открытые Музеи теперь
-  // масштабируют свою 6-колоночную сетку тем же коэффициентом, чтобы
-  // плитка 240×180 не уменьшалась при открытии и не увеличивалась назад.
+  // масштабируют свою 4-колоночную сетку тем же коэффициентом, чтобы
+  // плитка 360×180 не уменьшалась при открытии и не увеличивалась назад.
   syncReturnGeometry('artists');
   syncReturnGeometry('museums');
 
@@ -436,7 +438,7 @@
     if (!root.querySelector(`.panel--${kind} .panel__mosaic`)) return;
     // Та же формула rail, что у .split: clamp(54px, 6.2vw, 92px). Ширина
     // открытой сетки = 100vw − rail; у активных музеев 2px border-right
-    // делали clientWidth/offsetWidth меньше и давали 2.996 колонки.
+    // делали clientWidth/offsetWidth меньше заданной ширины сетки.
     const rail = Math.min(92, Math.max(54, root.clientWidth * 0.062));
     const width = root.clientWidth - rail;
     if (!width) return;
@@ -728,8 +730,8 @@
     if (railShift !== null) root.style.setProperty('--rail-shift', `${railShift.toFixed(1)}px`);
     applyShow(next, options, changed);
     // Возврат по логотипу не пересчитывает активную сетку: она уже имеет
-    // нужные 6/8 колонок и правильное число плиток, её просто отодвигают.
-    // Закрытая же створка заранее подогнана под 4×5 / 3×5 (fitClosedMosaicForSplit).
+    // нужные 4/8 колонок и правильное число плиток, её просто отодвигают.
+    // Закрытая же створка заранее подогнана под 4×5 / 2×5 (fitClosedMosaicForSplit).
     if (!returningToSplit) {
       ensureMosaic('museums');
       ensureMosaic('artists');

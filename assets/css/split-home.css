@@ -134,11 +134,11 @@
     }
     .split[data-state="split"].is-returning-from-museums .panel--museums .panel__mosaic {
       width: calc(100vw - var(--rail));
-      grid-template-columns: repeat(6, minmax(0, 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       /* Панель музеев прижата влево, поэтому при возврате её лента должна
          одновременно уезжать влево вместе с уходящим правым краем, а не
          просто обрезаться. Сдвиг ровно на половину экрана, без смены scale
-         (плитка остаётся 240×180). */
+         (плитка остаётся 360×180). */
       transform-origin: 0 0;
       transform: translateX(-50vw) scale(var(--return-scale, 1));
     }
@@ -180,8 +180,7 @@
       transition: none;
     }
     /* Музеи держат тот же масштаб 1.066, что и при возврате: плитка
-       остаётся 240×180 (на 1440) во время переключений и открытия,
-       а не уменьшается до 225×169. */
+       остаётся 360×180 (2:1, на 1440) во время переключений и открытия. */
     .split.is-panel-moving.is-panel-crossing .panel--museums .panel__mosaic {
       transform: scale(var(--return-scale, 1));
       transform-origin: 0 0;
@@ -299,23 +298,23 @@
     /* Квадратные портреты и широкие фотографии музеев: без зазоров, кадр заполняет карточку. */
     .panel--museums .panel__mosaic,
     .panel--artists .panel__mosaic {
-      /* max-content, а не auto: при 6/8 колонках auto-треки сжимались
-         под 900px (150/90px), а квадрат/4:3 плитка оставалась 169/225px и
-         перекрывалась следующим рядом — видимые карточки теряли высоту и
-         пропорции. max-content держит ряд ровно по высоте плитки. */
+      /* max-content, а не auto: auto-треки сжимались под высоту экрана,
+         а плитка сохраняла свою высоту и перекрывалась следующим рядом —
+         видимые карточки теряли высоту и пропорции. max-content держит
+         ряд ровно по высоте плитки. */
       grid-auto-rows: max-content;
       align-content: start;
       justify-content: center;
       gap: 0;
       overflow: hidden;
     }
-    /* Фото заполняют ширину панели без полей: 3 музея и 4 портрета в ряд
+    /* Фото заполняют ширину панели без полей: 2 музея и 4 портрета в ряд
        на старте, вдвое больше колонок в открытой панели. Кадры резиновые:
-       музейные 4:3, портреты 1:1 — высота ряда у обеих половин одинакова. */
-    .panel--museums .panel__mosaic { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+       музейные 2:1, портреты 1:1 — высота ряда у обеих половин одинакова. */
+    .panel--museums .panel__mosaic { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .panel--artists .panel__mosaic { grid-template-columns: repeat(8, minmax(0, 1fr)); }
     .panel--museums .panel__tile {
-      aspect-ratio: 4 / 3;
+      aspect-ratio: 2 / 1;
       overflow: hidden;
       background-size: cover;
     }
@@ -326,7 +325,7 @@
       background-size: cover;
       background-position: 50% 20%;
     }
-    .split[data-state="split"] .panel--museums .panel__mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .split[data-state="split"] .panel--museums .panel__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .split[data-state="split"] .panel--artists .panel__mosaic { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .panel__tile {
       position: relative;
@@ -584,9 +583,9 @@
     /* На раскрытой панели над карточками не должно быть цветных и тёмных
        вуалей. Остаётся только нижний градиент hero::after. */
     .split[data-state="artists"] .panel--artists .panel__mosaic { transform: none; filter: none; }
-    /* Открытые Музеи остаются в том же 6-колоночном масштабе, что и на
-       возврате (иначе после открытия плитка 225px, после возврата 240px).
-       Ширина 1351 × 1.066 = 1440; крайняя правая колонка подрезается. */
+    /* Открытые Музеи остаются в том же 4-колоночном масштабе, что и на
+       возврате: 2:1-плитка 360×180 (1440). Ширина 1351×1.066=1440;
+       крайняя правая колонка подрезается. */
     .split[data-state="museums"] .panel--museums .panel__mosaic {
       width: calc(100vw - var(--rail));
       transform: scale(var(--return-scale, 1));
