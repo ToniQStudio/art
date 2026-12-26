@@ -1189,6 +1189,9 @@
     body.is-split > .head,
     body.is-split > .head-shade,
     body.is-split > .main { display: none; }
+    /* До загрузки app.js уже знаем по hash, что открыта страница детали:
+       не показываем стартовый split даже одним кадром (cold deep link). */
+    html.is-detail-route #stage { display: none !important; }
 
     /* Карточки в лентах теперь ведут на страницы музея/художника. */
     .feed-museum-card,

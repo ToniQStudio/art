@@ -11,7 +11,7 @@ TOOLS = ROOT / "tools"
 OUT = ROOT / "assets" / "js" / "data.js"
 MEDIA_VERSION = "20261225b"
 AUDIO_VERSION = "20261221a"
-GUIDE_VERSION = "20261221a"
+GUIDE_VERSION = "20261226b"
 MUSIC_VERSION = "20261221c"
 
 # Hand-tuned "living painting" regions for signature works.
@@ -257,11 +257,21 @@ def main() -> None:
         return " ".join(sentences)
 
     out_paintings = []
+    painting_texts = {}
     for p in paintings:
         img = images[p["id"]]
         artist = artist_by_id[p["artist"]]
-        regions = SPECIFIC.get(p["id"]) or auto_motion(p, img)
         audio_meta = audio.get(p["id"], {})
+        fact = age_fact(artist, p)
+        caption = caption_for(p, artist)
+        about = p.get("about") or (
+            f"«{p['title']}» — работа {artist['name']}, датируемая {p['year']}. "
+            f"Она относится к эпохе «{era_name.get(artist['era'], '')}», "
+            f"где важны {era_focus.get(artist['era'], 'цвет, форма и взгляд художника')}."
+        )
+        # Тексты нужны только на странице конкретной картины: кладём их в
+        # ленивый per-painting JSON рядом с аудиогидом, а не в общий data.js.
+        painting_texts[p["id"]] = {"caption": caption, "about": about, "fact": fact}
         out_paintings.append({
             "id": p["id"],
             "artist": p["artist"],
@@ -270,13 +280,6 @@ def main() -> None:
             "size": art_metadata.get(p["id"], {}).get("size") or "—",
             "material": art_metadata.get(p["id"], {}).get("material") or "—",
             "technique": art_metadata.get(p["id"], {}).get("technique") or "—",
-            "fact": age_fact(artist, p),
-            "caption": caption_for(p, artist),
-            "about": p.get("about") or (
-                f"«{p['title']}» — работа {artist['name']}, датируемая {p['year']}. "
-                f"Она относится к эпохе «{era_name.get(artist['era'], '')}», "
-                f"где важны {era_focus.get(artist['era'], 'цвет, форма и взгляд художника')}."
-            ),
             "era": artist["era"],
             "music": painting_music[p["id"]],
             "country": artist["country"],
@@ -288,16 +291,9 @@ def main() -> None:
             "w": img["w"],
             "h": img["h"],
             "color": img.get("color", "#141210"),
-            "lqip": img.get("lqip", ""),
             "hasGuide": bool(guides.get(p["id"], "")),
             "audio": f"assets/audio/{p['id']}.m4a?v={AUDIO_VERSION}" if audio_meta else None,
             "dur": audio_meta.get("dur", 0),
-            "motion": [
-                {"x": r[0], "y": r[1], "w": r[2], "h": r[3],
-                 "dx": r[4], "dy": r[5], "dur": r[6], "delay": r[7]}
-                for r in regions
-            ],
-            "credit": img.get("source", ""),
         })
 
     # guide texts are loaded lazily by the painting page
@@ -306,11 +302,9 @@ def main() -> None:
     guide_ids = set()
     for item in out_paintings:
         text = guides.get(item["id"], "")
-        if not text:
-            continue
         guide_ids.add(item["id"])
         (guide_dir / f"{item['id']}.json").write_text(
-            json.dumps({"text": text}, ensure_ascii=False, separators=(",", ":")),
+            json.dumps({"text": text, **painting_texts[item["id"]]}, ensure_ascii=False, separators=(",", ":")),
             encoding="utf-8",
         )
     for old in guide_dir.glob("*.json"):
@@ -362,9 +356,11 @@ def main() -> None:
             continue
         out_museums.append({
             **museum,
-            "cover": f"assets/img/thumb/{cover['id']}.webp",
-            "coverFull": f"assets/img/full/{cover['id']}.webp",
+            "cover": f"assets/img/thumb/{cover['id']}.webp?v={MEDIA_VERSION}",
+            "coverFull": f"assets/img/full/{cover['id']}.webp?v={MEDIA_VERSION}",
             "coverAlt": cover["title"],
+            "photo": f"{museum.get('photo', '')}?v={MEDIA_VERSION}" if museum.get("photo") else museum.get("photo"),
+            "panorama": f"{museum.get('panorama', '')}?v={MEDIA_VERSION}" if museum.get("panorama") else museum.get("panorama"),
             "photoAlt": f"{museum['name']}, {museum['city']}",
             "works": [wid for wid in museum.get("works", []) if wid in painting_by_id],
         })
@@ -376,7 +372,7 @@ def main() -> None:
         "artists": out_artists,
         "paintings": out_paintings,
         "museums": out_museums,
-        "intro": [{"src": f"assets/img/intro/{i['id']}.webp", "title": i["title"]} for i in intro],
+        "intro": [{"src": f"assets/img/intro/{i['id']}.webp?v={MEDIA_VERSION}", "title": i["title"]} for i in intro],
         "music": {
             **music,
             "tracks": [

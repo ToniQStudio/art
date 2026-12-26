@@ -14,7 +14,7 @@
   // превращается в имя миниатюры заменой «/» на «-».
   const mosaicThumb = (value) => {
     const clean = String(value).split('?', 1)[0].replace(/^\/+/, '').replace(/^assets\/img\//, '');
-    return `assets/img/mosaic/${clean.replace(/\//g, '-')}`;
+    return `assets/img/mosaic/${clean.replace(/\//g, '-')}?v=20261225b`;
   };
   // Только фотография со страницы музея (та же panorama || photo, что в
   // .museum-page__figure), без фото из компактных карточек списка музеев.
@@ -23,7 +23,7 @@
     .filter(Boolean))].map(mosaicThumb);
   // Отдельный низковесный набор стартовых портретов: квадратные 256×256 WebP q55.
   // Версия в URL сбрасывает старый 480×640 кэш после пересборки.
-  const portraitMosaicThumb = (value) => `${mosaicThumb(value)}?v=20261225b`;
+  const portraitMosaicThumb = (value) => mosaicThumb(value);
   // Карточки художников внутри стартовой панели: 600×800 WebP q72 вместо
   // полноразмерных 1800×2400. Отдельный набор, страницы художников не тронуты.
   const feedPortraitThumb = (artist) => `assets/img/portraits-feed/${encodeURIComponent(artist.id)}.webp?v=20261225b`;
@@ -150,8 +150,14 @@
     ensureMosaic(kind);
   }
 
-  buildMosaic('museums', museumSources);
-  buildMosaic('artists', portraitSources);
+  let mosaicsBooted = false;
+  function bootMosaics() {
+    if (mosaicsBooted) return;
+    mosaicsBooted = true;
+    buildMosaic('museums', museumSources);
+    buildMosaic('artists', portraitSources);
+    scheduleMosaicWarmups();
+  }
 
   // При раскрытии в мозаику добавляются новые плитки. Заранее (в простое)
   // загружаем и декодируем картинки будущих открытых колонок, чтобы их
@@ -186,9 +192,6 @@
     if ('requestIdleCallback' in window) window.requestIdleCallback(warmMosaicPreloads, { timeout: 1200 });
     else window.setTimeout(warmMosaicPreloads, 700);
   }
-  if (document.readyState === 'complete') scheduleMosaicWarmups();
-  else window.addEventListener('load', scheduleMosaicWarmups, { once: true });
-
   let mosaicResizeTimer = 0;
   window.addEventListener('resize', () => {
     window.clearTimeout(mosaicResizeTimer);
@@ -797,6 +800,10 @@
 
   function show(next, options = {}) {
     if (!['museums', 'artists'].includes(next)) next = 'split';
+    // Не создаём и не начинаем грузить мозаики, пока стартовый экран реально
+    // не показан: на страницах музея/художника/картины split-home спрятан
+    // и его фоновые фотографии не нужны.
+    bootMosaics();
     const changed = !visible || next !== current;
     const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     // Плавное движение створок: состояния меняют их ширину, а класс на время

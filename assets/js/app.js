@@ -35,8 +35,13 @@
         if (!res.ok) throw new Error(String(res.status));
         return res.json();
       })
-      .then((data) => (data && typeof data.text === 'string' ? data.text : ''))
-      .catch(() => '');
+      .then((data) => ({
+        text: data && typeof data.text === 'string' ? data.text : '',
+        caption: data && typeof data.caption === 'string' ? data.caption : '',
+        about: data && typeof data.about === 'string' ? data.about : '',
+        fact: data && typeof data.fact === 'string' ? data.fact : '',
+      }))
+      .catch(() => ({ text: '', caption: '', about: '', fact: '' }));
     GUIDE_CACHE.set(id, promise);
     return promise;
   }
@@ -152,51 +157,6 @@
       ${prev ? link(prev, 'prev', labelPrev) : '<span class="detail-nav__spacer" aria-hidden="true"></span>'}
       ${next ? link(next, 'next', labelNext) : '<span class="detail-nav__spacer" aria-hidden="true"></span>'}
     </nav>`;
-  }
-
-  /* ---------- галерея ---------- */
-
-  function gallery() {
-    setHeadNav('artists');
-    if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
-    if (window.Ambient) window.Ambient.setMood('gallery');
-    const sections = D.eras.map((era) => {
-      const artists = ARTIST_FEED.filter((a) => a.era === era.id);
-      if (!artists.length) return '';
-      return `
-        <section class="era" aria-labelledby="era-${era.id}">
-          <div class="wrap">
-            <header class="era__head">
-              <h2 class="era__name" id="era-${era.id}">${esc(era.name)}</h2>
-              <span class="era__years">${esc(era.years)}</span>
-              <p class="era__desc">${esc(era.description)}</p>
-            </header>
-            <div class="artist-grid">
-              ${artists.map((a) => `
-                <a class="artist-card" href="#/artist/${a.id}" data-artist-id="${a.id}">
-                  <div class="artist-card__img">
-                    <img src="${a.portrait}" alt="${esc(a.name)}" loading="lazy" decoding="async">
-                  </div>
-                  <h3 class="artist-card__name">${esc(a.name)}</h3>
-                  <p class="artist-card__years">${esc(a.years)}</p>
-                </a>`).join('')}
-            </div>
-          </div>
-        </section>`;
-    }).join('');
-
-    main.innerHTML = `
-      <div class="artists">
-        <header class="wrap artists__head">
-          <p class="eyebrow">мастера и эпохи</p>
-          <h1 class="artists__title">Художники</h1>
-          <p class="artists__intro">От Средневековья до XX века: художники, без которых трудно представить историю искусства. Выберите имя — внутри откроется галерея мастера.</p>
-        </header>
-        <div class="gallery">
-          ${sections}
-        </div>
-      </div>`;
-    document.title = 'Художники — art!';
   }
 
   /* ---------- поиск по сайту ---------- */
@@ -349,36 +309,6 @@
     });
   }
 
-  /* ---------- музеи ---------- */
-
-  function museumsPage() {
-    setHeadNav('museums');
-    if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
-    if (window.Ambient) window.Ambient.setMood('gallery');
-    const museums = MUSEUM_FEED;
-    main.innerHTML = `
-      <section class="museums">
-        <div class="wrap museums__head">
-          <p class="eyebrow">собрания мира</p>
-          <h1 class="museums__title">Музеи</h1>
-          <p class="museums__intro">От древности до XX века: собрания, без которых трудно представить историю искусства. Выберите музей — внутри вас ждёт коллекция.</p>
-        </div>
-        <div class="wrap museum-grid">
-          ${museums.map((m, index) => `
-            <a class="museum-card" href="#/museum/${m.id}" data-museum-id="${m.id}">
-              <div class="museum-card__media">
-                <img src="${m.photo}" alt="${esc(m.photoAlt)}" loading="lazy" decoding="async">
-              </div>
-              <div class="museum-card__body">
-                <h2 class="museum-card__name">${esc(m.name)}</h2>
-                <p class="museum-card__place">${esc(m.city)} · ${esc(m.country)}</p>
-              </div>
-            </a>`).join('')}
-        </div>
-      </section>`;
-    document.title = 'Музеи — art!';
-  }
-
   function museumPage(id) {
     setHeadNav('');
     if (paintingRO) { paintingRO.disconnect(); paintingRO = null; }
@@ -499,7 +429,7 @@
           <p class="painting-page__details">${esc(artist.name)} <span class="painting-page__sep">•</span> ${esc(String(artist.years || '').replace(/\s*[–-]\s*/g, ' – '))}</p>
           <div class="painting-page__body">
             ${paintingMeta(p)}
-            ${(p.caption || p.about || p.fact) ? `<p class="painting-page__about">${esc(p.caption || [p.about, p.fact].filter(Boolean).join(' '))}</p>` : ''}
+            <p class="painting-page__about" hidden></p>
           </div>
         </div>
         <aside class="painting-drawer" id="paintingDrawer" aria-hidden="true">
@@ -509,7 +439,7 @@
           <div class="painting-drawer__body" id="drawerBody">
             <p class="painting-drawer__label">${p.audio ? 'Текст аудиогида' : (p.hasGuide ? 'Текст о картине' : 'О картине')}</p>
             <h2 class="painting-drawer__title">${esc(p.title)}</h2>
-            <p class="painting-drawer__text">${esc(p.caption || [p.about, p.fact].filter(Boolean).join(' ') || 'Текст пока готовится.')}</p>
+            <p class="painting-drawer__text">Текст пока готовится.</p>
           </div>
         </aside>
       </section>`;
@@ -535,11 +465,18 @@
 
     const drawer = document.getElementById('paintingDrawer');
     const drawerText = drawer ? drawer.querySelector('.painting-drawer__text') : null;
-    if (p.hasGuide && drawerText) {
-      loadGuide(p.id).then((text) => {
-        if (text && drawerText.isConnected) drawerText.textContent = text;
-      });
-    }
+    const aboutText = main.querySelector('.painting-page__about');
+    // Подпись и текст о картине теперь приходят из ленивого JSON вместе
+    // с аудиогидом: общий data.js больше не тащит их для всех 837 работ.
+    loadGuide(p.id).then((guide) => {
+      if (!guide) return;
+      const caption = guide.caption || [guide.about, guide.fact].filter(Boolean).join(' ');
+      if (aboutText && aboutText.isConnected && caption) {
+        aboutText.textContent = caption;
+        aboutText.hidden = false;
+      }
+      if (drawerText && drawerText.isConnected && guide.text) drawerText.textContent = guide.text;
+    });
     const textBtn = document.getElementById('textBtn');
     const drawerClose = document.getElementById('drawerClose');
     const setDrawer = (open) => {
@@ -933,50 +870,10 @@
 
   /* ---------- маршруты ---------- */
 
-  function restoreGallery(state) {
-    if (!state || state.galleryScroll == null) return false;
-    const card = state.galleryArtist
-      ? document.querySelector(`.artist-card[data-artist-id="${state.galleryArtist}"]`)
-      : null;
-    const saved = Number(state.galleryScroll) || 0;
-    requestAnimationFrame(() => {
-      window.scrollTo(0, saved);
-      requestAnimationFrame(() => {
-        if (!card) return;
-        const head = document.querySelector('.head')?.offsetHeight || 0;
-        const rect = card.getBoundingClientRect();
-        if (rect.top < head || rect.bottom > window.innerHeight) {
-          window.scrollTo(0, Math.max(0, window.scrollY + rect.top - head - 24));
-        }
-      });
-    });
-    return true;
-  }
-
   function restoreDetailScroll(state) {
     if (!state || state.detailScroll == null) return false;
     const saved = Number(state.detailScroll) || 0;
     requestAnimationFrame(() => window.scrollTo(0, saved));
-    return true;
-  }
-
-  function restoreMuseums(state) {
-    if (!state || state.museumsScroll == null) return false;
-    const card = state.museumsCard
-      ? document.querySelector(`.museum-card[data-museum-id="${state.museumsCard}"]`)
-      : null;
-    const saved = Number(state.museumsScroll) || 0;
-    requestAnimationFrame(() => {
-      window.scrollTo(0, saved);
-      requestAnimationFrame(() => {
-        if (!card) return;
-        const head = document.querySelector('.head')?.offsetHeight || 0;
-        const rect = card.getBoundingClientRect();
-        if (rect.top < head || rect.bottom > window.innerHeight) {
-          window.scrollTo(0, Math.max(0, window.scrollY + rect.top - head - 24));
-        }
-      });
-    });
     return true;
   }
 
@@ -985,10 +882,12 @@
     const raw = location.hash.replace(/^#\/?/, '');
     const [kind, rawId] = raw.split('/');
     const [id] = String(rawId || '').split('?');
+    const splitRoute = !kind || kind === 'museums' || kind === 'artists';
+    document.documentElement.classList.toggle('is-detail-route', !splitRoute);
     if (window.Ambient) window.Ambient.setMood('gallery');
 
     // Главная и два её раздела живут в общем split-экране.
-    if (!kind || kind === 'museums' || kind === 'artists') {
+    if (splitRoute) {
       if (window.SplitHome) {
         const view = kind === 'museums' || kind === 'artists' ? kind : 'split';
         window.SplitHome.show(view);
@@ -1043,32 +942,9 @@
         const [fromType, fromId] = from.split('/');
         if (fromType === 'museum' || fromType === 'artist') {
           history.replaceState({ ...(history.state || {}), detailScroll: window.scrollY, detailKind: fromType, detailId: fromId }, '');
-        } else {
-          history.replaceState({ ...(history.state || {}), galleryScroll: window.scrollY }, '');
         }
       } catch (e) { /* history/storage may be unavailable */ }
     }
-    const card = event.target.closest('.artist-card');
-    if (!card || !card.dataset.artistId) return;
-    try {
-      history.replaceState({
-        ...(history.state || {}),
-        galleryScroll: window.scrollY,
-        galleryArtist: card.dataset.artistId,
-      }, '');
-    } catch (e) { /* history may be unavailable */ }
-  });
-
-  main.addEventListener('click', (event) => {
-    const card = event.target.closest('.museum-card');
-    if (!card || !card.dataset.museumId) return;
-    try {
-      history.replaceState({
-        ...(history.state || {}),
-        museumsScroll: window.scrollY,
-        museumsCard: card.dataset.museumId,
-      }, '');
-    } catch (e) { /* history may be unavailable */ }
   });
 
   soundBtn.addEventListener('click', () => {
