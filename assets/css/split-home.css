@@ -31,11 +31,22 @@
       transform: translateX(-50%);
       background: linear-gradient(transparent, rgba(200, 164, 92, 0.68) 28%, rgba(200, 164, 92, 0.68) 72%, transparent);
       pointer-events: none;
-      transition: opacity 1s var(--ease);
+      transition: left 0.48s var(--ease);
     }
-    .split:not([data-state="split"])::after { opacity: 0; }
+    /* Та же золотая линия служит границей и у открытой створки: при
+       смене состояния она едет вместе с границей по той же траектории. */
+    .split[data-state="artists"]::after { left: calc(var(--rail) - 1px); }
+    .split[data-state="museums"]::after { left: calc(100% - var(--rail) - 1px); }
+    .split.is-panel-crossing:not(.is-panel-switching-sides)::after {
+      transition-duration: 0.96s;
+      transition-timing-function: cubic-bezier(0.2, 0.65, 0.2, 1);
+    }
+    .split.is-panel-switching-sides::after {
+      transition-duration: 0.48s;
+      transition-timing-function: cubic-bezier(0.2, 0.65, 0.2, 1);
+    }
     /* Золотая линия сверху заканчивается ровно на кнопке «Звук». */
-    .split[data-state="split"]::after {
+    .split::after {
       bottom: calc(clamp(22px, 4vh, 42px) + 48px + 38px);
     }
     .split::before {
@@ -59,7 +70,7 @@
       overflow: hidden;
       isolation: isolate;
     }
-    .panel--museums { left: 0; width: 50%; border-right: 2px solid rgba(200, 164, 92, 0.55); }
+    .panel--museums { left: 0; width: 50%; border-right: 2px solid transparent; }
     .panel--artists { right: 0; width: 50%; }
     .split[data-state="museums"] .panel--museums { width: calc(100% - var(--rail)); }
     .split[data-state="museums"] .panel--artists { width: var(--rail); }
@@ -380,6 +391,24 @@
       color: var(--paper);
       transition: color 0.22s var(--ease), text-shadow 0.5s var(--ease);
     }
+    .panel__title-button {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: none;
+      color: inherit;
+      font: inherit;
+      letter-spacing: inherit;
+      line-height: inherit;
+      text-align: inherit;
+      cursor: pointer;
+      pointer-events: auto;
+      transition: color 0.22s var(--ease);
+    }
+    .panel__title-button:hover,
+    .panel__title-button:focus-visible { color: var(--gold); }
+    .panel__title-button:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
+    .split[data-state="split"] .panel__title-button { pointer-events: none; }
     .panel__sub {
       max-width: 46ch;
       margin-top: clamp(18px, 2.6vh, 28px);
@@ -884,6 +913,8 @@
     .screen-search__meta { color: var(--muted); font-size: 11.5px; line-height: 1.3; }
     .screen-search__empty { padding: 16px 18px; color: var(--paper-2); font-size: 13px; line-height: 1.5; }
     .screen-sound {
+      position: relative;
+      isolation: isolate;
       flex: none;
       display: inline-flex;
       align-items: center;
@@ -930,13 +961,13 @@
       z-index: 0;
       top: calc(clamp(78px, 9vh, 112px) + clamp(37px, 3.7vw, 56px));
       left: 50%;
-      width: min(48vw, 560px);
-      height: clamp(140px, 20vh, 180px);
+      width: min(40vw, 340px);
+      height: clamp(96px, 12.5vh, 118px);
       transform: translate(-50%, -50%);
       border-radius: 50%;
       pointer-events: none;
       background: radial-gradient(ellipse at 50% 50%, rgba(7, 6, 5, 0.95) 0%, rgba(7, 6, 5, 0.84) 38%, rgba(7, 6, 5, 0.44) 65%, rgba(7, 6, 5, 0) 89%);
-      filter: blur(18px);
+      filter: blur(14px);
     }
     .center__inner {
       position: relative;
@@ -978,7 +1009,7 @@
       pointer-events: auto;
       isolation: isolate;
     }
-    .center__sound__wave {
+    .screen-sound__wave {
       position: absolute;
       z-index: -1;
       inset: -1px;
@@ -988,7 +1019,7 @@
       pointer-events: none;
       animation: sound-wave 4.8s var(--ease) infinite;
     }
-    .center__sound__wave--late { animation-delay: 2.4s; }
+    .screen-sound__wave--late { animation-delay: 2.4s; }
     @keyframes sound-wave {
       0% { opacity: 0.55; transform: scale(1); }
       65%, 100% { opacity: 0; transform: scale(1.32); }
@@ -1024,13 +1055,12 @@
       transform: scale(0.985);
       pointer-events: none;
     }
-    .split.is-center-delayed::after { opacity: 0; }
-    /* Клик по половине на старте: центральные логотип, осевая линия,
-       кнопка «Звук» и ссылка исчезают в том же кадре — без fade-перехода
-       во время открытия панели. Возврат по логотипу (is-center-delayed)
-       идёт отдельным сценарием и это правило не затрагивает. */
-    .split.is-panel-moving:not([data-state="split"]):not(.is-center-delayed) .center,
-    .split.is-panel-moving:not([data-state="split"]):not(.is-center-delayed)::after {
+    /* Клик по половине на старте: центральные логотип, кнопка «Звук»
+       и ссылка исчезают в том же кадре — без fade-перехода во время
+       открытия панели. Возврат по логотипу (is-center-delayed) идёт
+       отдельным сценарием и это правило не затрагивает.
+       Осевая линия сюда НЕ входит: она теперь едет вместе с панелью. */
+    .split.is-panel-moving:not([data-state="split"]):not(.is-center-delayed) .center {
       transition: none !important;
     }
 
@@ -1095,7 +1125,7 @@
        а центральная линия заканчивается ровно на её верхней кромке. */
     @media (min-width: 1024px) {
       .center__sound { bottom: var(--intro-bottom); }
-      .split[data-state="split"]::after { bottom: calc(var(--intro-bottom) + 38px); }
+      .split::after { bottom: calc(var(--intro-bottom) + 38px); }
     }
     @media (min-width: 1024px) and (max-width: 1100px) {
       .center__sound { padding: 0 12px; }
@@ -1134,7 +1164,7 @@
         transition-delay: 0s !important;
       }
       .center__sound,
-      .center__sound__wave,
+      .screen-sound__wave,
       .panel__scroll,
       .panel__scroll::after { animation: none !important; }
     }

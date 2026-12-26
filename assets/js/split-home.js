@@ -463,6 +463,9 @@
       hit.inert = active;
       hit.setAttribute('aria-expanded', active ? 'true' : 'false');
     });
+    root.querySelectorAll('.panel__title-button').forEach((button) => {
+      button.tabIndex = next !== 'split' && button.closest('.panel').dataset.panel === next ? 0 : -1;
+    });
     root.querySelectorAll('.panel__content').forEach((content) => {
       content.inert = content.closest('.panel').dataset.panel !== next;
     });
