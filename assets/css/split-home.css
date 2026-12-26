@@ -763,22 +763,6 @@
       letter-spacing: 0.01em;
     }
 
-    /* Нижний градиент появляется поверх контента именно при прокрутке. */
-    .scroll-fade {
-      position: absolute;
-      z-index: 16;
-      left: 0;
-      right: var(--rail);
-      bottom: 0;
-      height: clamp(110px, 20vh, 210px);
-      opacity: 0;
-      pointer-events: none;
-      background: linear-gradient(180deg, transparent 0%, rgba(11, 10, 9, 0.6) 48%, var(--ink) 100%);
-      transition: opacity 0.55s var(--ease);
-    }
-    .split[data-state="artists"] .scroll-fade { left: var(--rail); right: 0; }
-    .split.is-scrolled .scroll-fade { opacity: 1; }
-
     /* --- поиск и звук поверх стартового экрана --- */
     .screen-tools {
       position: absolute;
@@ -1176,7 +1160,6 @@
       .panel__title { letter-spacing: -0.04em; }
       .center__lede { max-width: 34ch; }
       .panel__content { padding: 120px 22px 150px; }
-      .scroll-fade { height: clamp(90px, 16vh, 150px); }
     }
     @media (min-width: 761px) and (max-width: 820px) {
       .center__inner { width: calc(100% - 24px); }
