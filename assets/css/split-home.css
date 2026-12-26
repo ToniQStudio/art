@@ -423,38 +423,9 @@
       animation: scroll-cue-pulse 2.2s var(--ease) infinite;
     }
     .panel__scroll:hover { border-color: var(--gold); background: #000; }
-    .panel__scroll:focus-visible, .panel-arrow:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+    .panel__scroll:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
     .split.is-scrolled .panel__scroll { opacity: 0; visibility: hidden; pointer-events: none; }
 
-    /* Стрелки у закрытой панели: центрированы на цветной границе и
-       показывают направление к соседнему разделу. Это ссылки на его hash. */
-    .panel-arrow {
-      position: absolute;
-      z-index: 19;
-      bottom: calc(var(--intro-bottom) - var(--scroll-cue-gap) - var(--scroll-cue-size) * 0.5);
-      display: grid;
-      place-items: center;
-      width: var(--scroll-cue-size);
-      height: var(--scroll-cue-size);
-      border: 1px solid rgba(200, 164, 92, 0.68);
-      border-radius: 50%;
-      background: #000;
-      color: var(--gold);
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-      transform: translate(-50%, 50%);
-      transition: opacity 0.3s var(--ease), visibility 0.3s var(--ease), background-color 0.25s var(--ease), border-color 0.25s var(--ease);
-    }
-    .panel-arrow--museums { left: var(--rail); }
-    .panel-arrow--artists { left: calc(100% - var(--rail)); }
-    .panel-arrow svg { width: 47%; height: 47%; display: block; }
-    .panel-arrow--museums svg { transform: rotate(90deg); }
-    .panel-arrow--artists svg { transform: rotate(-90deg); }
-    .panel-arrow:hover { border-color: var(--gold); background: #000; }
-    .split[data-state="artists"] .panel-arrow--museums,
-    .split[data-state="museums"] .panel-arrow--artists { opacity: 1; visibility: visible; pointer-events: auto; }
-    .split.is-panel-moving .panel-arrow { opacity: 0; visibility: hidden; pointer-events: none; }
     /* Заголовок и подзаголовок панели остаются на месте при прокрутке:
        уезжает не текст, а непрозрачная лента, которая поднимается снизу
        и перекрывает его. */
