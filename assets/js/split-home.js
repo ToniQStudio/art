@@ -490,6 +490,11 @@
   const PANEL_MOTION_MS = 1900;
   const CROSSING_MOTION_MS = 720;
   const CROSSING_CLEANUP_MS = 1100;
+  // Раскрытие из старта и скрытие по логотипу — на треть медленнее.
+  // Переключение открытая↔открытая остаётся быстрым (360/550ms).
+  const OPENING_MOTION_MS = Math.round(CROSSING_MOTION_MS * 4 / 3); // 960
+  const OPENING_CLEANUP_MS = Math.round(CROSSING_CLEANUP_MS * 4 / 3); // 1467
+  const RETURN_TO_SPLIT_MS = Math.round(1150 * 4 / 3); // 1533
   const CROSSING_EASE = 'cubic-bezier(0.2, 0.65, 0.2, 1)';
   const TOOLS_FADE_OUT_MS = 650;
   const TOOLS_FADE_IN_MS = 550;
@@ -543,8 +548,8 @@
       ],
       { duration, easing: CROSSING_EASE, fill: 'both' }
     );
-    // Не снимаем fill после 720 мс: иначе уходящая мозаика на мгновение
-    // прыгнет обратно к левому краю, пока до 1100 мс ещё действует класс
+    // Не снимаем fill по окончании движения: иначе уходящая мозаика на
+    // мгновение прыгнет обратно к левому краю, пока ещё действует класс
     // перехода. Анимацию снимет общий таймер вместе с классом.
     panelSlideAnimation = animation;
     animation.finished.then(() => {
@@ -635,10 +640,10 @@
       }
       if (railShift === null) railShift = measureRailShiftFor(next);
     }
-    const crossingDuration = sides ? CROSSING_MOTION_MS / 2 : CROSSING_MOTION_MS;
+    const crossingDuration = sides ? CROSSING_MOTION_MS / 2 : OPENING_MOTION_MS;
     const motionMs = crossing
-      ? (sides ? CROSSING_CLEANUP_MS / 2 : CROSSING_CLEANUP_MS)
-      : returningToSplit ? 1150 : PANEL_MOTION_MS;
+      ? (sides ? CROSSING_CLEANUP_MS / 2 : OPENING_CLEANUP_MS)
+      : returningToSplit ? RETURN_TO_SPLIT_MS : PANEL_MOTION_MS;
     root.classList.toggle('is-panel-crossing', crossing);
     root.classList.toggle('is-panel-switching-sides', sides);
     root.classList.toggle('is-center-delayed', returningToSplit);
@@ -674,6 +679,10 @@
         clearPanelSlide();
         // После остановки возврата снимаем и returning-классы: split снова
         // получает обычную сетку — строго 3 колонки музеев и 4 художников.
+        // Возврат теперь длится 1533ms, поэтому обновляем мозаику уже после
+        // снятия классов (иначе остаётся переполненный 8-колоночный набор).
+        ensureMosaic('museums');
+        ensureMosaic('artists');
       }, motionMs);
     }
   }
