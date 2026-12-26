@@ -81,10 +81,10 @@
 
   // Держим только те плитки, которые реально закрывают экран.
   // Раньше всегда было 96 музейных и 192 портретных плиток — лишние пересчитывались при каждом кадре анимации.
-  function ensureMosaic(kind) {
+  function ensureMosaic(kind, force = false) {
     const state = mosaics.get(kind);
     const view = root.dataset.state || 'split';
-    if (!state || (view !== 'split' && view !== kind) || !state.holder.clientWidth) return;
+    if (!state || (!force && view !== 'split' && view !== kind) || !state.holder.clientWidth) return;
     const { holder } = state;
     if (!state.count) appendMosaicTile(state);
     const columns = getComputedStyle(holder).gridTemplateColumns.split(/\s+/).filter(Boolean).length;
@@ -107,7 +107,10 @@
       panelWidth = returningToSplit ? holder.clientWidth : root.clientWidth / 2;
     } else {
       const content = holder.closest('.panel').querySelector('.panel__content');
-      panelWidth = content ? content.getBoundingClientRect().width : holder.clientWidth;
+      const contentWidth = content ? content.getBoundingClientRect().width : 0;
+      // У закрывающейся створки content уже display:none (width 0), но её
+      // мозаика в is-panel-crossing имеет полную ширину 100vw−rail.
+      panelWidth = contentWidth || holder.clientWidth;
     }
     const tileHeight = (panelWidth / columns) * (kind === 'museums' ? 0.5 : 1);
     if (!tileHeight) return;
@@ -716,8 +719,12 @@
     // нужные 4/8 колонок и правильное число плиток, её просто отодвигают.
     // Закрытая же створка заранее подогнана под 4×5 / 2×5 (fitClosedMosaicForSplit).
     if (!returningToSplit) {
-      ensureMosaic('museums');
-      ensureMosaic('artists');
+      // При открытии/переключении вторая (закрывающаяся) створка тоже
+      // должна на всю высоту заполниться плитками: её колонки в новом
+      // состоянии уже открытые, поэтому force добирает нужное число,
+      // пока она ещё видна во время движения.
+      ensureMosaic('museums', crossing);
+      ensureMosaic('artists', crossing);
     }
     if (crossing) {
       // Обе створки всегда едут одновременно: закрывающаяся и открывающаяся
