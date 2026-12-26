@@ -67,12 +67,12 @@
     .split[data-state="artists"] .panel--artists { width: calc(100% - var(--rail)); }
     /* В исходной развилке единственная осевая линия — ::after, которая заканчивается на кнопке «Звук». */
     .split[data-state="split"] .panel--museums { border-right-width: 0; }
-    .split.is-panel-moving .panel { transition: width 1.4667s var(--ease); }
+    .split.is-panel-moving .panel { transition: width 0.48s var(--ease); }
     .split.is-measuring *,
     .split.is-measuring *::before,
     .split.is-measuring *::after { transition: none !important; }
     .split.is-panel-moving .panel__intro {
-      transition: opacity 0.8667s var(--ease), visibility 0.8667s var(--ease), transform 1.4667s var(--ease), bottom 1.4667s var(--ease), translate 1.4667s var(--ease);
+      transition: opacity 0.48s var(--ease), visibility 0.48s var(--ease), transform 0.48s var(--ease), bottom 0.48s var(--ease), translate 0.48s var(--ease);
     }
     .split.is-panel-moving[data-state="museums"] .panel--museums .panel__intro { --intro-enter-x: -100vw; }
     .split.is-panel-moving[data-state="artists"] .panel--artists .panel__intro { --intro-enter-x: 100vw; }
@@ -132,7 +132,7 @@
        рассеивается синхронно с движением до полностью прозрачной. */
     .split.is-panel-moving[data-state="split"].is-returning-from-artists .panel--museums .panel__mosaic,
     .split.is-panel-moving[data-state="split"].is-returning-from-museums .panel--artists .panel__mosaic {
-      animation: return-closed-reveal 1.5333s linear both;
+      animation: return-closed-reveal 0.48s linear both;
     }
     /* Hover-вуаль активной панели в момент клика быстро тает (но не
        исчезает в одном кадре); новый hover на полпути не включаем. */
@@ -142,7 +142,7 @@
       animation: return-hover-out 0.36s var(--ease) both;
     }
     .split.is-panel-moving .panel__mosaic {
-      transition: opacity 1.3333s var(--ease), transform 1.4667s var(--ease), filter 1.4667s var(--ease);
+      transition: opacity 0.48s var(--ease), transform 0.48s var(--ease), filter 0.48s var(--ease);
     }
     /* Любое открытие/переключение створок (в том числе из равного старта):
        быстрее, отзывчивее в начале, плитки фиксированного размера едут
@@ -569,6 +569,12 @@
       transition-duration: 0s !important;
       animation-duration: 0s !important;
       animation-delay: 0s !important;
+    }
+    /* Но заголовок/текст активных Музеев должны, как у Художников,
+       выехать на место после открытия панели — возвращаем только эту
+       анимацию (остальные вторичные анимации сброс оставляет в 0). */
+    .split.is-panel-switching-sides[data-state="museums"] .panel--museums .panel__intro {
+      animation-duration: 0.6667s !important;
     }
     .split[data-state="museums"] .panel--museums .panel__content,
     .split[data-state="artists"] .panel--artists .panel__content { opacity: 1; }

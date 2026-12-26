@@ -513,15 +513,14 @@
   const PANEL_MOTION_MS = 1900;
   const CROSSING_MOTION_MS = 720;
   const CROSSING_CLEANUP_MS = 1100;
-  // Раскрытие из старта и скрытие по логотипу — на треть медленнее.
-  // Переключение открытая↔открытая остаётся быстрым (360/550ms).
-  const OPENING_MOTION_MS = Math.round(CROSSING_MOTION_MS * 4 / 3); // 960
-  const OPENING_CLEANUP_MS = Math.round(CROSSING_CLEANUP_MS * 4 / 3); // 1467
-  const RETURN_TO_SPLIT_MS = Math.round(1150 * 4 / 3); // 1533
-  // Боковое переключение: было 360/550 (вдвое быстрее 720/1100), стало
-  // медленнее ещё на треть — 480/733. Раскрытие/скрытие выше не трогаем.
+  // Боковое переключение: после ускорения вдвое и замедления на треть — 480/733.
   const SIDE_MOTION_MS = Math.round(CROSSING_MOTION_MS * 2 / 3); // 480
   const SIDE_CLEANUP_MS = Math.round(CROSSING_CLEANUP_MS * 2 / 3); // 733
+  // Возврат по логотипу теперь с той же скоростью, что боковое переключение.
+  const RETURN_TO_SPLIT_MS = SIDE_CLEANUP_MS; // 733
+  // Раскрытие из старта — на треть медленнее базовых 720/1100.
+  const OPENING_MOTION_MS = Math.round(CROSSING_MOTION_MS * 4 / 3); // 960
+  const OPENING_CLEANUP_MS = Math.round(CROSSING_CLEANUP_MS * 4 / 3); // 1467
   const CROSSING_EASE = 'cubic-bezier(0.2, 0.65, 0.2, 1)';
 
   function clearPanelSlide() {
