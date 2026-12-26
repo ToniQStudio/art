@@ -135,8 +135,10 @@
     .split[data-state="split"].is-returning-from-museums .panel--museums .panel__mosaic {
       width: calc(100vw - var(--rail));
       grid-template-columns: repeat(6, minmax(0, 1fr));
-      transform-origin: 100% 0;
-      transform: translateX(var(--return-shift, 0px)) scale(var(--return-scale, 1));
+      /* Как у художников: только равномерный scale от левого края, без
+         сдвига. Возвращаются те же первые 3 колонки, что были на старте. */
+      transform-origin: 0 0;
+      transform: scale(var(--return-scale, 1));
     }
     @keyframes return-closed-reveal {
       from { opacity: 0; }
@@ -288,7 +290,11 @@
     /* Квадратные портреты и широкие фотографии музеев: без зазоров, кадр заполняет карточку. */
     .panel--museums .panel__mosaic,
     .panel--artists .panel__mosaic {
-      grid-auto-rows: auto;
+      /* max-content, а не auto: при 6/8 колонках auto-треки сжимались
+         под 900px (150/90px), а квадрат/4:3 плитка оставалась 169/225px и
+         перекрывалась следующим рядом — видимые карточки теряли высоту и
+         пропорции. max-content держит ряд ровно по высоте плитки. */
+      grid-auto-rows: max-content;
       align-content: start;
       justify-content: center;
       gap: 0;

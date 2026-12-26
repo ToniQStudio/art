@@ -425,8 +425,8 @@
   }
 
   // Геометрия возврата по логотипу: активная открытая сетка (W = 100vw−rail)
-  // равномерно увеличивается до ширины вьюпорта и заполняет половину ровно
-  // четырьмя/тремя колонками. Для музеев её ещё нужно сдвинуть к левому краю.
+  // равномерно увеличивается от левого края до ширины вьюпорта и заполняет
+  // половину ровно четырьмя/тремя колонками — у обоих разделов одинаково.
   function syncReturnGeometry(kind) {
     if (!root.querySelector(`.panel--${kind} .panel__mosaic`)) return;
     // Та же формула rail, что у .split: clamp(54px, 6.2vw, 92px). Ширина
@@ -436,7 +436,6 @@
     const width = root.clientWidth - rail;
     if (!width) return;
     root.style.setProperty('--return-scale', String(root.clientWidth / width));
-    root.style.setProperty('--return-shift', `${root.clientWidth / 2 - width}px`);
   }
 
   // До начала анимации меряем геометрию будущего открытого состояния без
