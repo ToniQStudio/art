@@ -795,6 +795,10 @@
   "bytes": 1435813,
   "dur": 123.72
  },
+ "ge-last-supper": {
+  "bytes": 469247,
+  "dur": 113.54
+ },
  "geertgen-adoration": {
   "bytes": 1455518,
   "dur": 126.29
@@ -1050,6 +1054,10 @@
  "ivanov-christ": {
   "bytes": 1663936,
   "dur": 144.17
+ },
+ "ivanov-magdalene": {
+  "bytes": 437692,
+  "dur": 107.35
  },
  "johns-flag": {
   "bytes": 1607668,

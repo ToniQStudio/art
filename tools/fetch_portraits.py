@@ -103,6 +103,9 @@ SOURCES = {
     "rothko": ("en", "Mark Rothko"),
     "warhol": ("en", "Andy Warhol"),
     "magritte": ("en", "René Magritte"),
+    # новые работы Русского музея, 27.12.2026
+    "ge": ("en", "Nikolai Ge"),
+    "ivanov": ("en", "Alexander Andreyevich Ivanov"),
 }
 
 

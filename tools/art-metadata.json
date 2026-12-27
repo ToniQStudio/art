@@ -1,4187 +1,4197 @@
 {
- "giotto-kiss": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "giotto-lament": {
-  "size": "200х185см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "giotto-ognissanti": {
-  "size": "325х204см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "rublev-trinity": {
-  "size": "141,5х114см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "rublev-archangel": {
-  "size": "158х108см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "rublev-paul": {
-  "size": "160х108,5см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "leonardo-mona": {
-  "size": "79,4х53,4см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "leonardo-ermine": {
-  "size": "54х39см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "leonardo-vitruvian": {
-  "size": "34,4х25,5см",
-  "material": "бумага",
-  "technique": "акварель"
- },
- "michelangelo-libyan": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "michelangelo-fall": {
-  "size": "280х570см",
-  "material": "дерево",
-  "technique": "фреска"
- },
- "botticelli-venus": {
-  "size": "173х279см",
+ "aivazovsky-among": {
   "material": "холст",
-  "technique": "темпера"
- },
- "botticelli-primavera": {
-  "size": "207х319см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "rembrandt-nightwatch": {
-  "size": "363х437см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-prodigal": {
-  "size": "262х205см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-selfportrait": {
-  "size": "114,3х125,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vermeer-girl": {
-  "size": "44,5х39см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vermeer-milkmaid": {
-  "size": "45,5х41см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vermeer-delft": {
-  "size": "96,5х115,7см",
-  "material": "холст",
-  "technique": "масло"
- },
- "turner-rain": {
-  "size": "—",
-  "material": "бумага",
-  "technique": "гравюра"
- },
- "turner-temeraire": {
-  "size": "90,7х121,6см",
-  "material": "холст",
-  "technique": "масло"
- },
- "turner-slave": {
-  "size": "91х123см",
-  "material": "холст",
-  "technique": "масло"
- },
- "bryullov-pompeii": {
-  "size": "466х651см",
-  "material": "холст",
-  "technique": "литография"
- },
- "bryullov-horsewoman": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "bryullov-samoilova": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "aivazovsky-ninth": {
-  "size": "221х332см",
-  "material": "холст",
+  "size": "58х96см",
   "technique": "масло"
  },
  "aivazovsky-blacksea": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "aivazovsky-among": {
-  "size": "58х96см",
-  "material": "холст",
-  "technique": "масло"
- },
- "repin-barge": {
-  "size": "131,5х281см",
-  "material": "холст",
-  "technique": "масло"
- },
- "repin-ivan": {
-  "size": "199,5х254см",
-  "material": "холст",
-  "technique": "масло"
- },
- "repin-expect": {
-  "size": "160,5х167,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "shishkin-morning": {
-  "size": "139х213см",
-  "material": "холст",
-  "technique": "масло"
- },
- "shishkin-rye": {
-  "size": "107х187см",
-  "material": "холст",
-  "technique": "масло"
- },
- "shishkin-mast": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-bogatyrs": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-alyonushka": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-knight": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-impression": {
-  "size": "50х65см",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-lilies": {
-  "size": "219х602см",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-meules": {
-  "size": "60х100,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "levitan-autumn": {
-  "size": "82х126см",
-  "material": "холст",
-  "technique": "масло"
- },
- "levitan-march": {
-  "size": "60х75см",
-  "material": "холст",
-  "technique": "масло"
- },
- "levitan-peace": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-starry": {
-  "size": "73,7х92,1см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-sunflowers": {
-  "size": "95х73см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-selfportrait": {
-  "size": "60,5х50см",
-  "material": "холст",
-  "technique": "масло"
- },
- "serov-peaches": {
-  "size": "91х85см",
-  "material": "холст",
-  "technique": "масло"
- },
- "serov-europa": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "serov-chaliapin": {
-  "size": "235х133см",
-  "material": "холст",
-  "technique": "уголь"
- },
- "matisse-dance": {
-  "size": "260х391см",
-  "material": "холст",
-  "technique": "масло"
- },
- "matisse-music": {
-  "size": "260х389см",
-  "material": "холст",
-  "technique": "масло"
- },
- "matisse-greenstripe": {
-  "size": "40,5х32,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "malevich-black": {
-  "size": "79,5х79,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "malevich-red": {
-  "size": "53х53см",
-  "material": "холст",
-  "technique": "масло"
- },
- "malevich-suprematist": {
-  "size": "88,5х71см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kandinsky-comp7": {
-  "size": "200х300см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kandinsky-yrb": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "van-eyck-arnolfini": {
-  "size": "82,2х60см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "van-eyck-rolin": {
-  "size": "66х62см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "van-eyck-man": {
-  "size": "26х19см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "duccio-maesta": {
-  "size": "213х396см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "duccio-rucellai": {
-  "size": "450х290см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "cimabue-crucifix": {
-  "size": "336х267см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "cimabue-trinita": {
-  "size": "384х223см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "cimabue-flagellation": {
-  "size": "25х20см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "simone-annunciation": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "simone-maesta": {
-  "size": "763х9708см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "simone-guidoriccio": {
-  "size": "340х968см",
-  "material": "дерево",
-  "technique": "фреска"
- },
- "ambrogio-good-government": {
-  "size": "200х770см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "ambrogio-presentation": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "ambrogio-annunciation": {
-  "size": "127х120см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "theophanes-transfiguration": {
-  "size": "184х134см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "theophanes-pantocrator": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "theophanes-don": {
-  "size": "86х67см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "dionysius-crucifixion": {
-  "size": "85х52см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "dionysius-hodegetria": {
-  "size": "135х111см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "dionysius-council": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "raphael-sistine": {
-  "size": "269,5х201см",
-  "material": "холст",
-  "technique": "масло"
- },
- "raphael-graces": {
-  "size": "17х17см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "titian-venus": {
-  "size": "119х165см",
-  "material": "холст",
-  "technique": "масло"
- },
- "titian-bacchus": {
-  "size": "176,5х191см",
-  "material": "холст",
-  "technique": "масло"
- },
- "titian-assumption": {
-  "size": "690х360см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "david-recamier": {
-  "size": "174х244см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "durer-adam-eve": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "durer-melencolia": {
-  "size": "24,2х18,8см",
-  "material": "бумага",
-  "technique": "гравюра"
- },
- "bosch-garden": {
-  "size": "205,5х390см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-ship": {
-  "size": "58х32,5см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-anthony": {
-  "size": "131,5х238см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bruegel-hunters": {
-  "size": "117х162см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bruegel-babel": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bruegel-wedding": {
-  "size": "113х164см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "masaccio-trinity": {
-  "size": "667х317см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "masaccio-expulsion": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "masaccio-tribute": {
-  "size": "255х598см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "caravaggio-calling": {
-  "size": "340х322см",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-judith": {
-  "size": "145х195см",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-basket": {
-  "size": "47х61см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-leucippus": {
-  "size": "224х210,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-descent": {
-  "size": "297х200см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-venus": {
-  "size": "123х98см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "velazquez-meninas": {
-  "size": "320х279см",
-  "material": "холст",
-  "technique": "масло"
- },
- "velazquez-breda": {
-  "size": "307х367см",
-  "material": "холст",
-  "technique": "масло"
- },
- "velazquez-innocent": {
-  "size": "141х119см",
-  "material": "холст",
-  "technique": "масло"
- },
- "van-dyck-charles": {
-  "size": "367х292,1см",
-  "material": "холст",
-  "technique": "масло"
- },
- "van-dyck-bentivoglio": {
-  "size": "195х147см",
-  "material": "холст",
-  "technique": "масло"
- },
- "van-dyck-self": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "hals-laughing": {
-  "size": "83х67,3см",
-  "material": "холст",
-  "technique": "масло"
- },
- "hals-regents": {
-  "size": "172,3х256см",
-  "material": "холст",
-  "technique": "масло"
- },
- "hals-gypsy": {
-  "size": "58х52см",
-  "material": "холст",
-  "technique": "масло"
- },
- "artemisia-judith": {
-  "size": "199х162,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "artemisia-susanna": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "artemisia-catherine": {
-  "size": "71,4х69см",
-  "material": "холст",
-  "technique": "масло"
- },
- "annibale-bean": {
-  "size": "57х68см",
-  "material": "холст",
-  "technique": "масло"
- },
- "annibale-triumph": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "annibale-pieta": {
-  "size": "156х149см",
-  "material": "холст",
-  "technique": "масло"
- },
- "poussin-sabines-louvre": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "poussin-arcadia": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "delacroix-liberty": {
-  "size": "260х325см",
-  "material": "холст",
-  "technique": "масло"
- },
- "delacroix-sardanapalus": {
-  "size": "392х496см",
-  "material": "холст",
-  "technique": "масло"
- },
- "delacroix-algiers": {
-  "size": "180х229см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gericault-raft": {
-  "size": "491х716см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gericault-chasseur": {
-  "size": "349х266см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gericault-derby": {
-  "size": "92х123см",
-  "material": "холст",
-  "technique": "масло"
- },
- "friedrich-wanderer": {
-  "size": "95х75см",
-  "material": "холст",
-  "technique": "масло"
- },
- "friedrich-monk": {
-  "size": "110х171,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "friedrich-rugen": {
-  "size": "90,5х71см",
-  "material": "холст",
-  "technique": "масло"
- },
- "constable-haywain": {
-  "size": "130,2х185,4см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "constable-salisbury": {
-  "size": "154х192см",
-  "material": "холст",
-  "technique": "масло"
- },
- "constable-white-horse": {
-  "size": "131х188см",
-  "material": "холст",
-  "technique": "масло"
- },
- "goya-third-may": {
-  "size": "268х347см",
-  "material": "холст",
-  "technique": "масло"
- },
- "goya-maja": {
-  "size": "98х191см",
-  "material": "холст",
-  "technique": "масло"
- },
- "goya-saturn": {
-  "size": "143,5х81,4см",
-  "material": "холст",
-  "technique": "смешанная техника"
- },
- "kiprensky-pushkin": {
-  "size": "—",
-  "material": "бумага",
-  "technique": "гравюра"
- },
- "kiprensky-self": {
-  "size": "49х42,7см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kiprensky-liza": {
-  "size": "45х39см",
-  "material": "холст",
-  "technique": "масло"
- },
- "blake-dragon": {
-  "size": "—",
-  "material": "бумага",
-  "technique": "акварель"
- },
- "blake-ancient": {
-  "size": "23,3х16,8см",
-  "material": "бумага",
-  "technique": "гравюра"
- },
- "blake-newton": {
-  "size": "460х600см",
-  "material": "бумага",
-  "technique": "гравюра"
- },
- "courbet-studio": {
-  "size": "361х598см",
-  "material": "холст",
-  "technique": "масло"
- },
- "courbet-wheat": {
-  "size": "131х167см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "millet-gleaners": {
-  "size": "83,5х110см",
-  "material": "холст",
-  "technique": "масло"
- },
- "millet-angelus": {
-  "size": "55,5х66см",
-  "material": "холст",
-  "technique": "масло"
- },
- "millet-sower": {
-  "size": "101,6х82,6см",
-  "material": "холст",
-  "technique": "масло"
- },
- "daumier-carriage": {
-  "size": "65х90см",
-  "material": "холст",
-  "technique": "масло"
- },
- "daumier-laundress": {
-  "size": "49х33см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "daumier-crispin": {
-  "size": "60х82см",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-streltsy": {
-  "size": "218х379см",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-morozova": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-yermak": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "kramskoi-christ": {
-  "size": "180х210см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kramskoi-tolstoy": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "kramskoi-unknown": {
-  "size": "75,5х99см",
-  "material": "холст",
-  "technique": "масло"
- },
- "perov-troika": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "perov-procession": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "perov-hunters": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "corot-mortefontaine": {
-  "size": "65х89см",
-  "material": "холст",
-  "technique": "масло"
- },
- "corot-bridge": {
-  "size": "46х60см",
-  "material": "холст",
-  "technique": "масло"
- },
- "corot-pearl": {
-  "size": "70х55см",
-  "material": "холст",
-  "technique": "масло"
- },
- "manet-dejeuner": {
-  "size": "208х264,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "manet-olympia": {
-  "size": "130,5х190см",
-  "material": "холст",
-  "technique": "масло"
- },
- "manet-folies": {
-  "size": "96х130см",
-  "material": "холст",
-  "technique": "масло"
- },
- "renoir-boating": {
-  "size": "130,2х175,6см",
-  "material": "холст",
-  "technique": "масло"
- },
- "renoir-galette": {
-  "size": "131х176см",
-  "material": "холст",
-  "technique": "масло"
- },
- "renoir-umbrellas": {
-  "size": "—",
-  "material": "холст",
-  "technique": "фреска"
- },
- "degas-dance-met": {
-  "size": "84х77см",
-  "material": "холст",
-  "technique": "масло"
- },
- "degas-absinthe": {
-  "size": "92х68,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "degas-blue": {
-  "size": "65х65см",
-  "material": "бумага",
-  "technique": "акварель"
- },
- "pissarro-boulevard": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "pissarro-pontoise": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "pissarro-red-roofs": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "sisley-snow": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "sisley-regatta": {
-  "size": "—",
   "material": "холст",
-  "technique": "масло"
- },
- "sisley-argenteuil": {
   "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "morisot-cradle": {
-  "size": "56х46см",
-  "material": "холст",
-  "technique": "масло"
- },
- "morisot-toilette": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "morisot-psyche": {
-  "size": "65х54см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "korovin-chaliapin": {
-  "size": "65х81см",
-  "material": "холст",
-  "technique": "масло"
- },
- "korovin-paris": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "korovin-cafe": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "grabar-february": {
-  "size": "142,6х84,8см",
-  "material": "холст",
-  "technique": "масло"
- },
- "grabar-march": {
-  "size": "80х62см",
-  "material": "холст",
-  "technique": "масло"
- },
- "grabar-pears": {
-  "size": "73,8х60,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "klimt-kiss": {
-  "size": "180х180см",
-  "material": "холст",
-  "technique": "масло"
- },
- "klimt-adele": {
-  "size": "138х162см",
-  "material": "холст",
-  "technique": "масло"
- },
- "klimt-tree": {
-  "size": "200х102см",
-  "material": "дерево",
-  "technique": "гуашь"
- },
- "mucha-gismonda": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "mucha-seasons": {
-  "size": "высота 104см",
-  "material": "бумага",
-  "technique": "пастель"
- },
- "mucha-lorenzaccio": {
-  "size": "—",
-  "material": "бумага",
-  "technique": "литография"
- },
- "vrubel-demon": {
-  "size": "116,5х213,8см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vrubel-pan": {
-  "size": "124х106см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vrubel-swan": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "somov-lady": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "somov-harlequin": {
-  "size": "49х38см",
-  "material": "холст",
-  "technique": "масло"
- },
- "somov-blok": {
-  "size": "—",
-  "material": "бумага",
-  "technique": "гуашь"
- },
- "toulouse-moulin": {
-  "size": "123х141см",
-  "material": "холст",
-  "technique": "масло"
- },
- "toulouse-self": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "toulouse-bed": {
-  "size": "—",
-  "material": "картон",
-  "technique": "масло"
- },
- "toorop-brides": {
-  "size": "78х98см",
-  "material": "бумага",
-  "technique": "уголь"
- },
- "toorop-sea": {
-  "size": "74,7х65,9см",
-  "material": "холст",
-  "technique": "масло"
- },
- "toorop-sphinx": {
-  "size": "126х135см",
-  "material": "холст",
-  "technique": "акварель"
- },
- "picasso-demoiselles": {
-  "size": "243,9х233,7см",
-  "material": "холст",
-  "technique": "масло"
- },
- "picasso-guernica": {
-  "size": "349х776см",
-  "material": "холст",
-  "technique": "масло"
- },
- "picasso-vollard": {
-  "size": "92х65,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "dali-persistence": {
-  "size": "24,1х33см",
-  "material": "холст",
-  "technique": "масло"
- },
- "dali-dream": {
-  "size": "51х41см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "dali-elephants": {
-  "size": "49х60см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kahlo-two-fridas": {
-  "size": "173,5х173см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kahlo-thorn": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "kahlo-column": {
-  "size": "40х31см",
-  "material": "холст",
-  "technique": "масло"
- },
- "pollock-autumn": {
-  "size": "269,9х528,3см",
-  "material": "холст",
-  "technique": "эмаль"
- },
- "pollock-lavender": {
-  "size": "221х299,7см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rothko-rust": {
-  "size": "292,7х233,7см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rothko-orange": {
-  "size": "236,2х206,4см",
-  "material": "холст",
-  "technique": "масло"
- },
- "warhol-soup": {
-  "size": "97х163см",
-  "material": "холст",
-  "technique": "эмаль"
- },
- "warhol-marilyn": {
-  "size": "205х145см",
-  "material": "холст",
-  "technique": "шелкография"
- },
- "warhol-flowers": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "шелкография"
- },
- "magritte-son": {
-  "size": "116х89см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-treachery": {
-  "size": "60,3х81,12см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-golconda": {
-  "size": "80х100,3см",
-  "material": "холст",
-  "technique": "масло"
- },
- "perov-fisherman": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "kramskoi-saltykov": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-after-battle": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-carpet": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "perov-ostrovsky": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "kramskoi-tretyakov": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-ivan-wolf": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-apotheosis": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-defeated": {
-  "size": "179,7х300,4см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-mortally": {
-  "size": "73х56,6см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-shipka": {
-  "size": "152х301,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-after-attack": {
-  "size": "183х402см",
-  "material": "холст",
-  "technique": "масло"
- },
- "petrov-red": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "petrov-petrograd": {
-  "size": "73х92см",
-  "material": "холст",
-  "technique": "масло"
- },
- "petrov-commissar": {
-  "size": "196х248см",
-  "material": "холст",
-  "technique": "масло"
- },
- "petrov-still": {
-  "size": "66х88см",
-  "material": "холст",
-  "technique": "масло"
- },
- "polenov-moscow": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "polenov-garden": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "polenov-pond": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "polenov-christ": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "savrasov-rooks": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "savrasov-thaw": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "savrasov-rainbow": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "savrasov-pechersky": {
-  "size": "101,5х131см",
-  "material": "холст",
-  "technique": "масло"
- },
- "picasso-girl-ball": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "picasso-old-guitarist": {
-  "size": "122,9х82,6см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "picasso-three-musicians": {
-  "size": "200,7х222,9см",
-  "material": "холст",
-  "technique": "масло"
- },
- "picasso-girl-mandolin": {
-  "size": "100,3х73,6см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rublev-saviour": {
-  "size": "158х105,5см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "rublev-gabriel": {
-  "size": "317х128см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "rublev-virgin": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "rublev-john": {
-  "size": "311х104,5см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "rublev-last-judgment": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "rublev-peter": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "theophanes-dormition": {
-  "size": "86х67см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "theophanes-john": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "theophanes-virgin": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "leonardo-last-supper": {
-  "size": "460х880см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "leonardo-rocks": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "leonardo-anne": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "leonardo-john": {
-  "size": "69х57см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "leonardo-annunciation": {
-  "size": "90х222см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "leonardo-adoration": {
-  "size": "244х240см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "michelangelo-delphic": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "michelangelo-isaiah": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "michelangelo-jeremiah": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "michelangelo-cumaean": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "michelangelo-saul": {
-  "size": "625х661см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "botticelli-pallas": {
-  "size": "207х148см",
-  "material": "холст",
-  "technique": "темпера"
- },
- "botticelli-magnificat": {
-  "size": "диаметр 118см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "botticelli-giuliano": {
-  "size": "75,5х52,5см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "durer-knight": {
-  "size": "24,8х19см",
-  "material": "бумага",
-  "technique": "гравюра"
- },
- "durer-jerome": {
-  "size": "249х191см",
-  "material": "дерево",
-  "technique": "гравюра"
- },
- "durer-four-apostles": {
-  "size": "212,8х76,2см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "durer-adoration": {
-  "size": "99х113,5см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "durer-hare": {
-  "size": "25х22,5см",
-  "material": "бумага",
-  "technique": "акварель"
- },
- "durer-hands": {
-  "size": "29,1х19,7см",
-  "material": "бумага",
-  "technique": "тушь"
- },
- "bosch-haywain": {
-  "size": "147,1х212см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-last-judgment": {
-  "size": "167х127,5см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-miser": {
-  "size": "93х31см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-stone": {
-  "size": "48,5х34,5см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-conjurer": {
-  "size": "53,6х65,3см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-crucifixion": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "caravaggio-conversion": {
-  "size": "230х175см",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-death-virgin": {
-  "size": "369х245см",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-madonna-pilgrims": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-bacchus": {
-  "size": "95х85см",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-narcissus": {
-  "size": "113х97см",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-jerome": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-anatomy": {
-  "size": "169,5х216,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-danae": {
-  "size": "185х202,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-bathsheba": {
-  "size": "142х142см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-samson": {
-  "size": "219,3х305см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-emmaus": {
-  "size": "68х65см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-syndics": {
-  "size": "191,5х279см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vermeer-letter": {
-  "size": "83х64,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vermeer-music": {
-  "size": "74х65см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vermeer-waterjug": {
-  "size": "45,7х40,6см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-graces": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-garden": {
-  "size": "198х283см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-lion": {
-  "size": "248,7х377,3см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-isabella": {
-  "size": "86х62см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-paris": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "rubens-helena": {
-  "size": "115х85см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bryullov-noon": {
-  "size": "64х55см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bryullov-bathsheba": {
-  "size": "175х126,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "bryullov-sisters": {
-  "size": "65х56см",
-  "material": "холст",
-  "technique": "масло"
- },
- "aivazovsky-mercury": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "aivazovsky-rainbow": {
-  "size": "105х136см",
-  "material": "холст",
-  "technique": "масло"
- },
- "aivazovsky-moon": {
-  "size": "98х129,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "aivazovsky-venice": {
-  "size": "116х188см",
-  "material": "холст",
   "technique": "масло"
  },
  "aivazovsky-chesma": {
+  "material": "холст",
   "size": "195х185см",
-  "material": "холст",
-  "technique": "масло"
- },
- "aivazovsky-wave": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "delacroix-dante": {
-  "size": "189х241,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "delacroix-chios": {
-  "size": "419х354см",
-  "material": "холст",
-  "technique": "масло"
- },
- "delacroix-lion": {
-  "size": "70х103см",
-  "material": "холст",
-  "technique": "масло"
- },
- "goya-maja-vestida": {
-  "size": "95х190см",
-  "material": "холст",
-  "technique": "масло"
- },
- "goya-family": {
-  "size": "280х336см",
-  "material": "холст",
-  "technique": "масло"
- },
- "goya-dog": {
-  "size": "131х79см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kiprensky-davydov": {
-  "size": "39х31см",
-  "material": "бумага",
-  "technique": "карандаш"
- },
- "kiprensky-rostopchina": {
-  "size": "41х35,7см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kiprensky-chelishchev": {
-  "size": "48х38см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "repin-kursk": {
-  "size": "178х285см",
-  "material": "холст",
-  "technique": "масло"
- },
- "repin-zaporozhye": {
-  "size": "203х358см",
-  "material": "бумага",
-  "technique": "масло"
- },
- "repin-mussorgsky": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "repin-tolstoy": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "repin-sadko": {
-  "size": "323х230см",
-  "material": "холст",
-  "technique": "масло"
- },
- "repin-autumn": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "shishkin-north": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "shishkin-pines": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "shishkin-wild": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "shishkin-rain": {
-  "size": "124х203см",
-  "material": "холст",
-  "technique": "масло"
- },
- "shishkin-snow": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "shishkin-mushrooms": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-suvorov": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-snowtown": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-menshikov": {
-  "size": "169,5х205,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-razin": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-convent": {
-  "size": "62х95см",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-olga": {
-  "size": "81х140см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kramskoi-mermaids": {
-  "size": "89,5х134см",
-  "material": "холст",
-  "technique": "масло"
- },
- "perov-birdcatcher": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-tamerlane": {
-  "size": "216х172,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-quiet": {
-  "size": "15х11см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-before": {
-  "size": "179х401см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-taj": {
-  "size": "40,2х55,4см",
-  "material": "холст",
-  "technique": "масло"
- },
- "polenov-autumn": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "polenov-pond-abramtsevo": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "savrasov-spring": {
-  "size": "95х140см",
-  "material": "холст",
-  "technique": "масло"
- },
- "savrasov-moose": {
-  "size": "62х88см",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-rouen": {
-  "size": "100,1х65,8см",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-stlazare": {
-  "size": "75,5х104см",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-poppies": {
-  "size": "60,5х92см",
-  "material": "холст",
-  "technique": "масло"
- },
- "levitan-bells": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "levitan-birch": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "levitan-flood": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "levitan-lake": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "levitan-stacks": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-cafe": {
-  "size": "80,7х65,3см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-bedroom": {
-  "size": "72,4х91,3см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-irises": {
-  "size": "74,3х94,3см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-crows": {
-  "size": "50,2х103см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-potatoes": {
-  "size": "82х114см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-almond": {
-  "size": "—",
-  "material": "холст",
-  "technique": "гравюра"
- },
- "vasnetsov-snowmaiden": {
-  "size": "115х79,8см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-princesses": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-sirin": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "serov-sunlight": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "serov-orlova": {
-  "size": "237,5х160см",
-  "material": "холст",
-  "technique": "эмаль"
- },
- "serov-peter": {
-  "size": "—",
-  "material": "холст",
-  "technique": "гуашь"
- },
- "vrubel-demon-down": {
-  "size": "139х387см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vrubel-lilac": {
-  "size": "214х342см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vrubel-pearl": {
-  "size": "35х44см",
-  "material": "бумага",
-  "technique": "акварель"
- },
- "vrubel-bogatyr": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vrubel-seraph": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vrubel-self": {
-  "size": "58х53см",
-  "material": "бумага",
-  "technique": "акварель"
- },
- "petrov-mother": {
-  "size": "100х110см",
-  "material": "холст",
-  "technique": "масло"
- },
- "petrov-self": {
-  "size": "80х65см",
-  "material": "холст",
-  "technique": "масло"
- },
- "matisse-redroom": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "matisse-joy": {
-  "size": "176,5х240,7см",
-  "material": "картон",
-  "technique": "масло"
- },
- "matisse-blue": {
-  "size": "92,1х140,3см",
-  "material": "холст",
-  "technique": "масло"
- },
- "malevich-white": {
-  "size": "79,4х79,4см",
-  "material": "холст",
-  "technique": "масло"
- },
- "malevich-englishman": {
-  "size": "88х57см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kandinsky-comp6": {
-  "size": "195х300см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kandinsky-imp7": {
-  "size": "131х97см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kandinsky-moscow": {
-  "size": "52х50см",
-  "material": "холст",
-  "technique": "масло"
- },
- "dali-soft": {
-  "size": "99,9х100см",
-  "material": "холст",
-  "technique": "масло"
- },
- "dali-galatea": {
-  "size": "65х54см",
-  "material": "холст",
-  "technique": "масло"
- },
- "dali-leda": {
-  "size": "167х267см",
-  "material": "холст",
-  "technique": "масло"
- },
- "warhol-coke": {
-  "size": "210х145см",
-  "material": "холст",
-  "technique": "шелкография"
- },
- "warhol-elvis": {
-  "size": "83х53см",
-  "material": "холст",
-  "technique": "шелкография"
- },
- "warhol-self": {
-  "size": "204,5х193см",
-  "material": "холст",
-  "technique": "шелкография"
- },
- "magritte-redmodel": {
-  "size": "45,2х55,2см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-jockey": {
-  "size": "200х145см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rothko-four-darks": {
-  "size": "258,6х295,6см",
-  "material": "холст",
-  "technique": "масло"
- },
- "veronese-cana": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "david-coronation": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "david-horatii": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "ingres-odalisque": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "ingres-turkish-bath": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "raphael-gardener": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-fortune": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "latour-cheat": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vermeer-lacemaker": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vermeer-astronomer": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "raphael-castiglione": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "watteau-cythera": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "watteau-gilles": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "fragonard-bolt": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "titian-pastoral": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "titian-entombment": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "goya-second-may": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "velazquez-spinners": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "velazquez-vulcan": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "weyden-descent": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "bruegel-triumph-death": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "elgreco-knight": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "elgreco-trinity": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "elgreco-shepherds": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "titian-charles-v": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "titian-venus-adonis": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "tintoretto-washing": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-artemisia": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-david-goliath": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "fra-angelico-annunciation": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-adoration-prado": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "michelangelo-doni": {
-  "size": "диаметр 120см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "caravaggio-medusa": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-isaac": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "raphael-goldfinch": {
-  "size": "107х77см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "raphael-leo": {
-  "size": "—",
-  "material": "бумага",
-  "technique": "гравюра"
- },
- "piero-urbino": {
-  "size": "47х33см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "uccello-sanromano": {
-  "size": "182х323см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "lippi-madonna": {
-  "size": "95х62см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "gentile-adoration": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "botticelli-calumny": {
-  "size": "62х91см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "botticelli-adoration": {
-  "size": "111х137см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "parmigianino-madonna": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "tintoretto-leda": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "titian-flora": {
-  "size": "80х64см",
-  "material": "холст",
-  "technique": "масло"
- },
- "andrea-sarto-harpies": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bronzino-eleonora": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "rembrandt-rabbi": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "ivanov-christ": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "levitan-vladimirka": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "pukirev-unequal": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "reshetnikov-deuce": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "tropinin-lacemaker": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "fedotov-matchmaking": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "chagall-above-city": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "leonardo-benois": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "leonardo-litta": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "giorgione-judith": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "caravaggio-lute": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "raphael-conestabile": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "raphael-holy-family": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "titian-danae-hermitage": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "titian-magdalene": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "titian-sebastian": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-union": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-perseus": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-bacchus": {
-  "size": "—",
-  "material": "холст",
-  "technique": "гравюра"
- },
- "rembrandt-flora": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-oldman-red": {
-  "size": "—",
-  "material": "холст",
-  "technique": "уголь"
- },
- "rembrandt-descent": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "elgreco-apostles": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "velazquez-breakfast": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "velazquez-olivares": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "gainsborough-blue": {
-  "size": "—",
-  "material": "бумага",
-  "technique": "пастель"
- },
- "vangogh-bush": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-huts": {
-  "size": "59х72см",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-lady-garden": {
-  "size": "82х101см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-rhone": {
-  "size": "72,5х92см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-auvers": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-gachet": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "manet-flutist": {
-  "size": "160,5х97см",
-  "material": "холст",
-  "technique": "масло"
- },
- "courbet-ornans": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-lilies-blue": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-woman-parasol": {
-  "size": "100х81см",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-magpie": {
-  "size": "89х130см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gauguin-tahitian-beach": {
-  "size": "69х91см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gauguin-arearea": {
-  "size": "75х94см",
-  "material": "холст",
-  "technique": "масло"
- },
- "cezanne-cardplayers": {
-  "size": "48х57см",
-  "material": "холст",
-  "technique": "масло"
- },
- "cezanne-apples-oranges": {
-  "size": "74х93см",
-  "material": "холст",
-  "technique": "масло"
- },
- "seurat-circus": {
-  "size": "186х152см",
-  "material": "холст",
-  "technique": "масло"
- },
- "whistler-mother": {
-  "size": "144х163см",
-  "material": "холст",
-  "technique": "масло"
- },
- "bruni-serpent": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "kuindzhi-moon": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "kuindzhi-birch": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "repin-council": {
-  "size": "400х877см",
-  "material": "холст",
-  "technique": "масло"
- },
- "serov-ida": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "serov-yusupova": {
-  "size": "—",
-  "material": "холст",
-  "technique": "эмаль"
- },
- "kustodiev-tea": {
-  "size": "—",
-  "material": "холст",
-  "technique": "эмаль"
- },
- "kustodiev-maslenitsa": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "kustodiev-beauty": {
-  "size": "—",
-  "material": "бумага",
-  "technique": "карандаш"
- },
- "levitsky-smolyanki": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "angel-golden-hair": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "malevich-girl-comb": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "leutze-washington": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-strawhat": {
-  "size": "40,6х31,8см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-wheatcypress-ng": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "sargent-madamex": {
-  "size": "209х110см",
-  "material": "холст",
-  "technique": "масло"
- },
- "bruegel-harvesters": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "rembrandt-aristotle": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vermeer-pitcher": {
-  "size": "45,7х40,6см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vermeer-faith": {
-  "size": "114,3х88,9см",
-  "material": "холст",
-  "technique": "масло"
- },
- "velazquez-pareja": {
-  "size": "81х70см",
-  "material": "холст",
-  "technique": "масло"
- },
- "david-socrates": {
-  "size": "130х196см",
-  "material": "холст",
-  "technique": "масло"
- },
- "david-lavoisier": {
-  "size": "260х195см",
-  "material": "холст",
-  "technique": "масло"
- },
- "elgreco-toledo": {
-  "size": "121х109см",
-  "material": "холст",
-  "technique": "масло"
- },
- "elgreco-fifthsseal": {
-  "size": "222х193см",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-bridge": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-terrace": {
-  "size": "98х130см",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-haystacks": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "raphael-madonna-saints": {
-  "size": "172,4х172,4см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "titian-venus-lute": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-musicians": {
-  "size": "92х118см",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-peter": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "duccio-madonna": {
-  "size": "27,9х21см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "cezanne-saintevictoire": {
-  "size": "73х92см",
-  "material": "холст",
-  "technique": "масло"
- },
- "cezanne-apples-primroses": {
-  "size": "73х92см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gauguin-iaorana": {
-  "size": "113,7х87,6см",
-  "material": "холст",
-  "technique": "масло"
- },
- "picasso-stein": {
-  "size": "100х81,3см",
-  "material": "холст",
-  "technique": "масло"
- },
- "homer-gulfstream": {
-  "size": "71х125см",
-  "material": "холст",
-  "technique": "масло"
- },
- "picasso-absinthe": {
-  "size": "73х54см",
-  "material": "холст",
-  "technique": "масло"
- },
- "picasso-oldjew": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-redvineyards": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-prisoners": {
-  "size": "—",
-  "material": "холст",
-  "technique": "гравюра"
- },
- "vangogh-rey": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-breakfast-pushkin": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-white-lilies": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-boulevard": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-rouen-evening": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "renoir-samary": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "renoir-nude": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "cezanne-pierrot": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "cezanne-saintevictoire-pushkin": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "gauguin-ahaoe": {
-  "size": "—",
-  "material": "холст",
-  "technique": "акварель"
- },
- "gauguin-cafe-arles": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "matisse-redfish": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "matisse-studio": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rousseau-jaguar": {
-  "size": "90х116см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rousseau-poet": {
-  "size": "131х97см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-artaxerxes": {
-  "size": "73х94см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-oldwoman": {
-  "size": "74х63см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-thomas": {
-  "size": "53х50,5см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "rubens-bacchanal": {
-  "size": "91х107см",
-  "material": "холст",
-  "technique": "масло"
- },
- "botticelli-annunciation-pushkin": {
-  "size": "45х13см",
-  "material": "холст",
-  "technique": "темпера"
- },
- "perugino-madonna": {
-  "size": "51х38см",
-  "material": "холст",
-  "technique": "масло"
- },
- "titian-ecce": {
-  "size": "96х79см",
-  "material": "холст",
-  "technique": "масло"
- },
- "poussin-rinaldo": {
-  "size": "95х133см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-jewish-bride": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vermeer-little-street": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-selfportrait-rijks": {
-  "size": "42х34см",
-  "material": "картон",
-  "technique": "масло"
- },
- "vermeer-woman-blue-letter": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vermeer-love-letter": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "hals-merry-drinker": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "hals-married-couple": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "avercamp-winter": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "asselijn-swan": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "ruisdael-mill": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "geertgen-holy-family": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "rembrandt-paul": {
-  "size": "—",
-  "material": "бумага",
-  "technique": "—"
- },
- "rembrandt-jeremiah": {
-  "size": "58х46см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "steen-happy-family": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "steen-st-nicholas": {
-  "size": "82х70,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "pijneman-waterloo": {
-  "size": "567х823см",
-  "material": "холст",
-  "technique": "масло"
- },
- "floris-still-cheese": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "ruysch-flowers": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-solmans": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-copit": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "dehooch-mother": {
-  "size": "52,5х61см",
-  "material": "холст",
-  "technique": "масло"
- },
- "sanredam-church": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "hals-codde-meagre": {
-  "size": "209х429см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-stone-bridge": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "geertgen-adoration": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "rembrandt-deyman": {
-  "size": "245х300см",
-  "material": "холст",
-  "technique": "масло"
- },
- "holbein-ambassadors": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "velazquez-rokeby": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "botticelli-venus-mars": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "seurat-asnieres": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-waterlily-pond": {
-  "size": "—",
-  "material": "холст",
-  "technique": "гравюра"
- },
- "wilton-diptych": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "piero-baptism": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-self34": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "wright-airpump": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "delaroche-jane": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "bellini-doge": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "vermeer-virginal": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rubens-samson": {
-  "size": "185х205см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "rubens-strawhat": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "vangogh-chair": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "cezanne-bathers": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "caravaggio-emmaus": {
-  "size": "141х196см",
-  "material": "холст",
-  "technique": "масло"
- },
- "turner-hannibal": {
-  "size": "146х237,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gainsborough-andrews": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "titian-actaeon": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "warhol-gold-marilyn": {
-  "size": "211х145см",
-  "material": "холст",
-  "technique": "шелкография"
- },
- "rousseau-sleeping-gypsy": {
-  "size": "130х201см",
-  "material": "холст",
-  "technique": "масло"
- },
- "wyeth-christina": {
-  "size": "82х121см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "monet-lilies-triptych": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "lichtenstein-drowning": {
-  "size": "172х170см",
-  "material": "холст",
-  "technique": "масло"
- },
- "johns-flag": {
-  "size": "107х154см",
-  "material": "холст",
-  "technique": "масло"
- },
- "matisse-redstudio": {
-  "size": "181х219см",
-  "material": "холст",
-  "technique": "масло"
- },
- "mondrian-broadway": {
-  "size": "127х127см",
-  "material": "холст",
-  "technique": "масло"
- },
- "pollock-number1a": {
-  "size": "172,7х264,2см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-false-mirror": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-lovers": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "chagall-village": {
-  "size": "192х151см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rousseau-dream": {
-  "size": "205х299см",
-  "material": "холст",
-  "technique": "масло"
- },
- "cezanne-bather": {
-  "size": "127х97см",
-  "material": "холст",
-  "technique": "масло"
- },
- "newman-vir": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "picasso-girl-mirror": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "hopper-gas": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "hopper-house": {
-  "size": "74х61см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vangogh-olive": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "klimt-hope2": {
-  "size": "110,5х110,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kirchner-berlin": {
-  "size": "121х91см",
-  "material": "холст",
-  "technique": "масло"
- },
- "pollock-one31": {
-  "size": "270х531см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vatican-01-creation-of-adam": {
-  "size": "280х570см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-02-last-judgment": {
-  "size": "1370х1220см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-03-school-of-athens": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-04-disputa": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-05-parnassus": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "фреска"
- },
- "vatican-06-expulsion-of-heliodorus": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-07-liberation-of-peter": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-08-fire-in-the-borgo": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-09-transfiguration": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vatican-10-madonna-di-foligno": {
-  "size": "308х198см",
-  "material": "холст",
-  "technique": "темпера"
- },
- "vatican-11-coronation-of-the-virgin": {
-  "size": "272х165см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vatican-12-st-jerome": {
-  "size": "103х74см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "vatican-13-entombment": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vatican-14-adam-and-eve": {
-  "size": "336х247см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vatican-15-madonna-dei-frari": {
-  "size": "388х270см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vatican-16-doge-nicolo-marcello": {
-  "size": "103х90см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vatican-17-stefaneschi-triptych": {
-  "size": "178х89см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "vatican-18-st-nicholas-of-bari": {
-  "size": "35х62см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "vatican-19-madonna-with-saints-angelico": {
-  "size": "24х19см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "vatican-20-music-making-angels": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-21-sixtus-iv-and-platina": {
-  "size": "370х315см",
-  "material": "холст",
-  "technique": "фреска"
- },
- "vatican-22-pieta-bellini": {
-  "size": "107х84см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "vatican-23-madonna-with-saints-perugino": {
-  "size": "193х165см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "vatican-24-resurrection-perugino": {
-  "size": "233х165см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "vatican-25-delivery-of-the-keys": {
-  "size": "348х570см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-26-trials-of-moses": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-27-temptation-of-christ": {
-  "size": "—",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-28-punishment-of-korah": {
-  "size": "348,5х570см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-29-calling-of-the-apostles": {
-  "size": "349х570см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "vatican-30-last-supper-rosselli": {
-  "size": "349х570см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "gugg-01-composition-8": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-02-black-lines": {
-  "size": "130х131см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-03-mountains-saint-remy": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-04-moulin-de-la-galette": {
-  "size": "89,7х116,8см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-05-woman-ironing": {
-  "size": "116,2х73см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-06-yellow-cow": {
-  "size": "140,5х189,2см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-07-nude-modigliani": {
-  "size": "73х117см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-08-paris-through-the-window": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-09-the-birthday": {
-  "size": "80,6х99,7см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-10-green-violinist": {
-  "size": "197,5х108,6см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-11-blue-circle": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-12-improvisation-28": {
-  "size": "113х163см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-13-jeanne-hebuterne": {
-  "size": "91х73см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-14-before-the-mirror": {
-  "size": "92х71см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-15-man-with-crossed-arms": {
-  "size": "92х73см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-16-empire-of-light": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-17-red-balloon": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-18-small-blue-rider": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-19-soldier-drinks": {
-  "size": "109,2х94,6см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-20-avenue-saint-cloud": {
-  "size": "46х38см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-21-football-players": {
-  "size": "100х81см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-22-ocean-greyness": {
-  "size": "147х229см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-23-lozenge-four-lines": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-24-morning-in-a-city": {
-  "size": "113х152см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-25-three-studies": {
-  "size": "94х74см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-26-woman-yellow-hair": {
-  "size": "100х81см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-27-boy-striped-sweater": {
-  "size": "91х55см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-28-dining-room-in-the-country": {
-  "size": "164х206см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-29-fighting-forms": {
-  "size": "91х131,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "gugg-30-still-life-cherries": {
-  "size": "50х61см",
-  "material": "холст",
-  "technique": "масло"
- },
- "van-eyck-ghent": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "van-eyck-paele": {
-  "size": "122х158см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "van-eyck-margaret": {
-  "size": "33х26см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "van-eyck-annunciation": {
-  "size": "90х34см",
-  "material": "холст",
-  "technique": "масло"
- },
- "van-eyck-church": {
-  "size": "31х14см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "van-eyck-albergati": {
-  "size": "34х29,5см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "shevandronova-street": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "plastov-spring": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "plastov-haymaking": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "reshetnikov-peace": {
-  "size": "—",
-  "material": "холст",
-  "technique": "мел"
- },
- "korin-zhukov": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "korin-gorky": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "pimenov-newmoscow": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "grigoriev-goalkeeper": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "neprintsev-rest": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "yaroshenko-everywhere": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "moller-gogol": {
-  "size": "—",
-  "material": "бумага",
-  "technique": "гравюра"
- },
- "michelangelo-eve": {
-  "size": "170х260см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "michelangelo-flood": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "фреска"
- },
- "turner-snowstorm": {
-  "size": "91х122см",
-  "material": "холст",
-  "technique": "масло"
- },
- "repin-fresh-wind": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "poussin-polyphemus": {
-  "size": "148,5х197,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-belshazzar": {
-  "size": "167,6х209,2см",
-  "material": "холст",
-  "technique": "масло"
- },
- "bosch-seven-sins": {
-  "size": "120х150см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-carrying-cross": {
-  "size": "77х84см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-blessed-damned": {
-  "size": "89х40см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-adoration": {
-  "size": "147,4х168,6см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-wayfarer": {
-  "size": "71х70,6см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-john-baptist": {
-  "size": "48х40см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bosch-jerome": {
-  "size": "80х61см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "durer-self-1500": {
-  "size": "67х49см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "durer-self-1498": {
-  "size": "52х41см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "durer-rosary": {
-  "size": "162х192см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "durer-krell": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "durer-venetian": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "durer-turf": {
-  "size": "40,8х31,5см",
-  "material": "бумага",
-  "technique": "акварель"
- },
- "durer-horsemen": {
-  "size": "—",
-  "material": "бумага",
-  "technique": "гравюра"
- },
- "bruegel-icarus": {
-  "size": "73,5х112см",
-  "material": "холст",
-  "technique": "масло"
- },
- "bruegel-proverbs": {
-  "size": "117х163см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bruegel-children": {
-  "size": "118х161см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bruegel-peasant-dance": {
-  "size": "114х164см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bruegel-blind": {
-  "size": "86х154см",
-  "material": "холст",
-  "technique": "темпера"
- },
- "bruegel-dull-gret": {
-  "size": "117,4х162см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bruegel-carnival-lent": {
-  "size": "118х164,5см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bruegel-rebel-angels": {
-  "size": "117х162см",
-  "material": "холст",
-  "technique": "масло"
- },
- "bruegel-innocents": {
-  "size": "109,2х158,1см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "bruegel-misanthrope": {
-  "size": "86х85см",
-  "material": "холст",
-  "technique": "темпера"
- },
- "van-eyck-lucca": {
-  "size": "66х50см",
-  "material": "дерево",
-  "technique": "смешанная техника"
- },
- "van-eyck-fountain": {
-  "size": "19х12см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "van-eyck-dresden": {
-  "size": "27,5х275см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "van-eyck-leal": {
-  "size": "33,3х18,9см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "van-eyck-lannoy": {
-  "size": "26х19,5см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "van-eyck-giovanni": {
-  "size": "29х19,5см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "van-eyck-leeuw": {
-  "size": "24,6х19,2см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "leonardo-ginevra": {
-  "size": "38х37см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "leonardo-belle-ferronniere": {
-  "size": "63х45см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "leonardo-carnation": {
-  "size": "62х48,5см",
-  "material": "дерево",
-  "technique": "масло"
- },
- "michelangelo-peter": {
-  "size": "625х662см",
-  "material": "штукатурка",
-  "technique": "фреска"
- },
- "michelangelo-entombment": {
-  "size": "161,7х149,9см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "michelangelo-manchester": {
-  "size": "104,5х77см",
-  "material": "дерево",
-  "technique": "темпера"
- },
- "bryullov-narcissus": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "bryullov-elenapavlovna": {
-  "size": "265х185см",
-  "material": "холст",
-  "technique": "масло"
- },
- "bryullov-inessa": {
-  "size": "213х290,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "aivazovsky-sinop": {
-  "size": "—",
-  "material": "холст",
   "technique": "масло"
  },
  "aivazovsky-deluge": {
-  "size": "246,5х319,5см",
   "material": "холст",
+  "size": "246,5х319,5см",
+  "technique": "масло"
+ },
+ "aivazovsky-mercury": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "aivazovsky-moon": {
+  "material": "холст",
+  "size": "98х129,5см",
+  "technique": "масло"
+ },
+ "aivazovsky-ninth": {
+  "material": "холст",
+  "size": "221х332см",
   "technique": "масло"
  },
  "aivazovsky-pushkin": {
+  "material": "холст",
   "size": "—",
-  "material": "холст",
   "technique": "масло"
  },
- "vermeer-art": {
-  "size": "120х100см",
+ "aivazovsky-rainbow": {
   "material": "холст",
+  "size": "105х136см",
   "technique": "масло"
  },
- "kiprensky-readers": {
-  "size": "64,5х78,3см",
+ "aivazovsky-sinop": {
   "material": "холст",
-  "technique": "масло"
- },
- "kiprensky-evgraf-davydov": {
-  "size": "162х116см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kiprensky-kushelev": {
-  "size": "124,3х96,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kiprensky-volkonskaya": {
-  "size": "40,5х32см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kiprensky-fisherboys": {
-  "size": "54х62см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kiprensky-filosofov": {
   "size": "—",
-  "material": "холст",
   "technique": "масло"
  },
- "repin-nicholas": {
-  "size": "215х196см",
+ "aivazovsky-venice": {
   "material": "холст",
+  "size": "116х188см",
   "technique": "масло"
  },
- "repin-slavic-composers": {
+ "aivazovsky-wave": {
+  "material": "холст",
   "size": "—",
-  "material": "холст",
   "technique": "масло"
  },
- "repin-duel": {
-  "size": "—",
+ "ambrogio-annunciation": {
+  "material": "дерево",
+  "size": "127х120см",
+  "technique": "темпера"
+ },
+ "ambrogio-good-government": {
+  "material": "штукатурка",
+  "size": "200х770см",
+  "technique": "фреска"
+ },
+ "ambrogio-presentation": {
   "material": "холст",
+  "size": "—",
   "technique": "масло"
  },
- "repin-sofya": {
+ "andrea-sarto-harpies": {
+  "material": "дерево",
   "size": "—",
+  "technique": "масло"
+ },
+ "angel-golden-hair": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "темпера"
+ },
+ "annibale-bean": {
+  "material": "холст",
+  "size": "57х68см",
+  "technique": "масло"
+ },
+ "annibale-pieta": {
+  "material": "холст",
+  "size": "156х149см",
+  "technique": "масло"
+ },
+ "annibale-triumph": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "artemisia-catherine": {
+  "material": "холст",
+  "size": "71,4х69см",
+  "technique": "масло"
+ },
+ "artemisia-judith": {
+  "material": "холст",
+  "size": "199х162,5см",
+  "technique": "масло"
+ },
+ "artemisia-susanna": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "asselijn-swan": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "avercamp-winter": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "bellini-doge": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "blake-ancient": {
   "material": "бумага",
-  "technique": "—"
+  "size": "23,3х16,8см",
+  "technique": "гравюра"
  },
- "repin-recruit": {
-  "size": "143х225см",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-convent-visit": {
-  "size": "144х202см",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-streltsy-wife": {
+ "blake-dragon": {
+  "material": "бумага",
   "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-self": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-olga-daughter": {
-  "size": "135х80см",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-krachkovsky": {
-  "size": "62,7х50,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "surikov-khakasska": {
-  "size": "59х44,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kramskoi-beekeeper": {
-  "size": "63,5х49,2см",
-  "material": "холст",
-  "technique": "масло"
- },
- "kramskoi-grief": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "kramskoi-forester": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "perov-dostoevsky": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "perov-nikita": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "perov-tavern": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "perov-tea-mytishchi": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "perov-funeral": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "perov-governess": {
-  "size": "—",
-  "material": "дерево",
-  "technique": "масло"
- },
- "vereshchagin-kirghiz-hunter": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-india": {
-  "size": "297х373см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-turkish-morgue": {
-  "size": "182х450см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-surprise": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-triumph": {
-  "size": "195,5х257см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vereshchagin-napoleon": {
-  "size": "107х157см",
-  "material": "холст",
-  "technique": "масло"
- },
- "polenov-early-snow": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "polenov-golden-autumn": {
-  "size": "77х124см",
-  "material": "холст",
-  "technique": "масло"
- },
- "polenov-among-teachers": {
-  "size": "150х272,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "savrasov-country-view": {
-  "size": "64х100см",
-  "material": "холст",
-  "technique": "масло"
- },
- "savrasov-oranienbaum": {
-  "size": "78х118см",
-  "material": "холст",
-  "technique": "масло"
- },
- "savrasov-road": {
-  "size": "71,5х58см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-baptism": {
-  "size": "214х178см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-frog-princess": {
-  "size": "185х250см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-ivan-terrible": {
-  "size": "251х135,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-moving": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-stone-age": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-gamayun": {
-  "size": "214х135см",
-  "material": "холст",
-  "technique": "масло"
- },
- "dali-face-war": {
-  "size": "64х79см",
-  "material": "холст",
-  "technique": "масло"
- },
- "dali-burning-giraffe": {
-  "size": "35х27см",
-  "material": "холст",
-  "technique": "масло"
- },
- "dali-christ-john-cross": {
-  "size": "205х116см",
-  "material": "холст",
-  "technique": "масло"
- },
- "dali-temptation-anthony": {
-  "size": "89,5х119,5см",
-  "material": "холст",
-  "technique": "масло"
- },
- "dali-swans": {
-  "size": "51х77см",
-  "material": "холст",
-  "technique": "масло"
- },
- "dali-narcissus": {
-  "size": "51х78см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-portrait": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-menaced-assassin": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-elective-affinities": {
-  "size": "41х33см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-time-transfixed": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-telescope": {
-  "size": "176,1х114,9см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-secret-player": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-human-condition": {
-  "size": "100х81см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-voice-space": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-meaning-night": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-blank-signature": {
-  "size": "81,3х65,1см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-bowler-hat": {
-  "size": "65х50см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-baucis": {
-  "size": "55,6х45,7см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-art-living": {
-  "size": "65х54см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-bouquet": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-beau-monde": {
-  "size": "81х64,8см",
-  "material": "холст",
-  "technique": "масло"
- },
- "magritte-art-conversation": {
-  "size": "81х65см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-bayan": {
-  "size": "303х408см",
-  "material": "холст",
-  "technique": "масло"
- },
- "vasnetsov-one-in-field": {
-  "size": "73х185см",
-  "material": "холст",
-  "technique": "масло"
- },
- "bryullov-pskov": {
-  "size": "482х675см",
-  "material": "холст",
-  "technique": "масло"
- },
- "bryullov-bogoroditsky-oak": {
-  "size": "—",
-  "material": "холст",
   "technique": "акварель"
  },
- "vangogh-wheatcypress": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-poppies-hermitage": {
-  "size": "60,5х92см",
-  "material": "холст",
-  "technique": "масло"
- },
- "malevich-black-1923": {
-  "size": "106х106см",
-  "material": "холст",
-  "technique": "масло"
- },
- "degas-dance": {
-  "size": "85х75см",
-  "material": "холст",
-  "technique": "масло"
- },
- "degas-blue-orsay": {
-  "size": "85х75см",
-  "material": "холст",
-  "technique": "масло"
- },
- "titian-andrians": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "dechirico-song-of-love": {
-  "size": "73х59см",
-  "material": "холст",
-  "technique": "масло"
- },
- "matisse-blue-window": {
-  "size": "—",
+ "blake-newton": {
   "material": "бумага",
-  "technique": "—"
+  "size": "460х600см",
+  "technique": "гравюра"
  },
- "manet-balcony": {
-  "size": "170х125см",
-  "material": "холст",
-  "technique": "масло"
- },
- "monet-rue-montorgueil": {
-  "size": "81х50см",
-  "material": "холст",
-  "technique": "масло"
- },
- "degas-star": {
-  "size": "58х42см",
-  "material": "бумага",
-  "technique": "пастель"
- },
- "renoir-swing": {
-  "size": "92х73см",
-  "material": "холст",
-  "technique": "масло"
- },
- "renoir-charpentier": {
-  "size": "153,7х190,2см",
-  "material": "холст",
-  "technique": "масло"
- },
- "thomas-cole-oxbow": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "vladimir-serov-nevsky": {
-  "size": "—",
+ "bosch-adoration": {
   "material": "дерево",
+  "size": "147,4х168,6см",
   "technique": "масло"
+ },
+ "bosch-anthony": {
+  "material": "дерево",
+  "size": "131,5х238см",
+  "technique": "масло"
+ },
+ "bosch-blessed-damned": {
+  "material": "дерево",
+  "size": "89х40см",
+  "technique": "масло"
+ },
+ "bosch-carrying-cross": {
+  "material": "дерево",
+  "size": "77х84см",
+  "technique": "масло"
+ },
+ "bosch-conjurer": {
+  "material": "дерево",
+  "size": "53,6х65,3см",
+  "technique": "масло"
+ },
+ "bosch-crucifixion": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "bosch-garden": {
+  "material": "дерево",
+  "size": "205,5х390см",
+  "technique": "масло"
+ },
+ "bosch-haywain": {
+  "material": "дерево",
+  "size": "147,1х212см",
+  "technique": "масло"
+ },
+ "bosch-jerome": {
+  "material": "дерево",
+  "size": "80х61см",
+  "technique": "масло"
+ },
+ "bosch-john-baptist": {
+  "material": "дерево",
+  "size": "48х40см",
+  "technique": "масло"
+ },
+ "bosch-last-judgment": {
+  "material": "дерево",
+  "size": "167х127,5см",
+  "technique": "масло"
+ },
+ "bosch-miser": {
+  "material": "дерево",
+  "size": "93х31см",
+  "technique": "масло"
+ },
+ "bosch-seven-sins": {
+  "material": "дерево",
+  "size": "120х150см",
+  "technique": "масло"
+ },
+ "bosch-ship": {
+  "material": "дерево",
+  "size": "58х32,5см",
+  "technique": "масло"
+ },
+ "bosch-stone": {
+  "material": "дерево",
+  "size": "48,5х34,5см",
+  "technique": "масло"
+ },
+ "bosch-wayfarer": {
+  "material": "дерево",
+  "size": "71х70,6см",
+  "technique": "масло"
+ },
+ "botticelli-adoration": {
+  "material": "дерево",
+  "size": "111х137см",
+  "technique": "темпера"
+ },
+ "botticelli-annunciation-pushkin": {
+  "material": "холст",
+  "size": "45х13см",
+  "technique": "темпера"
+ },
+ "botticelli-calumny": {
+  "material": "дерево",
+  "size": "62х91см",
+  "technique": "темпера"
+ },
+ "botticelli-giuliano": {
+  "material": "дерево",
+  "size": "75,5х52,5см",
+  "technique": "темпера"
+ },
+ "botticelli-magnificat": {
+  "material": "дерево",
+  "size": "диаметр 118см",
+  "technique": "темпера"
+ },
+ "botticelli-pallas": {
+  "material": "холст",
+  "size": "207х148см",
+  "technique": "темпера"
  },
  "botticelli-pomegranate-pushkin": {
-  "size": "—",
   "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "botticelli-primavera": {
+  "material": "дерево",
+  "size": "207х319см",
+  "technique": "темпера"
+ },
+ "botticelli-venus": {
+  "material": "холст",
+  "size": "173х279см",
+  "technique": "темпера"
+ },
+ "botticelli-venus-mars": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "темпера"
+ },
+ "bronzino-eleonora": {
+  "material": "дерево",
+  "size": "—",
   "technique": "масло"
  },
  "bronzino-stroganova": {
+  "material": "холст",
   "size": "117х99см",
-  "material": "холст",
   "technique": "масло"
  },
- "rubens-proserpina": {
-  "size": "—",
-  "material": "холст",
-  "technique": "масло"
- },
- "rembrandt-maria-trip": {
-  "size": "—",
+ "bruegel-babel": {
   "material": "дерево",
+  "size": "—",
   "technique": "масло"
  },
- "terborch-paternal-admonition": {
-  "size": "—",
+ "bruegel-blind": {
   "material": "холст",
+  "size": "86х154см",
+  "technique": "темпера"
+ },
+ "bruegel-carnival-lent": {
+  "material": "дерево",
+  "size": "118х164,5см",
+  "technique": "масло"
+ },
+ "bruegel-children": {
+  "material": "дерево",
+  "size": "118х161см",
+  "technique": "масло"
+ },
+ "bruegel-dull-gret": {
+  "material": "дерево",
+  "size": "117,4х162см",
+  "technique": "масло"
+ },
+ "bruegel-harvesters": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "bruegel-hunters": {
+  "material": "дерево",
+  "size": "117х162см",
+  "technique": "масло"
+ },
+ "bruegel-icarus": {
+  "material": "холст",
+  "size": "73,5х112см",
+  "technique": "масло"
+ },
+ "bruegel-innocents": {
+  "material": "дерево",
+  "size": "109,2х158,1см",
+  "technique": "масло"
+ },
+ "bruegel-misanthrope": {
+  "material": "холст",
+  "size": "86х85см",
+  "technique": "темпера"
+ },
+ "bruegel-peasant-dance": {
+  "material": "дерево",
+  "size": "114х164см",
+  "technique": "масло"
+ },
+ "bruegel-proverbs": {
+  "material": "дерево",
+  "size": "117х163см",
+  "technique": "масло"
+ },
+ "bruegel-rebel-angels": {
+  "material": "холст",
+  "size": "117х162см",
+  "technique": "масло"
+ },
+ "bruegel-triumph-death": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "bruegel-wedding": {
+  "material": "дерево",
+  "size": "113х164см",
+  "technique": "масло"
+ },
+ "bruni-serpent": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "bryullov-bathsheba": {
+  "material": "холст",
+  "size": "175х126,5см",
+  "technique": "масло"
+ },
+ "bryullov-bogoroditsky-oak": {
+  "material": "холст",
+  "size": "—",
+  "technique": "акварель"
+ },
+ "bryullov-elenapavlovna": {
+  "material": "холст",
+  "size": "265х185см",
+  "technique": "масло"
+ },
+ "bryullov-horsewoman": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "bryullov-inessa": {
+  "material": "холст",
+  "size": "213х290,5см",
+  "technique": "масло"
+ },
+ "bryullov-narcissus": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "bryullov-noon": {
+  "material": "дерево",
+  "size": "64х55см",
+  "technique": "масло"
+ },
+ "bryullov-pompeii": {
+  "material": "холст",
+  "size": "466х651см",
+  "technique": "литография"
+ },
+ "bryullov-pskov": {
+  "material": "холст",
+  "size": "482х675см",
+  "technique": "масло"
+ },
+ "bryullov-samoilova": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "bryullov-sisters": {
+  "material": "холст",
+  "size": "65х56см",
+  "technique": "масло"
+ },
+ "caravaggio-bacchus": {
+  "material": "холст",
+  "size": "95х85см",
+  "technique": "масло"
+ },
+ "caravaggio-basket": {
+  "material": "холст",
+  "size": "47х61см",
+  "technique": "масло"
+ },
+ "caravaggio-calling": {
+  "material": "холст",
+  "size": "340х322см",
+  "technique": "масло"
+ },
+ "caravaggio-conversion": {
+  "material": "холст",
+  "size": "230х175см",
+  "technique": "масло"
+ },
+ "caravaggio-david-goliath": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "caravaggio-death-virgin": {
+  "material": "холст",
+  "size": "369х245см",
+  "technique": "масло"
+ },
+ "caravaggio-emmaus": {
+  "material": "холст",
+  "size": "141х196см",
+  "technique": "масло"
+ },
+ "caravaggio-fortune": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "caravaggio-isaac": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "caravaggio-jerome": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "caravaggio-judith": {
+  "material": "холст",
+  "size": "145х195см",
+  "technique": "масло"
+ },
+ "caravaggio-lute": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "caravaggio-madonna-pilgrims": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "caravaggio-medusa": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "caravaggio-musicians": {
+  "material": "холст",
+  "size": "92х118см",
+  "technique": "масло"
+ },
+ "caravaggio-narcissus": {
+  "material": "холст",
+  "size": "113х97см",
+  "technique": "масло"
+ },
+ "caravaggio-peter": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "cezanne-apples-oranges": {
+  "material": "холст",
+  "size": "74х93см",
+  "technique": "масло"
+ },
+ "cezanne-apples-primroses": {
+  "material": "холст",
+  "size": "73х92см",
+  "technique": "масло"
+ },
+ "cezanne-bather": {
+  "material": "холст",
+  "size": "127х97см",
+  "technique": "масло"
+ },
+ "cezanne-bathers": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "cezanne-cardplayers": {
+  "material": "холст",
+  "size": "48х57см",
+  "technique": "масло"
+ },
+ "cezanne-pierrot": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "cezanne-saintevictoire": {
+  "material": "холст",
+  "size": "73х92см",
+  "technique": "масло"
+ },
+ "cezanne-saintevictoire-pushkin": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "chagall-above-city": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "chagall-village": {
+  "material": "холст",
+  "size": "192х151см",
+  "technique": "масло"
+ },
+ "cimabue-crucifix": {
+  "material": "дерево",
+  "size": "336х267см",
+  "technique": "темпера"
+ },
+ "cimabue-flagellation": {
+  "material": "дерево",
+  "size": "25х20см",
+  "technique": "темпера"
+ },
+ "cimabue-trinita": {
+  "material": "дерево",
+  "size": "384х223см",
+  "technique": "темпера"
+ },
+ "constable-haywain": {
+  "material": "дерево",
+  "size": "130,2х185,4см",
+  "technique": "масло"
+ },
+ "constable-salisbury": {
+  "material": "холст",
+  "size": "154х192см",
+  "technique": "масло"
+ },
+ "constable-white-horse": {
+  "material": "холст",
+  "size": "131х188см",
+  "technique": "масло"
+ },
+ "corot-bridge": {
+  "material": "холст",
+  "size": "46х60см",
+  "technique": "масло"
+ },
+ "corot-mortefontaine": {
+  "material": "холст",
+  "size": "65х89см",
+  "technique": "масло"
+ },
+ "corot-pearl": {
+  "material": "холст",
+  "size": "70х55см",
+  "technique": "масло"
+ },
+ "courbet-ornans": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "courbet-studio": {
+  "material": "холст",
+  "size": "361х598см",
+  "technique": "масло"
+ },
+ "courbet-wheat": {
+  "material": "дерево",
+  "size": "131х167см",
+  "technique": "масло"
+ },
+ "dali-burning-giraffe": {
+  "material": "холст",
+  "size": "35х27см",
+  "technique": "масло"
+ },
+ "dali-christ-john-cross": {
+  "material": "холст",
+  "size": "205х116см",
+  "technique": "масло"
+ },
+ "dali-dream": {
+  "material": "дерево",
+  "size": "51х41см",
+  "technique": "масло"
+ },
+ "dali-elephants": {
+  "material": "холст",
+  "size": "49х60см",
+  "technique": "масло"
+ },
+ "dali-face-war": {
+  "material": "холст",
+  "size": "64х79см",
+  "technique": "масло"
+ },
+ "dali-galatea": {
+  "material": "холст",
+  "size": "65х54см",
+  "technique": "масло"
+ },
+ "dali-leda": {
+  "material": "холст",
+  "size": "167х267см",
+  "technique": "масло"
+ },
+ "dali-narcissus": {
+  "material": "холст",
+  "size": "51х78см",
+  "technique": "масло"
+ },
+ "dali-persistence": {
+  "material": "холст",
+  "size": "24,1х33см",
+  "technique": "масло"
+ },
+ "dali-soft": {
+  "material": "холст",
+  "size": "99,9х100см",
+  "technique": "масло"
+ },
+ "dali-swans": {
+  "material": "холст",
+  "size": "51х77см",
+  "technique": "масло"
+ },
+ "dali-temptation-anthony": {
+  "material": "холст",
+  "size": "89,5х119,5см",
+  "technique": "масло"
+ },
+ "daumier-carriage": {
+  "material": "холст",
+  "size": "65х90см",
+  "technique": "масло"
+ },
+ "daumier-crispin": {
+  "material": "холст",
+  "size": "60х82см",
+  "technique": "масло"
+ },
+ "daumier-laundress": {
+  "material": "дерево",
+  "size": "49х33см",
+  "technique": "масло"
+ },
+ "david-coronation": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "david-horatii": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "david-lavoisier": {
+  "material": "холст",
+  "size": "260х195см",
+  "technique": "масло"
+ },
+ "david-recamier": {
+  "material": "дерево",
+  "size": "174х244см",
+  "technique": "масло"
+ },
+ "david-socrates": {
+  "material": "холст",
+  "size": "130х196см",
+  "technique": "масло"
+ },
+ "dechirico-song-of-love": {
+  "material": "холст",
+  "size": "73х59см",
+  "technique": "масло"
+ },
+ "degas-absinthe": {
+  "material": "холст",
+  "size": "92х68,5см",
+  "technique": "масло"
+ },
+ "degas-blue": {
+  "material": "бумага",
+  "size": "65х65см",
+  "technique": "акварель"
+ },
+ "degas-blue-orsay": {
+  "material": "холст",
+  "size": "85х75см",
+  "technique": "масло"
+ },
+ "degas-dance": {
+  "material": "холст",
+  "size": "85х75см",
+  "technique": "масло"
+ },
+ "degas-dance-met": {
+  "material": "холст",
+  "size": "84х77см",
+  "technique": "масло"
+ },
+ "degas-star": {
+  "material": "бумага",
+  "size": "58х42см",
+  "technique": "пастель"
+ },
+ "dehooch-mother": {
+  "material": "холст",
+  "size": "52,5х61см",
+  "technique": "масло"
+ },
+ "delacroix-algiers": {
+  "material": "холст",
+  "size": "180х229см",
+  "technique": "масло"
+ },
+ "delacroix-chios": {
+  "material": "холст",
+  "size": "419х354см",
+  "technique": "масло"
+ },
+ "delacroix-dante": {
+  "material": "холст",
+  "size": "189х241,5см",
+  "technique": "масло"
+ },
+ "delacroix-liberty": {
+  "material": "холст",
+  "size": "260х325см",
+  "technique": "масло"
+ },
+ "delacroix-lion": {
+  "material": "холст",
+  "size": "70х103см",
+  "technique": "масло"
+ },
+ "delacroix-sardanapalus": {
+  "material": "холст",
+  "size": "392х496см",
+  "technique": "масло"
+ },
+ "delaroche-jane": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "dionysius-council": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "dionysius-crucifixion": {
+  "material": "дерево",
+  "size": "85х52см",
+  "technique": "темпера"
+ },
+ "dionysius-hodegetria": {
+  "material": "дерево",
+  "size": "135х111см",
+  "technique": "темпера"
+ },
+ "duccio-madonna": {
+  "material": "дерево",
+  "size": "27,9х21см",
+  "technique": "темпера"
+ },
+ "duccio-maesta": {
+  "material": "дерево",
+  "size": "213х396см",
+  "technique": "темпера"
+ },
+ "duccio-rucellai": {
+  "material": "дерево",
+  "size": "450х290см",
+  "technique": "темпера"
+ },
+ "durer-adam-eve": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "durer-adoration": {
+  "material": "дерево",
+  "size": "99х113,5см",
+  "technique": "масло"
+ },
+ "durer-four-apostles": {
+  "material": "дерево",
+  "size": "212,8х76,2см",
+  "technique": "темпера"
+ },
+ "durer-hands": {
+  "material": "бумага",
+  "size": "29,1х19,7см",
+  "technique": "тушь"
+ },
+ "durer-hare": {
+  "material": "бумага",
+  "size": "25х22,5см",
+  "technique": "акварель"
+ },
+ "durer-horsemen": {
+  "material": "бумага",
+  "size": "—",
+  "technique": "гравюра"
+ },
+ "durer-jerome": {
+  "material": "дерево",
+  "size": "249х191см",
+  "technique": "гравюра"
+ },
+ "durer-knight": {
+  "material": "бумага",
+  "size": "24,8х19см",
+  "technique": "гравюра"
+ },
+ "durer-krell": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "durer-melencolia": {
+  "material": "бумага",
+  "size": "24,2х18,8см",
+  "technique": "гравюра"
+ },
+ "durer-rosary": {
+  "material": "дерево",
+  "size": "162х192см",
+  "technique": "масло"
+ },
+ "durer-self-1498": {
+  "material": "дерево",
+  "size": "52х41см",
+  "technique": "масло"
+ },
+ "durer-self-1500": {
+  "material": "дерево",
+  "size": "67х49см",
+  "technique": "масло"
+ },
+ "durer-turf": {
+  "material": "бумага",
+  "size": "40,8х31,5см",
+  "technique": "акварель"
+ },
+ "durer-venetian": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "elgreco-apostles": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "elgreco-fifthsseal": {
+  "material": "холст",
+  "size": "222х193см",
+  "technique": "масло"
+ },
+ "elgreco-knight": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "elgreco-shepherds": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "elgreco-toledo": {
+  "material": "холст",
+  "size": "121х109см",
+  "technique": "масло"
+ },
+ "elgreco-trinity": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "fedotov-matchmaking": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "floris-still-cheese": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "fra-angelico-annunciation": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "fragonard-bolt": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "friedrich-monk": {
+  "material": "холст",
+  "size": "110х171,5см",
+  "technique": "масло"
+ },
+ "friedrich-rugen": {
+  "material": "холст",
+  "size": "90,5х71см",
+  "technique": "масло"
+ },
+ "friedrich-wanderer": {
+  "material": "холст",
+  "size": "95х75см",
+  "technique": "масло"
+ },
+ "gainsborough-andrews": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "gainsborough-blue": {
+  "material": "бумага",
+  "size": "—",
+  "technique": "пастель"
+ },
+ "gauguin-ahaoe": {
+  "material": "холст",
+  "size": "—",
+  "technique": "акварель"
+ },
+ "gauguin-arearea": {
+  "material": "холст",
+  "size": "75х94см",
+  "technique": "масло"
+ },
+ "gauguin-cafe-arles": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "gauguin-iaorana": {
+  "material": "холст",
+  "size": "113,7х87,6см",
+  "technique": "масло"
+ },
+ "gauguin-tahitian-beach": {
+  "material": "холст",
+  "size": "69х91см",
+  "technique": "масло"
+ },
+ "ge-last-supper": {
+  "material": "холст",
+  "size": "283х382см",
+  "technique": "масло"
+ },
+ "geertgen-adoration": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "geertgen-holy-family": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "gentile-adoration": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "темпера"
+ },
+ "gericault-chasseur": {
+  "material": "холст",
+  "size": "349х266см",
+  "technique": "масло"
+ },
+ "gericault-derby": {
+  "material": "холст",
+  "size": "92х123см",
+  "technique": "масло"
+ },
+ "gericault-raft": {
+  "material": "холст",
+  "size": "491х716см",
+  "technique": "масло"
+ },
+ "giorgione-judith": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "темпера"
+ },
+ "giotto-kiss": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "giotto-lament": {
+  "material": "штукатурка",
+  "size": "200х185см",
+  "technique": "фреска"
+ },
+ "giotto-ognissanti": {
+  "material": "дерево",
+  "size": "325х204см",
+  "technique": "темпера"
+ },
+ "goya-dog": {
+  "material": "холст",
+  "size": "131х79см",
+  "technique": "масло"
+ },
+ "goya-family": {
+  "material": "холст",
+  "size": "280х336см",
+  "technique": "масло"
+ },
+ "goya-maja": {
+  "material": "холст",
+  "size": "98х191см",
+  "technique": "масло"
+ },
+ "goya-maja-vestida": {
+  "material": "холст",
+  "size": "95х190см",
+  "technique": "масло"
+ },
+ "goya-saturn": {
+  "material": "холст",
+  "size": "143,5х81,4см",
+  "technique": "смешанная техника"
+ },
+ "goya-second-may": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "goya-third-may": {
+  "material": "холст",
+  "size": "268х347см",
+  "technique": "масло"
+ },
+ "grabar-february": {
+  "material": "холст",
+  "size": "142,6х84,8см",
+  "technique": "масло"
+ },
+ "grabar-march": {
+  "material": "холст",
+  "size": "80х62см",
+  "technique": "масло"
+ },
+ "grabar-pears": {
+  "material": "холст",
+  "size": "73,8х60,5см",
+  "technique": "масло"
+ },
+ "grigoriev-goalkeeper": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "gugg-01-composition-8": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "gugg-02-black-lines": {
+  "material": "холст",
+  "size": "130х131см",
+  "technique": "масло"
+ },
+ "gugg-03-mountains-saint-remy": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "gugg-04-moulin-de-la-galette": {
+  "material": "холст",
+  "size": "89,7х116,8см",
+  "technique": "масло"
+ },
+ "gugg-05-woman-ironing": {
+  "material": "холст",
+  "size": "116,2х73см",
+  "technique": "масло"
+ },
+ "gugg-06-yellow-cow": {
+  "material": "холст",
+  "size": "140,5х189,2см",
+  "technique": "масло"
+ },
+ "gugg-07-nude-modigliani": {
+  "material": "холст",
+  "size": "73х117см",
+  "technique": "масло"
+ },
+ "gugg-08-paris-through-the-window": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "gugg-09-the-birthday": {
+  "material": "холст",
+  "size": "80,6х99,7см",
+  "technique": "масло"
+ },
+ "gugg-10-green-violinist": {
+  "material": "холст",
+  "size": "197,5х108,6см",
+  "technique": "масло"
+ },
+ "gugg-11-blue-circle": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "gugg-12-improvisation-28": {
+  "material": "холст",
+  "size": "113х163см",
+  "technique": "масло"
+ },
+ "gugg-13-jeanne-hebuterne": {
+  "material": "холст",
+  "size": "91х73см",
+  "technique": "масло"
+ },
+ "gugg-14-before-the-mirror": {
+  "material": "холст",
+  "size": "92х71см",
+  "technique": "масло"
+ },
+ "gugg-15-man-with-crossed-arms": {
+  "material": "холст",
+  "size": "92х73см",
+  "technique": "масло"
+ },
+ "gugg-16-empire-of-light": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "gugg-17-red-balloon": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "gugg-18-small-blue-rider": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "gugg-19-soldier-drinks": {
+  "material": "холст",
+  "size": "109,2х94,6см",
+  "technique": "масло"
+ },
+ "gugg-20-avenue-saint-cloud": {
+  "material": "холст",
+  "size": "46х38см",
+  "technique": "масло"
+ },
+ "gugg-21-football-players": {
+  "material": "холст",
+  "size": "100х81см",
+  "technique": "масло"
+ },
+ "gugg-22-ocean-greyness": {
+  "material": "холст",
+  "size": "147х229см",
+  "technique": "масло"
+ },
+ "gugg-23-lozenge-four-lines": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "gugg-24-morning-in-a-city": {
+  "material": "холст",
+  "size": "113х152см",
+  "technique": "масло"
+ },
+ "gugg-25-three-studies": {
+  "material": "холст",
+  "size": "94х74см",
+  "technique": "масло"
+ },
+ "gugg-26-woman-yellow-hair": {
+  "material": "холст",
+  "size": "100х81см",
+  "technique": "масло"
+ },
+ "gugg-27-boy-striped-sweater": {
+  "material": "холст",
+  "size": "91х55см",
+  "technique": "масло"
+ },
+ "gugg-28-dining-room-in-the-country": {
+  "material": "холст",
+  "size": "164х206см",
+  "technique": "масло"
+ },
+ "gugg-29-fighting-forms": {
+  "material": "холст",
+  "size": "91х131,5см",
+  "technique": "масло"
+ },
+ "gugg-30-still-life-cherries": {
+  "material": "холст",
+  "size": "50х61см",
+  "technique": "масло"
+ },
+ "hals-codde-meagre": {
+  "material": "холст",
+  "size": "209х429см",
+  "technique": "масло"
+ },
+ "hals-gypsy": {
+  "material": "холст",
+  "size": "58х52см",
+  "technique": "масло"
+ },
+ "hals-laughing": {
+  "material": "холст",
+  "size": "83х67,3см",
+  "technique": "масло"
+ },
+ "hals-married-couple": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "hals-merry-drinker": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "hals-regents": {
+  "material": "холст",
+  "size": "172,3х256см",
+  "technique": "масло"
+ },
+ "holbein-ambassadors": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "homer-gulfstream": {
+  "material": "холст",
+  "size": "71х125см",
+  "technique": "масло"
+ },
+ "hopper-gas": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "hopper-house": {
+  "material": "холст",
+  "size": "74х61см",
+  "technique": "масло"
+ },
+ "ingres-odalisque": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "ingres-turkish-bath": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "ivanov-christ": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "ivanov-magdalene": {
+  "material": "холст",
+  "size": "242х321см",
+  "technique": "масло"
+ },
+ "johns-flag": {
+  "material": "холст",
+  "size": "107х154см",
+  "technique": "масло"
+ },
+ "kahlo-column": {
+  "material": "холст",
+  "size": "40х31см",
+  "technique": "масло"
+ },
+ "kahlo-thorn": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "kahlo-two-fridas": {
+  "material": "холст",
+  "size": "173,5х173см",
+  "technique": "масло"
+ },
+ "kandinsky-comp6": {
+  "material": "холст",
+  "size": "195х300см",
+  "technique": "масло"
+ },
+ "kandinsky-comp7": {
+  "material": "холст",
+  "size": "200х300см",
+  "technique": "масло"
+ },
+ "kandinsky-imp7": {
+  "material": "холст",
+  "size": "131х97см",
+  "technique": "масло"
+ },
+ "kandinsky-moscow": {
+  "material": "холст",
+  "size": "52х50см",
+  "technique": "масло"
+ },
+ "kandinsky-yrb": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "kiprensky-chelishchev": {
+  "material": "дерево",
+  "size": "48х38см",
+  "technique": "масло"
+ },
+ "kiprensky-davydov": {
+  "material": "бумага",
+  "size": "39х31см",
+  "technique": "карандаш"
+ },
+ "kiprensky-evgraf-davydov": {
+  "material": "холст",
+  "size": "162х116см",
+  "technique": "масло"
+ },
+ "kiprensky-filosofov": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "kiprensky-fisherboys": {
+  "material": "холст",
+  "size": "54х62см",
+  "technique": "масло"
+ },
+ "kiprensky-kushelev": {
+  "material": "холст",
+  "size": "124,3х96,5см",
+  "technique": "масло"
+ },
+ "kiprensky-liza": {
+  "material": "холст",
+  "size": "45х39см",
+  "technique": "масло"
+ },
+ "kiprensky-pushkin": {
+  "material": "бумага",
+  "size": "—",
+  "technique": "гравюра"
+ },
+ "kiprensky-readers": {
+  "material": "холст",
+  "size": "64,5х78,3см",
+  "technique": "масло"
+ },
+ "kiprensky-rostopchina": {
+  "material": "холст",
+  "size": "41х35,7см",
+  "technique": "масло"
+ },
+ "kiprensky-self": {
+  "material": "холст",
+  "size": "49х42,7см",
+  "technique": "масло"
+ },
+ "kiprensky-volkonskaya": {
+  "material": "холст",
+  "size": "40,5х32см",
+  "technique": "масло"
+ },
+ "kirchner-berlin": {
+  "material": "холст",
+  "size": "121х91см",
+  "technique": "масло"
+ },
+ "klimt-adele": {
+  "material": "холст",
+  "size": "138х162см",
+  "technique": "масло"
+ },
+ "klimt-hope2": {
+  "material": "холст",
+  "size": "110,5х110,5см",
+  "technique": "масло"
+ },
+ "klimt-kiss": {
+  "material": "холст",
+  "size": "180х180см",
+  "technique": "масло"
+ },
+ "klimt-tree": {
+  "material": "дерево",
+  "size": "200х102см",
+  "technique": "гуашь"
+ },
+ "korin-gorky": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "korin-zhukov": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "korovin-cafe": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "korovin-chaliapin": {
+  "material": "холст",
+  "size": "65х81см",
+  "technique": "масло"
+ },
+ "korovin-paris": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "kramskoi-beekeeper": {
+  "material": "холст",
+  "size": "63,5х49,2см",
+  "technique": "масло"
+ },
+ "kramskoi-christ": {
+  "material": "холст",
+  "size": "180х210см",
+  "technique": "масло"
+ },
+ "kramskoi-forester": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "kramskoi-grief": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "kramskoi-mermaids": {
+  "material": "холст",
+  "size": "89,5х134см",
+  "technique": "масло"
+ },
+ "kramskoi-saltykov": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "kramskoi-tolstoy": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "kramskoi-tretyakov": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "kramskoi-unknown": {
+  "material": "холст",
+  "size": "75,5х99см",
+  "technique": "масло"
+ },
+ "kuindzhi-birch": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "kuindzhi-moon": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "kustodiev-beauty": {
+  "material": "бумага",
+  "size": "—",
+  "technique": "карандаш"
+ },
+ "kustodiev-maslenitsa": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "kustodiev-tea": {
+  "material": "холст",
+  "size": "—",
+  "technique": "эмаль"
+ },
+ "latour-cheat": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "leonardo-adoration": {
+  "material": "дерево",
+  "size": "244х240см",
+  "technique": "масло"
+ },
+ "leonardo-anne": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "темпера"
+ },
+ "leonardo-annunciation": {
+  "material": "дерево",
+  "size": "90х222см",
+  "technique": "масло"
+ },
+ "leonardo-belle-ferronniere": {
+  "material": "дерево",
+  "size": "63х45см",
+  "technique": "масло"
+ },
+ "leonardo-benois": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "leonardo-carnation": {
+  "material": "дерево",
+  "size": "62х48,5см",
+  "technique": "масло"
+ },
+ "leonardo-ermine": {
+  "material": "дерево",
+  "size": "54х39см",
+  "technique": "масло"
+ },
+ "leonardo-ginevra": {
+  "material": "дерево",
+  "size": "38х37см",
+  "technique": "масло"
+ },
+ "leonardo-john": {
+  "material": "дерево",
+  "size": "69х57см",
+  "technique": "масло"
+ },
+ "leonardo-last-supper": {
+  "material": "штукатурка",
+  "size": "460х880см",
+  "technique": "фреска"
+ },
+ "leonardo-litta": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "leonardo-mona": {
+  "material": "дерево",
+  "size": "79,4х53,4см",
+  "technique": "масло"
+ },
+ "leonardo-rocks": {
+  "material": "холст",
+  "size": "—",
   "technique": "масло"
  },
  "leonardo-rocks-ng": {
-  "size": "—",
   "material": "дерево",
+  "size": "—",
   "technique": "масло"
  },
- "rublev-saviour-in-powers": {
-  "size": "314х220см",
+ "leonardo-vitruvian": {
+  "material": "бумага",
+  "size": "34,4х25,5см",
+  "technique": "акварель"
+ },
+ "leutze-washington": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "levitan-autumn": {
+  "material": "холст",
+  "size": "82х126см",
+  "technique": "масло"
+ },
+ "levitan-bells": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "levitan-birch": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "levitan-flood": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "levitan-lake": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "levitan-march": {
+  "material": "холст",
+  "size": "60х75см",
+  "technique": "масло"
+ },
+ "levitan-peace": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "levitan-stacks": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "levitan-vladimirka": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "levitsky-smolyanki": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "lichtenstein-drowning": {
+  "material": "холст",
+  "size": "172х170см",
+  "technique": "масло"
+ },
+ "lippi-madonna": {
   "material": "дерево",
+  "size": "95х62см",
   "technique": "темпера"
+ },
+ "magritte-art-conversation": {
+  "material": "холст",
+  "size": "81х65см",
+  "technique": "масло"
+ },
+ "magritte-art-living": {
+  "material": "холст",
+  "size": "65х54см",
+  "technique": "масло"
+ },
+ "magritte-baucis": {
+  "material": "холст",
+  "size": "55,6х45,7см",
+  "technique": "масло"
+ },
+ "magritte-beau-monde": {
+  "material": "холст",
+  "size": "81х64,8см",
+  "technique": "масло"
+ },
+ "magritte-blank-signature": {
+  "material": "холст",
+  "size": "81,3х65,1см",
+  "technique": "масло"
+ },
+ "magritte-bouquet": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "magritte-bowler-hat": {
+  "material": "холст",
+  "size": "65х50см",
+  "technique": "масло"
+ },
+ "magritte-elective-affinities": {
+  "material": "холст",
+  "size": "41х33см",
+  "technique": "масло"
+ },
+ "magritte-false-mirror": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "magritte-golconda": {
+  "material": "холст",
+  "size": "80х100,3см",
+  "technique": "масло"
+ },
+ "magritte-human-condition": {
+  "material": "холст",
+  "size": "100х81см",
+  "technique": "масло"
+ },
+ "magritte-jockey": {
+  "material": "холст",
+  "size": "200х145см",
+  "technique": "масло"
+ },
+ "magritte-lovers": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "magritte-meaning-night": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "magritte-menaced-assassin": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "magritte-portrait": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "magritte-redmodel": {
+  "material": "холст",
+  "size": "45,2х55,2см",
+  "technique": "масло"
+ },
+ "magritte-secret-player": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "magritte-son": {
+  "material": "холст",
+  "size": "116х89см",
+  "technique": "масло"
+ },
+ "magritte-telescope": {
+  "material": "холст",
+  "size": "176,1х114,9см",
+  "technique": "масло"
+ },
+ "magritte-time-transfixed": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "magritte-treachery": {
+  "material": "холст",
+  "size": "60,3х81,12см",
+  "technique": "масло"
+ },
+ "magritte-voice-space": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "malevich-black": {
+  "material": "холст",
+  "size": "79,5х79,5см",
+  "technique": "масло"
+ },
+ "malevich-black-1923": {
+  "material": "холст",
+  "size": "106х106см",
+  "technique": "масло"
+ },
+ "malevich-englishman": {
+  "material": "холст",
+  "size": "88х57см",
+  "technique": "масло"
+ },
+ "malevich-girl-comb": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "malevich-red": {
+  "material": "холст",
+  "size": "53х53см",
+  "technique": "масло"
+ },
+ "malevich-suprematist": {
+  "material": "холст",
+  "size": "88,5х71см",
+  "technique": "масло"
+ },
+ "malevich-white": {
+  "material": "холст",
+  "size": "79,4х79,4см",
+  "technique": "масло"
+ },
+ "manet-balcony": {
+  "material": "холст",
+  "size": "170х125см",
+  "technique": "масло"
+ },
+ "manet-dejeuner": {
+  "material": "холст",
+  "size": "208х264,5см",
+  "technique": "масло"
+ },
+ "manet-flutist": {
+  "material": "холст",
+  "size": "160,5х97см",
+  "technique": "масло"
+ },
+ "manet-folies": {
+  "material": "холст",
+  "size": "96х130см",
+  "technique": "масло"
+ },
+ "manet-olympia": {
+  "material": "холст",
+  "size": "130,5х190см",
+  "technique": "масло"
+ },
+ "masaccio-expulsion": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "masaccio-tribute": {
+  "material": "штукатурка",
+  "size": "255х598см",
+  "technique": "фреска"
+ },
+ "masaccio-trinity": {
+  "material": "штукатурка",
+  "size": "667х317см",
+  "technique": "фреска"
+ },
+ "matisse-blue": {
+  "material": "холст",
+  "size": "92,1х140,3см",
+  "technique": "масло"
+ },
+ "matisse-blue-window": {
+  "material": "бумага",
+  "size": "—",
+  "technique": "—"
+ },
+ "matisse-dance": {
+  "material": "холст",
+  "size": "260х391см",
+  "technique": "масло"
+ },
+ "matisse-greenstripe": {
+  "material": "холст",
+  "size": "40,5х32,5см",
+  "technique": "масло"
+ },
+ "matisse-joy": {
+  "material": "картон",
+  "size": "176,5х240,7см",
+  "technique": "масло"
+ },
+ "matisse-music": {
+  "material": "холст",
+  "size": "260х389см",
+  "technique": "масло"
+ },
+ "matisse-redfish": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "matisse-redroom": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "matisse-redstudio": {
+  "material": "холст",
+  "size": "181х219см",
+  "technique": "масло"
+ },
+ "matisse-studio": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "michelangelo-cumaean": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "michelangelo-delphic": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "michelangelo-doni": {
+  "material": "дерево",
+  "size": "диаметр 120см",
+  "technique": "темпера"
+ },
+ "michelangelo-entombment": {
+  "material": "дерево",
+  "size": "161,7х149,9см",
+  "technique": "темпера"
+ },
+ "michelangelo-eve": {
+  "material": "штукатурка",
+  "size": "170х260см",
+  "technique": "фреска"
+ },
+ "michelangelo-fall": {
+  "material": "дерево",
+  "size": "280х570см",
+  "technique": "фреска"
+ },
+ "michelangelo-flood": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "michelangelo-isaiah": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "michelangelo-jeremiah": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "michelangelo-libyan": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "michelangelo-manchester": {
+  "material": "дерево",
+  "size": "104,5х77см",
+  "technique": "темпера"
+ },
+ "michelangelo-peter": {
+  "material": "штукатурка",
+  "size": "625х662см",
+  "technique": "фреска"
+ },
+ "michelangelo-saul": {
+  "material": "штукатурка",
+  "size": "625х661см",
+  "technique": "фреска"
+ },
+ "millet-angelus": {
+  "material": "холст",
+  "size": "55,5х66см",
+  "technique": "масло"
+ },
+ "millet-gleaners": {
+  "material": "холст",
+  "size": "83,5х110см",
+  "technique": "масло"
+ },
+ "millet-sower": {
+  "material": "холст",
+  "size": "101,6х82,6см",
+  "technique": "масло"
+ },
+ "moller-gogol": {
+  "material": "бумага",
+  "size": "—",
+  "technique": "гравюра"
+ },
+ "mondrian-broadway": {
+  "material": "холст",
+  "size": "127х127см",
+  "technique": "масло"
+ },
+ "monet-boulevard": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "monet-breakfast-pushkin": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "monet-bridge": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "monet-haystacks": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "monet-impression": {
+  "material": "холст",
+  "size": "50х65см",
+  "technique": "масло"
+ },
+ "monet-lady-garden": {
+  "material": "холст",
+  "size": "82х101см",
+  "technique": "масло"
+ },
+ "monet-lilies": {
+  "material": "холст",
+  "size": "219х602см",
+  "technique": "масло"
+ },
+ "monet-lilies-blue": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "monet-lilies-triptych": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "monet-magpie": {
+  "material": "холст",
+  "size": "89х130см",
+  "technique": "масло"
+ },
+ "monet-meules": {
+  "material": "холст",
+  "size": "60х100,5см",
+  "technique": "масло"
+ },
+ "monet-poppies": {
+  "material": "холст",
+  "size": "60,5х92см",
+  "technique": "масло"
+ },
+ "monet-poppies-hermitage": {
+  "material": "холст",
+  "size": "60,5х92см",
+  "technique": "масло"
+ },
+ "monet-rouen": {
+  "material": "холст",
+  "size": "100,1х65,8см",
+  "technique": "масло"
+ },
+ "monet-rouen-evening": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "monet-rue-montorgueil": {
+  "material": "холст",
+  "size": "81х50см",
+  "technique": "масло"
+ },
+ "monet-stlazare": {
+  "material": "холст",
+  "size": "75,5х104см",
+  "technique": "масло"
+ },
+ "monet-terrace": {
+  "material": "холст",
+  "size": "98х130см",
+  "technique": "масло"
+ },
+ "monet-waterlily-pond": {
+  "material": "холст",
+  "size": "—",
+  "technique": "гравюра"
+ },
+ "monet-white-lilies": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "monet-woman-parasol": {
+  "material": "холст",
+  "size": "100х81см",
+  "technique": "масло"
+ },
+ "morisot-cradle": {
+  "material": "холст",
+  "size": "56х46см",
+  "technique": "масло"
+ },
+ "morisot-psyche": {
+  "material": "дерево",
+  "size": "65х54см",
+  "technique": "масло"
+ },
+ "morisot-toilette": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "mucha-gismonda": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "mucha-lorenzaccio": {
+  "material": "бумага",
+  "size": "—",
+  "technique": "литография"
+ },
+ "mucha-seasons": {
+  "material": "бумага",
+  "size": "высота 104см",
+  "technique": "пастель"
+ },
+ "neprintsev-rest": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "newman-vir": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "parmigianino-madonna": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perov-birdcatcher": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perov-dostoevsky": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perov-fisherman": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perov-funeral": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perov-governess": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perov-hunters": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perov-nikita": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perov-ostrovsky": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perov-procession": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perov-tavern": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perov-tea-mytishchi": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perov-troika": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "perugino-madonna": {
+  "material": "холст",
+  "size": "51х38см",
+  "technique": "масло"
+ },
+ "petrov-commissar": {
+  "material": "холст",
+  "size": "196х248см",
+  "technique": "масло"
+ },
+ "petrov-mother": {
+  "material": "холст",
+  "size": "100х110см",
+  "technique": "масло"
+ },
+ "petrov-petrograd": {
+  "material": "холст",
+  "size": "73х92см",
+  "technique": "масло"
+ },
+ "petrov-red": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "petrov-self": {
+  "material": "холст",
+  "size": "80х65см",
+  "technique": "масло"
+ },
+ "petrov-still": {
+  "material": "холст",
+  "size": "66х88см",
+  "technique": "масло"
+ },
+ "picasso-absinthe": {
+  "material": "холст",
+  "size": "73х54см",
+  "technique": "масло"
+ },
+ "picasso-demoiselles": {
+  "material": "холст",
+  "size": "243,9х233,7см",
+  "technique": "масло"
+ },
+ "picasso-girl-ball": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "picasso-girl-mandolin": {
+  "material": "холст",
+  "size": "100,3х73,6см",
+  "technique": "масло"
+ },
+ "picasso-girl-mirror": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "picasso-guernica": {
+  "material": "холст",
+  "size": "349х776см",
+  "technique": "масло"
+ },
+ "picasso-old-guitarist": {
+  "material": "дерево",
+  "size": "122,9х82,6см",
+  "technique": "масло"
+ },
+ "picasso-oldjew": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "picasso-stein": {
+  "material": "холст",
+  "size": "100х81,3см",
+  "technique": "масло"
+ },
+ "picasso-three-musicians": {
+  "material": "холст",
+  "size": "200,7х222,9см",
+  "technique": "масло"
+ },
+ "picasso-vollard": {
+  "material": "холст",
+  "size": "92х65,5см",
+  "technique": "масло"
+ },
+ "piero-baptism": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "piero-urbino": {
+  "material": "дерево",
+  "size": "47х33см",
+  "technique": "масло"
+ },
+ "pijneman-waterloo": {
+  "material": "холст",
+  "size": "567х823см",
+  "technique": "масло"
+ },
+ "pimenov-newmoscow": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "pissarro-boulevard": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "pissarro-pontoise": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "pissarro-red-roofs": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "plastov-haymaking": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "plastov-spring": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "polenov-among-teachers": {
+  "material": "холст",
+  "size": "150х272,5см",
+  "technique": "масло"
+ },
+ "polenov-autumn": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "polenov-christ": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "polenov-early-snow": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "polenov-garden": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "polenov-golden-autumn": {
+  "material": "холст",
+  "size": "77х124см",
+  "technique": "масло"
+ },
+ "polenov-moscow": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "polenov-pond": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "polenov-pond-abramtsevo": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "pollock-autumn": {
+  "material": "холст",
+  "size": "269,9х528,3см",
+  "technique": "эмаль"
+ },
+ "pollock-lavender": {
+  "material": "холст",
+  "size": "221х299,7см",
+  "technique": "масло"
+ },
+ "pollock-number1a": {
+  "material": "холст",
+  "size": "172,7х264,2см",
+  "technique": "масло"
+ },
+ "pollock-one31": {
+  "material": "холст",
+  "size": "270х531см",
+  "technique": "масло"
+ },
+ "poussin-arcadia": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "poussin-polyphemus": {
+  "material": "холст",
+  "size": "148,5х197,5см",
+  "technique": "масло"
+ },
+ "poussin-rinaldo": {
+  "material": "холст",
+  "size": "95х133см",
+  "technique": "масло"
+ },
+ "poussin-sabines-louvre": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "pukirev-unequal": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "raphael-castiglione": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "raphael-conestabile": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "raphael-gardener": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "raphael-goldfinch": {
+  "material": "дерево",
+  "size": "107х77см",
+  "technique": "масло"
+ },
+ "raphael-graces": {
+  "material": "дерево",
+  "size": "17х17см",
+  "technique": "масло"
+ },
+ "raphael-holy-family": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "темпера"
+ },
+ "raphael-leo": {
+  "material": "бумага",
+  "size": "—",
+  "technique": "гравюра"
+ },
+ "raphael-madonna-saints": {
+  "material": "дерево",
+  "size": "172,4х172,4см",
+  "technique": "масло"
+ },
+ "raphael-sistine": {
+  "material": "холст",
+  "size": "269,5х201см",
+  "technique": "масло"
+ },
+ "rembrandt-anatomy": {
+  "material": "холст",
+  "size": "169,5х216,5см",
+  "technique": "масло"
+ },
+ "rembrandt-aristotle": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rembrandt-artaxerxes": {
+  "material": "холст",
+  "size": "73х94см",
+  "technique": "масло"
+ },
+ "rembrandt-artemisia": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rembrandt-bathsheba": {
+  "material": "холст",
+  "size": "142х142см",
+  "technique": "масло"
+ },
+ "rembrandt-belshazzar": {
+  "material": "холст",
+  "size": "167,6х209,2см",
+  "technique": "масло"
+ },
+ "rembrandt-copit": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rembrandt-danae": {
+  "material": "холст",
+  "size": "185х202,5см",
+  "technique": "масло"
+ },
+ "rembrandt-descent": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rembrandt-deyman": {
+  "material": "холст",
+  "size": "245х300см",
+  "technique": "масло"
+ },
+ "rembrandt-emmaus": {
+  "material": "холст",
+  "size": "68х65см",
+  "technique": "масло"
+ },
+ "rembrandt-flora": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rembrandt-jeremiah": {
+  "material": "дерево",
+  "size": "58х46см",
+  "technique": "масло"
+ },
+ "rembrandt-jewish-bride": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rembrandt-maria-trip": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rembrandt-nightwatch": {
+  "material": "холст",
+  "size": "363х437см",
+  "technique": "масло"
+ },
+ "rembrandt-oldman-red": {
+  "material": "холст",
+  "size": "—",
+  "technique": "уголь"
+ },
+ "rembrandt-oldwoman": {
+  "material": "холст",
+  "size": "74х63см",
+  "technique": "масло"
+ },
+ "rembrandt-paul": {
+  "material": "бумага",
+  "size": "—",
+  "technique": "—"
+ },
+ "rembrandt-prodigal": {
+  "material": "холст",
+  "size": "262х205см",
+  "technique": "масло"
+ },
+ "rembrandt-rabbi": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rembrandt-samson": {
+  "material": "холст",
+  "size": "219,3х305см",
+  "technique": "масло"
+ },
+ "rembrandt-self34": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rembrandt-selfportrait": {
+  "material": "холст",
+  "size": "114,3х125,5см",
+  "technique": "масло"
+ },
+ "rembrandt-solmans": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rembrandt-stone-bridge": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rembrandt-syndics": {
+  "material": "холст",
+  "size": "191,5х279см",
+  "technique": "масло"
+ },
+ "rembrandt-thomas": {
+  "material": "дерево",
+  "size": "53х50,5см",
+  "technique": "масло"
+ },
+ "renoir-boating": {
+  "material": "холст",
+  "size": "130,2х175,6см",
+  "technique": "масло"
+ },
+ "renoir-charpentier": {
+  "material": "холст",
+  "size": "153,7х190,2см",
+  "technique": "масло"
+ },
+ "renoir-galette": {
+  "material": "холст",
+  "size": "131х176см",
+  "technique": "масло"
+ },
+ "renoir-nude": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "renoir-samary": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "renoir-swing": {
+  "material": "холст",
+  "size": "92х73см",
+  "technique": "масло"
+ },
+ "renoir-umbrellas": {
+  "material": "холст",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "repin-autumn": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "repin-barge": {
+  "material": "холст",
+  "size": "131,5х281см",
+  "technique": "масло"
+ },
+ "repin-council": {
+  "material": "холст",
+  "size": "400х877см",
+  "technique": "масло"
+ },
+ "repin-duel": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "repin-expect": {
+  "material": "холст",
+  "size": "160,5х167,5см",
+  "technique": "масло"
+ },
+ "repin-fresh-wind": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "repin-ivan": {
+  "material": "холст",
+  "size": "199,5х254см",
+  "technique": "масло"
+ },
+ "repin-kursk": {
+  "material": "холст",
+  "size": "178х285см",
+  "technique": "масло"
+ },
+ "repin-mussorgsky": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "repin-nicholas": {
+  "material": "холст",
+  "size": "215х196см",
+  "technique": "масло"
+ },
+ "repin-recruit": {
+  "material": "холст",
+  "size": "143х225см",
+  "technique": "масло"
+ },
+ "repin-sadko": {
+  "material": "холст",
+  "size": "323х230см",
+  "technique": "масло"
+ },
+ "repin-slavic-composers": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "repin-sofya": {
+  "material": "бумага",
+  "size": "—",
+  "technique": "—"
+ },
+ "repin-tolstoy": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "repin-zaporozhye": {
+  "material": "бумага",
+  "size": "203х358см",
+  "technique": "масло"
+ },
+ "reshetnikov-deuce": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "reshetnikov-peace": {
+  "material": "холст",
+  "size": "—",
+  "technique": "мел"
+ },
+ "rothko-four-darks": {
+  "material": "холст",
+  "size": "258,6х295,6см",
+  "technique": "масло"
+ },
+ "rothko-orange": {
+  "material": "холст",
+  "size": "236,2х206,4см",
+  "technique": "масло"
+ },
+ "rothko-rust": {
+  "material": "холст",
+  "size": "292,7х233,7см",
+  "technique": "масло"
+ },
+ "rousseau-dream": {
+  "material": "холст",
+  "size": "205х299см",
+  "technique": "масло"
+ },
+ "rousseau-jaguar": {
+  "material": "холст",
+  "size": "90х116см",
+  "technique": "масло"
+ },
+ "rousseau-poet": {
+  "material": "холст",
+  "size": "131х97см",
+  "technique": "масло"
+ },
+ "rousseau-sleeping-gypsy": {
+  "material": "холст",
+  "size": "130х201см",
+  "technique": "масло"
+ },
+ "rubens-adoration-prado": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rubens-bacchanal": {
+  "material": "холст",
+  "size": "91х107см",
+  "technique": "масло"
+ },
+ "rubens-bacchus": {
+  "material": "холст",
+  "size": "—",
+  "technique": "гравюра"
+ },
+ "rubens-descent": {
+  "material": "холст",
+  "size": "297х200см",
+  "technique": "масло"
+ },
+ "rubens-garden": {
+  "material": "холст",
+  "size": "198х283см",
+  "technique": "масло"
+ },
+ "rubens-graces": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rubens-helena": {
+  "material": "дерево",
+  "size": "115х85см",
+  "technique": "масло"
+ },
+ "rubens-isabella": {
+  "material": "холст",
+  "size": "86х62см",
+  "technique": "масло"
+ },
+ "rubens-leucippus": {
+  "material": "холст",
+  "size": "224х210,5см",
+  "technique": "масло"
+ },
+ "rubens-lion": {
+  "material": "холст",
+  "size": "248,7х377,3см",
+  "technique": "масло"
+ },
+ "rubens-paris": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rubens-perseus": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rubens-proserpina": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rubens-samson": {
+  "material": "дерево",
+  "size": "185х205см",
+  "technique": "масло"
+ },
+ "rubens-strawhat": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rubens-union": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "rubens-venus": {
+  "material": "дерево",
+  "size": "123х98см",
+  "technique": "масло"
+ },
+ "rublev-archangel": {
+  "material": "дерево",
+  "size": "158х108см",
+  "technique": "темпера"
+ },
+ "rublev-gabriel": {
+  "material": "дерево",
+  "size": "317х128см",
+  "technique": "темпера"
+ },
+ "rublev-john": {
+  "material": "дерево",
+  "size": "311х104,5см",
+  "technique": "темпера"
+ },
+ "rublev-last-judgment": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "rublev-paul": {
+  "material": "дерево",
+  "size": "160х108,5см",
+  "technique": "темпера"
+ },
+ "rublev-peter": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "rublev-saviour": {
+  "material": "дерево",
+  "size": "158х105,5см",
+  "technique": "темпера"
+ },
+ "rublev-saviour-in-powers": {
+  "material": "дерево",
+  "size": "314х220см",
+  "technique": "темпера"
+ },
+ "rublev-trinity": {
+  "material": "дерево",
+  "size": "141,5х114см",
+  "technique": "темпера"
+ },
+ "rublev-virgin": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "ruisdael-mill": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "ruysch-flowers": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "sanredam-church": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "sargent-madamex": {
+  "material": "холст",
+  "size": "209х110см",
+  "technique": "масло"
+ },
+ "savrasov-country-view": {
+  "material": "холст",
+  "size": "64х100см",
+  "technique": "масло"
+ },
+ "savrasov-moose": {
+  "material": "холст",
+  "size": "62х88см",
+  "technique": "масло"
+ },
+ "savrasov-oranienbaum": {
+  "material": "холст",
+  "size": "78х118см",
+  "technique": "масло"
+ },
+ "savrasov-pechersky": {
+  "material": "холст",
+  "size": "101,5х131см",
+  "technique": "масло"
+ },
+ "savrasov-rainbow": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "savrasov-road": {
+  "material": "холст",
+  "size": "71,5х58см",
+  "technique": "масло"
+ },
+ "savrasov-rooks": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "savrasov-spring": {
+  "material": "холст",
+  "size": "95х140см",
+  "technique": "масло"
+ },
+ "savrasov-thaw": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "serov-chaliapin": {
+  "material": "холст",
+  "size": "235х133см",
+  "technique": "уголь"
+ },
+ "serov-europa": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "serov-ida": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "serov-orlova": {
+  "material": "холст",
+  "size": "237,5х160см",
+  "technique": "эмаль"
+ },
+ "serov-peaches": {
+  "material": "холст",
+  "size": "91х85см",
+  "technique": "масло"
+ },
+ "serov-peter": {
+  "material": "холст",
+  "size": "—",
+  "technique": "гуашь"
+ },
+ "serov-sunlight": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "serov-yusupova": {
+  "material": "холст",
+  "size": "—",
+  "technique": "эмаль"
+ },
+ "seurat-asnieres": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "seurat-circus": {
+  "material": "холст",
+  "size": "186х152см",
+  "technique": "масло"
+ },
+ "shevandronova-street": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "shishkin-mast": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "shishkin-morning": {
+  "material": "холст",
+  "size": "139х213см",
+  "technique": "масло"
+ },
+ "shishkin-mushrooms": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "shishkin-north": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "shishkin-pines": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "shishkin-rain": {
+  "material": "холст",
+  "size": "124х203см",
+  "technique": "масло"
+ },
+ "shishkin-rye": {
+  "material": "холст",
+  "size": "107х187см",
+  "technique": "масло"
+ },
+ "shishkin-snow": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "shishkin-wild": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "simone-annunciation": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "темпера"
+ },
+ "simone-guidoriccio": {
+  "material": "дерево",
+  "size": "340х968см",
+  "technique": "фреска"
+ },
+ "simone-maesta": {
+  "material": "штукатурка",
+  "size": "763х9708см",
+  "technique": "фреска"
+ },
+ "sisley-argenteuil": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "sisley-regatta": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "sisley-snow": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "somov-blok": {
+  "material": "бумага",
+  "size": "—",
+  "technique": "гуашь"
+ },
+ "somov-harlequin": {
+  "material": "холст",
+  "size": "49х38см",
+  "technique": "масло"
+ },
+ "somov-lady": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "steen-happy-family": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "steen-st-nicholas": {
+  "material": "холст",
+  "size": "82х70,5см",
+  "technique": "масло"
+ },
+ "surikov-convent": {
+  "material": "холст",
+  "size": "62х95см",
+  "technique": "масло"
+ },
+ "surikov-convent-visit": {
+  "material": "холст",
+  "size": "144х202см",
+  "technique": "масло"
+ },
+ "surikov-khakasska": {
+  "material": "холст",
+  "size": "59х44,5см",
+  "technique": "масло"
+ },
+ "surikov-krachkovsky": {
+  "material": "холст",
+  "size": "62,7х50,5см",
+  "technique": "масло"
+ },
+ "surikov-menshikov": {
+  "material": "холст",
+  "size": "169,5х205,5см",
+  "technique": "масло"
+ },
+ "surikov-morozova": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "surikov-olga": {
+  "material": "холст",
+  "size": "81х140см",
+  "technique": "масло"
+ },
+ "surikov-olga-daughter": {
+  "material": "холст",
+  "size": "135х80см",
+  "technique": "масло"
+ },
+ "surikov-razin": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "surikov-self": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "surikov-snowtown": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "surikov-streltsy": {
+  "material": "холст",
+  "size": "218х379см",
+  "technique": "масло"
+ },
+ "surikov-streltsy-wife": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "surikov-suvorov": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "surikov-yermak": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "terborch-paternal-admonition": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "theophanes-don": {
+  "material": "дерево",
+  "size": "86х67см",
+  "technique": "темпера"
+ },
+ "theophanes-dormition": {
+  "material": "дерево",
+  "size": "86х67см",
+  "technique": "темпера"
+ },
+ "theophanes-john": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "theophanes-pantocrator": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "theophanes-transfiguration": {
+  "material": "дерево",
+  "size": "184х134см",
+  "technique": "темпера"
+ },
+ "theophanes-virgin": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "thomas-cole-oxbow": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "tintoretto-leda": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "tintoretto-washing": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "titian-actaeon": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "titian-andrians": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "titian-assumption": {
+  "material": "дерево",
+  "size": "690х360см",
+  "technique": "масло"
+ },
+ "titian-bacchus": {
+  "material": "холст",
+  "size": "176,5х191см",
+  "technique": "масло"
+ },
+ "titian-charles-v": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "titian-danae-hermitage": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "titian-ecce": {
+  "material": "холст",
+  "size": "96х79см",
+  "technique": "масло"
+ },
+ "titian-entombment": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "titian-flora": {
+  "material": "холст",
+  "size": "80х64см",
+  "technique": "масло"
+ },
+ "titian-magdalene": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "titian-pastoral": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "titian-sebastian": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "titian-venus": {
+  "material": "холст",
+  "size": "119х165см",
+  "technique": "масло"
+ },
+ "titian-venus-adonis": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "titian-venus-lute": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "toorop-brides": {
+  "material": "бумага",
+  "size": "78х98см",
+  "technique": "уголь"
+ },
+ "toorop-sea": {
+  "material": "холст",
+  "size": "74,7х65,9см",
+  "technique": "масло"
+ },
+ "toorop-sphinx": {
+  "material": "холст",
+  "size": "126х135см",
+  "technique": "акварель"
+ },
+ "toulouse-bed": {
+  "material": "картон",
+  "size": "—",
+  "technique": "масло"
+ },
+ "toulouse-moulin": {
+  "material": "холст",
+  "size": "123х141см",
+  "technique": "масло"
+ },
+ "toulouse-self": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "tropinin-lacemaker": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "turner-hannibal": {
+  "material": "холст",
+  "size": "146х237,5см",
+  "technique": "масло"
+ },
+ "turner-rain": {
+  "material": "бумага",
+  "size": "—",
+  "technique": "гравюра"
+ },
+ "turner-slave": {
+  "material": "холст",
+  "size": "91х123см",
+  "technique": "масло"
+ },
+ "turner-snowstorm": {
+  "material": "холст",
+  "size": "91х122см",
+  "technique": "масло"
+ },
+ "turner-temeraire": {
+  "material": "холст",
+  "size": "90,7х121,6см",
+  "technique": "масло"
+ },
+ "uccello-sanromano": {
+  "material": "дерево",
+  "size": "182х323см",
+  "technique": "темпера"
+ },
+ "van-dyck-bentivoglio": {
+  "material": "холст",
+  "size": "195х147см",
+  "technique": "масло"
+ },
+ "van-dyck-charles": {
+  "material": "холст",
+  "size": "367х292,1см",
+  "technique": "масло"
+ },
+ "van-dyck-self": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "van-eyck-albergati": {
+  "material": "дерево",
+  "size": "34х29,5см",
+  "technique": "масло"
+ },
+ "van-eyck-annunciation": {
+  "material": "холст",
+  "size": "90х34см",
+  "technique": "масло"
+ },
+ "van-eyck-arnolfini": {
+  "material": "дерево",
+  "size": "82,2х60см",
+  "technique": "масло"
+ },
+ "van-eyck-church": {
+  "material": "дерево",
+  "size": "31х14см",
+  "technique": "темпера"
+ },
+ "van-eyck-dresden": {
+  "material": "дерево",
+  "size": "27,5х275см",
+  "technique": "масло"
+ },
+ "van-eyck-fountain": {
+  "material": "дерево",
+  "size": "19х12см",
+  "technique": "масло"
+ },
+ "van-eyck-ghent": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "темпера"
+ },
+ "van-eyck-giovanni": {
+  "material": "дерево",
+  "size": "29х19,5см",
+  "technique": "масло"
+ },
+ "van-eyck-lannoy": {
+  "material": "дерево",
+  "size": "26х19,5см",
+  "technique": "масло"
+ },
+ "van-eyck-leal": {
+  "material": "дерево",
+  "size": "33,3х18,9см",
+  "technique": "масло"
+ },
+ "van-eyck-leeuw": {
+  "material": "дерево",
+  "size": "24,6х19,2см",
+  "technique": "масло"
+ },
+ "van-eyck-lucca": {
+  "material": "дерево",
+  "size": "66х50см",
+  "technique": "смешанная техника"
+ },
+ "van-eyck-man": {
+  "material": "дерево",
+  "size": "26х19см",
+  "technique": "масло"
+ },
+ "van-eyck-margaret": {
+  "material": "дерево",
+  "size": "33х26см",
+  "technique": "масло"
+ },
+ "van-eyck-paele": {
+  "material": "дерево",
+  "size": "122х158см",
+  "technique": "масло"
+ },
+ "van-eyck-rolin": {
+  "material": "дерево",
+  "size": "66х62см",
+  "technique": "масло"
+ },
+ "vangogh-almond": {
+  "material": "холст",
+  "size": "—",
+  "technique": "гравюра"
+ },
+ "vangogh-auvers": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vangogh-bedroom": {
+  "material": "холст",
+  "size": "72,4х91,3см",
+  "technique": "масло"
+ },
+ "vangogh-bush": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vangogh-cafe": {
+  "material": "холст",
+  "size": "80,7х65,3см",
+  "technique": "масло"
+ },
+ "vangogh-chair": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vangogh-crows": {
+  "material": "холст",
+  "size": "50,2х103см",
+  "technique": "масло"
+ },
+ "vangogh-gachet": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vangogh-huts": {
+  "material": "холст",
+  "size": "59х72см",
+  "technique": "масло"
+ },
+ "vangogh-irises": {
+  "material": "холст",
+  "size": "74,3х94,3см",
+  "technique": "масло"
+ },
+ "vangogh-olive": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vangogh-potatoes": {
+  "material": "холст",
+  "size": "82х114см",
+  "technique": "масло"
+ },
+ "vangogh-prisoners": {
+  "material": "холст",
+  "size": "—",
+  "technique": "гравюра"
+ },
+ "vangogh-redvineyards": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vangogh-rey": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vangogh-rhone": {
+  "material": "холст",
+  "size": "72,5х92см",
+  "technique": "масло"
+ },
+ "vangogh-selfportrait": {
+  "material": "холст",
+  "size": "60,5х50см",
+  "technique": "масло"
+ },
+ "vangogh-selfportrait-rijks": {
+  "material": "картон",
+  "size": "42х34см",
+  "technique": "масло"
+ },
+ "vangogh-starry": {
+  "material": "холст",
+  "size": "73,7х92,1см",
+  "technique": "масло"
+ },
+ "vangogh-strawhat": {
+  "material": "холст",
+  "size": "40,6х31,8см",
+  "technique": "масло"
+ },
+ "vangogh-sunflowers": {
+  "material": "холст",
+  "size": "95х73см",
+  "technique": "масло"
+ },
+ "vangogh-wheatcypress": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vangogh-wheatcypress-ng": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vasnetsov-after-battle": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vasnetsov-alyonushka": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vasnetsov-baptism": {
+  "material": "холст",
+  "size": "214х178см",
+  "technique": "масло"
+ },
+ "vasnetsov-bayan": {
+  "material": "холст",
+  "size": "303х408см",
+  "technique": "масло"
+ },
+ "vasnetsov-bogatyrs": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vasnetsov-carpet": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vasnetsov-frog-princess": {
+  "material": "холст",
+  "size": "185х250см",
+  "technique": "масло"
+ },
+ "vasnetsov-gamayun": {
+  "material": "холст",
+  "size": "214х135см",
+  "technique": "масло"
+ },
+ "vasnetsov-ivan-terrible": {
+  "material": "холст",
+  "size": "251х135,5см",
+  "technique": "масло"
+ },
+ "vasnetsov-ivan-wolf": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vasnetsov-knight": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vasnetsov-moving": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vasnetsov-one-in-field": {
+  "material": "холст",
+  "size": "73х185см",
+  "technique": "масло"
+ },
+ "vasnetsov-princesses": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vasnetsov-sirin": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vasnetsov-snowmaiden": {
+  "material": "холст",
+  "size": "115х79,8см",
+  "technique": "масло"
+ },
+ "vasnetsov-stone-age": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vatican-01-creation-of-adam": {
+  "material": "штукатурка",
+  "size": "280х570см",
+  "technique": "фреска"
+ },
+ "vatican-02-last-judgment": {
+  "material": "штукатурка",
+  "size": "1370х1220см",
+  "technique": "фреска"
+ },
+ "vatican-03-school-of-athens": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "vatican-04-disputa": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "vatican-05-parnassus": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "vatican-06-expulsion-of-heliodorus": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "vatican-07-liberation-of-peter": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "vatican-08-fire-in-the-borgo": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "vatican-09-transfiguration": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vatican-10-madonna-di-foligno": {
+  "material": "холст",
+  "size": "308х198см",
+  "technique": "темпера"
+ },
+ "vatican-11-coronation-of-the-virgin": {
+  "material": "холст",
+  "size": "272х165см",
+  "technique": "масло"
+ },
+ "vatican-12-st-jerome": {
+  "material": "дерево",
+  "size": "103х74см",
+  "technique": "масло"
+ },
+ "vatican-13-entombment": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vatican-14-adam-and-eve": {
+  "material": "холст",
+  "size": "336х247см",
+  "technique": "масло"
+ },
+ "vatican-15-madonna-dei-frari": {
+  "material": "холст",
+  "size": "388х270см",
+  "technique": "масло"
+ },
+ "vatican-16-doge-nicolo-marcello": {
+  "material": "холст",
+  "size": "103х90см",
+  "technique": "масло"
+ },
+ "vatican-17-stefaneschi-triptych": {
+  "material": "дерево",
+  "size": "178х89см",
+  "technique": "темпера"
+ },
+ "vatican-18-st-nicholas-of-bari": {
+  "material": "дерево",
+  "size": "35х62см",
+  "technique": "темпера"
+ },
+ "vatican-19-madonna-with-saints-angelico": {
+  "material": "дерево",
+  "size": "24х19см",
+  "technique": "темпера"
+ },
+ "vatican-20-music-making-angels": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "vatican-21-sixtus-iv-and-platina": {
+  "material": "холст",
+  "size": "370х315см",
+  "technique": "фреска"
+ },
+ "vatican-22-pieta-bellini": {
+  "material": "дерево",
+  "size": "107х84см",
+  "technique": "масло"
+ },
+ "vatican-23-madonna-with-saints-perugino": {
+  "material": "дерево",
+  "size": "193х165см",
+  "technique": "темпера"
+ },
+ "vatican-24-resurrection-perugino": {
+  "material": "дерево",
+  "size": "233х165см",
+  "technique": "масло"
+ },
+ "vatican-25-delivery-of-the-keys": {
+  "material": "штукатурка",
+  "size": "348х570см",
+  "technique": "фреска"
+ },
+ "vatican-26-trials-of-moses": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "vatican-27-temptation-of-christ": {
+  "material": "штукатурка",
+  "size": "—",
+  "technique": "фреска"
+ },
+ "vatican-28-punishment-of-korah": {
+  "material": "штукатурка",
+  "size": "348,5х570см",
+  "technique": "фреска"
+ },
+ "vatican-29-calling-of-the-apostles": {
+  "material": "штукатурка",
+  "size": "349х570см",
+  "technique": "фреска"
+ },
+ "vatican-30-last-supper-rosselli": {
+  "material": "штукатурка",
+  "size": "349х570см",
+  "technique": "фреска"
+ },
+ "velazquez-breakfast": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "velazquez-breda": {
+  "material": "холст",
+  "size": "307х367см",
+  "technique": "масло"
+ },
+ "velazquez-innocent": {
+  "material": "холст",
+  "size": "141х119см",
+  "technique": "масло"
+ },
+ "velazquez-meninas": {
+  "material": "холст",
+  "size": "320х279см",
+  "technique": "масло"
+ },
+ "velazquez-olivares": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "velazquez-pareja": {
+  "material": "холст",
+  "size": "81х70см",
+  "technique": "масло"
+ },
+ "velazquez-rokeby": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "velazquez-spinners": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "velazquez-vulcan": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vereshchagin-after-attack": {
+  "material": "холст",
+  "size": "183х402см",
+  "technique": "масло"
+ },
+ "vereshchagin-apotheosis": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vereshchagin-before": {
+  "material": "холст",
+  "size": "179х401см",
+  "technique": "масло"
+ },
+ "vereshchagin-defeated": {
+  "material": "холст",
+  "size": "179,7х300,4см",
+  "technique": "масло"
+ },
+ "vereshchagin-india": {
+  "material": "холст",
+  "size": "297х373см",
+  "technique": "масло"
+ },
+ "vereshchagin-kirghiz-hunter": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vereshchagin-mortally": {
+  "material": "холст",
+  "size": "73х56,6см",
+  "technique": "масло"
+ },
+ "vereshchagin-napoleon": {
+  "material": "холст",
+  "size": "107х157см",
+  "technique": "масло"
+ },
+ "vereshchagin-quiet": {
+  "material": "холст",
+  "size": "15х11см",
+  "technique": "масло"
+ },
+ "vereshchagin-shipka": {
+  "material": "холст",
+  "size": "152х301,5см",
+  "technique": "масло"
+ },
+ "vereshchagin-surprise": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vereshchagin-taj": {
+  "material": "холст",
+  "size": "40,2х55,4см",
+  "technique": "масло"
+ },
+ "vereshchagin-tamerlane": {
+  "material": "холст",
+  "size": "216х172,5см",
+  "technique": "масло"
+ },
+ "vereshchagin-triumph": {
+  "material": "холст",
+  "size": "195,5х257см",
+  "technique": "масло"
+ },
+ "vereshchagin-turkish-morgue": {
+  "material": "холст",
+  "size": "182х450см",
+  "technique": "масло"
+ },
+ "vermeer-art": {
+  "material": "холст",
+  "size": "120х100см",
+  "technique": "масло"
+ },
+ "vermeer-astronomer": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vermeer-delft": {
+  "material": "холст",
+  "size": "96,5х115,7см",
+  "technique": "масло"
+ },
+ "vermeer-faith": {
+  "material": "холст",
+  "size": "114,3х88,9см",
+  "technique": "масло"
+ },
+ "vermeer-girl": {
+  "material": "холст",
+  "size": "44,5х39см",
+  "technique": "масло"
+ },
+ "vermeer-lacemaker": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vermeer-letter": {
+  "material": "холст",
+  "size": "83х64,5см",
+  "technique": "масло"
+ },
+ "vermeer-little-street": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vermeer-love-letter": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vermeer-milkmaid": {
+  "material": "холст",
+  "size": "45,5х41см",
+  "technique": "масло"
+ },
+ "vermeer-music": {
+  "material": "холст",
+  "size": "74х65см",
+  "technique": "масло"
+ },
+ "vermeer-pitcher": {
+  "material": "холст",
+  "size": "45,7х40,6см",
+  "technique": "масло"
+ },
+ "vermeer-virginal": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vermeer-waterjug": {
+  "material": "холст",
+  "size": "45,7х40,6см",
+  "technique": "масло"
+ },
+ "vermeer-woman-blue-letter": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "veronese-cana": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vladimir-serov-nevsky": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vrubel-bogatyr": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vrubel-demon": {
+  "material": "холст",
+  "size": "116,5х213,8см",
+  "technique": "масло"
+ },
+ "vrubel-demon-down": {
+  "material": "холст",
+  "size": "139х387см",
+  "technique": "масло"
+ },
+ "vrubel-lilac": {
+  "material": "холст",
+  "size": "214х342см",
+  "technique": "масло"
+ },
+ "vrubel-pan": {
+  "material": "холст",
+  "size": "124х106см",
+  "technique": "масло"
+ },
+ "vrubel-pearl": {
+  "material": "бумага",
+  "size": "35х44см",
+  "technique": "акварель"
+ },
+ "vrubel-self": {
+  "material": "бумага",
+  "size": "58х53см",
+  "technique": "акварель"
+ },
+ "vrubel-seraph": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "vrubel-swan": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "масло"
+ },
+ "warhol-coke": {
+  "material": "холст",
+  "size": "210х145см",
+  "technique": "шелкография"
+ },
+ "warhol-elvis": {
+  "material": "холст",
+  "size": "83х53см",
+  "technique": "шелкография"
+ },
+ "warhol-flowers": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "шелкография"
+ },
+ "warhol-gold-marilyn": {
+  "material": "холст",
+  "size": "211х145см",
+  "technique": "шелкография"
+ },
+ "warhol-marilyn": {
+  "material": "холст",
+  "size": "205х145см",
+  "technique": "шелкография"
+ },
+ "warhol-self": {
+  "material": "холст",
+  "size": "204,5х193см",
+  "technique": "шелкография"
+ },
+ "warhol-soup": {
+  "material": "холст",
+  "size": "97х163см",
+  "technique": "эмаль"
+ },
+ "watteau-cythera": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "watteau-gilles": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "weyden-descent": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "whistler-mother": {
+  "material": "холст",
+  "size": "144х163см",
+  "technique": "масло"
+ },
+ "wilton-diptych": {
+  "material": "дерево",
+  "size": "—",
+  "technique": "темпера"
+ },
+ "wright-airpump": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
+ },
+ "wyeth-christina": {
+  "material": "дерево",
+  "size": "82х121см",
+  "technique": "темпера"
+ },
+ "yaroshenko-everywhere": {
+  "material": "холст",
+  "size": "—",
+  "technique": "масло"
  }
 }

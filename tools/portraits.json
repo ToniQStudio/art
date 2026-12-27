@@ -168,5 +168,15 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bild-Ottavio_Leoni%2C_Caravaggio.jpg?width=1200",
   "lang": "en",
   "title": "Caravaggio"
+ },
+ "ge": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikolay_Ge_selfportrait.jpeg?width=1200",
+  "lang": "en",
+  "title": "Nikolai Ge"
+ },
+ "ivanov": {
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Andreyevich_Ivanov.jpg?width=1200",
+  "lang": "en",
+  "title": "Alexander Andreyevich Ivanov"
  }
 }
