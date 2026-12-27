@@ -325,7 +325,7 @@
           <h1 class="museum-page__name">${esc(museum.name)}</h1>
           <p class="museum-page__place">${esc(museum.city)} · ${esc(museum.country)}</p>
           <div class="museum-page__bio">
-            <p>${esc(museum.description)}</p>
+            ${museum.description.split(/\n\s*\n/).map((part) => `<p>${esc(part.trim())}</p>`).join('')}
           </div>
           ${works.length ? `<div class="works">
             ${works.map((p) => {
