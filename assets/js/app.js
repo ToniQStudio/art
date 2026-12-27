@@ -210,35 +210,35 @@
         .slice(0, 10);
       if (!artists.length && !museums.length && !paintings.length) {
         setOpen(true);
-        results.innerHTML = `<p class="artist-search__empty">Ничего не найдено. Попробуйте художника, музей или картину.</p>`;
+        results.innerHTML = `<p class="screen-search__empty">Ничего не найдено. Попробуйте художника, музей или картину.</p>`;
         return;
       }
       setOpen(true);
       results.innerHTML = `
-        ${artists.length ? `<section class="artist-search__group" aria-labelledby="global-search-artists-label">
-          <h2 class="artist-search__heading" id="global-search-artists-label">Художники <span>${artists.length}</span></h2>
-          <div class="artist-search__list">
-            ${artists.map(({ a }) => `<a class="artist-search__item" href="#/artist/${a.id}">
-              <img class="artist-search__thumb artist-search__thumb--artist" src="${a.portrait}" alt="" loading="lazy" decoding="async">
-              <span class="artist-search__copy"><span class="artist-search__name">${esc(a.name)}</span><span class="artist-search__meta">${esc(a.years)}</span></span>
+        ${artists.length ? `<section class="screen-search__group" aria-labelledby="global-search-artists-label">
+          <h2 class="screen-search__heading" id="global-search-artists-label">Художники <span>${artists.length}</span></h2>
+          <div class="screen-search__list">
+            ${artists.map(({ a }) => `<a class="screen-search__item" href="#/artist/${a.id}">
+              <img class="screen-search__thumb screen-search__thumb--artist" src="${a.portrait}" alt="" loading="lazy" decoding="async">
+              <span class="screen-search__copy"><span class="screen-search__name">${esc(a.name)}</span><span class="screen-search__meta">${esc(a.years)}</span></span>
             </a>`).join('')}
           </div>
         </section>` : ''}
-        ${museums.length ? `<section class="artist-search__group" aria-labelledby="global-search-museums-label">
-          <h2 class="artist-search__heading" id="global-search-museums-label">Музеи <span>${museums.length}</span></h2>
-          <div class="artist-search__list">
-            ${museums.map(({ m }) => `<a class="artist-search__item" href="#/museum/${m.id}">
-              <img class="artist-search__thumb" src="${esc(m.photo)}" alt="" loading="lazy" decoding="async">
-              <span class="artist-search__copy"><span class="artist-search__name">${esc(m.name)}</span><span class="artist-search__meta">${esc(m.city)} · ${esc(m.country)}</span></span>
+        ${museums.length ? `<section class="screen-search__group" aria-labelledby="global-search-museums-label">
+          <h2 class="screen-search__heading" id="global-search-museums-label">Музеи <span>${museums.length}</span></h2>
+          <div class="screen-search__list">
+            ${museums.map(({ m }) => `<a class="screen-search__item" href="#/museum/${m.id}">
+              <img class="screen-search__thumb" src="${esc(m.photo)}" alt="" loading="lazy" decoding="async">
+              <span class="screen-search__copy"><span class="screen-search__name">${esc(m.name)}</span><span class="screen-search__meta">${esc(m.city)} · ${esc(m.country)}</span></span>
             </a>`).join('')}
           </div>
         </section>` : ''}
-        ${paintings.length ? `<section class="artist-search__group" aria-labelledby="global-search-paintings-label">
-          <h2 class="artist-search__heading" id="global-search-paintings-label">Картины <span>${paintings.length}</span></h2>
-          <div class="artist-search__list">
-            ${paintings.map(({ p, artist, museum }) => `<a class="artist-search__item" href="#/painting/${p.id}">
-              <img class="artist-search__thumb" src="${esc(p.thumb)}" alt="" loading="lazy" decoding="async">
-              <span class="artist-search__copy"><span class="artist-search__name">${esc(p.title)}</span><span class="artist-search__meta">${esc(artist?.name || '')}${museum ? ` · ${esc(museum.name)}` : ''}</span></span>
+        ${paintings.length ? `<section class="screen-search__group" aria-labelledby="global-search-paintings-label">
+          <h2 class="screen-search__heading" id="global-search-paintings-label">Картины <span>${paintings.length}</span></h2>
+          <div class="screen-search__list">
+            ${paintings.map(({ p, artist, museum }) => `<a class="screen-search__item" href="#/painting/${p.id}">
+              <img class="screen-search__thumb" src="${esc(p.thumb)}" alt="" loading="lazy" decoding="async">
+              <span class="screen-search__copy"><span class="screen-search__name">${esc(p.title)}</span><span class="screen-search__meta">${esc(artist?.name || '')}${museum ? ` · ${esc(museum.name)}` : ''}</span></span>
             </a>`).join('')}
           </div>
         </section>` : ''}`;
@@ -253,12 +253,12 @@
         input.blur();
       }
       if (event.key === 'Enter') {
-        const first = results.querySelector('.artist-search__item');
+        const first = results.querySelector('.screen-search__item');
         if (first) { event.preventDefault(); first.click(); }
       }
     });
     results.addEventListener('click', (event) => {
-      if (event.target.closest('.artist-search__item')) setOpen(false);
+      if (event.target.closest('.screen-search__item')) setOpen(false);
     });
     document.addEventListener('pointerdown', (event) => {
       if (searchRoot && !searchRoot.contains(event.target)) setOpen(false);
