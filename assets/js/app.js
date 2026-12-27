@@ -106,12 +106,18 @@
 
   function workMeta(p) {
     const rows = [['Размер', p.size], ['Материал', p.material], ['Техника', p.technique]];
-    return `<div class="work-card__meta">${rows.map(([label, value]) => `<p>${label} – ${esc(value || '—')}</p>`).join('')}</div>`;
+    return `<div class="work-card__meta">${rows.map(([label, value]) => {
+      const missingSize = label === 'Размер' && (!value || value === '—');
+      return `<p>${label}${missingSize ? ' –' : ` – ${esc(value || '—')}`}</p>`;
+    }).join('')}</div>`;
   }
 
   function paintingMeta(p) {
     const rows = [['Размер', p.size], ['Материал', p.material], ['Техника', p.technique]];
-    return `<dl class="painting-page__meta">${rows.map(([label, value]) => `<div><dt>${label}</dt><dd>${esc(value || '—')}</dd></div>`).join('')}</dl>`;
+    return `<dl class="painting-page__meta">${rows.map(([label, value]) => {
+      const empty = label === 'Размер' && (!value || value === '—');
+      return `<div><dt>${label}</dt><dd>${empty ? '' : esc(value || '—')}</dd></div>`;
+    }).join('')}</dl>`;
   }
 
   function yearStart(value) {
