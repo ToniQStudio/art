@@ -112,9 +112,11 @@ a { color: inherit; text-decoration: none; }
   letter-spacing: -0.03em;
   text-align: left;
   max-width: 100%;
-  overflow-wrap: anywhere;
-  -webkit-hyphens: auto;
-  hyphens: auto;
+  text-wrap: balance;
+  overflow-wrap: normal;
+  word-break: normal;
+  -webkit-hyphens: manual;
+  hyphens: manual;
 }
 .museum-page__place {
   margin-top: 0;
@@ -464,9 +466,11 @@ a { color: inherit; text-decoration: none; }
   letter-spacing: -0.03em;
   text-align: left;
   max-width: 100%;
-  overflow-wrap: anywhere;
-  -webkit-hyphens: auto;
-  hyphens: auto;
+  text-wrap: balance;
+  overflow-wrap: normal;
+  word-break: normal;
+  -webkit-hyphens: manual;
+  hyphens: manual;
 }
 .artist-page__years {
   margin-top: 10px;
@@ -1172,6 +1176,8 @@ body.is-watch .main { visibility: hidden; }
   .painting-page__actions .btn { width: auto; flex: 1 1 auto; justify-content: center; min-height: 48px; height: 48px; }
   .painting-nav { flex: none; }
   .watch { padding: 18px 10px; }
+  .artist-page__name { font-size: min(88px, 15.2vw); }
+  .museum-page__name { font-size: min(88px, 13.2vw); }
 }
 @media (max-width: 560px) {
   .head-nav { margin-left: 14px; gap: 12px; }
