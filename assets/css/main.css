@@ -433,7 +433,7 @@ a { color: inherit; text-decoration: none; }
 }
 .artist-page__name {
   font-family: var(--display);
-  font-size: clamp(38px, 6vw, 64px);
+  font-size: 86px;
   line-height: 0.98;
   letter-spacing: -0.03em;
   text-align: left;
@@ -441,14 +441,14 @@ a { color: inherit; text-decoration: none; }
 .artist-page__years {
   margin-top: 10px;
   text-align: left;
-  font-size: 13px;
+  font-size: 16px;
   letter-spacing: 0.08em;
   color: var(--paper-2);
 }
 .artist-page__bio {
   width: calc(100% - var(--artist-text-left));
   max-width: 72ch;
-  margin: 30px 0 calc(var(--artist-name-gap) / 2) var(--artist-text-left);
+  margin: 90px 0 calc(var(--artist-name-gap) / 2) var(--artist-text-left);
   text-align: left;
   font-family: var(--body);
   font-size: 16px;
@@ -1114,7 +1114,7 @@ body.is-watch .main { visibility: hidden; }
   .artist-page .works { max-width: none; margin: 0; }
   .artist-page__portrait { width: var(--artist-col); margin-left: 0; margin-right: 0; }
   .artist-page__identity { position: static; width: var(--artist-col); margin: 26px 0 0; }
-  .artist-page__bio { width: var(--artist-col); max-width: none; margin: 30px 0 36px; }
+  .artist-page__bio { width: var(--artist-col); max-width: none; margin: 90px 0 36px; }
   .painting-page__figure { padding: 10px var(--gut) 0; }
   .painting-page__info { padding: 14px var(--gut) max(18px, env(safe-area-inset-bottom)); }
   .painting-page__head { flex-wrap: wrap; gap: 12px; }
