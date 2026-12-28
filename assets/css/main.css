@@ -433,13 +433,17 @@ a { color: inherit; text-decoration: none; }
 }
 .artist-page__name {
   font-family: var(--display);
-  font-size: 96px;
+  font-size: 145px;
   line-height: 0.98;
   letter-spacing: -0.03em;
   text-align: left;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  -webkit-hyphens: auto;
+  hyphens: auto;
 }
 .artist-page__years {
-  margin-top: 10px;
+  margin-top: 24px;
   text-align: left;
   font-size: 16px;
   letter-spacing: 0.08em;
@@ -469,6 +473,18 @@ a { color: inherit; text-decoration: none; }
 
 /* У букв с выносными элементами подгоняем кегль под ту же видимую высоту
    в четыре строки и отдельно выравниваем верхний край. */
+
+/* Кегль имени повторяет кегль заглавной буквы на этой странице. */
+.artist-page[data-dropcap="Д"] .artist-page__name { font-size: 113.8px; }
+.artist-page[data-dropcap="Ф"] .artist-page__name { font-size: 126.3px; }
+.artist-page[data-dropcap="Т"] .artist-page__name { font-size: 138.6px; }
+.artist-page:is([data-dropcap="С"], [data-dropcap="Э"], [data-dropcap="О"]) .artist-page__name { font-size: 139.9px; }
+.artist-page[data-dropcap="И"] .artist-page__name { font-size: 140.2px; }
+.artist-page:is([data-dropcap="А"], [data-dropcap="Л"]) .artist-page__name { font-size: 142.2px; }
+.artist-page[data-dropcap="В"] .artist-page__name { font-size: 143.3px; }
+.artist-page[data-dropcap="Б"] .artist-page__name { font-size: 144px; }
+.artist-page:is([data-dropcap="Р"], [data-dropcap="Я"]) .artist-page__name { font-size: 144.2px; }
+
 .artist-page__bio > p[data-dropcap="Д"]::first-letter { font-size: 113.8px; margin-top: -5.2px; }
 .artist-page__bio > p[data-dropcap="Ф"]::first-letter { font-size: 126.3px; margin-top: 3.9px; }
 .artist-page__bio > p[data-dropcap="Т"]::first-letter { font-size: 138.6px; margin-top: 5px; }

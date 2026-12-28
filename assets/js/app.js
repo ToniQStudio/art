@@ -275,8 +275,10 @@
     const artist = ARTIST.get(id);
     if (!artist || artist.hidden) { location.replace('#/artists'); return; }
     const works = (WORKS.get(id) || []).slice().sort(byYear);
+    const artistBio = artist.bio || artist.note || '';
+    const artistDropcap = artistBio.charAt(0);
     main.innerHTML = `
-      <section class="artist-page">
+      <section class="artist-page" data-dropcap="${esc(artistDropcap)}">
         <div class="wrap">
           <div class="artist-page__hero">
             <div class="artist-page__portrait">
