@@ -324,16 +324,18 @@
     const museum = MUSEUM.get(id);
     if (!museum) { location.replace('#/museums'); return; }
     const works = (museum.works || []).map((wid) => PAINTING.get(wid)).filter(Boolean).sort(byYear);
+    const museumBioParts = (museum.description || '').split(/\n\s*\n/).map((part) => part.trim()).filter(Boolean);
+    const museumDropcap = (museumBioParts[0] || '').charAt(0);
     main.innerHTML = `
-      <section class="museum-page">
+      <section class="museum-page" data-dropcap="${esc(museumDropcap)}">
         <div class="wrap">
           <figure class="museum-page__figure">
             <img src="${museum.panorama || museum.photo}" alt="${esc(museum.photoAlt)}" width="1600" height="800" decoding="async" fetchpriority="high">
           </figure>
-          <h1 class="museum-page__name">${esc(museum.name)}</h1>
           <p class="museum-page__place">${esc(museum.city)} · ${esc(museum.country)}</p>
+          <h1 class="museum-page__name">${esc(museum.name)}</h1>
           <div class="museum-page__bio">
-            ${museum.description.split(/\n\s*\n/).map((part) => `<p>${esc(part.trim())}</p>`).join('')}
+            ${museumBioParts.map((part, index) => `<p${index === 0 ? ` data-dropcap="${esc(part.charAt(0))}"` : ''}>${esc(part)}</p>`).join('')}
           </div>
           ${works.length ? `<div class="works">
             ${works.map((p) => {
