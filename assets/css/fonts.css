@@ -71,3 +71,21 @@
   src: url('../fonts/golos-8.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+
+/* Ponomar Regular — букви́ца (drop cap) в биографиях художников */
+@font-face {
+  font-family: 'Ponomar';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/ponomar-cyrillic.woff2') format('woff2');
+  unicode-range: U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491;
+}
+@font-face {
+  font-family: 'Ponomar';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/ponomar-latin.woff2') format('woff2');
+  unicode-range: U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212, U+2215, U+FFFD;
+}
