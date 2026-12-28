@@ -288,7 +288,7 @@
             </div>
           </div>
           <div class="artist-page__bio">
-            ${(artist.bio || artist.note || '').split('\n\n').map((part) => `<p>${esc(part)}</p>`).join('')}
+            ${(artist.bio || artist.note || '').split('\n\n').map((part, index) => `<p${index === 0 ? ` data-dropcap="${esc(part.charAt(0))}"` : ''}>${esc(part)}</p>`).join('')}
           </div>
           <div class="works">
             ${works.map((p) => `
